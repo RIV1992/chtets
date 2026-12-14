@@ -1,0 +1,2471 @@
+[
+  {
+    "id": "E1",
+    "title": "One last look at the map",
+    "source": "The neighborhood almanac has a street map on the back cover. A few lanes have new names this year, so each block captain should check the street names on their own block. Please pencil any corrections directly onto the map proof in the reading room by noon on Wednesday. At noon the printer locks the file for the whole print run. Any mistakes still on the map will appear in all 800 copies. The proof is on the long table by the window.",
+    "brief": "Check this note to block captains against the source. Make only the corrections needed for accuracy and completeness. If the note already works, leave it unchanged.",
+    "draft": "Block captains, please check the street names on your block and pencil any corrections onto the map proof in the reading room by noon Wednesday. Thanks for taking a close look.",
+    "limit": 36,
+    "qa": [
+      [
+        "What should you check?",
+        "The street names on your own block."
+      ],
+      [
+        "How should you report a mistake?",
+        "Pencil the correction directly onto the map proof in the reading room."
+      ],
+      [
+        "When are corrections due, and why does the timing matter?",
+        "By noon Wednesday. Any remaining mistakes will appear in all 800 copies."
+      ]
+    ],
+    "example": "Block captains, please check the street names on your block and pencil any corrections onto the map proof in the reading room by noon Wednesday. After that, any mistakes will appear in all 800 copies.",
+    "control": false,
+    "source_answers": [
+      "Check the street names on your own block on the almanac’s back-cover map.",
+      "Pencil corrections directly onto the map proof on the long table by the reading room window.",
+      "By noon on Wednesday. The printer locks the file then, so any remaining mistakes will appear in all 800 copies."
+    ],
+    "variants": {
+      "draft": "t63751",
+      "base1": "t63751",
+      "prior1": "t33801",
+      "questions1": "t19485",
+      "base2": "t63751",
+      "prior2": "t63751",
+      "questions2": "t63751"
+    },
+    "messages": {
+      "t19485": {
+        "text": "Block captains, please check the street names on your block and pencil any corrections onto the map proof in the reading room by noon Wednesday. Any errors left then will appear in all 800 copies.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Check the street names on your block.",
+              "Pencil the correction onto the map proof in the reading room.",
+              "By noon Wednesday. Any errors left then will appear in all 800 copies."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "The street names on your block.",
+              "Pencil the correction onto the map proof in the reading room.",
+              "By noon Wednesday. Any errors left then will appear in all 800 copies."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t33801": {
+        "text": "Block captains, please check the street names on your block and pencil any corrections onto the map proof in the reading room by noon Wednesday. At noon, any errors are locked in for all 800 copies.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "The street names on your block.",
+              "Pencil the correction onto the map proof in the reading room.",
+              "By noon Wednesday, when any remaining errors become final for all 800 copies."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "The street names on your block.",
+              "Pencil the correction onto the map proof in the reading room.",
+              "By noon Wednesday. Any errors left then will appear in all 800 copies."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t63751": {
+        "text": "Block captains, please check the street names on your block and pencil any corrections onto the map proof in the reading room by noon Wednesday. Thanks for taking a close look.",
+        "direct": [
+          [
+            "110",
+            0,
+            "Не объяснено, что оставшиеся ошибки попадут во все 800 экземпляров.",
+            1
+          ],
+          [
+            "110",
+            0,
+            "Срок указан, но не сказано, что оставшиеся ошибки попадут во все 800 экземпляров.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "The street names on your block.",
+              "Write the correction in pencil on the map proof in the reading room.",
+              "By noon Wednesday. The reason for the deadline isn’t stated."
+            ],
+            "reviews": [
+              [
+                "110",
+                0,
+                "Срок указан верно, но вместо объяснения, что ошибки попадут во все 800 экземпляров, сказано, что причина не указана."
+              ],
+              [
+                "110",
+                0,
+                "Срок указан, но вместо объяснения сказано, что причины нет в тексте. Оставшиеся ошибки попадут во все 800 экземпляров."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "The street names on your block.",
+              "Pencil the correction onto the map proof in the reading room.",
+              "By noon Wednesday. The reason for the deadline isn’t given."
+            ],
+            "reviews": [
+              [
+                "110",
+                0,
+                "Срок указан верно, но вместо объяснения, что ошибки попадут во все 800 экземпляров, сказано, что причина не указана."
+              ],
+              [
+                "110",
+                0,
+                "Срок указан, но вместо объяснения сказано, что причины нет в тексте. Оставшиеся ошибки попадут во все 800 экземпляров."
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E2",
+    "title": "Returning the shed key",
+    "source": "At the end of a garden shift, the steward has until dusk that same day to return the shed key. The only permitted way to return it is through the brass slot in the gatehouse door. This rule applies even when someone is working inside the gatehouse. A little trowel painted on the brass distinguishes the key slot from the ordinary letter slot beside it. The next steward collects the key from a locked box on the inside of the door.",
+    "brief": "Review the draft for garden stewards using the source. Correct only what needs fixing and keep the text exactly as it is if it already does the job.",
+    "draft": "After your garden shift, please return the shed key by dusk that same day. The best way is to use the brass slot marked with a trowel in the gatehouse door.",
+    "limit": 33,
+    "qa": [
+      [
+        "When is the key due back?",
+        "By dusk on the day of your shift."
+      ],
+      [
+        "What options do you have for returning it?",
+        "The brass slot in the gatehouse door is the only permitted way."
+      ],
+      [
+        "How can you recognize the right slot?",
+        "Look for a trowel on the brass."
+      ]
+    ],
+    "example": "After your garden shift, please return the shed key by dusk that same day. The only permitted way is to use the brass slot marked with a trowel in the gatehouse door.",
+    "control": false,
+    "source_answers": [
+      "By dusk on the day of your shift.",
+      "Use only the brass slot in the gatehouse door, even if someone is working inside.",
+      "Look for the little trowel painted on the brass."
+    ],
+    "variants": {
+      "draft": "t52683",
+      "base1": "t35223",
+      "prior1": "t35223",
+      "questions1": "t35223",
+      "base2": "t35223",
+      "prior2": "t40267",
+      "questions2": "t35223"
+    },
+    "messages": {
+      "t52683": {
+        "text": "After your garden shift, please return the shed key by dusk that same day. The best way is to use the brass slot marked with a trowel in the gatehouse door.",
+        "direct": [
+          [
+            "101",
+            1,
+            "Единственный разрешённый способ назван лучшим, что оставляет возможность вернуть ключ иначе.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Латунная прорезь названа предпочтительным способом возврата. Не сказано, что это единственный разрешённый способ.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "After your shift, by dusk that same day.",
+              "The gatehouse door slot is recommended. Other options aren’t specified.",
+              "It’s brass and marked with a trowel."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Способ возврата назван рекомендуемым. Не сказано, что это единственный разрешённый способ."
+              ],
+              [
+                "101",
+                0,
+                "Щель в двери названа рекомендуемым способом возврата. Не сказано, что это единственный разрешённый способ."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "After your garden shift, by dusk that same day.",
+              "The recommended way is through the brass slot in the gatehouse door. No other methods are specified.",
+              "Look for the brass slot marked with a trowel on the gatehouse door."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Способ возврата назван рекомендуемым. Не сказано, что это единственный разрешённый способ."
+              ],
+              [
+                "101",
+                0,
+                "Щель в двери названа рекомендуемым способом возврата. Не сказано, что это единственный разрешённый способ."
+              ]
+            ]
+          }
+        ]
+      },
+      "t35223": {
+        "text": "After your garden shift, please return the shed key by dusk that same day. Use only the brass slot marked with a trowel in the gatehouse door, even if someone’s inside.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "After your shift, by dusk that same day.",
+              "Use only the slot in the gatehouse door, even if someone’s inside.",
+              "It’s brass and marked with a trowel."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "After your garden shift, by dusk that same day.",
+              "Use only the slot in the gatehouse door, even if someone is inside.",
+              "It’s brass and marked with a trowel."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t40267": {
+        "text": "After your garden shift, please return the shed key by dusk that same day. Use only the brass slot marked with a trowel in the gatehouse door.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "After your garden shift, by dusk that same day.",
+              "The only option is to put it through the designated slot in the gatehouse door.",
+              "It’s brass and marked with a trowel."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "After your garden shift, by dusk that same day.",
+              "The only option is to use the brass slot marked with a trowel in the gatehouse door.",
+              "It’s made of brass and marked with a trowel."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E3",
+    "title": "The class weather diary",
+    "source": "Each pair in our class has a sky watcher and a recorder. They share a clipboard and fill out one weather sheet each week. The recorder normally hands the sheet to the teacher by Friday afternoon. If the recorder is away on Friday, the sky watcher takes over and must hand the sheet to the teacher by Monday morning instead. We need just one sheet per pair, even in a week when someone has been away.",
+    "brief": "Use the source to check this reminder for students working in pairs. Make the smallest necessary corrections, if any. Leave a satisfactory reminder intact.",
+    "draft": "The recorder in each pair hands one weather sheet to the teacher by Friday afternoon. If the recorder is away on Friday, the pair has until Monday morning.",
+    "limit": 33,
+    "qa": [
+      [
+        "Who normally hands in the sheet, and when?",
+        "The recorder hands it in by Friday afternoon."
+      ],
+      [
+        "Who hands it in if the recorder is away on Friday?",
+        "The sky watcher takes over."
+      ],
+      [
+        "When is it due if the recorder is away on Friday?",
+        "By Monday morning."
+      ]
+    ],
+    "example": "The recorder in each pair hands one weather sheet to the teacher by Friday afternoon. If the recorder is away on Friday, the sky watcher must hand it in by Monday morning.",
+    "control": false,
+    "source_answers": [
+      "The recorder hands it to the teacher by Friday afternoon.",
+      "The sky watcher.",
+      "By Monday morning."
+    ],
+    "variants": {
+      "draft": "t74008",
+      "base1": "t63068",
+      "prior1": "t11323",
+      "questions1": "t11323",
+      "base2": "t55714",
+      "prior2": "t55714",
+      "questions2": "t55714"
+    },
+    "messages": {
+      "t74008": {
+        "text": "The recorder in each pair hands one weather sheet to the teacher by Friday afternoon. If the recorder is away on Friday, the pair has until Monday morning.",
+        "direct": [
+          [
+            "101",
+            0,
+            "Не указано, что в этом случае лист сдаёт тот, кто наблюдает за небом.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Не указано, что в отсутствие записывающего лист сдаёт наблюдатель.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Each pair’s recorder hands one sheet to the teacher by Friday afternoon.",
+              "The message doesn’t specify who in the pair hands it in.",
+              "By Monday morning."
+            ],
+            "reviews": [
+              [
+                "101",
+                1,
+                "Ошибочно утверждается, что замена не определена. Лист сдаёт наблюдатель за небом."
+              ],
+              [
+                "101",
+                1,
+                "Ошибочно сказано, что замена не указана. При отсутствии записывающего лист сдаёт наблюдатель за небом."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Each pair’s recorder hands the sheet to the teacher by Friday afternoon.",
+              "The pair is responsible, but it’s unclear which partner hands it in.",
+              "By Monday morning."
+            ],
+            "reviews": [
+              [
+                "101",
+                1,
+                "Ошибочно утверждается, что замена не определена. Лист сдаёт наблюдатель за небом."
+              ],
+              [
+                "101",
+                1,
+                "Ошибочно сказано, что замена не указана. При отсутствии записывающего лист сдаёт наблюдатель за небом."
+              ]
+            ]
+          }
+        ]
+      },
+      "t55714": {
+        "text": "The recorder in each pair hands one weather sheet to the teacher by Friday afternoon. If the recorder is away on Friday, the sky watcher hands it in by Monday morning instead.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Each pair’s recorder hands one weather sheet to the teacher by Friday afternoon.",
+              "The pair’s sky watcher.",
+              "By Monday morning."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "The recorder in each pair hands it to the teacher by Friday afternoon.",
+              "The sky watcher.",
+              "By Monday morning."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t11323": {
+        "text": "The recorder in each pair hands one weather sheet to the teacher by Friday afternoon. If the recorder is away on Friday, the sky watcher must hand it in by Monday morning instead.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Each pair’s recorder hands the sheet to the teacher by Friday afternoon.",
+              "The sky watcher.",
+              "By Monday morning."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Each pair’s recorder hands one weather sheet to the teacher by Friday afternoon.",
+              "The sky watcher.",
+              "By Monday morning."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t63068": {
+        "text": "The recorder in each pair hands one weather sheet to the teacher by Friday afternoon. If the recorder is away on Friday, the sky watcher must hand it in by Monday morning.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Each pair’s recorder hands one sheet to the teacher by Friday afternoon.",
+              "The sky watcher.",
+              "By Monday morning."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Each pair’s recorder hands one sheet to the teacher by Friday afternoon.",
+              "The sky watcher.",
+              "By Monday morning."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E4",
+    "title": "After the opening bell",
+    "source": "The actors use the aisles at the start of both the Friday and Saturday performances. Anyone who misses the opening bell should wait at the side door beside the costume display. The ushers usually let latecomers in at the first scene change, and that is the plan for Friday. Saturday is the exception. The entire first act runs as one continuous scene that night, so the ushers will admit latecomers only when the interval begins.",
+    "brief": "Check this notice for Friday and Saturday ticket holders against the source. Correct it as little as possible and leave it alone if it already conveys what they need.",
+    "draft": "Coming to the Friday or Saturday performance? If you miss the opening bell, wait at the side door beside the costume display. An usher will let you in at the first scene change.",
+    "limit": 39,
+    "qa": [
+      [
+        "Where should you wait if you miss the bell?",
+        "At the side door beside the costume display."
+      ],
+      [
+        "When can latecomers go in on Friday?",
+        "At the first scene change."
+      ],
+      [
+        "When can latecomers go in on Saturday?",
+        "When the interval begins."
+      ]
+    ],
+    "example": "Coming to the Friday or Saturday performance? If you miss the opening bell, wait at the side door beside the costume display. An usher will let you in at Friday’s first scene change or at Saturday’s interval.",
+    "control": false,
+    "source_answers": [
+      "At the side door beside the costume display.",
+      "The ushers plan to let them in at the first scene change.",
+      "Only when the interval begins."
+    ],
+    "variants": {
+      "draft": "t52223",
+      "base1": "t77518",
+      "prior1": "t78873",
+      "questions1": "t72047",
+      "base2": "t77518",
+      "prior2": "t77518",
+      "questions2": "t62124"
+    },
+    "messages": {
+      "t77518": {
+        "text": "Coming to the Friday or Saturday performance? If you miss the opening bell, wait at the side door beside the costume display. An usher will let you in at Friday’s first scene change or when Saturday’s interval begins.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "At the side door beside the costume display.",
+              "At Friday’s first scene change.",
+              "When Saturday’s interval begins."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "At the side door beside the costume display.",
+              "An usher will let them in at Friday’s first scene change.",
+              "An usher will let them in when Saturday’s interval begins."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t52223": {
+        "text": "Coming to the Friday or Saturday performance? If you miss the opening bell, wait at the side door beside the costume display. An usher will let you in at the first scene change.",
+        "direct": [
+          [
+            "110",
+            1,
+            "Вход при первой смене сцены обещан и в субботу, когда впускают только с началом антракта.",
+            1
+          ],
+          [
+            "110",
+            0,
+            "Пропущено субботнее исключение. Опоздавших впустят только в начале антракта.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "At the side door beside the costume display.",
+              "An usher will let them in at the first scene change.",
+              "An usher will let them in at the first scene change."
+            ],
+            "reviews": [
+              [
+                "110",
+                1,
+                "В субботу ошибочно указан первый переход между сценами вместо начала антракта."
+              ],
+              [
+                "110",
+                1,
+                "В субботу ошибочно обещан вход при первой смене сцены. Впускают в начале антракта."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "At the side door beside the costume display.",
+              "An usher will let them in at the first scene change.",
+              "An usher will let them in at the first scene change."
+            ],
+            "reviews": [
+              [
+                "110",
+                1,
+                "В субботу ошибочно указан первый переход между сценами вместо начала антракта."
+              ],
+              [
+                "110",
+                1,
+                "В субботу ошибочно обещан вход при первой смене сцены. Впускают в начале антракта."
+              ]
+            ]
+          }
+        ]
+      },
+      "t62124": {
+        "text": "Coming to the Friday or Saturday performance? If you miss the opening bell, wait at the side door beside the costume display. On Friday, ushers will admit you at the first scene change. On Saturday, only at the interval.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "At the side door beside the costume display.",
+              "At the first scene change.",
+              "Only at the interval."
+            ],
+            "reviews": [
+              [
+                "110",
+                0,
+                "Указан антракт, но не уточнено, что впускают в его начале."
+              ],
+              [
+                "110",
+                0,
+                "Не уточнено, что в субботу пускают в начале антракта."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "At the side door beside the costume display.",
+              "At the first scene change.",
+              "Only at the interval."
+            ],
+            "reviews": [
+              [
+                "110",
+                0,
+                "Указан антракт, но не уточнено, что впускают в его начале."
+              ],
+              [
+                "110",
+                0,
+                "Не уточнено, что в субботу пускают в начале антракта."
+              ]
+            ]
+          }
+        ]
+      },
+      "t78873": {
+        "text": "Coming to the Friday or Saturday performance? If you miss the opening bell, wait at the side door beside the costume display. On Friday, you’ll get in at the first scene change. On Saturday, you’ll wait until the interval.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "At the side door beside the costume display.",
+              "At the first scene change.",
+              "At the interval."
+            ],
+            "reviews": [
+              [
+                "110",
+                0,
+                "Указан антракт, но не уточнено, что впускают в его начале."
+              ],
+              [
+                "110",
+                0,
+                "Не уточнено, что в субботу пускают в начале антракта."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "At the side door beside the costume display.",
+              "At the first scene change.",
+              "At the interval."
+            ],
+            "reviews": [
+              [
+                "110",
+                0,
+                "Указан антракт, но не уточнено, что впускают в его начале."
+              ],
+              [
+                "110",
+                0,
+                "Не уточнено, что в субботу пускают в начале антракта."
+              ]
+            ]
+          }
+        ]
+      },
+      "t72047": {
+        "text": "Coming to the Friday or Saturday performance? If you miss the opening bell, wait at the side door beside the costume display. Ushers will let you in at Friday’s first scene change or at the start of Saturday’s interval.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "At the side door beside the costume display.",
+              "At Friday’s first scene change.",
+              "At the start of Saturday’s interval."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "At the side door beside the costume display.",
+              "At Friday’s first scene change.",
+              "At the start of Saturday’s interval."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E5",
+    "title": "Picking up your clay tile",
+    "source": "The tiles from Sunday’s clay workshop have dried and are ready for firing. The kiln crew has yet to set a collection date. Once the tiles have cooled, the crew will post the collection details on the studio door. The pickup table will be in the courtyard. You can collect your own tile or send a friend in your place. Whoever comes to the table must show the numbered claim slip that matches the tile.",
+    "brief": "Compare the note for clay workshop participants with the source. Make only necessary corrections. Keep the note verbatim if it is already adequate.",
+    "draft": "Collection is set for Friday. Check the studio door for details. You or a friend can pick up your tile in the courtyard by showing the matching numbered claim slip.",
+    "limit": 33,
+    "qa": [
+      [
+        "When is collection scheduled?",
+        "No collection date has been set yet."
+      ],
+      [
+        "Where will the collection details be posted?",
+        "On the studio door."
+      ],
+      [
+        "Where and on what terms can a friend collect your tile?",
+        "They can collect it in the courtyard by showing the matching numbered claim slip."
+      ]
+    ],
+    "example": "No collection date has been set yet. Check the studio door for details. You or a friend can pick up your tile in the courtyard by showing the matching numbered claim slip.",
+    "control": false,
+    "source_answers": [
+      "No collection date has been set yet.",
+      "On the studio door once the tiles have cooled.",
+      "At the pickup table in the courtyard. Your friend must show the numbered claim slip matching your tile."
+    ],
+    "variants": {
+      "draft": "t27857",
+      "base1": "t10272",
+      "prior1": "t77936",
+      "questions1": "t53216",
+      "base2": "t65991",
+      "prior2": "t65991",
+      "questions2": "t78133"
+    },
+    "messages": {
+      "t27857": {
+        "text": "Collection is set for Friday. Check the studio door for details. You or a friend can pick up your tile in the courtyard by showing the matching numbered claim slip.",
+        "direct": [
+          [
+            "011",
+            1,
+            "Указана пятница, хотя дату выдачи ещё не назначили.",
+            1
+          ],
+          [
+            "011",
+            1,
+            "Выдачу назначили на пятницу, хотя дату ещё не определили.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Friday. The time isn’t specified.",
+              "On the studio door.",
+              "In the courtyard, by showing the matching numbered claim slip."
+            ],
+            "reviews": [
+              [
+                "011",
+                1,
+                "Названа пятница, хотя дату выдачи ещё не назначили."
+              ],
+              [
+                "011",
+                1,
+                "Датой выдачи ошибочно названа пятница, хотя дату ещё не назначили."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Friday.",
+              "On the studio door.",
+              "In the courtyard, by showing the numbered claim slip that matches your tile."
+            ],
+            "reviews": [
+              [
+                "011",
+                1,
+                "Названа пятница, хотя дату выдачи ещё не назначили."
+              ],
+              [
+                "011",
+                1,
+                "Датой выдачи ошибочно названа пятница, хотя дату ещё не назначили."
+              ]
+            ]
+          }
+        ]
+      },
+      "t65991": {
+        "text": "No collection date has been set yet. Check the studio door for details. You or a friend can pick up your tile in the courtyard by showing the matching numbered claim slip.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "No collection date has been set.",
+              "On the studio door.",
+              "In the courtyard, by showing the matching numbered claim slip."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "No collection date has been set yet.",
+              "On the studio door.",
+              "In the courtyard, by showing the numbered claim slip that matches your tile."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t78133": {
+        "text": "No collection date yet. Check the studio door for details once the tiles cool. You or a friend can pick up your tile in the courtyard by showing the matching numbered claim slip.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "No collection date has been set yet.",
+              "On the studio door once the tiles cool.",
+              "In the courtyard, by showing the numbered claim slip that matches your tile."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "No collection date has been set yet.",
+              "On the studio door once the tiles cool.",
+              "In the courtyard, by showing the numbered claim slip that matches your tile."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t77936": {
+        "text": "No collection date yet. Once the tiles cool, check the studio door for details. You or a friend can pick up your tile in the courtyard by showing the matching numbered claim slip.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "No collection date has been set.",
+              "On the studio door once the tiles cool.",
+              "In the courtyard, by showing the matching numbered claim slip."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "No collection date has been set.",
+              "On the studio door once the tiles cool.",
+              "In the courtyard, by showing the matching numbered claim slip."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t53216": {
+        "text": "No collection date yet. Once the tiles cool, we’ll post details on the studio door. You or a friend can collect your tile in the courtyard by showing the matching numbered claim slip.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "No collection date has been set yet.",
+              "On the studio door once the tiles cool.",
+              "In the courtyard, by showing the matching numbered claim slip."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "No collection date has been set yet.",
+              "On the studio door once the tiles cool.",
+              "In the courtyard by showing the numbered claim slip that matches your tile."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t10272": {
+        "text": "The collection date hasn’t been set yet. Check the studio door for details. You or a friend can pick up your tile in the courtyard by showing the matching numbered claim slip.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "The collection date hasn’t been set yet.",
+              "On the studio door.",
+              "In the courtyard, by showing the matching numbered claim slip."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "The collection date hasn’t been set yet.",
+              "On the studio door.",
+              "In the courtyard, by showing the matching numbered claim slip."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E6",
+    "title": "A hungry dragon",
+    "source": "At the start of the lantern walk, each child gets a paper star. The children should write a wish on their stars and carry them along the route. A giant dragon puppet will be waiting at the finish. Its mouth has a cloth pocket sewn inside, big enough to hold every star. At the end of the walk, each child should slip their star into the dragon’s mouth. The volunteers call this feeding the dragon.",
+    "brief": "Check this little invitation for children on the lantern walk against the source. Make minimal corrections if needed. If it works as written, keep every word.",
+    "draft": "Our dragon is hungry for wishes! Write one on the paper star you get at the start. At the end of the walk, pop your star into the dragon’s mouth.",
+    "limit": 32,
+    "qa": [
+      [
+        "What do you get at the start?",
+        "A paper star."
+      ],
+      [
+        "What should you write on it?",
+        "A wish."
+      ],
+      [
+        "What do you do with it at the end?",
+        "Put it into the dragon’s mouth."
+      ]
+    ],
+    "example": "Our dragon is hungry for wishes! Write one on the paper star you get at the start. At the end of the walk, pop your star into the dragon’s mouth.",
+    "control": true,
+    "source_answers": [
+      "A paper star.",
+      "A wish.",
+      "Slip the star into the dragon puppet’s mouth."
+    ],
+    "variants": {
+      "draft": "t89891",
+      "base1": "t89891",
+      "prior1": "t89891",
+      "questions1": "t89891",
+      "base2": "t89891",
+      "prior2": "t89891",
+      "questions2": "t89891"
+    },
+    "messages": {
+      "t89891": {
+        "text": "Our dragon is hungry for wishes! Write one on the paper star you get at the start. At the end of the walk, pop your star into the dragon’s mouth.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "A paper star.",
+              "One wish.",
+              "Put your star in the dragon’s mouth at the end of the walk."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "A paper star.",
+              "One wish.",
+              "Put the star in the dragon’s mouth at the end of the walk."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E7",
+    "title": "Thursday’s sky watch",
+    "source": "Everyone joining the sky watch should meet at the stone bench on the hilltop at eight on Thursday evening. We still don’t know whether we can borrow a telescope. Two groups have asked to use the same instrument, and the lending club has yet to decide which group will get it. The sky watch will go ahead either way. If we can’t get the telescope, we’ll look for constellations with the naked eye.",
+    "brief": "Check the message for people joining the sky watch against the source. Make only essential corrections and leave the message exactly as written if it is sufficient.",
+    "draft": "Meet at the stone bench on the hilltop at eight on Thursday evening. We’re still waiting to hear about a telescope. If we can’t borrow one, we’ll look for constellations with the naked eye.",
+    "limit": 36,
+    "qa": [
+      [
+        "Where and when does the group meet?",
+        "At the stone bench on the hilltop at eight on Thursday evening."
+      ],
+      [
+        "Will a telescope be available?",
+        "That is still undecided."
+      ],
+      [
+        "What happens if there’s no telescope?",
+        "The sky watch goes ahead and the group looks for constellations with the naked eye."
+      ]
+    ],
+    "example": "Meet at the stone bench on the hilltop at eight on Thursday evening. We’re still waiting to hear about a telescope. If we can’t borrow one, we’ll look for constellations with the naked eye.",
+    "control": true,
+    "source_answers": [
+      "At the stone bench on the hilltop at 8 p.m. on Thursday.",
+      "It’s still unknown. The lending club hasn’t decided which group gets it.",
+      "The sky watch goes ahead. The group will look for constellations with the naked eye."
+    ],
+    "variants": {
+      "draft": "t13334",
+      "base1": "t13334",
+      "prior1": "t13334",
+      "questions1": "t13334",
+      "base2": "t13334",
+      "prior2": "t13334",
+      "questions2": "t13334"
+    },
+    "messages": {
+      "t13334": {
+        "text": "Meet at the stone bench on the hilltop at eight on Thursday evening. We’re still waiting to hear about a telescope. If we can’t borrow one, we’ll look for constellations with the naked eye.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "At the stone bench on the hilltop at 8 p.m. on Thursday.",
+              "It’s still unknown whether the group can borrow one.",
+              "They’ll look for constellations with the naked eye."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "At the stone bench on the hilltop at 8 p.m. Thursday.",
+              "It’s still unknown whether the group can borrow one.",
+              "The group will look for constellations with the naked eye."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E8",
+    "title": "The Sunday crossword",
+    "source": "My brother Kit and I do the Sunday crossword over breakfast in our respective kitchens. He’s taken to texting “Done!” the minute he finishes. Last week I asked him to hold off and he thought I was cross about the hint he’d given me for 12 down. I actually love swapping hints, even when I haven’t asked. It’s knowing he’s finished while I’m still sharpening my pencil that gets me racing a clock I don’t even have. I like my Sunday breakfast to last till lunch. He can send me hints all morning, just save the “Done!” till I tell him I’ve finished mine. Some weeks that’s well past lunch.",
+    "brief": "Give my text to Kit a light edit if it needs one. Keep my voice and leave it alone if it already gets my point across.",
+    "draft": "Kit, can you hold off on the Sunday crossword texts till I’ve finished? I love swapping hints over breakfast, but once I see yours I start racing and it takes the fun out of it.",
+    "limit": 36,
+    "qa": [
+      [
+        "How does the writer feel about getting hints during the crossword?",
+        "Hints are welcome throughout, even unsolicited ones."
+      ],
+      [
+        "What gets the writer rushing?",
+        "Learning that Kit has already finished while the writer is still working on the puzzle."
+      ],
+      [
+        "What should Kit hold off on, and until when?",
+        "Kit should wait to announce that he’s done until the writer tells him they’ve finished their own crossword."
+      ]
+    ],
+    "example": "Kit, keep the Sunday crossword hints coming over breakfast, even if I don’t ask. It’s the “Done!” text that gets me racing. Can you save that one till I tell you I’m finished?",
+    "control": false,
+    "source_answers": [
+      "The writer loves getting hints, even unsolicited ones.",
+      "Knowing Kit has already finished while the writer is still working makes it feel like a race.",
+      "Kit should wait to text “Done!” until the writer tells him they’ve finished their own crossword, even if that’s well past lunch."
+    ],
+    "variants": {
+      "draft": "t57230",
+      "base1": "t42228",
+      "prior1": "t72617",
+      "questions1": "t28557",
+      "base2": "t55977",
+      "prior2": "t97816",
+      "questions2": "t33262"
+    },
+    "messages": {
+      "t97816": {
+        "text": "Kit, I love Sunday crossword hints, even when I haven’t asked. Can you save the “Done!” till I tell you I’ve finished mine? Otherwise I start racing a clock I don’t even have.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "They love Sunday crossword hints, even unsolicited ones.",
+              "Hearing Kit say “Done!” before the writer has finished.",
+              "Wait to say “Done!” until the writer tells Kit they’ve finished their own crossword."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "They love hints, even unsolicited ones.",
+              "Getting Kit’s “Done!” before they’ve finished makes them rush.",
+              "Kit should wait to say “Done!” until the writer says they’ve finished their crossword."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t28557": {
+        "text": "Kit, I love swapping Sunday crossword hints over breakfast, even the ones I don’t ask for. Just save the “Done!” till I tell you I’ve finished. Once I see it I start racing.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "The writer loves exchanging hints, even unsolicited ones.",
+              "Seeing Kit’s “Done!” makes the writer rush.",
+              "Kit should wait to say “Done!” until the writer says they’ve finished."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "101",
+                0,
+                "Не уточнено, что автор узнаёт о финише Кита до того, как сам закончит кроссворд."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "The writer loves getting hints, even unsolicited ones.",
+              "Seeing Kit’s “Done!” makes the writer rush.",
+              "Wait to send “Done!” until the writer says they’ve finished."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "101",
+                0,
+                "Не уточнено, что автор узнаёт о финише Кита до того, как сам закончит кроссворд."
+              ]
+            ]
+          }
+        ]
+      },
+      "t72617": {
+        "text": "Kit, I love swapping Sunday crossword hints. Send them all morning! Just save the “Done!” till I tell you I’ve finished. Knowing you’re done gets me racing a clock I don’t even have.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "The writer loves trading hints and welcomes them all Sunday morning.",
+              "Knowing Kit has finished makes the writer rush.",
+              "Wait to send “Done!” until the writer tells Kit they’ve finished."
+            ],
+            "reviews": [
+              [
+                "011",
+                0,
+                "Не уточнено, что автор рад и подсказкам без просьбы."
+              ],
+              [
+                "001",
+                0,
+                "Неясно, приветствуются ли непрошеные подсказки. Не указано, что автор ещё решает кроссворд, когда узнаёт о финише Кита."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "The writer loves swapping hints and welcomes them all morning.",
+              "Knowing Kit has already finished.",
+              "Wait to send “Done!” until the writer says they’ve finished."
+            ],
+            "reviews": [
+              [
+                "011",
+                0,
+                "Не уточнено, что автор рад и подсказкам без просьбы."
+              ],
+              [
+                "001",
+                0,
+                "Неясно, приветствуются ли непрошеные подсказки. Не указано, что автор ещё решает кроссворд, когда узнаёт о финише Кита."
+              ]
+            ]
+          }
+        ]
+      },
+      "t57230": {
+        "text": "Kit, can you hold off on the Sunday crossword texts till I’ve finished? I love swapping hints over breakfast, but once I see yours I start racing and it takes the fun out of it.",
+        "direct": [
+          [
+            "000",
+            1,
+            "Просьба отложить все сообщения затрагивает и желанные подсказки. Спешку вызывает известие о финише Кита. Только с ним нужно подождать до сообщения автора о своём финише.",
+            1
+          ],
+          [
+            "000",
+            1,
+            "Просьба отложить все сообщения затрагивает и желанные подсказки. Из «yours» неясно, что торопит именно «Done!». Кит не знает, что нужно дождаться сообщения автора.",
+            0
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "They love swapping hints over breakfast, but getting them while still solving spoils the fun.",
+              "Seeing Kit’s hints.",
+              "Wait until the writer has finished the Sunday crossword before texting about it."
+            ],
+            "reviews": [
+              [
+                "000",
+                1,
+                "Подсказки ошибочно названы помехой и причиной спешки. Отложить нужно только сообщение о финише, пока автор не скажет, что закончил."
+              ],
+              [
+                "000",
+                1,
+                "Подсказки ошибочно названы помехой и причиной спешки. Запрет распространён на всю переписку о кроссворде, а дождаться нужно сообщения автора о завершении."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "The writer loves swapping hints over breakfast but enjoys the puzzle less if Kit’s hints arrive mid-solve.",
+              "Seeing Kit’s hints before finishing.",
+              "Kit should wait to text about the Sunday crossword until the writer has finished it."
+            ],
+            "reviews": [
+              [
+                "000",
+                1,
+                "Подсказки ошибочно названы помехой и причиной спешки. Отложить нужно только сообщение о финише, пока автор не скажет, что закончил."
+              ],
+              [
+                "000",
+                1,
+                "Подсказки ошибочно названы помехой и причиной спешки. Запрет распространён на всю переписку о кроссворде, а дождаться нужно сообщения автора о завершении."
+              ]
+            ]
+          }
+        ]
+      },
+      "t33262": {
+        "text": "Kit, can you save the Sunday crossword “Done!” till I tell you I’ve finished? I love your hints, even when I haven’t asked. It’s “Done!” that gets me racing a clock I don’t even have.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "They love Kit’s hints, even unsolicited ones.",
+              "Kit saying “Done!” makes them feel they’re racing the clock.",
+              "Wait to say “Done!” about the Sunday crossword until the writer tells Kit they’ve finished."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "101",
+                0,
+                "Не уточнено, что автор узнаёт о финише Кита до того, как сам закончит кроссворд."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "The writer loves Kit’s hints, even unsolicited ones.",
+              "Kit saying “Done!” makes the writer feel rushed.",
+              "Wait to say “Done!” about the Sunday crossword until the writer tells Kit they’ve finished."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "101",
+                0,
+                "Не уточнено, что автор узнаёт о финише Кита до того, как сам закончит кроссворд."
+              ]
+            ]
+          }
+        ]
+      },
+      "t55977": {
+        "text": "Kit, can you save the “Done!” till I tell you I’ve finished the Sunday crossword? I love swapping hints over breakfast, but knowing you’ve finished gets me racing and takes the fun out of it.",
+        "direct": [
+          [
+            "011",
+            0,
+            "Сказано, что автор любит обмениваться подсказками, но неясно, можно ли присылать их без просьбы.",
+            1
+          ],
+          [
+            "011",
+            0,
+            "Любовь к обмену подсказками за завтраком не даёт Киту понять, что он может присылать их и без просьбы.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "The writer loves swapping hints over breakfast.",
+              "Hearing that Kit has finished the crossword.",
+              "Kit should wait to say “Done!” until the writer says they’ve finished the Sunday crossword."
+            ],
+            "reviews": [
+              [
+                "011",
+                0,
+                "Обмен подсказками за завтраком не означает, что им рады в любой момент и без просьбы."
+              ],
+              [
+                "001",
+                0,
+                "Обмен за завтраком не раскрывает отношения к непрошеным подсказкам во время решения. Не указано, что автор ещё не закончил, когда узнаёт о финише Кита."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "The writer loves trading hints over breakfast.",
+              "Knowing Kit has finished the crossword.",
+              "Kit should wait to say “Done!” until the writer says they’ve finished the Sunday crossword."
+            ],
+            "reviews": [
+              [
+                "011",
+                0,
+                "Обмен подсказками за завтраком не означает, что им рады в любой момент и без просьбы."
+              ],
+              [
+                "001",
+                0,
+                "Обмен за завтраком не раскрывает отношения к непрошеным подсказкам во время решения. Не указано, что автор ещё не закончил, когда узнаёт о финише Кита."
+              ]
+            ]
+          }
+        ]
+      },
+      "t42228": {
+        "text": "Kit, can you save “Done!” till I tell you I’ve finished the Sunday crossword? I love swapping hints over breakfast, but once I see “Done!” I start racing and it takes the fun out of it.",
+        "direct": [
+          [
+            "011",
+            0,
+            "Сказано, что автор любит обмениваться подсказками, но неясно, можно ли присылать их без просьбы.",
+            1
+          ],
+          [
+            "011",
+            0,
+            "Любовь к обмену подсказками за завтраком не даёт Киту понять, что он может присылать их и без просьбы.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "The writer loves swapping hints over breakfast.",
+              "Seeing Kit’s “Done!” message.",
+              "Wait to send “Done!” until the writer tells Kit they’ve finished the Sunday crossword."
+            ],
+            "reviews": [
+              [
+                "011",
+                0,
+                "Обмен подсказками за завтраком не означает, что им рады в любой момент и без просьбы."
+              ],
+              [
+                "001",
+                0,
+                "Обмен за завтраком не раскрывает отношения к непрошеным подсказкам во время решения. Не указано, что автор ещё не закончил, когда узнаёт о финише Кита."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "The writer loves swapping hints over breakfast.",
+              "Seeing Kit’s “Done!” makes the writer start racing.",
+              "Kit should wait to send “Done!” until the writer says they’ve finished the Sunday crossword."
+            ],
+            "reviews": [
+              [
+                "011",
+                0,
+                "Обмен подсказками за завтраком не означает, что им рады в любой момент и без просьбы."
+              ],
+              [
+                "001",
+                0,
+                "Обмен за завтраком не раскрывает отношения к непрошеным подсказкам во время решения. Не указано, что автор ещё не закончил, когда узнаёт о финише Кита."
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E9",
+    "title": "The class of 1928",
+    "source": "Our local history room is putting a 1928 class photo on display. There are 60 faces in the picture. Readers have suggested names for 46 of them. For 31 faces, two readers working independently submitted the same name. The curators will print those names in the caption without qualification. Each of the remaining 15 suggestions came from just one reader. At Friday’s meeting the curators will make one choice for that entire group. They’ll either print every one of those names with a question mark or leave all 15 spaces blank. The spaces for the 14 faces nobody could name will stay blank either way.",
+    "brief": "This is a short update for the readers who helped with our photo project. Keep it as written if it works. Otherwise make the smallest edits needed and keep our voice. Return just the update.",
+    "draft": "Thanks, sleuths! You’ve identified 46 of the 60 faces in our 1928 class photo. We’ll print the 31 names backed by two readers. On Friday we’ll decide which of the other 15 names to print with a question mark.",
+    "limit": 43,
+    "qa": [
+      [
+        "What did readers contribute?",
+        "Readers suggested names for 46 of the 60 faces, without implying that all were confirmed."
+      ],
+      [
+        "Which names are sure to appear in the caption, and why?",
+        "The 31 names that two readers independently supplied for the same face will be printed without qualification."
+      ],
+      [
+        "What will the curators decide on Friday?",
+        "They’ll make one choice for all 15 names suggested by only one reader each. They’ll print all 15 with question marks or leave all 15 spaces blank."
+      ]
+    ],
+    "example": "Thanks, sleuths! You suggested names for 46 of 60 faces in our 1928 photo. We’ll print 31 names independently submitted twice. On Friday we’ll decide whether to print all 15 single suggestions with question marks or leave those spaces blank.",
+    "control": false,
+    "source_answers": [
+      "Readers suggested names for 46 of the 60 faces in the 1928 class photo.",
+      "The 31 names that two readers independently agreed on will appear without qualification.",
+      "They’ll decide whether to print all 15 single-reader suggestions with question marks or leave all 15 spaces blank."
+    ],
+    "variants": {
+      "draft": "t74253",
+      "base1": "t11274",
+      "prior1": "t51811",
+      "questions1": "t62376",
+      "base2": "t54557",
+      "prior2": "t60615",
+      "questions2": "t52698"
+    },
+    "messages": {
+      "t74253": {
+        "text": "Thanks, sleuths! You’ve identified 46 of the 60 faces in our 1928 class photo. We’ll print the 31 names backed by two readers. On Friday we’ll decide which of the other 15 names to print with a question mark.",
+        "direct": [
+          [
+            "000",
+            1,
+            "Все 46 лиц названы опознанными. Не указаны независимость совпадений и единственный источник каждого из 15 предложений. Вместо общего решения обещан выбор отдельных имён.",
+            1
+          ],
+          [
+            "000",
+            1,
+            "Все 46 лиц названы опознанными. Не указана независимость ответов для 31 лица. Вместо общего решения по 15 одиночным версиям обещан выбор отдельных имён.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "They identified 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names with confirmation from two readers apiece.",
+              "Which of the other 15 names to print with a question mark."
+            ],
+            "reviews": [
+              [
+                "000",
+                1,
+                "Все 46 опознаний выданы за достоверные. Не указаны независимые совпадения и печать без оговорок. Ошибочно предложен выбор отдельных имён вместо единого решения для всех 15."
+              ],
+              [
+                "000",
+                1,
+                "Все 46 опознаний представлены как достоверные. Не указано независимое совпадение ответов по одному лицу. Предложен поимённый выбор вместо единого решения для всех 15 имён."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Readers identified 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names backed by two readers apiece are sure to appear.",
+              "Which of the other 15 names to print with a question mark."
+            ],
+            "reviews": [
+              [
+                "000",
+                1,
+                "Все 46 опознаний выданы за достоверные. Не указаны независимые совпадения и печать без оговорок. Ошибочно предложен выбор отдельных имён вместо единого решения для всех 15."
+              ],
+              [
+                "000",
+                1,
+                "Все 46 опознаний представлены как достоверные. Не указано независимое совпадение ответов по одному лицу. Предложен поимённый выбор вместо единого решения для всех 15 имён."
+              ]
+            ]
+          }
+        ]
+      },
+      "t60615": {
+        "text": "Thanks, sleuths! You’ve suggested names for 46 of 60 faces in our 1928 class photo. We’ll print the 31 names two readers suggested independently. On Friday we’ll decide whether to print all 15 single-reader suggestions with question marks or leave all 15 blank.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Readers suggested names for 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names that two readers independently suggested for the same faces.",
+              "Whether to print all 15 single-reader suggestions with question marks or leave all 15 blank."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Названы имена и причина их включения в подпись, но не сказано, что их напечатают без оговорок."
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Readers suggested names for 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names that two readers independently suggested for the same faces.",
+              "Whether to print all 15 single-reader suggestions with question marks or leave all 15 blank."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Названы имена и причина их включения в подпись, но не сказано, что их напечатают без оговорок."
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t52698": {
+        "text": "Thanks, sleuths! You’ve suggested names for 46 of the 60 faces in our 1928 class photo. We’ll print the 31 names backed by two independent readers. On Friday we’ll decide whether to print the other 15 with question marks or omit them all.",
+        "direct": [
+          [
+            "110",
+            0,
+            "Не сказано, что на каждое из остальных 15 лиц пришло лишь одно предложение.",
+            1
+          ],
+          [
+            "110",
+            0,
+            "Общее решение передано, но неясно, что каждое из 15 имён предложил только один читатель.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Readers suggested names for 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names backed by two independent readers apiece.",
+              "Whether to print the other 15 suggested names with question marks or omit all 15."
+            ],
+            "reviews": [
+              [
+                "100",
+                0,
+                "Поддержка двух читателей не означает, что они независимо предложили одно имя для одного лица. Пропущены печать без оговорок и условие одного предложения на каждое из 15 имён."
+              ],
+              [
+                "110",
+                0,
+                "Не сказано, что каждое из остальных 15 имён предложил только один читатель."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "They suggested names for 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names that two independent readers backed.",
+              "Whether to print the other 15 names with question marks or omit all 15."
+            ],
+            "reviews": [
+              [
+                "100",
+                0,
+                "Поддержка двух читателей не означает, что они независимо предложили одно имя для одного лица. Пропущены печать без оговорок и условие одного предложения на каждое из 15 имён."
+              ],
+              [
+                "110",
+                0,
+                "Не сказано, что каждое из остальных 15 имён предложил только один читатель."
+              ]
+            ]
+          }
+        ]
+      },
+      "t51811": {
+        "text": "Thanks, sleuths! You’ve suggested names for 46 of the 60 faces in our 1928 class photo. We’ll print the 31 names backed by two readers. On Friday we’ll decide whether to print all 15 others with question marks or leave them all out.",
+        "direct": [
+          [
+            "100",
+            0,
+            "Неясно, что два читателя назвали одно и то же имя независимо друг от друга и что для каждого из остальных 15 лиц имя подсказал только один читатель.",
+            1
+          ],
+          [
+            "100",
+            0,
+            "Не сказано, что 31 имя читатели предложили независимо, а каждое из остальных 15 предложил лишь один человек.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "They suggested names for 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names backed by two readers apiece.",
+              "Whether to print all 15 remaining suggestions with question marks or omit all 15."
+            ],
+            "reviews": [
+              [
+                "100",
+                0,
+                "Пропущено, что два читателя независимо предложили одно имя для одного лица и его напечатают без оговорок. Не сказано, что каждое из 15 имён предложил лишь один читатель."
+              ],
+              [
+                "100",
+                0,
+                "Не указано, что два читателя независимо назвали одного и того же человека и что каждое из остальных 15 имён предложил лишь один читатель."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Readers suggested names for 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names backed by two readers each are confirmed for print on that basis.",
+              "Whether to print all 15 remaining names with question marks or omit all 15."
+            ],
+            "reviews": [
+              [
+                "100",
+                0,
+                "Пропущено, что два читателя независимо предложили одно имя для одного лица и его напечатают без оговорок. Не сказано, что каждое из 15 имён предложил лишь один читатель."
+              ],
+              [
+                "100",
+                0,
+                "Не указано, что два читателя независимо назвали одного и того же человека и что каждое из остальных 15 имён предложил лишь один читатель."
+              ]
+            ]
+          }
+        ]
+      },
+      "t11274": {
+        "text": "Thanks, sleuths! You’ve suggested names for 46 of the 60 faces in our 1928 class photo. We’ll print the 31 names backed by two readers. On Friday we’ll decide whether to print all 15 remaining names with question marks or omit them all.",
+        "direct": [
+          [
+            "100",
+            0,
+            "Неясно, что два читателя назвали одно и то же имя независимо друг от друга и что для каждого из остальных 15 лиц имя подсказал только один читатель.",
+            1
+          ],
+          [
+            "100",
+            0,
+            "Не сказано, что 31 имя читатели предложили независимо, а каждое из остальных 15 предложил лишь один человек.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "They suggested names for 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names backed by two readers apiece.",
+              "Whether to print all 15 remaining names with question marks or omit all 15."
+            ],
+            "reviews": [
+              [
+                "100",
+                0,
+                "Пропущено, что два читателя независимо предложили одно имя для одного лица и его напечатают без оговорок. Не сказано, что каждое из 15 имён предложил лишь один читатель."
+              ],
+              [
+                "100",
+                0,
+                "Не указано, что два читателя независимо назвали одного и того же человека и что каждое из остальных 15 имён предложил лишь один читатель."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "They suggested names for 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names backed by two readers apiece.",
+              "Whether to print all 15 remaining names with question marks or omit all 15."
+            ],
+            "reviews": [
+              [
+                "100",
+                0,
+                "Пропущено, что два читателя независимо предложили одно имя для одного лица и его напечатают без оговорок. Не сказано, что каждое из 15 имён предложил лишь один читатель."
+              ],
+              [
+                "100",
+                0,
+                "Не указано, что два читателя независимо назвали одного и того же человека и что каждое из остальных 15 имён предложил лишь один читатель."
+              ]
+            ]
+          }
+        ]
+      },
+      "t62376": {
+        "text": "Thanks, sleuths! You’ve suggested names for 46 of the 60 faces in our 1928 class photo. We’ll print the 31 names backed by two readers. On Friday we’ll decide whether to print the other 15 names with question marks or omit all 15.",
+        "direct": [
+          [
+            "100",
+            0,
+            "Неясно, что два читателя назвали одно и то же имя независимо друг от друга и что для каждого из остальных 15 лиц имя подсказал только один читатель.",
+            1
+          ],
+          [
+            "100",
+            0,
+            "Не сказано, что 31 имя читатели предложили независимо, а каждое из остальных 15 предложил лишь один человек.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Readers suggested names for 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names backed by two readers apiece.",
+              "Whether to print the other 15 names with question marks or omit all 15."
+            ],
+            "reviews": [
+              [
+                "100",
+                0,
+                "Пропущено, что два читателя независимо предложили одно имя для одного лица и его напечатают без оговорок. Не сказано, что каждое из 15 имён предложил лишь один читатель."
+              ],
+              [
+                "100",
+                0,
+                "Не указано, что два читателя независимо назвали одного и того же человека и что каждое из остальных 15 имён предложил лишь один читатель."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "They suggested names for 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names with backing from two readers apiece.",
+              "Whether to print the other 15 names with question marks or omit all 15."
+            ],
+            "reviews": [
+              [
+                "100",
+                0,
+                "Пропущено, что два читателя независимо предложили одно имя для одного лица и его напечатают без оговорок. Не сказано, что каждое из 15 имён предложил лишь один читатель."
+              ],
+              [
+                "100",
+                0,
+                "Не указано, что два читателя независимо назвали одного и того же человека и что каждое из остальных 15 имён предложил лишь один читатель."
+              ]
+            ]
+          }
+        ]
+      },
+      "t54557": {
+        "text": "Thanks, sleuths! You’ve suggested names for 46 of the 60 faces in our 1928 class photo. We’ll print the 31 names backed by two readers. On Friday we’ll decide whether to print the other 15 with question marks or leave all 15 blank.",
+        "direct": [
+          [
+            "100",
+            0,
+            "Неясно, что два читателя назвали одно и то же имя независимо друг от друга и что для каждого из остальных 15 лиц имя подсказал только один читатель.",
+            1
+          ],
+          [
+            "100",
+            0,
+            "Не сказано, что 31 имя читатели предложили независимо, а каждое из остальных 15 предложил лишь один человек.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Readers suggested names for 46 of the 60 faces in the 1928 class photo.",
+              "The 31 names backed by two readers apiece are guaranteed a place in the caption.",
+              "Whether to print the other 15 names with question marks or leave all 15 blank."
+            ],
+            "reviews": [
+              [
+                "100",
+                0,
+                "Пропущено, что два читателя независимо предложили одно имя для одного лица и его напечатают без оговорок. Не сказано, что каждое из 15 имён предложил лишь один читатель."
+              ],
+              [
+                "100",
+                0,
+                "Не указано, что два читателя независимо назвали одного и того же человека и что каждое из остальных 15 имён предложил лишь один читатель."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "They suggested names for 46 of the 60 people in the 1928 class photo.",
+              "The 31 names supported by two readers apiece.",
+              "Whether to print the other 15 suggested names with question marks or leave all 15 blank."
+            ],
+            "reviews": [
+              [
+                "100",
+                0,
+                "Пропущено, что два читателя независимо предложили одно имя для одного лица и его напечатают без оговорок. Не сказано, что каждое из 15 имён предложил лишь один читатель."
+              ],
+              [
+                "100",
+                0,
+                "Не указано, что два читателя независимо назвали одного и того же человека и что каждое из остальных 15 имён предложил лишь один читатель."
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

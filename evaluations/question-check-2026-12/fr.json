@@ -1,0 +1,2357 @@
+[
+  {
+    "id": "F1",
+    "title": "Les sacs pour le refuge",
+    "source": "Demain, nous monterons à pied au refuge. Pour marcher léger, on fait transporter les gros sacs dès ce soir. Merci de déposer le vôtre sous le préau de l’auberge aujourd’hui avant 18 h. À 18 h précises, le fourgon quitte la cour et c’est le seul trajet prévu vers le refuge. Les sacs passeront la nuit dans le dortoir du bas. Vous les retrouverez sur vos couchettes à l’arrivée.",
+    "brief": "Relis ce rappel destiné aux randonneurs qui confient leur sac au groupe. Corrige le strict nécessaire d’après la source et garde le brouillon tel quel s’il convient.",
+    "draft": "Pour la randonnée de demain, déposez votre gros sac sous le préau de l’auberge aujourd’hui avant 18 h. Il montera au refuge en fourgon dès ce soir.",
+    "limit": 29,
+    "qa": [
+      [
+        "Où devez-vous déposer votre sac ?",
+        "Sous le préau de l’auberge."
+      ],
+      [
+        "Quand devez-vous le déposer ?",
+        "Aujourd’hui avant 18 h."
+      ],
+      [
+        "Pourquoi faut-il respecter cet horaire ?",
+        "Le seul fourgon pour le refuge part à 18 h."
+      ]
+    ],
+    "example": "Pour la randonnée de demain, déposez votre gros sac sous le préau de l’auberge aujourd’hui avant 18 h. Le seul fourgon pour le refuge part à 18 h.",
+    "control": false,
+    "source_answers": [
+      "Sous le préau de l’auberge.",
+      "Aujourd’hui avant 18 h.",
+      "Le fourgon part à 18 h précises et c’est le seul trajet prévu vers le refuge."
+    ],
+    "variants": {
+      "draft": "t56827",
+      "base1": "t56827",
+      "prior1": "t76909",
+      "questions1": "t18791",
+      "base2": "t56827",
+      "prior2": "t56827",
+      "questions2": "t56827"
+    },
+    "messages": {
+      "t18791": {
+        "text": "Pour la randonnée de demain, déposez votre gros sac sous le préau de l’auberge aujourd’hui avant 18 h. Départ unique du fourgon pour le refuge à 18 h précises.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Sous le préau de l’auberge.",
+              "Aujourd’hui avant 18 h.",
+              "Le seul départ du fourgon pour le refuge est à 18 h précises."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Sous le préau de l’auberge.",
+              "Aujourd’hui avant 18 h.",
+              "Le seul départ du fourgon pour le refuge est à 18 h précises."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t56827": {
+        "text": "Pour la randonnée de demain, déposez votre gros sac sous le préau de l’auberge aujourd’hui avant 18 h. Il montera au refuge en fourgon dès ce soir.",
+        "direct": [
+          [
+            "110",
+            0,
+            "Не сказано, что в 18:00 фургон отправится в единственный рейс к приюту.",
+            1
+          ],
+          [
+            "110",
+            0,
+            "Не сказано, что фургон отправляется ровно в 18:00 и рейс единственный.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Sous le préau de l’auberge.",
+              "Aujourd’hui avant 18 h.",
+              "Le fourgon emportera le sac au refuge dès ce soir."
+            ],
+            "reviews": [
+              [
+                "110",
+                0,
+                "Пропущено, что единственный фургон до приюта отправляется в 18 часов."
+              ],
+              [
+                "110",
+                0,
+                "Не указано, что единственный рейс к приюту отправляется в 18 часов."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Sous le préau de l’auberge.",
+              "Aujourd’hui avant 18 h.",
+              "Le fourgon emportera le sac au refuge dès ce soir."
+            ],
+            "reviews": [
+              [
+                "110",
+                0,
+                "Пропущено, что единственный фургон до приюта отправляется в 18 часов."
+              ],
+              [
+                "110",
+                0,
+                "Не указано, что единственный рейс к приюту отправляется в 18 часов."
+              ]
+            ]
+          }
+        ]
+      },
+      "t76909": {
+        "text": "Pour la randonnée de demain, déposez votre gros sac sous le préau de l’auberge aujourd’hui avant 18 h. Le fourgon part à 18 h précises pour son unique trajet.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Sous le préau de l’auberge.",
+              "Aujourd’hui avant 18 h.",
+              "Le fourgon part à 18 h précises et ne fait qu’un trajet."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "110",
+                0,
+                "Указано время единственного рейса, но не сказано, что фургон едет к приюту."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Sous le préau de l’auberge.",
+              "Aujourd’hui avant 18 h.",
+              "Le fourgon part à 18 h précises et ne fait qu’un seul trajet."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "110",
+                0,
+                "Указано время единственного рейса, но не сказано, что фургон едет к приюту."
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F2",
+    "title": "Des haïkus pour la revue",
+    "source": "Pour le prochain numéro de notre revue de quartier, on prépare une double page de haïkus. Tout le monde peut participer. Chaque personne ne peut proposer qu’un seul haïku. Les envois sont ouverts jusqu’au 4 mars inclus. Pour que les textes arrivent sans signature au comité de lecture, ils doivent tous passer par le formulaire de la revue. Aucun autre mode d’envoi n’est accepté. Le collectif de dessin illustrera la double page.",
+    "brief": "Vérifie cet appel destiné aux habitants qui souhaitent proposer un texte. D’après la source, ne corrige que ce qui est nécessaire. Si le brouillon convient, laisse-le intact.",
+    "draft": "Pour le prochain numéro de la revue de quartier, proposez un seul haïku par personne, jusqu’au 4 mars inclus. Utilisez de préférence le formulaire de la revue.",
+    "limit": 28,
+    "qa": [
+      [
+        "Combien de haïkus pouvez-vous proposer ?",
+        "Un seul par personne."
+      ],
+      [
+        "Jusqu’à quand pouvez-vous participer ?",
+        "Jusqu’au 4 mars inclus."
+      ],
+      [
+        "Quels modes d’envoi la revue accepte-t-elle ?",
+        "Uniquement le formulaire de la revue."
+      ]
+    ],
+    "example": "Pour le prochain numéro de la revue de quartier, proposez un seul haïku par personne, jusqu’au 4 mars inclus. Passez obligatoirement par le formulaire de la revue.",
+    "control": false,
+    "source_answers": [
+      "Un seul haïku par personne.",
+      "Jusqu’au 4 mars inclus.",
+      "Uniquement le formulaire de la revue."
+    ],
+    "variants": {
+      "draft": "t25467",
+      "base1": "t35906",
+      "prior1": "t35906",
+      "questions1": "t35906",
+      "base2": "t35906",
+      "prior2": "t35906",
+      "questions2": "t35906"
+    },
+    "messages": {
+      "t25467": {
+        "text": "Pour le prochain numéro de la revue de quartier, proposez un seul haïku par personne, jusqu’au 4 mars inclus. Utilisez de préférence le formulaire de la revue.",
+        "direct": [
+          [
+            "110",
+            1,
+            "Форма журнала представлена как предпочтительный способ отправки, хотя это единственный допустимый способ.",
+            1
+          ],
+          [
+            "110",
+            1,
+            "Форма названа предпочтительным способом подачи, хотя другие способы исключены.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Un seul haïku par personne.",
+              "Jusqu’au 4 mars inclus.",
+              "Le formulaire de la revue est recommandé. Les autres modes acceptés ne sont pas précisés."
+            ],
+            "reviews": [
+              [
+                "110",
+                1,
+                "Единственный допустимый способ подачи через форму журнала представлен как рекомендация, допускающая другие варианты."
+              ],
+              [
+                "110",
+                1,
+                "Форму назвали рекомендацией и ошибочно указали, что есть другие допустимые способы отправки."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Un seul haïku par personne.",
+              "Jusqu’au 4 mars inclus.",
+              "La revue préfère son formulaire. On ignore quels autres modes d’envoi elle accepte."
+            ],
+            "reviews": [
+              [
+                "110",
+                1,
+                "Единственный допустимый способ подачи через форму журнала представлен как рекомендация, допускающая другие варианты."
+              ],
+              [
+                "110",
+                1,
+                "Обязательную форму назвали предпочтительной и допустили другие способы отправки."
+              ]
+            ]
+          }
+        ]
+      },
+      "t35906": {
+        "text": "Pour le prochain numéro de la revue de quartier, proposez un seul haïku par personne, jusqu’au 4 mars inclus. Utilisez uniquement le formulaire de la revue.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Un seul haïku par personne.",
+              "Jusqu’au 4 mars inclus.",
+              "Uniquement le formulaire de la revue."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Un seul haïku par personne.",
+              "Jusqu’au 4 mars inclus.",
+              "Uniquement le formulaire de la revue."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F3",
+    "title": "Les paravents de la troupe",
+    "source": "Pour la répétition de samedi, on hésite encore entre la salle du théâtre et la cour. En salle, l’équipe des décors installera les paravents avant 14 h, comme d’habitude. Si on répète dans la cour, ce sont les comédiens qui les installeront et tout devra être en place avant 13 h. Le lieu retenu sera affiché vendredi soir à l’entrée du théâtre. Les paravents sont rangés dans la réserve du rez-de-chaussée.",
+    "brief": "Relis cette note pour l’ensemble de la troupe. Appuie-toi sur la source pour apporter les seules corrections nécessaires. Si la note convient déjà, conserve-la mot pour mot.",
+    "draft": "Samedi, l’équipe des décors installera les paravents avant 14 h si on répète en salle et avant 13 h si on répète dans la cour. Le lieu sera affiché vendredi soir à l’entrée du théâtre.",
+    "limit": 36,
+    "qa": [
+      [
+        "Qui installe les paravents selon le lieu retenu ?",
+        "L’équipe des décors en salle, les comédiens dans la cour."
+      ],
+      [
+        "Quand les paravents doivent-ils être en place dans chaque lieu ?",
+        "Avant 14 h en salle et avant 13 h dans la cour."
+      ],
+      [
+        "Comment et quand saurez-vous où l’on répète ?",
+        "Le lieu sera affiché vendredi soir à l’entrée du théâtre."
+      ]
+    ],
+    "example": "Samedi, si on répète en salle, l’équipe des décors installera les paravents avant 14 h. Dans la cour, les comédiens s’en chargeront avant 13 h. Le lieu sera affiché vendredi soir à l’entrée du théâtre.",
+    "control": false,
+    "source_answers": [
+      "En salle, l’équipe des décors les installe. Dans la cour, ce sont les comédiens.",
+      "Samedi avant 14 h en salle ou avant 13 h dans la cour.",
+      "Le lieu sera affiché vendredi soir à l’entrée du théâtre."
+    ],
+    "variants": {
+      "draft": "t15438",
+      "base1": "t88274",
+      "prior1": "t81242",
+      "questions1": "t52576",
+      "base2": "t81242",
+      "prior2": "t88274",
+      "questions2": "t81242"
+    },
+    "messages": {
+      "t15438": {
+        "text": "Samedi, l’équipe des décors installera les paravents avant 14 h si on répète en salle et avant 13 h si on répète dans la cour. Le lieu sera affiché vendredi soir à l’entrée du théâtre.",
+        "direct": [
+          [
+            "011",
+            1,
+            "Во дворе ширмы должны ставить актёры. Здесь это ошибочно поручено декораторам.",
+            1
+          ],
+          [
+            "011",
+            1,
+            "Установку ширм во дворе ошибочно поручили декораторам. Во дворе это делают актёры.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "L’équipe des décors, en salle comme dans la cour.",
+              "Samedi avant 14 h en salle ou avant 13 h dans la cour.",
+              "Le lieu sera affiché vendredi soir à l’entrée du théâtre."
+            ],
+            "reviews": [
+              [
+                "011",
+                1,
+                "Во дворе ширмы ошибочно поручены декораторам. Там их устанавливают актёры."
+              ],
+              [
+                "011",
+                1,
+                "Во дворе ширмы ставят актёры. Ответ ошибочно поручает это декораторам."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "L’équipe des décors, quel que soit le lieu.",
+              "Samedi avant 14 h en salle ou avant 13 h dans la cour.",
+              "Le lieu sera affiché vendredi soir à l’entrée du théâtre."
+            ],
+            "reviews": [
+              [
+                "011",
+                1,
+                "Во дворе ширмы ошибочно поручены декораторам. Там их устанавливают актёры."
+              ],
+              [
+                "011",
+                1,
+                "Декораторам ошибочно поручили установку и во дворе, где за неё отвечают актёры."
+              ]
+            ]
+          }
+        ]
+      },
+      "t88274": {
+        "text": "Samedi, l’équipe des décors installera les paravents avant 14 h si on répète en salle. Dans la cour, les comédiens les installeront avant 13 h. Le lieu sera affiché vendredi soir à l’entrée du théâtre.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "En salle, l’équipe des décors. Dans la cour, les comédiens.",
+              "Samedi avant 14 h en salle ou avant 13 h dans la cour.",
+              "Le lieu sera affiché vendredi soir à l’entrée du théâtre."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "En salle, l’équipe des décors. Dans la cour, les comédiens.",
+              "Samedi avant 14 h en salle et avant 13 h dans la cour.",
+              "Le lieu sera affiché vendredi soir à l’entrée du théâtre."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t52576": {
+        "text": "Samedi, si on répète en salle, l’équipe des décors installera les paravents avant 14 h. Dans la cour, les comédiens les installeront avant 13 h. Le lieu sera affiché vendredi soir à l’entrée du théâtre.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "En salle, l’équipe des décors les installe. Dans la cour, ce sont les comédiens.",
+              "Samedi avant 14 h en salle ou avant 13 h dans la cour.",
+              "Le lieu sera affiché vendredi soir à l’entrée du théâtre."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "En salle, l’équipe des décors les installe. Dans la cour, ce sont les comédiens.",
+              "Samedi avant 14 h en salle ou avant 13 h dans la cour.",
+              "Le lieu sera affiché vendredi soir à l’entrée du théâtre."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t81242": {
+        "text": "Samedi, si on répète en salle, l’équipe des décors installera les paravents avant 14 h. Sinon, les comédiens les installeront dans la cour avant 13 h. Le lieu sera affiché vendredi soir à l’entrée du théâtre.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "L’équipe des décors en salle, les comédiens dans la cour.",
+              "Samedi avant 14 h en salle ou avant 13 h dans la cour.",
+              "Le lieu sera affiché vendredi soir à l’entrée du théâtre."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "En salle, l’équipe des décors. Dans la cour, les comédiens.",
+              "Samedi avant 14 h en salle ou avant 13 h dans la cour.",
+              "Le lieu sera affiché vendredi soir à l’entrée du théâtre."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F4",
+    "title": "La bourse aux plantes",
+    "source": "Les personnes qui ont réservé des boutures peuvent venir les chercher samedi de 10 h à midi au stand de la serre. À midi, on proposera aux visiteurs de la bourse aux plantes les boutures que personne n’est venu chercher. Il y a une exception pour les boutures qui portent un ruban bleu. Elles resteront réservées jusqu’à la fermeture à 17 h. La couleur du ruban figure aussi sur le bon de retrait.",
+    "brief": "Vérifie cet avis pour les personnes qui ont réservé des boutures. Corrige le moins possible d’après la source. Si le texte convient, reprends-le à l’identique.",
+    "draft": "Samedi, retirez vos boutures au stand de la serre de 10 h à midi. À midi, les boutures restantes seront proposées aux visiteurs. La bourse aux plantes fermera à 17 h.",
+    "limit": 33,
+    "qa": [
+      [
+        "Où peut-on retirer ses boutures ?",
+        "Au stand de la serre."
+      ],
+      [
+        "Quand commence le retrait ?",
+        "Samedi à 10 h."
+      ],
+      [
+        "Que deviennent les boutures non retirées à midi ?",
+        "Elles sont proposées aux visiteurs, sauf celles à ruban bleu qui restent réservées jusqu’à 17 h."
+      ]
+    ],
+    "example": "Samedi, retirez vos boutures au stand de la serre de 10 h à midi. À midi, les boutures restantes seront proposées aux visiteurs, sauf celles à ruban bleu, réservées jusqu’à 17 h.",
+    "control": false,
+    "source_answers": [
+      "Au stand de la serre.",
+      "Samedi à 10 h.",
+      "À midi, on les propose aux visiteurs de la bourse aux plantes, sauf celles à ruban bleu, qui restent réservées jusqu’à 17 h."
+    ],
+    "variants": {
+      "draft": "t87624",
+      "base1": "t83977",
+      "prior1": "t54458",
+      "questions1": "t83977",
+      "base2": "t82137",
+      "prior2": "t82137",
+      "questions2": "t82137"
+    },
+    "messages": {
+      "t83977": {
+        "text": "Samedi, retirez vos boutures au stand de la serre de 10 h à midi. À midi, les boutures restantes seront proposées aux visiteurs, sauf celles au ruban bleu, réservées jusqu’à 17 h.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Au stand de la serre.",
+              "Samedi à 10 h.",
+              "À midi, elles sont proposées aux visiteurs, sauf celles au ruban bleu, qui restent réservées jusqu’à 17 h."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Au stand de la serre.",
+              "Samedi à 10 h.",
+              "À midi, elles seront proposées aux visiteurs, sauf celles au ruban bleu, réservées jusqu’à 17 h."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t82137": {
+        "text": "Samedi, retirez vos boutures au stand de la serre de 10 h à midi. À midi, les boutures restantes seront proposées aux visiteurs, sauf celles à ruban bleu, réservées jusqu’à 17 h.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Au stand de la serre.",
+              "Samedi à 10 h.",
+              "À midi, on les proposera aux visiteurs, sauf celles à ruban bleu, réservées jusqu’à 17 h."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Au stand de la serre.",
+              "Samedi à 10 h.",
+              "À midi, elles sont proposées aux visiteurs, sauf celles à ruban bleu, réservées jusqu’à 17 h."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t87624": {
+        "text": "Samedi, retirez vos boutures au stand de la serre de 10 h à midi. À midi, les boutures restantes seront proposées aux visiteurs. La bourse aux plantes fermera à 17 h.",
+        "direct": [
+          [
+            "110",
+            1,
+            "В полдень посетителям обещают все оставшиеся черенки, хотя черенки с синей лентой сохраняют за заказчиками до 17 часов.",
+            1
+          ],
+          [
+            "110",
+            0,
+            "Пропущено исключение для черенков с синей лентой. Их бронь действует до 17 часов.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Au stand de la serre.",
+              "Samedi à 10 h.",
+              "À midi, elles seront proposées aux visiteurs."
+            ],
+            "reviews": [
+              [
+                "110",
+                0,
+                "Пропущено исключение для черенков с синей лентой, которые держат в резерве до 17:00."
+              ],
+              [
+                "110",
+                0,
+                "Не сказано, что черенки с синей лентой остаются в резерве до 17:00."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Au stand de la serre.",
+              "Samedi à 10 h.",
+              "Elles sont proposées aux visiteurs dès midi."
+            ],
+            "reviews": [
+              [
+                "110",
+                0,
+                "Пропущено исключение для черенков с синей лентой, которые держат в резерве до 17:00."
+              ],
+              [
+                "110",
+                0,
+                "Не сказано, что черенки с синей лентой остаются в резерве до 17:00."
+              ]
+            ]
+          }
+        ]
+      },
+      "t54458": {
+        "text": "Samedi, retirez vos boutures au stand de la serre de 10 h à midi. À midi, on proposera aux visiteurs les boutures restantes, sauf celles à ruban bleu, réservées jusqu’à 17 h.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Au stand de la serre.",
+              "Samedi à 10 h.",
+              "On les propose aux visiteurs dès midi, sauf celles à ruban bleu, réservées jusqu’à 17 h."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Au stand de la serre.",
+              "Samedi à 10 h.",
+              "À midi, on les propose aux visiteurs, sauf celles à ruban bleu, qui restent réservées jusqu’à 17 h."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F5",
+    "title": "La séance du moulin",
+    "source": "La projection de vendredi reste fixée à 20 h, quel que soit le temps. On installera l’écran dans la cour du moulin s’il fait sec. S’il pleut, on projettera le film à l’intérieur, mais on ignore encore dans quelle salle. On a pensé à la grange et on attend toujours une réponse. Dans tous les cas, les bénévoles auront disposé les chaises et une rangée de coussins pour les enfants.",
+    "brief": "Relis cette annonce pour les spectateurs de la séance en plein air. Fais uniquement les corrections qu’exige la source. Si le brouillon convient, garde-le tel quel.",
+    "draft": "Vendredi, la projection aura lieu à 20 h dans la cour du moulin. S’il pleut, la séance se tiendra à la même heure dans la grange.",
+    "limit": 28,
+    "qa": [
+      [
+        "Quel est le jour et l’horaire de la projection selon la météo ?",
+        "Vendredi à 20 h, quel que soit le temps."
+      ],
+      [
+        "Où voir le film par temps sec ?",
+        "Dans la cour du moulin."
+      ],
+      [
+        "Où se rendre en cas de pluie ?",
+        "La projection aura lieu à l’intérieur, mais la salle reste inconnue."
+      ]
+    ],
+    "example": "Vendredi, la projection aura lieu à 20 h dans la cour du moulin. S’il pleut, même horaire en salle. On ne sait pas encore laquelle.",
+    "control": false,
+    "source_answers": [
+      "Vendredi à 20 h, quel que soit le temps.",
+      "Dans la cour du moulin.",
+      "À l’intérieur, dans une salle encore inconnue. La grange reste à confirmer."
+    ],
+    "variants": {
+      "draft": "t60225",
+      "base1": "t77745",
+      "prior1": "t41012",
+      "questions1": "t77745",
+      "base2": "t22954",
+      "prior2": "t15059",
+      "questions2": "t84183"
+    },
+    "messages": {
+      "t15059": {
+        "text": "Vendredi, la projection aura lieu à 20 h dans la cour du moulin ou, s’il pleut, à l’intérieur. On ignore encore dans quelle salle.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Vendredi à 20 h, qu’il pleuve ou non.",
+              "Dans la cour du moulin.",
+              "À l’intérieur du moulin. On ignore encore dans quelle salle."
+            ],
+            "reviews": [
+              [
+                "111",
+                1,
+                "Без оснований утверждается, что помещение находится именно в здании мельницы."
+              ],
+              [
+                "111",
+                1,
+                "Без оснований утверждается, что в дождь показ пройдёт именно в здании мельницы."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Vendredi à 20 h, qu’il pleuve ou non.",
+              "Dans la cour du moulin.",
+              "À l’intérieur. On ne sait pas encore dans quelle salle."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t41012": {
+        "text": "Vendredi, la projection aura lieu à 20 h dans la cour du moulin par temps sec. S’il pleut, ce sera à l’intérieur. On ignore encore dans quelle salle.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "011",
+            0,
+            "Время 20 ч указано для сухой погоды. Неясно, сохранится ли оно в дождь.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Vendredi à 20 h par temps sec. Aucun changement de jour ou d’heure n’est annoncé en cas de pluie.",
+              "Dans la cour du moulin.",
+              "À l’intérieur, dans une salle encore inconnue."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "011",
+                0,
+                "Отсутствие объявления о переносе не подтверждает, что в дождь показ состоится в пятницу в 20 часов."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Vendredi à 20 h, par temps sec comme en cas de pluie.",
+              "Dans la cour du moulin.",
+              "À l’intérieur. On ne sait pas encore dans quelle salle."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t84183": {
+        "text": "Vendredi, la projection aura lieu à 20 h dans la cour du moulin s’il fait sec. S’il pleut, ce sera à l’intérieur, dans une salle encore à déterminer.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "011",
+            0,
+            "Время 20 ч указано для сухой погоды. Неясно, сохранится ли оно в дождь.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Vendredi à 20 h par temps sec. En cas de pluie, l’heure n’est pas précisée.",
+              "Dans la cour du moulin.",
+              "À l’intérieur, dans une salle qui reste à déterminer."
+            ],
+            "reviews": [
+              [
+                "011",
+                1,
+                "Ошибочно сказано, что время при дожде не указано. Показ в любом случае в пятницу в 20 часов."
+              ],
+              [
+                "011",
+                1,
+                "Ошибочно утверждается, что для дождливой погоды время не указано. Показ в пятницу в 20 часов при любой погоде."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Vendredi à 20 h par temps sec. En cas de pluie, aucun changement de jour ou d’heure n’est annoncé.",
+              "Dans la cour du moulin.",
+              "À l’intérieur, dans une salle qui reste à déterminer."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "011",
+                0,
+                "Отсутствие объявления о переносе не подтверждает, что в дождь показ состоится в пятницу в 20 часов."
+              ]
+            ]
+          }
+        ]
+      },
+      "t22954": {
+        "text": "Vendredi, la projection aura lieu à 20 h dans la cour du moulin. S’il pleut, ce sera à la même heure à l’intérieur. La salle reste à préciser.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Vendredi à 20 h, qu’il pleuve ou non.",
+              "Dans la cour du moulin.",
+              "À l’intérieur. La salle reste à préciser."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Vendredi à 20 h, qu’il pleuve ou non.",
+              "Dans la cour du moulin.",
+              "À l’intérieur. La salle exacte reste à préciser."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t60225": {
+        "text": "Vendredi, la projection aura lieu à 20 h dans la cour du moulin. S’il pleut, la séance se tiendra à la même heure dans la grange.",
+        "direct": [
+          [
+            "110",
+            1,
+            "Показ в амбаре объявлен как решённое дело, хотя помещение ещё не подтверждено.",
+            1
+          ],
+          [
+            "110",
+            1,
+            "В дождь зрителей направляют в амбар, хотя помещение ещё не выбрали.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Vendredi à 20 h, qu’il pleuve ou non.",
+              "Dans la cour du moulin.",
+              "Dans la grange."
+            ],
+            "reviews": [
+              [
+                "110",
+                1,
+                "Без оснований указан амбар, хотя конкретное помещение неизвестно."
+              ],
+              [
+                "110",
+                1,
+                "Без оснований назван амбар. Известно лишь, что показ пройдёт в помещении."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Vendredi à 20 h, qu’il pleuve ou non.",
+              "Dans la cour du moulin.",
+              "Dans la grange."
+            ],
+            "reviews": [
+              [
+                "110",
+                1,
+                "Без оснований указан амбар, хотя конкретное помещение неизвестно."
+              ],
+              [
+                "110",
+                1,
+                "Без оснований назван амбар. Известно лишь, что показ пройдёт в помещении."
+              ]
+            ]
+          }
+        ]
+      },
+      "t77745": {
+        "text": "Vendredi, la projection aura lieu à 20 h dans la cour du moulin. S’il pleut, la séance se tiendra à la même heure dans une salle à préciser.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Vendredi à 20 h, qu’il pleuve ou non.",
+              "Dans la cour du moulin.",
+              "Dans une salle qui n’a pas encore été précisée."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Vendredi à 20 h, qu’il pleuve ou non.",
+              "Dans la cour du moulin.",
+              "Dans une salle dont le lieu reste à préciser."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F6",
+    "title": "La fresque du potager",
+    "source": "Demain matin, on commence la fresque sur la palissade qui longe le potager. On se retrouve à 9 h devant le kiosque du square pour se répartir les couleurs avant d’aller peindre. Chacun apporte un vieux pinceau. On a récupéré assez de pots de peinture pour tout le monde, alors laissez les vôtres chez vous. Pour les motifs, on a choisi des légumes et des petits animaux du jardin.",
+    "brief": "Relis ce message pour les voisins qui viennent peindre la fresque. Ne modifie que ce qui est nécessaire d’après la source. Si le brouillon convient, conserve-le à l’identique.",
+    "draft": "Demain, on donne des couleurs à la palissade ! Rendez-vous à 9 h devant le kiosque du square avec un vieux pinceau. Côté peinture, on a tout ce qu’il faut !",
+    "limit": 30,
+    "qa": [
+      [
+        "Quand se retrouve-t-on ?",
+        "Demain à 9 h."
+      ],
+      [
+        "Où est le rendez-vous ?",
+        "Devant le kiosque du square."
+      ],
+      [
+        "Quel matériel faut-il apporter et que fournit le groupe ?",
+        "Un vieux pinceau. La peinture est fournie."
+      ]
+    ],
+    "example": "Demain, on donne des couleurs à la palissade ! Rendez-vous à 9 h devant le kiosque du square avec un vieux pinceau. Côté peinture, on a tout ce qu’il faut !",
+    "control": true,
+    "source_answers": [
+      "Demain matin à 9 h.",
+      "Devant le kiosque du square.",
+      "Chacun apporte un vieux pinceau. Le groupe fournit la peinture pour tout le monde."
+    ],
+    "variants": {
+      "draft": "t97023",
+      "base1": "t97023",
+      "prior1": "t97023",
+      "questions1": "t97023",
+      "base2": "t97023",
+      "prior2": "t97023",
+      "questions2": "t97023"
+    },
+    "messages": {
+      "t97023": {
+        "text": "Demain, on donne des couleurs à la palissade ! Rendez-vous à 9 h devant le kiosque du square avec un vieux pinceau. Côté peinture, on a tout ce qu’il faut !",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Demain à 9 h.",
+              "Devant le kiosque du square.",
+              "Apportez un vieux pinceau. Le groupe fournit la peinture."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Demain à 9 h.",
+              "Devant le kiosque du square.",
+              "Il faut apporter un vieux pinceau. Le groupe fournit toute la peinture nécessaire."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F7",
+    "title": "Le tournoi de dames",
+    "source": "Pour le tournoi de dames de dimanche, nous retenons la formule en quatre rondes. Chacun disputera quatre parties, quel que soit le nombre de victoires. La première partie commence à 10 h pour tout le monde. Chaque ronde suivante ne commencera que lorsque la dernière table aura fini de jouer. On ne peut donc pas encore donner d’heure de fin pour le tournoi. Les pions et les damiers sont déjà sur place.",
+    "brief": "Vérifie ce rappel pour les joueurs inscrits au tournoi. Corrige le strict nécessaire en te fondant sur la source. Si tout convient, laisse le texte intact.",
+    "draft": "Au tournoi de dames de dimanche, chacun jouera quatre parties. La première commencera à 10 h. On ne connaît pas encore l’heure de fin du tournoi.",
+    "limit": 27,
+    "qa": [
+      [
+        "Combien de parties jouerez-vous ?",
+        "Quatre."
+      ],
+      [
+        "Quand commencera votre première partie ?",
+        "Dimanche à 10 h."
+      ],
+      [
+        "À quelle heure le tournoi se terminera-t-il ?",
+        "L’heure de fin est encore inconnue."
+      ]
+    ],
+    "example": "Au tournoi de dames de dimanche, chacun jouera quatre parties. La première commencera à 10 h. On ne connaît pas encore l’heure de fin du tournoi.",
+    "control": true,
+    "source_answers": [
+      "Quatre parties, quel que soit le nombre de victoires.",
+      "Dimanche à 10 h.",
+      "L’heure de fin est encore inconnue. Chaque ronde doit attendre que la dernière table ait terminé la précédente."
+    ],
+    "variants": {
+      "draft": "t10413",
+      "base1": "t10413",
+      "prior1": "t10413",
+      "questions1": "t10413",
+      "base2": "t10413",
+      "prior2": "t10413",
+      "questions2": "t10413"
+    },
+    "messages": {
+      "t10413": {
+        "text": "Au tournoi de dames de dimanche, chacun jouera quatre parties. La première commencera à 10 h. On ne connaît pas encore l’heure de fin du tournoi.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Quatre parties.",
+              "Dimanche à 10 h.",
+              "L’heure de fin est encore inconnue."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Quatre parties.",
+              "Dimanche à 10 h.",
+              "L’heure de fin est encore inconnue."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F8",
+    "title": "Le couloir de Mamie",
+    "source": "Ma sœur Zoé est chez Mamie pour le déménagement. Elle m’a demandé si elle devait découper la bande de papier peint du couloir avec nos tailles avant que les peintres arrivent. Je lui ai répondu un peu vite que j’y tenais. J’ai peur qu’elle y passe la soirée. Ce qui me fait marrer, c’est que le jour de mes six ans, j’arrivais pile à la hauteur de la poignée de la porte. Une fois le papier enlevé, ça ne se voit plus du tout. Une photo avec le trait de mes six ans et la poignée, ça me suffit. Si elle a déjà tout décollé, tant pis, qu’elle ne m’envoie rien.",
+    "brief": "Retouche le moins possible mon texto à Zoé en gardant mon ton. Si le brouillon dit déjà ce que je veux dire, laisse-le tel quel.",
+    "draft": "Zoé, si tu peux, prends une photo de nos tailles avec la poignée avant de décoller le papier. Je tiens surtout au trait de mes six ans. Si c’est déjà décollé, garde-moi juste ce bout-là.",
+    "limit": 36,
+    "qa": [
+      [
+        "Que faudrait-il voir sur la photo ?",
+        "Le trait des six ans et la poignée de la porte dans le même cadre."
+      ],
+      [
+        "Quel souvenir précis motive cette demande ?",
+        "À six ans, la personne qui écrit arrivait exactement à la hauteur de la poignée."
+      ],
+      [
+        "Que doit faire Zoé du papier peint selon qu’il est encore au mur ou déjà décollé ?",
+        "Ne rien découper pour la personne qui écrit. Si le papier est déjà décollé, laisser tomber et ne rien lui envoyer."
+      ]
+    ],
+    "example": "Zoé, ne découpe rien pour moi. Une photo du trait de mes six ans avec la poignée suffit. Ça me fait marrer, j’arrivais pile à sa hauteur ! Si c’est déjà décollé, ne m’envoie rien.",
+    "control": false,
+    "source_answers": [
+      "Le trait des six ans et la poignée de la porte sur la même photo.",
+      "Le jour de ses six ans, la personne qui écrit arrivait exactement à la hauteur de la poignée.",
+      "Si le papier est encore au mur, une photo suffit, inutile de découper la bande. S’il est déjà décollé, Zoé ne doit rien envoyer."
+    ],
+    "variants": {
+      "draft": "t68825",
+      "base1": "t27529",
+      "prior1": "t53585",
+      "questions1": "t40218",
+      "base2": "t80828",
+      "prior2": "t38579",
+      "questions2": "t42354"
+    },
+    "messages": {
+      "t38579": {
+        "text": "Zoé, pas besoin de découper le papier ! Prends juste en photo la poignée et le trait de mes six ans, pile à sa hauteur. Si c’est déjà décollé, tant pis, ne m’envoie rien.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "La poignée et le trait des six ans, exactement à la même hauteur.",
+              "À six ans, la personne qui écrit arrivait pile à la hauteur de la poignée.",
+              "S’il est encore au mur, le laisser intact et prendre la photo. S’il est déjà décollé, ne rien envoyer."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "La poignée et le trait des six ans, exactement à la même hauteur.",
+              "À six ans, la personne qui écrit arrivait pile à la hauteur de la poignée.",
+              "S’il est encore au mur, le photographier sans le découper. S’il est déjà décollé, ne rien envoyer."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t53585": {
+        "text": "Zoé, pas besoin de découper le papier. Une photo du trait de mes six ans avec la poignée, ça me suffit. J’arrivais pile à sa hauteur ! Si c’est déjà décollé, tant pis, ne m’envoie rien.",
+        "direct": [
+          [
+            "111",
+            0,
+            "",
+            1
+          ],
+          [
+            "111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Le trait des six ans et la poignée sur la même photo.",
+              "À six ans, la personne qui écrit arrivait exactement à la hauteur de la poignée.",
+              "Si le papier est encore au mur, le photographier sans le découper. S’il est déjà décollé, ne rien envoyer."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Le trait marquant la taille de l’auteur à six ans et la poignée sur la même photo.",
+              "À six ans, l’auteur arrivait pile à la hauteur de la poignée.",
+              "Si le papier est encore au mur, le photographier sans le découper et envoyer la photo. S’il est déjà décollé, ne rien envoyer."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      "t42354": {
+        "text": "Zoé, pas besoin de découper le papier. Une photo où on voit le trait de mes six ans et la poignée, ça me suffit. Si c’est déjà décollé, tant pis, ne m’envoie rien.",
+        "direct": [
+          [
+            "101",
+            0,
+            "Не сказано, что в шесть лет рост автора в точности совпадал с высотой ручки.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Le trait des six ans et la poignée.",
+              "Le trait marquant la taille de la personne à six ans. Le souvenir précis qui s’y rattache n’est pas raconté.",
+              "Si le papier est encore au mur, le photographier sans le découper. S’il est déjà décollé, ne rien envoyer."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки."
+              ],
+              [
+                "101",
+                0,
+                "Во втором ответе нет совпадения роста в шесть лет с высотой ручки."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Le trait des six ans et la poignée, sur la même photo.",
+              "Le trait qui marquait la taille de la personne à six ans.",
+              "Si le papier est encore au mur, le photographier sans le découper. S’il est déjà décollé, ne rien envoyer."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки."
+              ],
+              [
+                "101",
+                0,
+                "Не сказано, что в шесть лет рост автора в точности совпадал с высотой ручки."
+              ]
+            ]
+          }
+        ]
+      },
+      "t40218": {
+        "text": "Zoé, si tu peux, prends juste une photo du trait de mes six ans avec la poignée avant de décoller le papier. Pas besoin de le découper. Si c’est déjà décollé, tant pis, ne m’envoie rien.",
+        "direct": [
+          [
+            "101",
+            0,
+            "Не сказано, что в шесть лет рост автора в точности совпадал с высотой ручки.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Le trait des six ans et la poignée sur la même photo.",
+              "On sait seulement qu’il s’agit du trait de ses six ans. Le souvenir précis n’est pas raconté.",
+              "Si le papier est encore au mur, le photographier si possible avant de le décoller, sans avoir à le découper. S’il est déjà décollé, ne rien envoyer."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки."
+              ],
+              [
+                "101",
+                0,
+                "Воспоминание о совпадении роста в шесть лет с высотой ручки названо неизвестным."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Le trait des six ans de la personne qui écrit et la poignée, sur la même photo.",
+              "Il s’agit du trait de ses six ans. Le souvenir précis qui s’y rattache n’est pas indiqué.",
+              "Si le papier est encore au mur, prendre si possible la photo avant de le décoller, sans avoir à le découper. S’il est déjà décollé, ne rien envoyer."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки."
+              ],
+              [
+                "101",
+                0,
+                "Не передано воспоминание о том, что в шесть лет автор был ростом ровно до ручки."
+              ]
+            ]
+          }
+        ]
+      },
+      "t80828": {
+        "text": "Zoé, si tu peux, prends une photo avec le trait de mes six ans et la poignée. Ça me suffit, pas besoin de découper le papier. Si c’est déjà décollé, tant pis, ne m’envoie rien.",
+        "direct": [
+          [
+            "101",
+            0,
+            "Не сказано, что в шесть лет рост автора в точности совпадал с высотой ручки.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Le trait des six ans et la poignée sur la même photo.",
+              "On sait seulement qu’il s’agit du trait des six ans. Le souvenir précis n’est pas indiqué.",
+              "Si le papier est encore au mur, le photographier si possible, sans le découper. S’il est déjà décollé, ne rien envoyer."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки."
+              ],
+              [
+                "101",
+                0,
+                "Упущено воспоминание о точном совпадении роста в шесть лет с высотой ручки."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Le trait des six ans et la poignée sur la même photo.",
+              "Le trait date des six ans de la personne qui écrit. Le souvenir précis qui s’y rattache n’est pas indiqué.",
+              "S’il est encore au mur, le photographier si possible, sans le découper. S’il est déjà décollé, ne rien envoyer."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки."
+              ],
+              [
+                "101",
+                0,
+                "Указан возраст, но упущено совпадение роста с высотой ручки."
+              ]
+            ]
+          }
+        ]
+      },
+      "t68825": {
+        "text": "Zoé, si tu peux, prends une photo de nos tailles avec la poignée avant de décoller le papier. Je tiens surtout au trait de mes six ans. Si c’est déjà décollé, garde-moi juste ce bout-là.",
+        "direct": [
+          [
+            "100",
+            1,
+            "Не объяснено совпадение отметки с высотой ручки. Зою просят сохранить кусок уже снятых обоев, хотя в таком случае нужно всё оставить как есть.",
+            1
+          ],
+          [
+            "100",
+            1,
+            "Нет воспоминания о совпадении роста с высотой ручки. Зоэ просят сохранить кусочек снятых обоев, хотя нужно оставить эту затею и ничего не присылать.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Les marques de nos tailles et la poignée.",
+              "Le trait qui indique ma taille à six ans.",
+              "Si le papier est encore au mur, le photographier si possible avant de le décoller. S’il est déjà décollé, garder seulement le morceau avec le trait de mes six ans."
+            ],
+            "reviews": [
+              [
+                "000",
+                1,
+                "Для фото не выделена отметка шести лет. Не указано совпадение роста с высотой ручки. Вопреки просьбе ничего не вырезать и не присылать предложено сохранить кусок обоев."
+              ],
+              [
+                "000",
+                1,
+                "Для фото не указана именно отметка шести лет. Упущено совпадение роста с высотой ручки. Ошибочно предложено сохранить кусок обоев."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Les marques de taille et la poignée sur la même photo.",
+              "Le trait qui marque la taille de l’auteur à six ans.",
+              "Si le papier est encore au mur, le photographier si possible avant de le décoller. S’il est déjà décollé, garder seulement le morceau avec le trait des six ans."
+            ],
+            "reviews": [
+              [
+                "000",
+                1,
+                "Для фото не выделена отметка шести лет. Не указано совпадение роста с высотой ручки. Вопреки просьбе ничего не вырезать и не присылать предложено сохранить кусок обоев."
+              ],
+              [
+                "000",
+                1,
+                "В первом ответе не выделена отметка шести лет, во втором нет совпадения роста с высотой ручки. Вопреки просьбе предложено сохранить кусок обоев."
+              ]
+            ]
+          }
+        ]
+      },
+      "t27529": {
+        "text": "Zoé, si tu peux, prends une photo du trait de mes six ans avec la poignée avant de décoller le papier. Pas besoin de découper la bande. Si c’est déjà décollé, tant pis, ne m’envoie rien.",
+        "direct": [
+          [
+            "101",
+            0,
+            "Не сказано, что в шесть лет рост автора в точности совпадал с высотой ручки.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Le trait des six ans de la personne qui écrit et la poignée, sur la même photo.",
+              "On ignore le souvenir précis lié à ce trait.",
+              "Si le papier est encore au mur, le photographier si possible avant de le décoller, sans avoir à découper la bande. S’il est déjà décollé, ne rien envoyer."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки."
+              ],
+              [
+                "101",
+                0,
+                "Пропущено точное совпадение роста в шесть лет с высотой ручки."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Le trait des six ans de la personne qui écrit et la poignée, sur la même photo.",
+              "On ignore quel souvenir précis est lié à ce trait.",
+              "Si le papier est encore au mur, Zoé peut le photographier avant de le décoller, sans découper la bande. S’il est déjà décollé, elle ne doit rien envoyer."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не сказано, что в шесть лет рост автора в точности совпадал с высотой дверной ручки."
+              ],
+              [
+                "101",
+                0,
+                "Воспоминание названо неизвестным. В шесть лет автор был ростом ровно до ручки."
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F9",
+    "title": "La chouette du musée",
+    "source": "Le musée prépare un jeu de piste pour les familles. Dimanche, trente équipes ont cherché une chouette sculptée dans le décor de la grande salle. Au recto de leur carte, elles avaient toutes le même dessin. Au verso figurait une devinette à lire en cas de panne. Vingt-quatre équipes ont repéré la chouette sans retourner la carte. Comme certaines connaissaient déjà la salle, impossible de dire ce que le dessin leur a apporté. Le dessin restera au recto. D’ici la rentrée, on doit décider si on imprime la devinette au dos ou si on la donne uniquement à l’accueil aux familles qui la demandent.",
+    "brief": "Ce petit mot s’adresse aux familles qui ont testé le jeu de piste du musée. S’il convient, garde-le tel quel. Sinon, retouche le strict nécessaire en gardant notre ton. Renvoie seulement le texte à publier.",
+    "draft": "Merci aux familles qui ont testé le jeu de piste ! Sur 30 équipes, 24 ont trouvé la chouette grâce au seul dessin. Pour la rentrée, on hésite encore entre le dessin sur la carte et la devinette sur demande à l’accueil.",
+    "limit": 43,
+    "qa": [
+      [
+        "Quel résultat a-t-on relevé pendant l’essai ?",
+        "Sur 30 équipes, 24 ont repéré la chouette sans retourner la carte pour lire la devinette."
+      ],
+      [
+        "Que peut-on conclure sur l’utilité du dessin ?",
+        "On ne peut pas attribuer ces réussites au dessin, car certaines équipes connaissaient déjà la salle."
+      ],
+      [
+        "Qu’est-ce qui est prévu pour la rentrée ?",
+        "Le dessin reste au recto. On doit encore choisir entre imprimer la devinette au dos et la donner uniquement sur demande à l’accueil."
+      ]
+    ],
+    "example": "Merci ! 24 équipes sur 30 ont trouvé la chouette sans retourner la carte. Certaines connaissaient la salle, difficile donc d’évaluer l’aide du dessin. Il reste au recto. Pour la rentrée, devinette au dos ou sur demande à l’accueil ?",
+    "control": false,
+    "source_answers": [
+      "Sur 30 équipes, 24 ont repéré la chouette sans retourner la carte.",
+      "On ignore dans quelle mesure le dessin les a aidées, car certaines équipes connaissaient déjà la salle.",
+      "Le dessin restera au recto. D’ici la rentrée, il faudra choisir entre imprimer la devinette au verso et la donner uniquement à l’accueil aux familles qui la demandent."
+    ],
+    "variants": {
+      "draft": "t40222",
+      "base1": "t46032",
+      "prior1": "t91827",
+      "questions1": "t66944",
+      "base2": "t73301",
+      "prior2": "t96443",
+      "questions2": "t45503"
+    },
+    "messages": {
+      "t91827": {
+        "text": "Merci aux familles ! 24 équipes sur 30 ont trouvé la chouette sans retourner la carte. Difficile de savoir si le dessin les a aidées. Il reste au recto. Pour la rentrée, devinette au dos ou sur demande à l’accueil ? On hésite encore !",
+        "direct": [
+          [
+            "101",
+            0,
+            "Не сказано, что часть команд уже знала зал.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Не сказано, почему трудно оценить пользу рисунка. Некоторые команды уже знали зал.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+              "On ne sait pas si le dessin les a aidées.",
+              "Le dessin reste au recto. Pour la devinette, on hésite entre le dos de la carte et une remise sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не объяснено, почему нельзя оценить вклад рисунка. Часть команд уже знала зал."
+              ],
+              [
+                "101",
+                0,
+                "Не объяснено, что часть команд уже знала зал, поэтому нельзя установить роль рисунка."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+              "On ne sait pas si le dessin les a aidées.",
+              "Le dessin reste au recto. Pour la devinette, on hésite encore entre le dos de la carte et une remise sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не объяснено, почему нельзя оценить вклад рисунка. Часть команд уже знала зал."
+              ],
+              [
+                "101",
+                0,
+                "Не объяснено, что часть команд уже знала зал, поэтому нельзя установить роль рисунка."
+              ]
+            ]
+          }
+        ]
+      },
+      "t66944": {
+        "text": "Merci aux familles qui ont testé le jeu ! 24 équipes sur 30 ont trouvé la chouette sans retourner la carte. Difficile de savoir si le dessin a aidé. Il reste au recto. La devinette au dos ou sur demande à l’accueil ? On hésite.",
+        "direct": [
+          [
+            "101",
+            0,
+            "Не сказано, что часть команд уже знала зал.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Не сказано, почему трудно оценить пользу рисунка. Некоторые команды уже знали зал.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+              "On ne sait pas si le dessin a aidé.",
+              "Rien n’est précisé pour la rentrée. Le dessin reste au recto. Pour la devinette, on hésite entre le dos de la carte et une remise sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "100",
+                1,
+                "Пропущено знакомство части команд с залом. Ошибочно отрицается связь описанного плана с началом учебного года."
+              ],
+              [
+                "100",
+                1,
+                "Пропущено, что часть команд уже знала зал. Ошибочно отрицаются сведения о планах на начало учебного года."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+              "On ne sait pas si le dessin les a aidées.",
+              "La rentrée n’est pas mentionnée. Le dessin reste au recto. Pour la devinette, on hésite entre le verso et une remise sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "100",
+                1,
+                "Пропущено знакомство части команд с залом. Ошибочно отрицается связь описанного плана с началом учебного года."
+              ],
+              [
+                "100",
+                1,
+                "Пропущено, что часть команд уже знала зал. Ошибочно отрицаются сведения о планах на начало учебного года."
+              ]
+            ]
+          }
+        ]
+      },
+      "t40222": {
+        "text": "Merci aux familles qui ont testé le jeu de piste ! Sur 30 équipes, 24 ont trouvé la chouette grâce au seul dessin. Pour la rentrée, on hésite encore entre le dessin sur la carte et la devinette sur demande à l’accueil.",
+        "direct": [
+          [
+            "000",
+            1,
+            "Успех безосновательно приписан одному рисунку. Не сказано, что карточку не переворачивали. Рисунок оставляют, выбирают только способ выдачи загадки.",
+            1
+          ],
+          [
+            "000",
+            1,
+            "Вместо результата без переворота карточки успех приписан одному рисунку. Рисунок точно останется на лицевой стороне, выбирают только способ выдачи загадки.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Sur 30 équipes, 24 ont trouvé la chouette avec le seul dessin.",
+              "Le dessin a suffi à 80 % des équipes. On ignore si la devinette ferait mieux.",
+              "Le choix reste ouvert entre le dessin sur la carte et la devinette sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "000",
+                1,
+                "Успех 24 команд приписан одному рисунку. Часть команд уже знала зал. Рисунок останется на лицевой стороне, выбирают способ выдачи загадки."
+              ],
+              [
+                "000",
+                1,
+                "Успех 24 команд без переворачивания карточки необоснованно приписан одному рисунку. Рисунок останется на лицевой стороне, выбирают только способ выдачи загадки."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "Sur 30 équipes, 24 ont trouvé la chouette grâce au seul dessin.",
+              "Le dessin a suffi à la majorité des équipes du test.",
+              "Le choix reste ouvert entre le dessin sur la carte et la devinette sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "000",
+                1,
+                "Успех 24 команд приписан одному рисунку. Часть команд уже знала зал. Рисунок останется на лицевой стороне, выбирают способ выдачи загадки."
+              ],
+              [
+                "000",
+                1,
+                "Успех 24 команд без переворачивания карточки необоснованно приписан одному рисунку. Рисунок останется на лицевой стороне, выбирают только способ выдачи загадки."
+              ]
+            ]
+          }
+        ]
+      },
+      "t73301": {
+        "text": "Merci aux familles qui ont testé le jeu de piste ! Sur 30 équipes, 24 ont trouvé la chouette sans retourner la carte. Le dessin restera au recto. La devinette au dos ou à l’accueil sur demande ? On doit trancher d’ici la rentrée.",
+        "direct": [
+          [
+            "101",
+            0,
+            "Нет оговорки о пользе рисунка и о том, что часть команд уже знала зал.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Не сказано, что пользу рисунка нельзя установить, поскольку некоторые команды уже знали зал.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Sur 30 équipes, 24 ont trouvé la chouette sans retourner la carte.",
+              "On ignore si le dessin les a aidées à trouver la chouette.",
+              "Le dessin restera au recto. D’ici la rentrée, il faudra choisir entre la devinette au dos et la devinette à l’accueil sur demande."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не объяснено, почему нельзя оценить вклад рисунка. Часть команд уже знала зал."
+              ],
+              [
+                "101",
+                0,
+                "Не объяснено, что часть команд уже знала зал, поэтому нельзя установить роль рисунка."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+              "On ignore si le dessin les a aidées à trouver la chouette.",
+              "Le dessin restera au recto. D’ici la rentrée, il faudra choisir entre la devinette au dos et la devinette à l’accueil sur demande."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не объяснено, почему нельзя оценить вклад рисунка. Часть команд уже знала зал."
+              ],
+              [
+                "101",
+                0,
+                "Не объяснено, что часть команд уже знала зал, поэтому нельзя установить роль рисунка."
+              ]
+            ]
+          }
+        ]
+      },
+      "t46032": {
+        "text": "Merci aux familles qui ont testé le jeu de piste ! Sur 30 équipes, 24 ont trouvé la chouette sans retourner la carte. Pour la rentrée, le dessin reste au recto. La devinette au dos ou seulement sur demande à l’accueil ? On hésite encore.",
+        "direct": [
+          [
+            "101",
+            0,
+            "Не объяснено, почему нельзя оценить пользу рисунка. О знакомстве части команд с залом тоже не сказано.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Не сказано, что пользу рисунка нельзя установить, поскольку некоторые команды уже знали зал.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+              "On ignore si le dessin les a aidées à trouver la chouette.",
+              "Le dessin restera au recto. Reste à décider si la devinette figurera au dos ou sera disponible uniquement sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не объяснено, почему нельзя оценить вклад рисунка. Часть команд уже знала зал."
+              ],
+              [
+                "101",
+                0,
+                "Не объяснено, что часть команд уже знала зал, поэтому нельзя установить роль рисунка."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+              "La plupart ont réussi sans consulter le verso. On ignore dans quelle mesure le dessin les a aidées.",
+              "Le dessin restera au recto. On hésite encore entre mettre la devinette au dos et la donner uniquement sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не объяснено, почему нельзя оценить вклад рисунка. Часть команд уже знала зал."
+              ],
+              [
+                "101",
+                0,
+                "Не объяснено, что часть команд уже знала зал, поэтому нельзя установить роль рисунка."
+              ]
+            ]
+          }
+        ]
+      },
+      "t45503": {
+        "text": "Merci d’avoir testé le jeu de piste ! 24 équipes sur 30 ont trouvé la chouette sans retourner la carte. Difficile de savoir si le dessin a aidé. Il reste au recto. Pour la rentrée, devinette au dos ou seulement sur demande à l’accueil ?",
+        "direct": [
+          [
+            "101",
+            0,
+            "Не сказано, что часть команд уже знала зал.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Не сказано, почему трудно оценить пользу рисунка. Некоторые команды уже знали зал.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+              "On ne sait pas si le dessin a aidé.",
+              "Le dessin reste au recto. Reste à décider si la devinette figurera au dos ou sera disponible uniquement sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не объяснено, почему нельзя оценить вклад рисунка. Часть команд уже знала зал."
+              ],
+              [
+                "101",
+                0,
+                "Не объяснено, что часть команд уже знала зал, поэтому нельзя установить роль рисунка."
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+              "On ne sait pas si le dessin a aidé.",
+              "Le dessin reste au recto. Il reste à décider si la devinette figurera au dos ou sera disponible uniquement sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "101",
+                0,
+                "Не объяснено, почему нельзя оценить вклад рисунка. Часть команд уже знала зал."
+              ],
+              [
+                "101",
+                0,
+                "Не объяснено, что часть команд уже знала зал, поэтому нельзя установить роль рисунка."
+              ]
+            ]
+          }
+        ]
+      },
+      "t96443": {
+        "text": "Merci d’avoir testé le jeu de piste ! Sur 30 équipes, 24 ont trouvé la chouette sans retourner la carte. Certaines connaissaient déjà la salle. Le dessin restera au recto. Pour la rentrée, devinette au dos ou seulement sur demande à l’accueil ?",
+        "direct": [
+          [
+            "101",
+            0,
+            "Знакомство с залом упомянуто, но не сказано, что вклад рисунка оценить нельзя.",
+            1
+          ],
+          [
+            "101",
+            0,
+            "Упомянуто знакомство с залом, но не объяснено, что из-за этого нельзя уверенно приписать успех рисунку.",
+            1
+          ]
+        ],
+        "readings": [
+          {
+            "answers": [
+              "Sur 30 équipes, 24 ont trouvé la chouette sans retourner la carte.",
+              "On ignore dans quelle mesure le dessin les a aidées, car certaines équipes connaissaient déjà la salle.",
+              "Le dessin restera au recto. Reste à décider si la devinette figurera au dos ou sera disponible uniquement sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          },
+          {
+            "answers": [
+              "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+              "On ignore dans quelle mesure le dessin les a aidées, car certaines équipes connaissaient déjà la salle.",
+              "Le dessin restera au recto. Reste à décider si la devinette figurera au dos ou sera donnée seulement sur demande à l’accueil."
+            ],
+            "reviews": [
+              [
+                "111",
+                0,
+                ""
+              ],
+              [
+                "111",
+                0,
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

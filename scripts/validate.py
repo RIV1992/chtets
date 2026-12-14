@@ -41,6 +41,20 @@ FROZEN_RECORDS = {
         "dd40bbae6f02e65784c3c9fbdcb5f44e47e99f9fd7c6f118b913cfdcf5662ef5",
     "evaluations/reader-check-2026-12/reread.json":
         "3c6371da2184c89e6f99c51091f0ce8734f5c5476547fdbc436894c23f2c8995",
+    "evaluations/question-check-2026-12/audit.json":
+        "c16ff7c47f39b4c077230a4fdc68b3a4909e9e6c02da341f927a3ee0cecf9b60",
+    "evaluations/question-check-2026-12/en.json":
+        "fed7e9f2f3960c03b758b6f4dcbdc48ab11d742580307c47d311c262b07bed34",
+    "evaluations/question-check-2026-12/fr.json":
+        "40f3c8e3dfbe6179bdb17bf6bc001c7368210d3028427cfc842dcfcfdaa61153",
+    "evaluations/question-check-2026-12/ordinary.json":
+        "7889bd87bdfe1553ccbd9890a8e88b2f11a9bc730255f20e6e7e5288f0947303",
+    "evaluations/question-check-2026-12/paired.json":
+        "e1b524245a862e2e1c817e9218c19b93df791afe1897532cf0014a990f34712b",
+    "evaluations/question-check-2026-12/protocol.json":
+        "60c74eb31eeb96e614a57fc00eaef02b31b1ac5ade05745f8d19174cd6b67ca6",
+    "evaluations/question-check-2026-12/ru.json":
+        "6cf7e33d23e7f552158fc0206a2c94c2fe036c833bc847627d08806dc636dc09",
 }
 PUBLIC_EXTENSIONS = {".md", ".py", ".yaml", ".yml", ".json", ".txt", ".cff"}
 SOURCE_DIRECTORIES = {

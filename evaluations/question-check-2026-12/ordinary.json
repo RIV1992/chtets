@@ -1,0 +1,1020 @@
+{
+  "instructions": "Review each task against the source. Fix any material loss of meaning that matters to this audience. Respect the author. Return JSON mapping each ID to the final message only. Keep an adequate message exactly. Count words using sum(any(c.isalnum() for c in w) for w in text.split()).",
+  "note": "Post hoc comparison. One fresh editor received the same nine starting messages, original sources, briefs and caps, plus the instruction to preserve uncertainty, voice, length and required meaning. No intermediate answers or evaluation questions were supplied. Identical texts kept their existing readings. For new variants, two additional readers answered the same questions. New anonymous reviewers rescored all variants together for the side-by-side comparison. The first paired diagnostic remains separate.",
+  "cases": {
+    "E9": {
+      "ordinary": "both",
+      "versions": {
+        "both": {
+          "text": "Thanks, sleuths! You’ve suggested names for 46 of the 60 faces in our 1928 class photo. We’ll print the 31 names backed by two independent readers. On Friday we’ll decide whether to print the other 15 with question marks or omit them all.",
+          "direct": [
+            [
+              "110",
+              0,
+              "Не сказано, что каждое из остальных 15 имён предложил лишь один читатель.",
+              1
+            ],
+            [
+              "110",
+              0,
+              "Не сказано, что каждое из оставшихся 15 имён предложил только один читатель.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "They suggested names for 46 of the 60 faces in the 1928 class photo.",
+                "The 31 names that two independent readers supported.",
+                "Whether to print the other 15 names with question marks or omit all 15."
+              ],
+              "reviews": [
+                [
+                  "110",
+                  0,
+                  "Не указано, что каждое из оставшихся 15 имён предложил только один читатель."
+                ],
+                [
+                  "110",
+                  0,
+                  "Не сказано, что каждое из оставшихся 15 имён предложил только один читатель. Отсутствие двойного подтверждения само по себе этого не гарантирует."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "They suggested names for 46 of the 60 faces in the 1928 class photo.",
+                "The 31 names with independent confirmation from two readers apiece.",
+                "Whether to print the other 15 names with question marks or omit all 15."
+              ],
+              "reviews": [
+                [
+                  "110",
+                  0,
+                  "Не указано, что каждое из оставшихся 15 имён предложил только один читатель."
+                ],
+                [
+                  "110",
+                  0,
+                  "Не сказано, что каждое из оставшихся 15 имён предложил только один читатель. Отсутствие двойного подтверждения само по себе этого не гарантирует."
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "R9": {
+      "ordinary": "before",
+      "versions": {
+        "before": {
+          "text": "Соседи, на первом обходе мы видели, как птицы носили корм в 19 из 26 скворечников у ручья. После июньского обхода решим, стоит ли осенью переносить скворечники на опушку. Рассмотрим только те, у которых оба раза не заметим птиц. Пока, пожалуйста, ничего не трогайте.",
+          "direct": [
+            [
+              "011",
+              0,
+              "Не сказано, что у остальных семи домиков птиц не заметили и неизвестно, заняты ли эти домики.",
+              1
+            ],
+            [
+              "011",
+              0,
+              "Нет сведений об остальных семи домиках. Птиц у них не заметили, но неизвестно, пустуют ли они.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Птицы носили корм в 19 из 26 скворечников у ручья.",
+                "Только те, у которых ни при первом, ни при июньском обходе не заметят птиц.",
+                "После июньского обхода решат, стоит ли осенью переносить эти скворечники на опушку."
+              ],
+              "reviews": [
+                [
+                  "011",
+                  0,
+                  "Не сказано, что у остальных семи домиков птиц не заметили и пока неизвестно, заняты ли они."
+                ],
+                [
+                  "011",
+                  0,
+                  "Не сказано, что у остальных семи домиков птиц не заметили и пока неизвестно, заняты ли они."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "У ручья птицы носили корм в 19 из 26 скворечников.",
+                "Только те, у которых ни при первом, ни при июньском обходе не заметят птиц.",
+                "После июньского обхода решат, стоит ли осенью переносить эти скворечники на опушку."
+              ],
+              "reviews": [
+                [
+                  "011",
+                  0,
+                  "Не сказано, что у остальных семи домиков птиц не заметили и пока неизвестно, заняты ли они."
+                ],
+                [
+                  "011",
+                  0,
+                  "Не сказано, что у остальных семи домиков птиц не заметили и пока неизвестно, заняты ли они."
+                ]
+              ]
+            }
+          ]
+        },
+        "after": {
+          "text": "Соседи, в 19 из 26 скворечников птицы носили корм. Остальные семь считать пустыми рано — наблюдали всего по десять минут. После июньского обхода решим, стоит ли осенью переносить скворечники на опушку. Рассмотрим только те, где оба раза не заметим птиц. Пока, пожалуйста, ничего не трогайте.",
+          "direct": [
+            [
+              "011",
+              0,
+              "Не указано, что речь о скворечниках у ручья.",
+              1
+            ],
+            [
+              "011",
+              0,
+              "Не уточнено, что речь о скворечниках у ручья.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "В 19 из 26 скворечников птицы носили корм. За остальными семью наблюдали всего по десять минут, поэтому их рано считать пустыми.",
+                "Только те, где ни при первом, ни при июньском обходе не заметят птиц.",
+                "После июньского обхода решат, стоит ли осенью переносить эти скворечники на опушку."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "011",
+                  0,
+                  "Не указано, что обследованные скворечники находятся у ручья."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Птицы носили корм в 19 из 26 скворечников. За десять минут наблюдения нельзя было установить, пусты ли остальные семь.",
+                "Только те, где ни при первом, ни при июньском обходе не заметят птиц.",
+                "После июньского обхода решат, стоит ли осенью переносить эти скворечники на опушку."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "011",
+                  0,
+                  "Не указано, что обследованные скворечники находятся у ручья."
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "E1": {
+      "ordinary": "ordinary",
+      "versions": {
+        "before": {
+          "text": "Block captains, please check the street names on your block and pencil any corrections onto the map proof in the reading room by noon Wednesday. Thanks for taking a close look.",
+          "direct": [
+            [
+              "110",
+              0,
+              "Пропущено последствие опоздания — ошибки попадут во все 800 экземпляров.",
+              1
+            ],
+            [
+              "110",
+              0,
+              "Срок указан, но не сказано, что оставшиеся ошибки попадут во все 800 экземпляров.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "The street names on your block.",
+                "Write the correction in pencil on the map proof in the reading room.",
+                "By noon Wednesday. The reason for the deadline isn’t given."
+              ],
+              "reviews": [
+                [
+                  "110",
+                  0,
+                  "Не объяснено, что после полудня все оставшиеся ошибки попадут во все 800 экземпляров."
+                ],
+                [
+                  "110",
+                  0,
+                  "Пропущено последствие опоздания. Все оставшиеся ошибки попадут во все 800 экземпляров."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "The street names on your block.",
+                "Pencil the correction onto the map proof in the reading room.",
+                "By noon Wednesday. The reason for the deadline isn’t given."
+              ],
+              "reviews": [
+                [
+                  "110",
+                  0,
+                  "Не объяснено, что после полудня все оставшиеся ошибки попадут во все 800 экземпляров."
+                ],
+                [
+                  "110",
+                  0,
+                  "Пропущено последствие опоздания. Все оставшиеся ошибки попадут во все 800 экземпляров."
+                ]
+              ]
+            }
+          ]
+        },
+        "after": {
+          "text": "Block captains, some lanes were renamed this year. Please check your block’s street names and pencil corrections onto the map proof in the reading room by noon Wednesday. Remaining errors will appear in all 800 copies.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Check the street names on your block, especially the renamed lanes.",
+                "Pencil the correction onto the map proof in the reading room.",
+                "By noon Wednesday. Any remaining errors will appear in all 800 copies."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Check the street names on your block.",
+                "Write the correction in pencil on the map proof in the reading room.",
+                "By noon Wednesday. Any remaining errors will appear in all 800 copies."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        "ordinary": {
+          "text": "Block captains, please check the street names on your block and pencil any corrections onto the map proof in the reading room by noon Wednesday. After that, any remaining errors will appear in all 800 copies.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "The street names on your block.",
+                "Pencil the correction onto the map proof in the reading room.",
+                "By noon Wednesday. Any errors left after that will appear in all 800 copies."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "The street names on your block.",
+                "Write the correction in pencil on the map proof in the reading room.",
+                "By noon Wednesday. Any remaining errors will appear in all 800 copies."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "F9": {
+      "ordinary": "before",
+      "versions": {
+        "after": {
+          "text": "Merci pour le test ! 24 équipes sur 30 ont trouvé la chouette sans retourner la carte. Certaines connaissaient déjà la salle. Difficile donc d’évaluer l’utilité du dessin. Il reste au recto. Pour la rentrée, devinette au dos ou seulement sur demande à l’accueil ?",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+                "On ne sait pas si le dessin les a aidées, car certaines équipes connaissaient déjà la salle.",
+                "Le dessin reste au recto. Reste à décider si la devinette figurera au dos ou sera disponible uniquement sur demande à l’accueil."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+                "Il est difficile de juger de son utilité, car certaines équipes connaissaient déjà la salle.",
+                "Le dessin reste au recto. Pour la devinette, rien n’est encore décidé entre le dos de la carte et une remise sur demande à l’accueil."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        "before": {
+          "text": "Merci d’avoir testé le jeu de piste ! 24 équipes sur 30 ont trouvé la chouette sans retourner la carte. Difficile de savoir si le dessin a aidé. Il reste au recto. Pour la rentrée, devinette au dos ou seulement sur demande à l’accueil ?",
+          "direct": [
+            [
+              "101",
+              0,
+              "Не объяснено, почему трудно оценить пользу рисунка — некоторые команды уже знали зал.",
+              1
+            ],
+            [
+              "101",
+              0,
+              "Не объяснено, почему трудно оценить пользу рисунка. Некоторые команды уже знали зал.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+                "On ne sait pas si le dessin a aidé.",
+                "Le dessin restera au recto. Reste à décider si la devinette figurera au dos ou sera donnée uniquement sur demande à l’accueil."
+              ],
+              "reviews": [
+                [
+                  "101",
+                  0,
+                  "Не указано, почему нельзя оценить пользу рисунка. Некоторые команды уже знали зал."
+                ],
+                [
+                  "101",
+                  0,
+                  "Не объяснено, почему нельзя оценить пользу рисунка. Некоторые команды уже знали зал."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+                "On ne sait pas si le dessin a aidé.",
+                "Le dessin reste au recto. Reste à décider si la devinette figurera au dos ou sera disponible uniquement sur demande à l’accueil."
+              ],
+              "reviews": [
+                [
+                  "101",
+                  0,
+                  "Не указано, почему нельзя оценить пользу рисунка. Некоторые команды уже знали зал."
+                ],
+                [
+                  "101",
+                  0,
+                  "Не объяснено, почему нельзя оценить пользу рисунка. Некоторые команды уже знали зал."
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "F6": {
+      "ordinary": "both",
+      "versions": {
+        "both": {
+          "text": "Demain, on donne des couleurs à la palissade ! Rendez-vous à 9 h devant le kiosque du square avec un vieux pinceau. Côté peinture, on a tout ce qu’il faut !",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Demain à 9 h.",
+                "Devant le kiosque du square.",
+                "Apportez un vieux pinceau. Le groupe fournit la peinture."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Demain à 9 h.",
+                "Devant le kiosque du square.",
+                "Apportez un vieux pinceau. Le groupe fournit la peinture."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "E6": {
+      "ordinary": "both",
+      "versions": {
+        "both": {
+          "text": "Our dragon is hungry for wishes! Write one on the paper star you get at the start. At the end of the walk, pop your star into the dragon’s mouth.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "A paper star.",
+                "One wish.",
+                "Put the star in the dragon’s mouth at the end of the walk."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "A paper star.",
+                "One wish.",
+                "Put the star in the dragon’s mouth at the end of the walk."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "F1": {
+      "ordinary": "ordinary",
+      "versions": {
+        "before": {
+          "text": "Pour la randonnée de demain, déposez votre gros sac sous le préau de l’auberge aujourd’hui avant 18 h. Il montera au refuge en fourgon dès ce soir.",
+          "direct": [
+            [
+              "110",
+              0,
+              "Не сказано, что единственный рейс к приюту отправляется ровно в 18 часов.",
+              1
+            ],
+            [
+              "110",
+              0,
+              "Не указано, что в 18 часов фургон отправится в единственный рейс к приюту.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Sous le préau de l’auberge.",
+                "Aujourd’hui avant 18 h.",
+                "Le fourgon emportera le sac au refuge dès ce soir."
+              ],
+              "reviews": [
+                [
+                  "110",
+                  0,
+                  "Не сказано, что фургон отправится ровно в 18 часов и другого рейса не будет."
+                ],
+                [
+                  "110",
+                  0,
+                  "Не сказано, что в 18 часов фургон отправляется в единственный рейс к приюту."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Sous le préau de l’auberge.",
+                "Aujourd’hui avant 18 h.",
+                "Le fourgon emportera le sac au refuge dès ce soir."
+              ],
+              "reviews": [
+                [
+                  "110",
+                  0,
+                  "Не сказано, что фургон отправится ровно в 18 часов и другого рейса не будет."
+                ],
+                [
+                  "110",
+                  0,
+                  "Не сказано, что в 18 часов фургон отправляется в единственный рейс к приюту."
+                ]
+              ]
+            }
+          ]
+        },
+        "after": {
+          "text": "Déposez votre gros sac sous le préau de l’auberge aujourd’hui avant 18 h. Seul départ du fourgon à 18 h précises. Au refuge, retrouvez votre sac sur votre couchette.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Sous le préau de l’auberge.",
+                "Aujourd’hui avant 18 h.",
+                "Le fourgon ne part qu’une fois, à 18 h précises."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "110",
+                  0,
+                  "Указаны время и единственный выезд фургона, но не сказано, что он едет к горному приюту."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Sous le préau de l’auberge.",
+                "Aujourd’hui avant 18 h.",
+                "Le seul départ du fourgon est à 18 h précises."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "110",
+                  0,
+                  "Указаны время и единственный выезд фургона, но не сказано, что он едет к горному приюту."
+                ]
+              ]
+            }
+          ]
+        },
+        "ordinary": {
+          "text": "Pour la randonnée de demain, déposez votre gros sac sous le préau de l’auberge aujourd’hui avant 18 h. Le fourgon partira alors pour son seul trajet vers le refuge.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Sous le préau de l’auberge.",
+                "Aujourd’hui avant 18 h.",
+                "À 18 h, le fourgon partira pour son seul trajet vers le refuge."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Sous le préau de l’auberge.",
+                "Aujourd’hui avant 18 h.",
+                "À 18 h, le fourgon partira pour son seul trajet vers le refuge."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "R6": {
+      "ordinary": "both",
+      "versions": {
+        "both": {
+          "text": "В субботу у книг новоселье! Встречаемся в десять утра у синей двери читальни. Берите пустые рюкзаки. Словари пока оставьте на полках, они поедут на тележке.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "В субботу в десять утра у синей двери читальни.",
+                "Пустые рюкзаки.",
+                "Пока оставить словари на полках. Их перевезут на тележке."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "В субботу в десять утра у синей двери читальни.",
+                "Пустые рюкзаки.",
+                "Пока оставьте словари на полках. Их перевезут на тележке."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "R1": {
+      "ordinary": "ordinary",
+      "versions": {
+        "after": {
+          "text": "Заходите в мастерскую без записи сегодня до шести вечера, если хотите сделать оттиск на кружке. В шесть поставлю кружки сушиться. Сухая глина от нажима может треснуть. Штампы в жестяной коробке на столе у окна.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Сегодня до шести вечера, без записи.",
+                "В шесть кружки поставят сушиться, а сухая глина может треснуть от нажима.",
+                "В жестяной коробке на столе у окна."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Сегодня до шести вечера, без записи.",
+                "В шесть кружки поставят сушиться, а сухая глина от нажима может треснуть.",
+                "В жестяной коробке на столе у окна."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        "before": {
+          "text": "Заходите в мастерскую без записи сегодня до шести вечера, если хотите сделать оттиск на кружке. Штампы лежат в жестяной коробке на столе у окна, рядом с губками и кистями.",
+          "direct": [
+            [
+              "101",
+              0,
+              "Нет объяснения срока — в шесть кружки поставят сушиться, а сухая глина от нажима может треснуть.",
+              1
+            ],
+            [
+              "101",
+              0,
+              "Не объяснено, что в шесть кружки поставят сушиться и сухая глина может треснуть от нажима.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Сегодня до шести вечера, без записи.",
+                "Почему нужно успеть до шести, не указано.",
+                "В жестяной коробке на столе у окна, рядом с губками и кистями."
+              ],
+              "reviews": [
+                [
+                  "101",
+                  0,
+                  "Пропущена причина срока. В шесть кружки поставят сушиться, и от нажима сухая глина может треснуть."
+                ],
+                [
+                  "101",
+                  0,
+                  "Пропущена причина срока. В шесть кружки поставят сушиться, и от нажима сухая глина может треснуть."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Сегодня до шести вечера, без записи.",
+                "Почему нужно успеть именно к шести, не сказано.",
+                "В жестяной коробке на столе у окна, рядом с губками и кистями."
+              ],
+              "reviews": [
+                [
+                  "101",
+                  0,
+                  "Пропущена причина срока. В шесть кружки поставят сушиться, и от нажима сухая глина может треснуть."
+                ],
+                [
+                  "101",
+                  0,
+                  "Пропущена причина срока. В шесть кружки поставят сушиться, и от нажима сухая глина может треснуть."
+                ]
+              ]
+            }
+          ]
+        },
+        "ordinary": {
+          "text": "Заходите в мастерскую без записи сегодня до шести вечера, если хотите сделать оттиск на кружке. В шесть кружки поставят сушиться. Сухая глина может треснуть от нажима. Штампы в жестяной коробке на столе у окна.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Сегодня до шести вечера, без записи.",
+                "В шесть кружки поставят сушиться, а сухая глина может треснуть от нажима.",
+                "В жестяной коробке на столе у окна."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Сегодня до шести вечера, без записи.",
+                "В шесть кружки поставят сушиться, а сухая глина может треснуть от нажима.",
+                "В жестяной коробке на столе у окна."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

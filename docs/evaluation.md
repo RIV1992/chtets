@@ -2,6 +2,10 @@
 
 Separate four questions: does the package install, does the agent follow it, does the result preserve meaning, and does a reader prefer the writing?
 
+## December 2026 question comparison
+
+Three methods edited 21 new short messages and six controls. The baseline, earlier reading check and a question-based check passed 11, 10 and 9 challenges respectively across both runs. Reassessing the same answers with source context gave 13 for each method. The [full comparison and optional reading utility](../evaluations/question-check-2026-12/README.md) include a separate second-pass check. Neither experiment supports adding a mandatory step to 1.2.1.
+
 ## December 2026 reader check
 
 A check for plausible misunderstandings improved the strict count of consistently successful edits from 6 to 8 of 12 tasks. On a new set it moved from 6 to 7 of 9, with a tie under permissive scoring. The follow-up missed the threshold for adoption. The [trial record and offline scorer](../evaluations/reader-check-2026-12/README.md) separate errors in editing, handover and assessment. The installed skill remains at 1.2.1.

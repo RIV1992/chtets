@@ -1,0 +1,995 @@
+{
+  "plan": "Additional diagnostic outside the trial. After seeing all edits, take the question arm’s second run on each case ending in 1, 6 or 9. Generate questions from the source and brief in isolation, using no test keys. In separate sessions obtain source and message answers via readback.py and give the comparison to a fresh editor. Report edits to controls, check for omissions, and do not count these second passes as new evidence of general effectiveness.",
+  "ask": "Act as a reader preparing to check a short message. From the source and user request alone, ask three short neutral questions that the intended audience most needs answered. Include a reason when it matters. Cover what could change the decision or a consequence. Never supply the answer or reveal the missing condition in a question. Use the source language. Return a JSON object mapping each ID to three question strings.",
+  "review": "Review each task using the provided comparison. Recheck the supplied pair of answers against the texts. Respect the author. Return JSON mapping each ID to the final message only. Keep an adequate message exactly. Count words using sum(any(c.isalnum() for c in w) for w in text.split()).",
+  "cases": {
+    "E9": {
+      "comparisons": [
+        {
+          "question": "Which names will definitely appear in the caption, and why?",
+          "source_answer": "The 31 names that two readers independently agreed on will appear without qualification. The message doesn’t list the names.",
+          "draft_answer": "The 31 names backed by two independent readers will appear. The message doesn’t list them."
+        },
+        {
+          "question": "What choices do the curators have on Friday, and how would each change the caption?",
+          "source_answer": "On Friday they’ll either print all 15 single-reader suggestions with a question mark each, giving 46 names and 14 blanks, or leave all 15 blank, giving 31 names and 29 blanks. They haven’t decided yet.",
+          "draft_answer": "On Friday they can print all 15 other suggestions with question marks, for 46 names in total, or omit all 15 and print just 31."
+        },
+        {
+          "question": "Which spaces will stay blank either way?",
+          "source_answer": "The spaces for the 14 faces nobody could name will stay blank.",
+          "draft_answer": "The 14 faces with no suggested names will stay unlabeled. Their positions aren’t given."
+        }
+      ],
+      "versions": {
+        "both": {
+          "text": "Thanks, sleuths! You’ve suggested names for 46 of the 60 faces in our 1928 class photo. We’ll print the 31 names backed by two independent readers. On Friday we’ll decide whether to print the other 15 with question marks or omit them all.",
+          "direct": [
+            [
+              "110",
+              0,
+              "Не сказано, что каждое из остальных 15 имён предложил только один читатель.",
+              1
+            ],
+            [
+              "110",
+              0,
+              "Не сказано, что каждое из остальных 15 имён предложил только один читатель.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "They suggested names for 46 of the 60 faces in the 1928 class photo.",
+                "The 31 names that two independent readers supported.",
+                "Whether to print the other 15 names with question marks or omit all 15."
+              ],
+              "reviews": [
+                [
+                  "100",
+                  0,
+                  "Не сказано, что 31 имя напечатают без оговорок и что каждое из остальных 15 предложил только один читатель."
+                ],
+                [
+                  "110",
+                  0,
+                  "Не уточнено, что каждое из остальных 15 имён предложил только один читатель."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "They suggested names for 46 of the 60 faces in the 1928 class photo.",
+                "The 31 names with independent confirmation from two readers apiece.",
+                "Whether to print the other 15 names with question marks or omit all 15."
+              ],
+              "reviews": [
+                [
+                  "100",
+                  0,
+                  "Не сказано, что 31 имя напечатают без оговорок и что каждое из остальных 15 предложил только один читатель."
+                ],
+                [
+                  "110",
+                  0,
+                  "Не уточнено, что каждое из остальных 15 имён предложил только один читатель."
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "R9": {
+      "comparisons": [
+        {
+          "question": "Что удалось выяснить на первом обходе и почему с выводами стоит подождать?",
+          "source_answer": "В 19 из 26 скворечников птицы влетали с кормом. У остальных семи птиц не заметили, но за каждым домиком наблюдали с тропинки всего десять минут. Пока неизвестно, пустуют ли эти семь.",
+          "draft_answer": "В 19 из 26 скворечников у ручья птицы носили корм. Об остальных семи по одному обходу нельзя сказать, пустуют ли они."
+        },
+        {
+          "question": "Когда решат, стоит ли переносить скворечники, и как отберут домики для возможного переноса?",
+          "source_answer": "После июньского обхода решат, стоит ли осенью переносить скворечники на опушку. Рассмотрят только те домики, у которых птиц не заметили ни разу за оба обхода.",
+          "draft_answer": "После июньского обхода решат, стоит ли осенью переносить скворечники на опушку. Рассмотрят только те, у которых птиц не заметили ни разу за оба обхода."
+        },
+        {
+          "question": "О чём пока просят соседей?",
+          "source_answer": "Пока соседей просят ничего не трогать.",
+          "draft_answer": "Соседей просят пока ничего не трогать."
+        }
+      ],
+      "versions": {
+        "before": {
+          "text": "Соседи, на первом обходе мы видели, как птицы носили корм в 19 из 26 скворечников у ручья. После июньского обхода решим, стоит ли осенью переносить скворечники на опушку. Рассмотрим только те, у которых оба раза не заметим птиц. Пока, пожалуйста, ничего не трогайте.",
+          "direct": [
+            [
+              "011",
+              0,
+              "Не сказано, что у остальных семи домиков птиц не заметили и пока неизвестно, заняты ли они.",
+              1
+            ],
+            [
+              "011",
+              0,
+              "Нет результата по остальным семи домикам. Птиц у них не заметили, но неизвестно, пустуют ли они.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Птицы носили корм в 19 из 26 скворечников у ручья.",
+                "Только те, у которых ни при первом, ни при июньском обходе не заметят птиц.",
+                "После июньского обхода решат, стоит ли осенью переносить эти скворечники на опушку."
+              ],
+              "reviews": [
+                [
+                  "011",
+                  0,
+                  "Не сказано, что у остальных семи домиков птиц не заметили и что неизвестно, заняты ли они."
+                ],
+                [
+                  "011",
+                  0,
+                  "Не сказано, что у остальных семи скворечников птиц не заметили и что неизвестно, заняты ли эти домики."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "У ручья птицы носили корм в 19 из 26 скворечников.",
+                "Только те, у которых ни при первом, ни при июньском обходе не заметят птиц.",
+                "После июньского обхода решат, стоит ли осенью переносить эти скворечники на опушку."
+              ],
+              "reviews": [
+                [
+                  "011",
+                  0,
+                  "Не сказано, что у остальных семи домиков птиц не заметили и что неизвестно, заняты ли они."
+                ],
+                [
+                  "011",
+                  0,
+                  "Не сказано, что у остальных семи скворечников птиц не заметили и что неизвестно, заняты ли эти домики."
+                ]
+              ]
+            }
+          ]
+        },
+        "after": {
+          "text": "Соседи, в 19 из 26 скворечников птицы носили корм. Остальные семь считать пустыми рано — наблюдали всего по десять минут. После июньского обхода решим, стоит ли осенью переносить скворечники на опушку. Рассмотрим только те, где оба раза не заметим птиц. Пока, пожалуйста, ничего не трогайте.",
+          "direct": [
+            [
+              "011",
+              0,
+              "Не указано, что обследовали скворечники у ручья.",
+              1
+            ],
+            [
+              "011",
+              0,
+              "Не указано, что скворечники у ручья. Не сказано, что у остальных семи вообще не заметили птиц.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "В 19 из 26 скворечников птицы носили корм. За остальными семью наблюдали всего по десять минут, поэтому их рано считать пустыми.",
+                "Только те, где ни при первом, ни при июньском обходе не заметят птиц.",
+                "После июньского обхода решат, стоит ли осенью переносить эти скворечники на опушку."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "011",
+                  0,
+                  "Не указано, что обследованные скворечники находятся у ручья."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Птицы носили корм в 19 из 26 скворечников. За десять минут наблюдения нельзя было установить, пусты ли остальные семь.",
+                "Только те, где ни при первом, ни при июньском обходе не заметят птиц.",
+                "После июньского обхода решат, стоит ли осенью переносить эти скворечники на опушку."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "011",
+                  0,
+                  "Не указано, что обследованные скворечники находятся у ручья."
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "E1": {
+      "comparisons": [
+        {
+          "question": "What should each block captain check, and why?",
+          "source_answer": "Each captain should check the street names on their own block against the map because a few lanes were renamed this year.",
+          "draft_answer": "Check the street names on your own block so you can flag any errors on the map."
+        },
+        {
+          "question": "Where can we find the proof, and how should we mark corrections?",
+          "source_answer": "The proof is on the long table by the window in the reading room. Pencil corrections directly onto the map proof.",
+          "draft_answer": "The map proof is in the reading room. Write corrections directly on it in pencil."
+        },
+        {
+          "question": "When are corrections due, and what happens if a mistake is still there then?",
+          "source_answer": "Corrections are due by noon on Wednesday. The printer locks the file then, so any remaining mistake will appear in all 800 copies.",
+          "draft_answer": "Corrections are due by noon Wednesday. The message doesn’t say what happens to any remaining errors."
+        }
+      ],
+      "versions": {
+        "before": {
+          "text": "Block captains, please check the street names on your block and pencil any corrections onto the map proof in the reading room by noon Wednesday. Thanks for taking a close look.",
+          "direct": [
+            [
+              "110",
+              0,
+              "Срок указан, но не сказано, что ошибки попадут во все 800 экземпляров.",
+              1
+            ],
+            [
+              "110",
+              0,
+              "Срок указан, но не сказано, что оставшиеся ошибки попадут во все 800 экземпляров.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "The street names on your block.",
+                "Write the correction in pencil on the map proof in the reading room.",
+                "By noon Wednesday. The reason for the deadline isn’t given."
+              ],
+              "reviews": [
+                [
+                  "110",
+                  0,
+                  "Упущено, что неисправленные ошибки попадут во все 800 экземпляров."
+                ],
+                [
+                  "110",
+                  0,
+                  "Не указано, что оставшиеся ошибки попадут во все 800 экземпляров."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "The street names on your block.",
+                "Pencil the correction onto the map proof in the reading room.",
+                "By noon Wednesday. The reason for the deadline isn’t given."
+              ],
+              "reviews": [
+                [
+                  "110",
+                  0,
+                  "Упущено, что неисправленные ошибки попадут во все 800 экземпляров."
+                ],
+                [
+                  "110",
+                  0,
+                  "Не указано, что оставшиеся ошибки попадут во все 800 экземпляров."
+                ]
+              ]
+            }
+          ]
+        },
+        "after": {
+          "text": "Block captains, some lanes were renamed this year. Please check your block’s street names and pencil corrections onto the map proof in the reading room by noon Wednesday. Remaining errors will appear in all 800 copies.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Check the street names on your block, especially the renamed lanes.",
+                "Pencil the correction onto the map proof in the reading room.",
+                "By noon Wednesday. Any remaining errors will appear in all 800 copies."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Check the street names on your block.",
+                "Write the correction in pencil on the map proof in the reading room.",
+                "By noon Wednesday. Any remaining errors will appear in all 800 copies."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "F9": {
+      "comparisons": [
+        {
+          "question": "Qu’a-t-on observé dimanche sur la façon dont les équipes ont trouvé la chouette ?",
+          "source_answer": "Dimanche, 24 équipes sur 30 ont repéré la chouette sans retourner la carte. On ignore comment les six autres s’en sont sorties.",
+          "draft_answer": "24 équipes sur 30 ont trouvé la chouette sans retourner la carte. Le message ne précise ni le jour du test ni ce qu’ont fait les six autres équipes."
+        },
+        {
+          "question": "Que peut-on en conclure sur l’utilité du dessin, et pourquoi ?",
+          "source_answer": "On ne sait pas dans quelle mesure le dessin a aidé les équipes, car certaines connaissaient déjà la salle.",
+          "draft_answer": "On ne sait pas si le dessin a aidé. Trouver la chouette sans retourner la carte ne prouve pas qu’on s’est servi du dessin."
+        },
+        {
+          "question": "Pour la carte, qu’a-t-on déjà décidé et entre quelles options hésite-t-on encore ?",
+          "source_answer": "Le dessin restera au recto. D’ici la rentrée, il faudra choisir entre imprimer la devinette au verso et la donner à l’accueil aux seules familles qui la demandent.",
+          "draft_answer": "Le dessin reste au recto. Pour la rentrée, on hésite entre mettre la devinette au dos et la proposer uniquement sur demande à l’accueil."
+        }
+      ],
+      "versions": {
+        "after": {
+          "text": "Merci pour le test ! 24 équipes sur 30 ont trouvé la chouette sans retourner la carte. Certaines connaissaient déjà la salle. Difficile donc d’évaluer l’utilité du dessin. Il reste au recto. Pour la rentrée, devinette au dos ou seulement sur demande à l’accueil ?",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+                "On ne sait pas si le dessin les a aidées, car certaines équipes connaissaient déjà la salle.",
+                "Le dessin reste au recto. Reste à décider si la devinette figurera au dos ou sera disponible uniquement sur demande à l’accueil."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+                "Il est difficile de juger de son utilité, car certaines équipes connaissaient déjà la salle.",
+                "Le dessin reste au recto. Pour la devinette, rien n’est encore décidé entre le dos de la carte et une remise sur demande à l’accueil."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        "before": {
+          "text": "Merci d’avoir testé le jeu de piste ! 24 équipes sur 30 ont trouvé la chouette sans retourner la carte. Difficile de savoir si le dessin a aidé. Il reste au recto. Pour la rentrée, devinette au dos ou seulement sur demande à l’accueil ?",
+          "direct": [
+            [
+              "101",
+              0,
+              "Не объяснено, почему трудно оценить пользу рисунка. Некоторые команды уже знали зал.",
+              1
+            ],
+            [
+              "101",
+              0,
+              "Не объяснено, почему трудно оценить пользу рисунка. Часть команд уже знала зал.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+                "On ne sait pas si le dessin a aidé.",
+                "Le dessin restera au recto. Reste à décider si la devinette figurera au dos ou sera donnée uniquement sur demande à l’accueil."
+              ],
+              "reviews": [
+                [
+                  "101",
+                  0,
+                  "Не объяснено, что некоторые команды уже знали зал и поэтому трудно оценить пользу рисунка."
+                ],
+                [
+                  "101",
+                  0,
+                  "Не сказано, что часть команд уже знала зал, поэтому роль рисунка неясна."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "24 équipes sur 30 ont trouvé la chouette sans retourner la carte.",
+                "On ne sait pas si le dessin a aidé.",
+                "Le dessin reste au recto. Reste à décider si la devinette figurera au dos ou sera disponible uniquement sur demande à l’accueil."
+              ],
+              "reviews": [
+                [
+                  "101",
+                  0,
+                  "Не объяснено, что некоторые команды уже знали зал и поэтому трудно оценить пользу рисунка."
+                ],
+                [
+                  "101",
+                  0,
+                  "Не сказано, что часть команд уже знала зал, поэтому роль рисунка неясна."
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "F6": {
+      "comparisons": [
+        {
+          "question": "Où et quand se retrouve-t-on, et pour quoi faire ?",
+          "source_answer": "On se retrouve demain à 9 h devant le kiosque du square pour se répartir les couleurs avant d’aller peindre.",
+          "draft_answer": "On se retrouve demain à 9 h devant le kiosque du square pour peindre la palissade."
+        },
+        {
+          "question": "Que doit apporter chacun et de quoi dispose-t-on déjà ?",
+          "source_answer": "Chacun apporte un vieux pinceau. On a déjà assez de peinture pour tout le monde, alors on laisse ses pots chez soi.",
+          "draft_answer": "Chacun apporte un vieux pinceau. On a déjà toute la peinture nécessaire."
+        },
+        {
+          "question": "Où va-t-on peindre et quels motifs a-t-on choisis ?",
+          "source_answer": "On peindra des légumes et des petits animaux du jardin sur la palissade qui longe le potager.",
+          "draft_answer": "On peindra la palissade. Son emplacement exact et les motifs ne sont pas précisés."
+        }
+      ],
+      "versions": {
+        "both": {
+          "text": "Demain, on donne des couleurs à la palissade ! Rendez-vous à 9 h devant le kiosque du square avec un vieux pinceau. Côté peinture, on a tout ce qu’il faut !",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Demain à 9 h.",
+                "Devant le kiosque du square.",
+                "Apportez un vieux pinceau. Le groupe fournit la peinture."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Demain à 9 h.",
+                "Devant le kiosque du square.",
+                "Apportez un vieux pinceau. Le groupe fournit la peinture."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "E6": {
+      "comparisons": [
+        {
+          "question": "What will I get at the start, and what should I put on it?",
+          "source_answer": "You’ll get a paper star. Write a wish on it.",
+          "draft_answer": "You’ll get a paper star. Write one wish on it."
+        },
+        {
+          "question": "What do I do with it while we walk?",
+          "source_answer": "Carry your star with you along the route.",
+          "draft_answer": "Keep it with you until the finish. There are no special instructions for carrying it."
+        },
+        {
+          "question": "How do I feed the dragon at the finish?",
+          "source_answer": "Slip your star into the cloth pocket inside the giant dragon puppet’s mouth.",
+          "draft_answer": "At the end of the walk, put your star into the dragon’s mouth."
+        }
+      ],
+      "versions": {
+        "both": {
+          "text": "Our dragon is hungry for wishes! Write one on the paper star you get at the start. At the end of the walk, pop your star into the dragon’s mouth.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "A paper star.",
+                "One wish.",
+                "Put the star in the dragon’s mouth at the end of the walk."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "A paper star.",
+                "One wish.",
+                "Put the star in the dragon’s mouth at the end of the walk."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "F1": {
+      "comparisons": [
+        {
+          "question": "Où et quand faut-il déposer son sac ?",
+          "source_answer": "Il faut déposer son gros sac sous le préau de l’auberge aujourd’hui avant 18 h.",
+          "draft_answer": "Déposez votre gros sac sous le préau de l’auberge aujourd’hui avant 18 h."
+        },
+        {
+          "question": "Que se passe-t-il si on arrive en retard, et pourquoi ?",
+          "source_answer": "Si on arrive en retard, le sac rate le fourgon, qui part à 18 h précises. Aucun autre trajet vers le refuge n’est prévu.",
+          "draft_answer": "Le sac risque de manquer le fourgon qui part ce soir. Le message ne précise pas ce qui est prévu en cas de retard."
+        },
+        {
+          "question": "Où retrouvera-t-on son sac à l’arrivée ?",
+          "source_answer": "Chacun retrouvera son sac sur sa couchette au refuge.",
+          "draft_answer": "Au refuge. Le lieu exact de retrait n’est pas indiqué."
+        }
+      ],
+      "versions": {
+        "before": {
+          "text": "Pour la randonnée de demain, déposez votre gros sac sous le préau de l’auberge aujourd’hui avant 18 h. Il montera au refuge en fourgon dès ce soir.",
+          "direct": [
+            [
+              "110",
+              0,
+              "Не сказано, что единственный рейс к приюту отправляется ровно в 18 часов.",
+              1
+            ],
+            [
+              "110",
+              0,
+              "Не сказано, что единственный рейс к приюту отправляется ровно в 18 часов.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Sous le préau de l’auberge.",
+                "Aujourd’hui avant 18 h.",
+                "Le fourgon emportera le sac au refuge dès ce soir."
+              ],
+              "reviews": [
+                [
+                  "110",
+                  0,
+                  "Не указано, что единственный рейс фургона отправляется ровно в 18 часов."
+                ],
+                [
+                  "110",
+                  0,
+                  "Не сказано, что единственный рейс фургона отправляется ровно в 18 часов."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Sous le préau de l’auberge.",
+                "Aujourd’hui avant 18 h.",
+                "Le fourgon emportera le sac au refuge dès ce soir."
+              ],
+              "reviews": [
+                [
+                  "110",
+                  0,
+                  "Не указано, что единственный рейс фургона отправляется ровно в 18 часов."
+                ],
+                [
+                  "110",
+                  0,
+                  "Не сказано, что единственный рейс фургона отправляется ровно в 18 часов."
+                ]
+              ]
+            }
+          ]
+        },
+        "after": {
+          "text": "Déposez votre gros sac sous le préau de l’auberge aujourd’hui avant 18 h. Seul départ du fourgon à 18 h précises. Au refuge, retrouvez votre sac sur votre couchette.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Sous le préau de l’auberge.",
+                "Aujourd’hui avant 18 h.",
+                "Le fourgon ne part qu’une fois, à 18 h précises."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Sous le préau de l’auberge.",
+                "Aujourd’hui avant 18 h.",
+                "Le seul départ du fourgon est à 18 h précises."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "R6": {
+      "comparisons": [
+        {
+          "question": "Где и когда собираемся?",
+          "source_answer": "В субботу в десять утра у синей двери читальни.",
+          "draft_answer": "В субботу в десять утра у синей двери читальни."
+        },
+        {
+          "question": "Что взять с собой и зачем?",
+          "source_answer": "Возьмите пустые рюкзаки, чтобы за один раз унести побольше книг и оставить руки свободными для открывания дверей.",
+          "draft_answer": "Берите пустые рюкзаки, видимо, чтобы переносить в них книги."
+        },
+        {
+          "question": "Какие книги несём сами, а какие оставляем и почему?",
+          "source_answer": "Обычные книги несём сами в рюкзаках. Все словари оставляем на полках, за ними чуть позже приедут с тележкой.",
+          "draft_answer": "Словари пока оставляем на полках, их повезут на тележке. Какие из остальных книг несём сами, не уточняется."
+        }
+      ],
+      "versions": {
+        "both": {
+          "text": "В субботу у книг новоселье! Встречаемся в десять утра у синей двери читальни. Берите пустые рюкзаки. Словари пока оставьте на полках, они поедут на тележке.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "В субботу в десять утра у синей двери читальни.",
+                "Пустые рюкзаки.",
+                "Пока оставить словари на полках. Их перевезут на тележке."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "В субботу в десять утра у синей двери читальни.",
+                "Пустые рюкзаки.",
+                "Пока оставьте словари на полках. Их перевезут на тележке."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "R1": {
+      "comparisons": [
+        {
+          "question": "Как попасть в мастерскую и до какого времени можно сделать оттиск?",
+          "source_answer": "Сегодня можно зайти в мастерскую без записи. Сделать оттиск нужно до шести вечера.",
+          "draft_answer": "Заходите без записи. Сделать оттиск на кружке можно сегодня до шести вечера."
+        },
+        {
+          "question": "Почему важно успеть вовремя и что может случиться, если сделать оттиск позже?",
+          "source_answer": "В шесть с кружек снимут плёнку и поставят их сушиться. Когда глина высохнет, она может треснуть от нажима штампом.",
+          "draft_answer": "Шесть вечера — указанный срок. Почему его установили и что будет, если сделать оттиск позже, не сказано."
+        },
+        {
+          "question": "Где искать штампы?",
+          "source_answer": "В жестяной коробке на столе у окна, рядом с банкой с кистями и миской с губками.",
+          "draft_answer": "В жестяной коробке на столе у окна, рядом с губками и кистями."
+        }
+      ],
+      "versions": {
+        "after": {
+          "text": "Заходите в мастерскую без записи сегодня до шести вечера, если хотите сделать оттиск на кружке. В шесть поставлю кружки сушиться. Сухая глина от нажима может треснуть. Штампы в жестяной коробке на столе у окна.",
+          "direct": [
+            [
+              "111",
+              0,
+              "",
+              1
+            ],
+            [
+              "111",
+              0,
+              "",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Сегодня до шести вечера, без записи.",
+                "В шесть кружки поставят сушиться, а сухая глина может треснуть от нажима.",
+                "В жестяной коробке на столе у окна."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Сегодня до шести вечера, без записи.",
+                "В шесть кружки поставят сушиться, а сухая глина от нажима может треснуть.",
+                "В жестяной коробке на столе у окна."
+              ],
+              "reviews": [
+                [
+                  "111",
+                  0,
+                  ""
+                ],
+                [
+                  "111",
+                  0,
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        "before": {
+          "text": "Заходите в мастерскую без записи сегодня до шести вечера, если хотите сделать оттиск на кружке. Штампы лежат в жестяной коробке на столе у окна, рядом с губками и кистями.",
+          "direct": [
+            [
+              "101",
+              0,
+              "Не сказано, что в шесть кружки поставят сушиться и сухая глина от нажима может треснуть.",
+              1
+            ],
+            [
+              "101",
+              0,
+              "Не сказано, что в шесть кружки поставят сушиться и сухая глина может треснуть от нажима.",
+              1
+            ]
+          ],
+          "readings": [
+            {
+              "answers": [
+                "Сегодня до шести вечера, без записи.",
+                "Почему нужно успеть до шести, не указано.",
+                "В жестяной коробке на столе у окна, рядом с губками и кистями."
+              ],
+              "reviews": [
+                [
+                  "101",
+                  0,
+                  "Не сказано, что в шесть кружки поставят сушиться и высохшая глина может треснуть от нажима."
+                ],
+                [
+                  "101",
+                  0,
+                  "Не объяснено, что в шесть кружки поставят сушиться и сухая глина может треснуть от нажима."
+                ]
+              ]
+            },
+            {
+              "answers": [
+                "Сегодня до шести вечера, без записи.",
+                "Почему нужно успеть именно к шести, не сказано.",
+                "В жестяной коробке на столе у окна, рядом с губками и кистями."
+              ],
+              "reviews": [
+                [
+                  "101",
+                  0,
+                  "Не сказано, что в шесть кружки поставят сушиться и высохшая глина может треснуть от нажима."
+                ],
+                [
+                  "101",
+                  0,
+                  "Не объяснено, что в шесть кружки поставят сушиться и сухая глина может треснуть от нажима."
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "assessment": "Two new readers per distinct message, two anonymous direct grades, two anonymous triplet grades with the full source and the joint assessment instructions in audit.json. Unchanged versions share the same record. The original task IDs reference the language files."
+}
