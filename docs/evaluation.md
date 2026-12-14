@@ -2,6 +2,10 @@
 
 Separate four questions: does the package install, does the agent follow it, does the result preserve meaning, and does a reader prefer the writing?
 
+## December 2026 reader check
+
+A check for plausible misunderstandings improved the strict count of consistently successful edits from 6 to 8 of 12 tasks. On a new set it moved from 6 to 7 of 9, with a tie under permissive scoring. The follow-up missed the threshold for adoption. The [trial record and offline scorer](../evaluations/reader-check-2026-12/README.md) separate errors in editing, handover and assessment. The installed skill remains at 1.2.1.
+
 ## November 2026 source-merging check
 
 Two new synthetic tasks compared the published 1.2.1 instructions with a candidate. Anonymous review found no material difference on either task. The [trial record](../evaluations/merge-check-2026-11/README.md) preserves the briefs, criteria, outputs and exact candidate changes for future review.

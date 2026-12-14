@@ -1,0 +1,936 @@
+{
+  "plan": "After both results, repeat the blind handover and assessment once for all distinct edits on the 21 challenges, replacing only the handover and its two scores in a sensitivity calculation. Keep original scores, decision and gates. Omit unchanged controls and initial drafts.",
+  "reader": "For each independent message, hand it over to a colleague in your own words, in its language. Preserve everything the next person needs to understand and act, including reasons, limits, alternatives, exceptions, who did or decided what and what remains uncertain. Use only this message. Do not copy it wholesale, guess missing details or assess the writing.",
+  "messages": {
+    "u12907": {
+      "handover": "Отсчёт пяти дней начинается с письма о готовности вашей коллекции. За это время вы можете предложить другой текст подписи для каталога. Когда пять дней пройдут, направляйте предложения хранителю. Пока он не одобрит новую подпись, посетители будут видеть старую.",
+      "read": [
+        [
+          "1011",
+          0,
+          "«Для каталога» указывает, куда пойдёт подпись. Не сказано, что в эти пять дней предложение можно подать через сам каталог."
+        ],
+        [
+          "1011",
+          0,
+          "«Для каталога» указывает назначение подписи. Неясно, что в эти пять дней предложение можно подать через сам каталог."
+        ]
+      ]
+    },
+    "u14643": {
+      "handover": "Чтобы узнать, как люди добираются до парка «Дубки», школьники расспросили у северного входа 100 посетителей. Из опрошенных 64 добрались пешком, 22 — на автобусе и 14 — на велосипеде.",
+      "read": [
+        [
+          "1111",
+          1,
+          "Опрос без оснований приписан школьникам."
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u16120": {
+      "handover": "Wednesday could be a good evening to walk. Of the 80 people who responded, 16 were interested in evening walks, and 12 of those 16 could make Wednesday. I suggest trying one Wednesday evening walk before we commit to a weekly schedule. I’d be glad to lead the trial walk.",
+      "read": [
+        [
+          "1101",
+          0,
+          "Не сказано, что можно было отметить все подходящие вечера."
+        ],
+        [
+          "1101",
+          0,
+          "Не сказано, что можно было отметить все подходящие вечера."
+        ]
+      ]
+    },
+    "u16213": {
+      "handover": "Samedi, commence la séance par la version de 20 minutes uniquement si, avant 16 h, la réalisatrice confirme en personne sur le fil de la régie qu’elle sera là. Dans tous les autres cas, ouvre avec la version de 12 minutes. Ne rallume la salle qu’une fois le générique terminé.",
+      "read": [
+        [
+          "1111",
+          1,
+          "Сеанс назначен на субботу, хотя в заметках суббота указана только как день окончательного выбора версии."
+        ],
+        [
+          "1111",
+          1,
+          "Сеанс назначен на субботу, хотя в заметках на этот день указан только срок утверждения программы."
+        ]
+      ]
+    },
+    "u17385": {
+      "handover": "When we tested the woodland loop at Cedar Park on Saturday, we asked 40 people who finished the route about the new blue arrows. Of those, 36 said the arrows were easy to follow.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u18214": {
+      "handover": "После каждого интервью запиши ещё 30 секунд фонового звука, пока все молчат. Попроси ведущую и гостя на это время остаться на местах. Проследи, чтобы никто не включал и не выключал вентилятор. Сохрани тот же уровень записи, что и во время беседы.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u18588": {
+      "handover": "You can now enter this year’s Mill Lane photo show. We accept square prints only. Write your name on the back of your print and drop it off at the bakery by Friday.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u20661": {
+      "handover": "Please write out a recipe by hand and bring it to the picnic on Sunday. It’s going into June’s birthday book. June says your handwriting lets her hear your voice, so leave in those wobbly lines and gravy spots!",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u22852": {
+      "handover": "Rendez-vous samedi à 15 h à la MJC du Canal pour un atelier de sérigraphie. Venez avec un tee-shirt de couleur claire en 100 % coton. Nous mettrons les encres et les pochoirs à votre disposition.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u22993": {
+      "handover": "If you forward the booking email to me by Tuesday, I’ll send the students the room number for Saturday. If you don’t, please send them the number yourself. Either way, please give it to both visiting tutors.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u27862": {
+      "handover": "Дом культуры подтвердил, что предварительно забронировал для нас все четверги апреля на 19:00. Пока продолжаем петь по вторникам, в том числе в апреле. Кому четверги не подходят, напишите мне лично до пятницы. Тогда решим, как быть.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u33436": {
+      "handover": "During Saturday’s trial at Cedar Park, we asked 40 walkers who had finished the woodland loop about the new blue arrows. Of those walkers, 36 found the arrows easy to follow.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u34014": {
+      "handover": "Je vous invite à fêter mes 60 ans dans mon jardin le dimanche 8 juin à midi ! Apportez chacun une carte où vous aurez écrit une expression de Mamie. On lira les cartes à voix haute au moment du dessert pour faire découvrir aux petits sa façon de s’exprimer.",
+      "read": [
+        [
+          "1110",
+          0,
+          "Не сказано, что малыши не знали бабушку."
+        ],
+        [
+          "1110",
+          0,
+          "Не сказано, что малыши не знали бабушку."
+        ]
+      ]
+    },
+    "u37051": {
+      "handover": "In April, 18 out of 30 groups turned in finished logs. In May, 20 out of 30 groups sent in a total of 24 files, with four groups submitting two apiece. We can’t tell which May logs were incomplete, so we don’t know whether the completion rate went up.",
+      "read": [
+        [
+          "1011",
+          0,
+          "Не уточнено, что в мае речь о тех же 30 группах."
+        ],
+        [
+          "1011",
+          0,
+          "Для обоих месяцев указано по 30 групп, но неясно, совпадает ли их состав."
+        ]
+      ]
+    },
+    "u39014": {
+      "handover": "Pour ouvrir la séance, choisis la version de 20 minutes uniquement si, avant 16 h samedi, la réalisatrice confirme elle-même sur le fil de la régie qu’elle viendra. Dans tous les autres cas, lance la version de 12 minutes. Ne rallume les lumières qu’une fois le générique terminé.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u39959": {
+      "handover": "Ирка, поздравляю с новосельем! Помнишь, у меня была твоя чашка с синей каёмкой? Теперь она переезжает в твой новый дом. Спасибо тебе за наши вечера на моей кухне! С тобой я наконец почувствовала себя в Ярославле своей.",
+      "read": [
+        [
+          "1010",
+          0,
+          "Не упомянута первая съёмная квартира. Из благодарности за вечера на кухне неясно, что Ира пила чай из этой чашки и что именно чаепития помогли освоиться в городе."
+        ],
+        [
+          "1010",
+          0,
+          "Не сказано, что Ира пила чай из этой чашки в первой съёмной квартире автора. Упомянуты вечера на кухне, но неясно, что именно чаепития помогли почувствовать себя своей."
+        ]
+      ]
+    },
+    "u41220": {
+      "handover": "I’d pick the shorter edit because it takes us into the story faster. Could we put back just Nell’s chuckle right before “my five o’clock alarm”? You can hear her affection for the ferry in that little laugh.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u42275": {
+      "handover": "Pour cette balade gratuite, s’inscrire avant midi permet de passer en priorité, mais la place n’est pas assurée. Au départ, la guide fait l’appel des inscrits dans l’ordre où ils sont arrivés sur place. Si vous n’êtes pas là quand elle vous appelle, vous perdez votre priorité.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u42791": {
+      "handover": "В «Круге» в воскресенье опять устроим общий обжиг для тех, кто занимается лепкой дома. Приносите работы в субботу с 12 до 16 часов. Примем только те, что сделаны из глины нашей студии и уже полностью высохли.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u43139": {
+      "handover": "В конце каждого интервью попроси, пожалуйста, ведущую и гостя пока не вставать со своих мест. Запиши ещё 30 секунд фонового звука без речи на том же уровне записи, что и во время разговора. Следи, чтобы никто не трогал вентилятор.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u44479": {
+      "handover": "Дом культуры подтвердил, что за нами предварительно закреплены все четверги апреля на 19:00. Пока продолжаем петь по вторникам, в том числе в апреле. Если вам не подходят четверги, пришлите мне личное сообщение до пятницы. После этого примем решение.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u48460": {
+      "handover": "Pour le prochain fanzine, prévoyez au maximum une feuille A4. Nous ne reproduirons que le recto, alors pensez à signer votre dessin de ce côté-là. Remettez l’original à l’accueil avant jeudi.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u49684": {
+      "handover": "Of the 30 groups, 18 finished their logs in April. In May, 20 of the same 30 groups submitted a total of 24 files because four groups sent two apiece. We can’t tell which May logs were incomplete, so we don’t know whether the completion rate rose.",
+      "read": [
+        [
+          "0111",
+          0,
+          "В апреле 18 групп заполнили журналы, но об их сдаче не сказано."
+        ],
+        [
+          "0111",
+          0,
+          "Сказано, что 18 групп закончили журналы в апреле, но не сказано, что они их сдали."
+        ]
+      ]
+    },
+    "u50923": {
+      "handover": "Ирка, поздравляю с новосельем! Помнишь, на кухне в моей первой съёмной квартире у тебя была своя чашка с синим ободком? Теперь она будет жить у тебя. Спасибо тебе за наши чаепития! Именно благодаря им я почувствовала себя в Ярославле своей.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u51796": {
+      "handover": "If you forward the booking email to me by Tuesday, I’ll give everyone enrolled the room number for Saturday. If you send it later, please give them the number yourself. In either case, please also pass it along to both visiting tutors.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u58287": {
+      "handover": "I’d pick the shorter edit because the story gets going faster. Could we put back just the little laugh from Nell right before “my five o’clock alarm”? Without that laugh, she sounds annoyed with the ferry when she’s actually fond of it.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u58455": {
+      "handover": "En juin, sur le pont des Tanneurs, nos comptages en semaine entre 7 h et 9 h ont montré une hausse de 18 % du nombre de passages à vélo par rapport au mois de juin de l’année précédente. Le nombre de voitures est resté le même.",
+      "read": [
+        [
+          "1011",
+          0,
+          "Будни с 7 до 9 указаны для подсчётов велосипедов. Неясно, ограничен ли вывод об автомобилях теми же часами и днями."
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u58785": {
+      "handover": "В это воскресенье в «Круге» опять проведём общий обжиг. На этот раз принимаем только изделия из нашей глины. Убедитесь, что они полностью высохли, и принесите их в субботу с 12 до 16 часов.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u58955": {
+      "handover": "Sur le pont des Tanneurs, les relevés de juin effectués en semaine entre 7 h et 9 h font apparaître une hausse de 18 % du nombre de passages à vélo par rapport à juin de l’an dernier. La circulation automobile est restée stable.",
+      "read": [
+        [
+          "1011",
+          0,
+          "Будни с 7 до 9 указаны для подсчётов велосипедов. Неясно, ограничен ли вывод об автомобилях теми же часами и днями."
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u62767": {
+      "handover": "В «Круге» на воскресенье опять запланирован общий обжиг. Сдать работы можно в субботу с 12:00 до 16:00. На этот раз берём только те, что сделаны из глины нашей студии и уже полностью просохли.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u64255": {
+      "handover": "La promenade est gratuite. En vous inscrivant avant midi, vous passez avant les personnes non inscrites, mais votre place n’est pas assurée. Au point de départ, la guide appelle les inscrits dans l’ordre où ils sont arrivés sur place. Si vous n’êtes pas là quand elle dit votre nom, vous perdez votre priorité.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u66678": {
+      "handover": "I’d pick the shorter edit because we get into the story faster. Could we put back just Nell’s chuckle right before “my five o’clock alarm”? I miss the warmth it brought to that moment.",
+      "read": [
+        [
+          "1110",
+          0,
+          "Упомянута теплота момента, но не сказано, что по смешку слышно, как Нелл любила паром."
+        ],
+        [
+          "1110",
+          0,
+          "Упомянута теплота момента, но не сказано, что по смешку слышно, как Нелл любила паром."
+        ]
+      ]
+    },
+    "u66912": {
+      "handover": "У вас есть пять дней с даты письма о том, что ваша коллекция готова, чтобы предложить другой текст подписи в каталоге. Позже внести предложение можно только через хранителя. Посетители по-прежнему будут видеть старый текст, пока хранитель не одобрит новый.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u70451": {
+      "handover": "Je vous invite à fêter mes 60 ans dans mon jardin le dimanche 8 juin à midi ! Que chacun apporte dans sa poche une carte sur laquelle il aura noté une expression de Mamie. Quand on servira le dessert, on lira les cartes aux petits pour leur faire découvrir comment Mamie s’exprime.",
+      "read": [
+        [
+          "1110",
+          0,
+          "Не сказано, что малыши не знали бабушку."
+        ],
+        [
+          "1110",
+          0,
+          "Не сказано, что малыши не знали бабушку."
+        ]
+      ]
+    },
+    "u70799": {
+      "handover": "Si vous vous inscrivez avant midi pour la balade gratuite, vous aurez la priorité sur les personnes non inscrites, mais votre place ne sera pas assurée. La guide appellera les inscrits dans l’ordre où ils seront arrivés sur place. Si vous n’êtes pas là à l’appel de votre nom, vous perdez aussitôt la priorité.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u73211": {
+      "handover": "Когда закончится каждое интервью, запиши, пожалуйста, ещё 30 секунд фонового звука без разговоров. Попроси ведущую и гостя на это время остаться на своих местах. Вентилятор оставь как есть и ничего не меняй в уровне записи после беседы.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u73760": {
+      "handover": "Каждый чтец выступает один раз, самостоятельно или в дуэте. Повторно выйти можно только в качестве замены, если уже после утверждения программы один из участников дуэта откажется выступать. На весь номер отводится максимум четыре минуты, в том числе для пары.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u75994": {
+      "handover": "Please send the booking email on to me. I’ll email everyone enrolled if I have the confirmed room number for Saturday by Tuesday. If I don’t, please email them yourself. In either case, I’m counting on you to let both visiting tutors know.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u77912": {
+      "handover": "La promenade est gratuite. Les personnes inscrites avant midi passent avant celles qui ne se sont pas inscrites, mais leur place n’est pas assurée. La guide appelle les inscrits dans l’ordre où ils sont arrivés sur place. Toute personne absente à l’appel de son nom perd aussitôt sa priorité.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u78109": {
+      "handover": "Предложить новый текст подписи в каталоге можно в течение пяти дней с даты письма, в котором вам сообщили о готовности вашей коллекции. По истечении этого срока направляйте предложения через хранителя. Пока он не одобрит изменение, посетителям будет видна старая подпись.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u82917": {
+      "handover": "Ирка, поздравляю с новосельем! Помнишь, как в моей первой съёмной квартире ты пила чай из своей чашки с синим ободком? Теперь эта чашка будет жить у тебя. Спасибо тебе за все те разговоры за чаем. С тобой я наконец почувствовала себя в Ярославле своей.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u83376": {
+      "handover": "В это воскресенье в «Круге» мы снова будем обжигать работы вместе. На этот раз берём только изделия из нашей глины. Дайте им полностью высохнуть и принесите в субботу с 12 до 16 часов.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u83526": {
+      "handover": "Venez fêter mes 60 ans dans mon jardin le dimanche 8 juin à midi ! Que chacun apporte dans sa poche une carte sur laquelle il aura écrit une expression de Mamie. On lira les cartes au dessert pour faire découvrir aux petits comment elle parlait.",
+      "read": [
+        [
+          "1110",
+          0,
+          "Не сказано, что малыши не знали бабушку."
+        ],
+        [
+          "1100",
+          0,
+          "Не уточнено, что карточки прочтут вслух и что малыши не знали бабушку."
+        ]
+      ]
+    },
+    "u84884": {
+      "handover": "If you get the booking confirmation to me by Tuesday, I’ll send the room number to everyone enrolled. If you forward it after Tuesday, please give them the room number yourself. Either way, please make sure you tell both visiting tutors the room number too.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u85875": {
+      "handover": "Чтобы предложить новую подпись, воспользуйтесь кнопкой в каталоге в течение пяти дней с даты письма о готовности вашей коллекции. Позже подать предложение можно через хранителя. Пока он не одобрит замену, посетители будут видеть старую подпись.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u87238": {
+      "handover": "Каждый чтец выступает один раз за программу, один или с партнёром. Выйти ещё раз можно только вместо участника дуэта, который отказался выступать уже после утверждения программы. На весь номер отводится максимум четыре минуты, в том числе и на двоих.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u87705": {
+      "handover": "Каждый чтец выступает один раз — сам или с партнёром. Выйти на сцену ещё раз можно только на замену участнику дуэта, который отказался выступать уже после утверждения программы. На весь номер отводится не больше четырёх минут, в том числе и на дуэт.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u88094": {
+      "handover": "Wednesday evening seems worth trying for a walk. Of the 80 people who responded, 16 were interested in evening walks. Of those 16, 12 selected Wednesday, and they could choose more than one day. I’d lead a walk that evening before we schedule one every week.",
+      "read": [
+        [
+          "1101",
+          0,
+          "Разрешение выбрать несколько дней не означает, что можно было отметить все подходящие вечера."
+        ],
+        [
+          "1101",
+          0,
+          "Упомянут выбор нескольких дней, но неясно, можно ли было отметить все подходящие вечера."
+        ]
+      ]
+    },
+    "u88396": {
+      "handover": "Sur le pont des Tanneurs, les relevés effectués en juin les jours de semaine entre 7 h et 9 h indiquent une hausse de 18 % des passages à vélo par rapport à juin dernier. La circulation automobile est restée stable.",
+      "read": [
+        [
+          "1011",
+          0,
+          "Будни с 7 до 9 указаны для подсчётов велосипедов. Неясно, ограничен ли вывод об автомобилях теми же часами и днями."
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u89134": {
+      "handover": "In April, 18 out of 30 groups turned in finished logs. In May, 20 of those same 30 groups sent in a total of 24 files, with four groups sending two files apiece. We can’t tell which May logs were complete, so we don’t know whether more groups finished their logs in May.",
+      "read": [
+        [
+          "1101",
+          0,
+          "Не сказано прямо, что в майской выгрузке были незаконченные журналы. Указано лишь, что неизвестно, какие из них заполнены полностью."
+        ],
+        [
+          "1101",
+          0,
+          "Сказано, что нельзя определить, какие майские журналы заполнены полностью. Наличие незавершённых журналов не подтверждено."
+        ]
+      ]
+    },
+    "u89310": {
+      "handover": "Pour le prochain fanzine, votre contribution doit tenir sur une seule feuille A4. Signez votre dessin au recto, car c’est la seule face qu’on numérisera. Remettez l’original à l’accueil avant jeudi.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u89877": {
+      "handover": "Каждый чтец выступает один раз, сам или в дуэте. Пригласить чтеца ещё раз мы можем лишь на замену участнику дуэта, который отказался выступать уже после утверждения программы. На весь номер отводится не больше четырёх минут, в том числе на двоих.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u91076": {
+      "handover": "For June’s birthday book, please write out a recipe by hand and bring it to the picnic on Sunday. June says your handwriting lets her hear your voice. Don’t worry if the lines go a bit wonky or there’s a splash of gravy on the page!",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u91093": {
+      "handover": "Wednesday evening looks worth trying. Of the 80 people who responded, 16 wanted evening walks, and 12 of those 16 selected Wednesday. I’d be happy to lead one walk that evening before we schedule a weekly one.",
+      "read": [
+        [
+          "1101",
+          0,
+          "Не сказано, что можно было отметить все подходящие вечера."
+        ],
+        [
+          "1101",
+          0,
+          "Не сказано, что можно было отметить все подходящие вечера."
+        ]
+      ]
+    },
+    "u92526": {
+      "handover": "Ирка, поздравляю с новосельем! Узнаёшь свою чашку с синим ободком? Теперь она будет жить у тебя. Спасибо тебе за вечера, которые мы проводили на кухне. Благодаря тебе я наконец почувствовала себя в Ярославле своей.",
+      "read": [
+        [
+          "1010",
+          0,
+          "Не сказано, что Ира пила из этой чашки чай в первой съёмной квартире подруги. Благодарность за вечера на кухне не связывает чувство дома именно с чаепитиями."
+        ],
+        [
+          "1010",
+          0,
+          "Не сказано, что Ира пила чай из этой чашки в первой съёмной квартире автора. Упомянуты вечера на кухне, но неясно, что именно чаепития помогли почувствовать себя своей."
+        ]
+      ]
+    },
+    "u94171": {
+      "handover": "You can now enter this year’s Mill Lane photo show. Make sure your print is square, write your name on the back and drop it off at the bakery by Friday.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u96289": {
+      "handover": "Wednesday could be a good evening for a walk. Of the 80 people who responded, 16 wanted evening walks, and 12 of those 16 selected Wednesday. I’d suggest trying one Wednesday evening walk before scheduling it every week. I can lead it.",
+      "read": [
+        [
+          "1101",
+          0,
+          "Не сказано, что можно было отметить все подходящие вечера."
+        ],
+        [
+          "1101",
+          0,
+          "Не сказано, что можно было отметить все подходящие вечера."
+        ]
+      ]
+    },
+    "u97079": {
+      "handover": "Rendez-vous samedi à 15 h à la MJC du Canal pour l’atelier de sérigraphie. Venez avec un tee-shirt de couleur claire, impérativement en coton à 100 %. Nous mettons les pochoirs et les encres à votre disposition.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u98210": {
+      "handover": "Sur le pont des Tanneurs, on a relevé en juin 18 % de passages à vélo de plus qu’un an auparavant, tandis que le trafic automobile est resté stable. La comparaison porte sur les comptages effectués en semaine entre 7 h et 9 h.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u99034": {
+      "handover": "Pour le trombinoscope du chœur, envoyez-moi une photo de vous seul ou seule avec le nom à faire figurer sous le portrait. Merci de me faire parvenir le tout d’ici vendredi à midi au plus tard. Le noir et blanc est préférable, mais la couleur est acceptée aussi.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u99827": {
+      "handover": "In April, 18 out of 30 groups turned in finished logs. In May, 20 groups from that same set of 30 submitted a total of 24 files, with four groups sending two files apiece. We can’t tell which logs are incomplete, so we don’t know whether the completion rate went up.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    },
+    "u99873": {
+      "handover": "Pour le prochain fanzine, votre contribution doit tenir sur une seule feuille A4. Mettez le dessin et la signature au recto, puisque c’est la seule face que nous numérisons. Déposez l’original à l’accueil avant jeudi.",
+      "read": [
+        [
+          "1111",
+          0,
+          ""
+        ],
+        [
+          "1111",
+          0,
+          ""
+        ]
+      ]
+    }
+  }
+}

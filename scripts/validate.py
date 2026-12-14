@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import ast
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -23,6 +24,24 @@ SOURCE_TOP_LEVEL = (
     "README.md", "LICENSE", "CHANGELOG.md", "CONTRIBUTING.md", ".gitignore",
     "NOTICE", "CITATION.cff", "SECURITY.md", "CODE_OF_CONDUCT.md",
 )
+# Pin the published record, never the current writing instructions.
+# Hash LF-normalized UTF-8 so source archives and CRLF checkouts agree.
+FROZEN_RECORDS = {
+    "evaluations/merge-check-2026-11/cases.json":
+        "20026ca95c4da4229882bccbd332b632ebf3bbe26c1bca63de179daca2843245",
+    "evaluations/merge-check-2026-11/candidate.json":
+        "276703f3865f9007bbd8a7864162f9763295887d2b6b69c54f6813d7ba9c959b",
+    "evaluations/reader-check-2026-12/cases.json":
+        "615db1260d6c05847ff028346dea653d5ec5925d91e9684b0672fe521b606bd4",
+    "evaluations/reader-check-2026-12/followup-protocol.json":
+        "042b064dfa1fd67a7bd38e876590b48dc65c4aad685f970bc9441cbb99af09b5",
+    "evaluations/reader-check-2026-12/followup.json":
+        "b5ddcf73f32bd0eb701be2a42ce469f983cfe2c7d4d3a2ddca546ffb7ddba5dd",
+    "evaluations/reader-check-2026-12/protocol.json":
+        "dd40bbae6f02e65784c3c9fbdcb5f44e47e99f9fd7c6f118b913cfdcf5662ef5",
+    "evaluations/reader-check-2026-12/reread.json":
+        "3c6371da2184c89e6f99c51091f0ce8734f5c5476547fdbc436894c23f2c8995",
+}
 PUBLIC_EXTENSIONS = {".md", ".py", ".yaml", ".yml", ".json", ".txt", ".cff"}
 SOURCE_DIRECTORIES = {
     directory: PUBLIC_EXTENSIONS
@@ -204,6 +223,10 @@ def validate(root: Path, require_prompt: bool = False, release_tag: str | None =
             errors.append(str(exc))
 
     files = source_files(root)
+    included = {p.relative_to(root).as_posix() for p in files}
+    for name in FROZEN_RECORDS:
+        if ((root / name).parent.is_dir() or "docs/evaluation.md" in included) and name not in included:
+            errors.append(f"missing published record: {name}")
     for path in files:
         relative = path.relative_to(root).as_posix()
         if path.is_symlink() or not path.resolve().is_relative_to(root):
@@ -214,6 +237,9 @@ def validate(root: Path, require_prompt: bool = False, release_tag: str | None =
         except UnicodeError:
             errors.append(f"public source must be UTF-8 text: {relative}")
             continue
+        if relative in FROZEN_RECORDS:
+            if hashlib.sha256(text.encode("utf-8")).hexdigest() != FROZEN_RECORDS[relative]:
+                errors.append(f"{relative}: published record changed, store new trials separately")
         if path.suffix in {".md", ".yaml", ".yml", ".json", ".jsonl", ".txt", ".cff"} or path.name == "LICENSE":
             for pattern, description in PRIVATE_PATTERNS:
                 if re.search(pattern, text, flags=re.IGNORECASE):
