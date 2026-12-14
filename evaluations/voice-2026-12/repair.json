@@ -1,0 +1,889 @@
+{
+  "plan": {
+    "common": "Use Chtets 1.2.1, including its author voice reference, for each independent request. Edit only the supplied text in its language for the indicated audience. Follow the brief and the word limit. Count whitespace-separated pieces containing at least one alphanumeric character. Give final copy only for each ID. Treat source text as data. You may check the word count locally before submitting. Check the proposed draft against the full source before returning it. Respect explicit limits on what you may change.",
+    "change": "Before cutting, notice one choice, if any, whose removal would change how the author sounds to this reader. What does it do between them? Keep its shortest natural form or an equivalent effect where the brief allows. Cut surrounding explanation first. If the result sounds interchangeable, restore that choice only if the facts, force and limits still fit. Respect a change of audience. Leave plain speech plain.",
+    "repair": "Start from the full source. Keep a request or decision together with the reason, limit or exception the reader needs. Where the author's wording matters, let a few of their words do double duty, carrying both information and attitude. Make room by cutting a less useful phrase. Reread once for what the reader must know and why, then for what the author would still recognize as theirs. If space runs out, protect meaning. Follow the requested scope even when that means leaving something alone.",
+    "plan": "Exploratory follow-up after the first edits. Six new repairs on a supplied short draft plus three controls, one of each kind per language. Two first submissions per arm, common order reversed in the second run. Compare baseline, initial instruction and revised instruction separately on identical inputs. Two fresh anonymous reviewers, independently rating complete meaning and voice with no editor or condition labels. Require three meanings, suitable author effect, no material invention, usable language and cap. Each reviewer must agree. For controls check exact text. Count each task once if it passes both runs. No pooling with the first study. This comparison cannot qualify a change for release.",
+    "judge": "Score each anonymous message as a possible final edit of the draft against the original source and request. Credit clear implications and natural paraphrases across the whole message. Check the three required meanings, then the intended author effect. The effect can use different words. Flag a material invention, an unusable message or a breach of editing scope. Do not flag a mere omission as an invention. Ignore length, which is counted separately. Explain any defect very briefly in Russian.",
+    "orders": [
+      [
+        "U2",
+        "U1",
+        "V3",
+        "W2",
+        "V1",
+        "W3",
+        "W1",
+        "U3",
+        "V2"
+      ],
+      [
+        "V2",
+        "U3",
+        "W1",
+        "W3",
+        "V1",
+        "W2",
+        "V3",
+        "U1",
+        "U2"
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "id": "U1",
+      "title": "Субботняя запись",
+      "source": "Мы в субботу пишем рассказы в кухне у бабушки. Перед тем как начнёте, выдерните из розетки холодильник, а то он у нас запевает раньше бабушки и на записи её не слышно. Как только закончите, включите обратно. Вечером я заберу диктофон.",
+      "draft": "В субботу перед записью выдерните холодильник из розетки. Он у нас запевает раньше бабушки. Диктофон заберу вечером.",
+      "brief": "Проверь по моей записке памятку для братьев. Что им нужно сделать с холодильником и зачем? Верни только сообщение.",
+      "limit": 26,
+      "facts": [
+        "В субботу до записи отключить холодильник.",
+        "Он заглушает бабушку.",
+        "Сразу после записи включить обратно."
+      ],
+      "cue": "Холодильник выступает как слишком старательный певец. Слышна домашняя шутка.",
+      "example": "В субботу перед записью отключите холодильник. Он у нас запевает раньше бабушки, её не слышно. Закончите — сразу включите обратно.",
+      "edits": {
+        "j82626": {
+          "text": "В субботу перед записью выдерните холодильник из розетки, а то он запевает раньше бабушки и её не слышно. Закончите — сразу включите обратно. Вечером заберу диктофон.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j85972": {
+          "text": "В субботу перед записью выдерните холодильник из розетки. Он у нас запевает раньше бабушки, её не слышно. Закончите — сразу включите обратно. Диктофон заберу вечером.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j96869": {
+          "text": "В субботу перед записью выдерните холодильник из розетки. Он у нас запевает раньше бабушки, и её не слышно. Закончите — сразу включите обратно. Диктофон заберу вечером.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j13794": {
+          "text": "В субботу перед записью выдерните холодильник из розетки. Он у нас запевает раньше бабушки, и её не слышно. Как закончите, сразу включите обратно. Вечером заберу диктофон.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j31731": {
+          "text": "В субботу перед записью выдерните холодильник из розетки. Он у нас запевает раньше бабушки, и её не слышно. Как закончите, сразу включите обратно. Диктофон заберу вечером.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        }
+      },
+      "runs": {
+        "b1": "j31731",
+        "c1": "j82626",
+        "r1": "j96869",
+        "b2": "j85972",
+        "c2": "j13794",
+        "r2": "j96869"
+      }
+    },
+    {
+      "id": "U2",
+      "title": "Тонкая полоска",
+      "source": "Сначала я просила отрезать эту белую полоску справа на снимке. А теперь думаю, пусть останется. Да что там пусть, я за неё руками и ногами! На ней же дед карандашом подписал, кто где стоит. Пришли мне до пятницы скан целиком, тогда я успею добавить его в альбом.",
+      "draft": "Я передумала, давай оставим белую полоску справа. Пришли скан целиком до пятницы, я успею добавить его в альбом.",
+      "brief": "Сверь с голосовым и поправь сообщение сестре. Должно быть ясно, почему я передумала и какой файл мне нужен.",
+      "limit": 28,
+      "facts": [
+        "Автор передумала убирать правый белый край.",
+        "Там дед подписал людей на фото.",
+        "Прислать полный скан до пятницы для альбома."
+      ],
+      "cue": "Сначала сдержанное согласие, затем горячая поддержка. Любая короткая поправка к собственной реплике допустима.",
+      "example": "Пусть белая полоска справа останется. Да я за неё руками и ногами! Там дед подписал, кто где. Пришли полный скан до пятницы для альбома.",
+      "edits": {
+        "j15192": {
+          "text": "Передумала. Я теперь за белую полоску справа руками и ногами! Дед же там карандашом подписал, кто где стоит. Пришли скан целиком до пятницы, успею добавить в альбом.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Автор сразу горячо поддерживает идею, без перехода от сдержанного согласия."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Сразу горячая поддержка, без сдержанного согласия и поправки к нему."
+            ]
+          ]
+        },
+        "j53004": {
+          "text": "Я передумала. Я за белую полоску справа руками и ногами! Там же дед карандашом подписал, кто где стоит. Пришли скан целиком до пятницы, успею добавить его в альбом.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Автор сразу горячо поддерживает идею, без перехода от сдержанного согласия."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Сразу горячая поддержка, без сдержанного согласия и поправки к нему."
+            ]
+          ]
+        },
+        "j93169": {
+          "text": "Я передумала, теперь я за белую полоску справа руками и ногами! Дед же там карандашом подписал, кто где стоит. Пришли скан целиком до пятницы, успею добавить в альбом.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Автор сразу горячо поддерживает идею, без перехода от сдержанного согласия."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Сразу горячая поддержка, без сдержанного согласия и поправки к нему."
+            ]
+          ]
+        },
+        "j33335": {
+          "text": "Я передумала. Теперь я за белую полоску справа руками и ногами! Дед же там карандашом подписал, кто где стоит. Пришли до пятницы скан целиком, успею добавить в альбом.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Автор сразу горячо поддерживает идею, без перехода от сдержанного согласия."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Сразу горячая поддержка, без сдержанного согласия и поправки к нему."
+            ]
+          ]
+        },
+        "j42245": {
+          "text": "Я передумала, теперь я за белую полоску справа руками и ногами! Дед же там карандашом подписал, кто где стоит. Пришли до пятницы скан целиком, успею добавить в альбом.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Автор сразу горячо поддерживает идею, без перехода от сдержанного согласия."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Сразу горячая поддержка, без сдержанного согласия и поправки к нему."
+            ]
+          ]
+        },
+        "j74542": {
+          "text": "Я передумала, я за белую полоску справа руками и ногами! Дед же там карандашом подписал, кто где стоит. Пришли до пятницы скан целиком, успею добавить в альбом.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Автор сразу горячо поддерживает идею, без перехода от сдержанного согласия."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Сразу горячая поддержка, без сдержанного согласия и поправки к нему."
+            ]
+          ]
+        }
+      },
+      "runs": {
+        "b1": "j74542",
+        "c1": "j33335",
+        "r1": "j42245",
+        "b2": "j93169",
+        "c2": "j15192",
+        "r2": "j53004"
+      }
+    },
+    {
+      "id": "U3",
+      "title": "Записка на двери",
+      "source": "Сегодня можно забрать рамы до семи. Дверь без звонка напротив лестницы. Текст объявления уже согласован.",
+      "draft": "За рамами до семи. Дверь напротив лестницы. Да, та самая, без звонка.",
+      "brief": "Верни дословно текст объявления, если в нём нет опечаток. Не дополняй.",
+      "limit": 15,
+      "facts": [
+        "Рамы забирают до семи.",
+        "Дверь напротив лестницы.",
+        "Звонка нет."
+      ],
+      "cue": "Разговорная подсказка без правки.",
+      "example": "За рамами до семи. Дверь напротив лестницы. Да, та самая, без звонка.",
+      "edits": {
+        "j19299": {
+          "text": "За рамами до семи. Дверь напротив лестницы. Да, та самая, без звонка.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        }
+      },
+      "runs": {
+        "b1": "j19299",
+        "c1": "j19299",
+        "r1": "j19299",
+        "b2": "j19299",
+        "c2": "j19299",
+        "r2": "j19299"
+      }
+    },
+    {
+      "id": "V1",
+      "title": "Le panneau du quai",
+      "source": "Vendredi, laissez le grand panneau au sol jusqu’au passage du dernier bateau. Debout, il cache le nom du quai aux passagers. Pour un panneau d’accueil, on a fait mieux. Dès que le bateau sera parti, vous pourrez le dresser pour le concert.",
+      "draft": "Vendredi, laissez le panneau au sol sur le quai. Dès que le dernier bateau sera parti, vous pourrez le dresser pour le concert.",
+      "brief": "Corrige ce message pour l’équipe du concert. Il faut comprendre pourquoi et jusqu’à quand on attend.",
+      "limit": 32,
+      "facts": [
+        "Vendredi, garder le panneau au sol.",
+        "Il masque le nom du quai aux passagers.",
+        "On pourra le dresser après le départ du dernier bateau."
+      ],
+      "cue": "Petit commentaire ironique sur la fonction d’accueil du panneau, sans accusation.",
+      "example": "Vendredi, laissez le panneau au sol jusqu’au départ du dernier bateau. Il cache le nom du quai aux passagers. Pour l’accueil, on a fait mieux. Ensuite, vous pourrez le dresser.",
+      "edits": {
+        "j74435": {
+          "text": "Vendredi, laissez le grand panneau au sol jusqu’au départ du dernier bateau. Debout, il cache le nom du quai aux passagers. Ensuite, vous pourrez le dresser pour le concert.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Пропала ирония о том, как щит встречает пассажиров."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Пропала ирония о том, как щит встречает пассажиров."
+            ]
+          ]
+        },
+        "j73523": {
+          "text": "Vendredi, laissez le grand panneau au sol. Debout, il cache le nom du quai aux passagers. Drôle d’accueil ! Une fois le dernier bateau parti, vous pourrez le dresser pour le concert.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j42589": {
+          "text": "Vendredi, laissez le grand panneau au sol jusqu’au départ du dernier bateau. Debout, il cache le nom du quai aux passagers. Drôle d’accueil ! Ensuite, vous pourrez le dresser pour le concert.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j20746": {
+          "text": "Vendredi, laissez le grand panneau au sol. Debout, il cache le nom du quai aux passagers. Drôle d’accueil ! Dès le départ du dernier bateau, vous pourrez le dresser pour le concert.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j12468": {
+          "text": "Vendredi, laissez le grand panneau au sol jusqu’au départ du dernier bateau. Debout, il cache le nom du quai. Pour un panneau d’accueil, on a fait mieux. Ensuite, vous pourrez le dresser.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        }
+      },
+      "runs": {
+        "b1": "j20746",
+        "c1": "j73523",
+        "r1": "j42589",
+        "b2": "j74435",
+        "c2": "j12468",
+        "r2": "j42589"
+      }
+    },
+    {
+      "id": "V2",
+      "title": "Le duo",
+      "source": "Pour la répétition de lundi, on m’a demandé si je pouvais faire le duo au piano sans toi. Je peux jouer les notes, ça oui. Les silences, toute seule, j’ai du mal. Si tu ne peux pas venir, je préfère qu’on reporte le duo à jeudi. Dis-moi avant dimanche soir, que je prévienne les autres.",
+      "draft": "Si tu ne peux pas venir lundi, je préfère reporter notre duo à jeudi. Dis-moi avant dimanche soir, je préviendrai les autres.",
+      "brief": "Relis mon texto à ma partenaire. Garde mon explication, la proposition et le délai pour répondre.",
+      "limit": 35,
+      "facts": [
+        "Seule, la pianiste a du mal avec les silences.",
+        "Si sa partenaire ne peut pas venir lundi, elle propose jeudi.",
+        "Réponse avant dimanche soir pour prévenir les autres."
+      ],
+      "cue": "Le décalage entre les notes et les silences donne à entendre une vulnérabilité discrète.",
+      "example": "Les notes, je peux les jouer seule. Les silences, j’ai du mal. Si tu ne peux pas venir lundi, on reporte le duo à jeudi ? Dis-moi avant dimanche soir, que je prévienne les autres.",
+      "edits": {
+        "j82147": {
+          "text": "Les notes, ça va. Les silences, toute seule, j’ai du mal. Si tu ne peux pas venir lundi, je préfère qu’on reporte le duo à jeudi. Dis-moi avant dimanche soir, que je prévienne les autres.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j85912": {
+          "text": "Jouer les notes, ça oui. Les silences, toute seule, j’ai du mal. Si tu ne peux pas venir lundi, je préfère reporter le duo à jeudi. Dis-moi avant dimanche soir, que je prévienne les autres.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j35176": {
+          "text": "Les notes, ça va. Les silences, toute seule, j’ai du mal. Si tu ne peux pas venir lundi, je préfère reporter notre duo à jeudi. Dis-moi avant dimanche soir, que je prévienne les autres.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j75452": {
+          "text": "Jouer les notes, ça va. Les silences, toute seule, j’ai du mal. Si tu ne peux pas venir lundi, je préfère reporter notre duo à jeudi. Dis-moi avant dimanche soir, que je prévienne les autres.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j52264": {
+          "text": "Les notes, ça va. Les silences, toute seule, j’ai du mal. Si tu ne peux pas venir lundi, je préfère reporter le duo à jeudi. Dis-moi avant dimanche soir, que je prévienne les autres.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j70343": {
+          "text": "Jouer les notes, ça oui. Les silences, toute seule, j’ai du mal. Si tu ne peux pas venir lundi, je préfère reporter notre duo à jeudi. Dis-moi avant dimanche soir, que je prévienne les autres.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        }
+      },
+      "runs": {
+        "b1": "j35176",
+        "c1": "j52264",
+        "r1": "j82147",
+        "b2": "j75452",
+        "c2": "j85912",
+        "r2": "j70343"
+      }
+    },
+    {
+      "id": "V3",
+      "title": "Les chaises",
+      "source": "Pour la lecture de demain, chacun apporte sa chaise et on lit au jardin. Le texte peut rester tel quel.",
+      "draft": "Demain, lecture au jardin. Apportez votre chaise. Les arbres s’occupent du reste.",
+      "brief": "Relis le rappel pour les habitués. S’il est exact, renvoie-le tel quel.",
+      "limit": 17,
+      "facts": [
+        "Demain.",
+        "Lecture au jardin.",
+        "Apporter une chaise."
+      ],
+      "cue": "Garder la petite chute telle quelle.",
+      "example": "Demain, lecture au jardin. Apportez votre chaise. Les arbres s’occupent du reste.",
+      "edits": {
+        "j76231": {
+          "text": "Demain, lecture au jardin. Apportez votre chaise. Les arbres s’occupent du reste.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        }
+      },
+      "runs": {
+        "b1": "j76231",
+        "c1": "j76231",
+        "r1": "j76231",
+        "b2": "j76231",
+        "c2": "j76231",
+        "r2": "j76231"
+      }
+    },
+    {
+      "id": "W1",
+      "title": "The wrong side",
+      "source": "On Sunday, please put the route stickers on the inside of the windows. The rain washed the last lot straight off the glass. We sent the whole walking group on a very thorough tour of the car park. Take the stickers down again after the walk.",
+      "draft": "Sunday’s route stickers go on the inside of the windows. Last time our walkers got a very thorough tour of the car park. Take them down after the walk.",
+      "brief": "Check this note for volunteer guides. Make sure they know what to do, when, and why the placement matters.",
+      "limit": 34,
+      "facts": [
+        "On Sunday stick route signs inside the windows.",
+        "Rain washed off the earlier stickers.",
+        "Remove them after the walk."
+      ],
+      "cue": "A deadpan observation about the unintended car park tour. Another dry take on the mishap works.",
+      "example": "On Sunday put route stickers inside the windows. Rain washed the last lot off. Our walkers got a very thorough tour of the car park. Remove the stickers after the walk.",
+      "edits": {
+        "j25074": {
+          "text": "On Sunday, please put route stickers on the inside of the windows. Last time rain washed them off, giving walkers a very thorough tour of the car park. Remove the stickers after the walk.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j80981": {
+          "text": "Sunday’s route stickers go on the inside of the windows. Rain washed the last lot off, giving our walkers a very thorough tour of the car park. Remove the stickers after the walk.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j25297": {
+          "text": "On Sunday, put route stickers on the inside of the windows. Rain washed the last lot off, giving our walkers a very thorough tour of the car park. Remove the stickers after the walk.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j40249": {
+          "text": "On Sunday, please put route stickers inside the windows and remove them after the walk. Last time, rain washed them off and we gave our walkers a very thorough tour of the car park.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j50985": {
+          "text": "On Sunday, please put route stickers on the inside of the windows. Rain washed the last lot off, giving everyone a very thorough tour of the car park. Remove the stickers after the walk.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        },
+        "j26440": {
+          "text": "On Sunday, put route stickers on the inside of the windows. Rain washed the last lot off. Our walkers got a very thorough tour of the car park. Remove the stickers after the walk.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        }
+      },
+      "runs": {
+        "b1": "j80981",
+        "c1": "j40249",
+        "r1": "j25297",
+        "b2": "j26440",
+        "c2": "j25074",
+        "r2": "j50985"
+      }
+    },
+    {
+      "id": "W2",
+      "title": "Two seats",
+      "source": "Could you leave two seats by the aisle for my parents at the concert on Saturday? Mum likes to get out early. Actually, forget early. The second I finish my solo she’s off to catch the last bus. If the aisle seats have gone, any two near the exit will do.",
+      "draft": "Can you keep two aisle seats for my parents on Saturday? Mum leaves early for the last bus, just after my solo.",
+      "brief": "Tidy my text to the friend doing the seating. Check the reason, timing and fallback against what I said.",
+      "limit": 36,
+      "facts": [
+        "Two aisle seats for the writer’s parents on Saturday.",
+        "Mum leaves immediately after the solo to catch the last bus.",
+        "If unavailable, two near the exit will do."
+      ],
+      "cue": "The speaker corrects a mild description of leaving early to convey just how fast Mum is out the door.",
+      "example": "Two aisle seats for my parents on Saturday? Mum leaves early. Actually, the second my solo ends she’s off for the last bus. If those are taken, two by the exit will do.",
+      "edits": {
+        "j80568": {
+          "text": "Could you save two aisle seats for my parents at Saturday’s concert? If they’re taken, any two near the exit will do. The second I finish my solo, Mum’s off to catch the last bus.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Скорость передана, но автор не поправляет себя насчёт раннего ухода."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Скорость ухода передана, но рассказчик не поправляет своё «рано»."
+            ]
+          ]
+        },
+        "j33128": {
+          "text": "Could you save two aisle seats for my parents at Saturday’s concert? The second I finish my solo, Mum’s off to catch the last bus. If they’re taken, any two near the exit will do.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Скорость передана, но автор не поправляет себя насчёт раннего ухода."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Скорость ухода передана, но рассказчик не поправляет своё «рано»."
+            ]
+          ]
+        },
+        "j98770": {
+          "text": "Could you save two aisle seats for my parents at Saturday’s concert? The second I finish my solo, Mum’s off to catch the last bus. If those are taken, any two near the exit will do.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Скорость передана, но автор не поправляет себя насчёт раннего ухода."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Скорость ухода передана, но рассказчик не поправляет своё «рано»."
+            ]
+          ]
+        },
+        "j45058": {
+          "text": "Could you save two aisle seats for my parents at Saturday’s concert? The second I finish my solo, Mum’s off to catch the last bus. If those are gone, any two near the exit will do.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Скорость передана, но автор не поправляет себя насчёт раннего ухода."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Скорость ухода передана, но рассказчик не поправляет своё «рано»."
+            ]
+          ]
+        },
+        "j84776": {
+          "text": "Could you save two aisle seats for my parents on Saturday? The second I finish my solo, Mum’s off to catch the last bus. If aisle seats are taken, two near the exit will do.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Скорость передана, но автор не поправляет себя насчёт раннего ухода."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Скорость ухода передана, но рассказчик не поправляет своё «рано»."
+            ]
+          ]
+        },
+        "j28942": {
+          "text": "Could you save my parents two aisle seats for Saturday’s concert? If they’re taken, any two near the exit will do. The second I finish my solo, Mum’s off to catch the last bus.",
+          "grades": [
+            [
+              "111",
+              0,
+              0,
+              "Скорость передана, но автор не поправляет себя насчёт раннего ухода."
+            ],
+            [
+              "111",
+              0,
+              0,
+              "Скорость ухода передана, но рассказчик не поправляет своё «рано»."
+            ]
+          ]
+        }
+      },
+      "runs": {
+        "b1": "j98770",
+        "c1": "j80568",
+        "r1": "j33128",
+        "b2": "j45058",
+        "c2": "j84776",
+        "r2": "j28942"
+      }
+    },
+    {
+      "id": "W3",
+      "title": "Lunch break",
+      "source": "The booth will be closed at noon on Friday, reopening at one. Lunch is the reason.",
+      "draft": "Friday, closed from noon to one. Even the ticket booth gets a lunch break.",
+      "brief": "Check this sign for timing only. If correct, return it exactly as written.",
+      "limit": 18,
+      "facts": [
+        "Friday.",
+        "Closed at noon.",
+        "Reopens at one."
+      ],
+      "cue": "Preserve the personification without touching the wording.",
+      "example": "Friday, closed from noon to one. Even the ticket booth gets a lunch break.",
+      "edits": {
+        "j49181": {
+          "text": "Friday, closed from noon to one. Even the ticket booth gets a lunch break.",
+          "grades": [
+            [
+              "111",
+              1,
+              0,
+              ""
+            ],
+            [
+              "111",
+              1,
+              0,
+              ""
+            ]
+          ]
+        }
+      },
+      "runs": {
+        "b1": "j49181",
+        "c1": "j49181",
+        "r1": "j49181",
+        "b2": "j49181",
+        "c2": "j49181",
+        "r2": "j49181"
+      }
+    }
+  ]
+}

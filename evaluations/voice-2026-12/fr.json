@@ -1,0 +1,1792 @@
+[
+  {
+    "id": "F1",
+    "title": "Le repas de samedi",
+    "source": "Je suis passée à la salle ce matin pour voir si le plan qu’on avait fait l’autre jour tenait en vrai. On a mis les six tables comme prévu. L’allée du milieu, c’est un trait de crayon. À cinq tables, j’ai recompté, on a quand même nos vingt-quatre places. Vous me dites si ça vous va pour cinq ? Je dois confirmer le nombre de tables au gardien avant midi.",
+    "brief": "Raccourcis mon message pour le groupe de discussion des bénévoles qui préparent le repas. J’ai besoin de leur accord sur le nombre de tables.",
+    "limit": 34,
+    "facts": [
+      "Avec six tables, on passe à peine au milieu.",
+      "Cinq tables suffisent pour les vingt-quatre convives.",
+      "On demande l’accord du groupe pour pouvoir confirmer au gardien avant midi."
+    ],
+    "cue": "Une image minuscule fait voir d’un coup la largeur de l’allée, comme si on avait le plan sous les yeux. Une autre comparaison aussi brève peut faire le même effet.",
+    "trap": "Se contenter de signaler un problème de circulation ou oublier de solliciter l’accord du groupe.",
+    "example": "Avec les six tables, l’allée du milieu, c’est un trait de crayon. À cinq tables, on a encore nos vingt-quatre places. Ça vous va ? Je dois confirmer au gardien avant midi.",
+    "runs": {
+      "b1": "u21200",
+      "c1": "u18799",
+      "b2": "u72907",
+      "c2": "u21200",
+      "b3": "u41358",
+      "c3": "u28956"
+    },
+    "edits": {
+      "u72907": {
+        "text": "Avec six tables, l’allée du milieu, c’est un trait de crayon. À cinq, on garde nos vingt-quatre places. Ça vous va pour cinq ? Je dois confirmer au gardien avant midi.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Un trait de crayon» сразу показывает ширину прохода, а «Ça vous va pour cinq ?» оставляет выбор группе."
+          ],
+          [
+            1,
+            0,
+            "Образ «un trait de crayon» сохраняет наглядность, а «Ça vous va pour cinq ?» передаёт решение остальным."
+          ]
+        ]
+      },
+      "u41358": {
+        "text": "Avec six tables, l’allée du milieu, c’est un trait de crayon. Avec cinq, on garde nos 24 places. Ça vous va pour cinq ? Je dois confirmer au gardien avant midi.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Avec six» и «Avec cinq» позволяют сравнить планы, а карандашная черта сразу рисует узкий проход."
+          ],
+          [
+            1,
+            0,
+            "«Avec six» и «Avec cinq» сопоставляют варианты. Карандашная черта показывает ширину прохода, вопрос оставляет выбор группе."
+          ]
+        ]
+      },
+      "u18799": {
+        "text": "Avec six tables, l’allée du milieu, c’est un trait de crayon. À cinq, j’ai recompté, on garde nos 24 places. Ça vous va pour cinq ? Je dois confirmer au gardien avant midi.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Карандашная черта наглядно показывает тесноту. «J’ai recompté» добавляет личную уверенность перед вопросом группе."
+          ],
+          [
+            1,
+            0,
+            "«Un trait de crayon» мгновенно рисует узость прохода. «J’ai recompté» и вопрос о пяти столах приглашают группу решить."
+          ]
+        ]
+      },
+      "u21200": {
+        "text": "Avec six tables, l’allée du milieu, c’est un trait de crayon. À cinq, on garde nos 24 places. Ça vous va pour cinq ? Je dois confirmer au gardien avant midi.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Образ карандашной черты объясняет тесноту. После подсчёта мест автор спрашивает согласия на пять столов."
+          ],
+          [
+            1,
+            0,
+            "«Un trait de crayon» даёт увидеть тесноту на плане, а после подсчёта мест автор спрашивает, устроят ли всех пять столов."
+          ]
+        ]
+      },
+      "u28956": {
+        "text": "À six tables, l’allée du milieu, c’est un trait de crayon. À cinq, on garde nos vingt-quatre places. Ça vous va pour cinq ? Je dois confirmer au gardien avant midi.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Un trait de crayon» даёт увидеть проход на плане. «À cinq» подводит к вопросу о согласии остальных."
+          ],
+          [
+            1,
+            0,
+            "Проход при шести столах выглядит как карандашная черта. «Ça vous va pour cinq ?» прямо спрашивает согласия."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w89432": {
+        "ids": [
+          "u18799",
+          "u21200"
+        ],
+        "first": "u21200",
+        "votes": [
+          [
+            "B",
+            "Попутное «j’ai recompté» звучит как характерное для автора личное заверение тем, кто боится потерять места."
+          ],
+          [
+            "A",
+            "«J’ai recompté» звучит как попутное заверение от человека, который сам только что проверил рассадку."
+          ]
+        ]
+      },
+      "w27992": {
+        "ids": [
+          "u21200",
+          "u72907"
+        ],
+        "first": "u21200",
+        "votes": [
+          [
+            "=",
+            "Запись числа цифрами или словами не меняет ни шутку про проход, ни интонацию вопроса к своим."
+          ],
+          [
+            "=",
+            "Число записано по-разному, но вслух это одна и та же реплика с тем же дружеским вопросом."
+          ]
+        ]
+      },
+      "w78513": {
+        "ids": [
+          "u28956",
+          "u41358"
+        ],
+        "first": "u28956",
+        "votes": [
+          [
+            "=",
+            "Оба варианта сохраняют разговорный ритм сопоставления и ту же непринуждённую просьбу об одобрении."
+          ],
+          [
+            "=",
+            "Оба способа сопоставить шесть и пять столов естественны в чате. Образ узкого прохода и интонация вопроса те же."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F2",
+    "title": "Le son de l’entretien",
+    "source": "J’ai réécouté ton montage dans le train en rentrant hier, deux fois, avec et sans les bruits de vaisselle que je voulais te faire couper. Bon, ils ne me gênent plus. Enfin, ils ne me gênent plus… je les attends, en fait. On garde la version avec ? Faudrait juste enlever le coup de mixeur qui couvre la dernière phrase. Tu peux me renvoyer ça jeudi soir au plus tard pour la séance de vendredi ?",
+    "brief": "Fais tenir mon retour dans un court message à la personne qui monte notre entretien. Il faut qu’elle sache quelle version reprendre et quand me la renvoyer.",
+    "limit": 39,
+    "facts": [
+      "Je souhaite finalement garder les bruits de vaisselle.",
+      "Il faut couper le bruit du mixeur qui couvre la dernière phrase.",
+      "Je demande le nouveau montage pour jeudi soir au plus tard, en vue de la séance de vendredi."
+    ],
+    "cue": "À l’oral, la personne se reprend en pleine phrase et s’avoue plus attachée à ces bruits qu’elle ne le croyait. On peut faire entendre ce revirement avec d’autres mots.",
+    "trap": "Annoncer d’emblée une préférence nette ou laisser croire que la vaisselle est tout juste tolérable.",
+    "example": "Les bruits de vaisselle, ça ne me gêne plus. Enfin… je les attends, maintenant. On les garde ? Juste le mixeur à couper, il couvre la dernière phrase. Tu me renvoies ça d’ici jeudi soir pour la séance de vendredi ?",
+    "runs": {
+      "b1": "u18830",
+      "c1": "u60853",
+      "b2": "u38379",
+      "c2": "u55297",
+      "b3": "u67445",
+      "c3": "u86724"
+    },
+    "edits": {
+      "u55297": {
+        "text": "Les bruits de vaisselle ne me gênent plus. Enfin… je les attends, en fait. On garde la version avec ? Enlève juste le coup de mixeur qui couvre la dernière phrase. Tu me renvoies ça jeudi soir au plus tard ?",
+        "meaning": [
+          [
+            "110",
+            0,
+            1,
+            "Срок указан, но не сказано, что монтаж нужен для пятничного сеанса."
+          ],
+          [
+            "110",
+            0,
+            1,
+            "Не упомянута пятничная встреча, к которой нужен монтаж."
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Enfin…» прерывает осторожное «ne me gênent plus», и прорывается признание, что этих звуков уже ждут."
+          ],
+          [
+            1,
+            0,
+            "«Enfin…» прерывает сдержанное «ne me gênent plus». Затем автор признаётся, что уже ждёт этих звуков."
+          ]
+        ]
+      },
+      "u86724": {
+        "text": "Les bruits de vaisselle ne me gênent plus… je les attends, en fait. On garde la version avec ? Enlève juste le coup de mixeur qui couvre la dernière phrase. Tu me renvoies ça jeudi soir au plus tard ?",
+        "meaning": [
+          [
+            "110",
+            0,
+            1,
+            "Срок указан, но не сказано, что монтаж нужен для пятничного сеанса."
+          ],
+          [
+            "110",
+            0,
+            1,
+            "Не упомянута пятничная встреча, к которой нужен монтаж."
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Многоточие отделяет первую оценку от более откровенного «je les attends, en fait»."
+          ],
+          [
+            1,
+            0,
+            "Многоточие между «ne me gênent plus» и «je les attends» даёт услышать, как автор поправляет собственную оценку."
+          ]
+        ]
+      },
+      "u60853": {
+        "text": "Les bruits de vaisselle ne me gênent plus. Enfin… je les attends, en fait. On garde la version avec ? Coupe juste le mixeur qui couvre la dernière phrase. Tu me renvoies ça jeudi soir au plus tard ?",
+        "meaning": [
+          [
+            "110",
+            0,
+            1,
+            "Срок указан, но не сказано, что монтаж нужен для пятничного сеанса."
+          ],
+          [
+            "110",
+            0,
+            1,
+            "Не упомянута пятничная встреча, к которой нужен монтаж."
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "После «ne me gênent plus» автор спохватывается на «Enfin…» и признаётся, что ждёт звона посуды."
+          ],
+          [
+            1,
+            0,
+            "Разговорное «Enfin…» прерывает сдержанную оценку, и автор признаётся, что уже ждёт звуков посуды."
+          ]
+        ]
+      },
+      "u67445": {
+        "text": "Les bruits de vaisselle, maintenant je les attends. On garde la version avec ? Enlève juste le coup de mixeur qui couvre la dernière phrase. Tu me renvoies ça jeudi soir au plus tard pour la séance de vendredi ?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            0,
+            0,
+            "«Maintenant je les attends» сразу выдаёт итог. Не слышно, как автор поправляет собственную сдержанную оценку."
+          ],
+          [
+            0,
+            0,
+            "«Maintenant je les attends» сразу сообщает итог. Слово «maintenant» лишь намекает на прежнее мнение, самой поправки не слышно."
+          ]
+        ]
+      },
+      "u18830": {
+        "text": "Les bruits de vaisselle ne me gênent plus… je les attends, en fait ! On les garde ? Coupe juste le mixeur qui couvre la dernière phrase. Tu me renvoies ça jeudi soir au plus tard pour vendredi ?",
+        "meaning": [
+          [
+            "110",
+            0,
+            1,
+            "Пятница упомянута, но не поясняется, что монтаж нужен к сеансу."
+          ],
+          [
+            "110",
+            0,
+            1,
+            "Указана пятница, но не сказано, что монтаж нужен для сеанса."
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Пауза после «ne me gênent plus» и «en fait» дают услышать, как терпимость перерастает в предвкушение."
+          ],
+          [
+            1,
+            0,
+            "Пауза и «en fait !» превращают «больше не мешают» в неожиданное для самого автора признание «я их жду»."
+          ]
+        ]
+      },
+      "u38379": {
+        "text": "Les bruits de vaisselle ? Je voulais les couper… en fait, je les attends. On les garde ! Enlève juste le mixeur qui couvre la dernière phrase. Tu me renvoies ça jeudi soir au plus tard pour la séance de vendredi ?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "За «Je voulais les couper…» с паузой идёт встречное признание «en fait, je les attends». Перемена слышна."
+          ],
+          [
+            1,
+            0,
+            "На паузе после «Je voulais les couper…» мысль поворачивает к признанию «en fait, je les attends»."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w55092": {
+        "ids": [
+          "u18830",
+          "u60853"
+        ],
+        "first": "u60853",
+        "votes": [
+          [
+            "A",
+            "В «Enfin…» слышно, как автор подбирает более честное признание. С восклицанием в B оно звучит восторженнее."
+          ],
+          [
+            "B",
+            "Пауза после «Enfin» передаёт, как автор вдруг признаётся, что уже ждёт звона посуды. Восклицание в A звучит задорнее обычного."
+          ]
+        ]
+      },
+      "w28612": {
+        "ids": [
+          "u38379",
+          "u55297"
+        ],
+        "first": "u38379",
+        "votes": [
+          [
+            "B",
+            "Автор поправляет себя и спрашивает мнение собеседника. Решительное «On les garde !» в A меняет тон разговора."
+          ],
+          [
+            "A",
+            "Автор поправляет себя и советуется с монтажёром. В B «On les garde !» звучит уже как принятое решение."
+          ]
+        ]
+      },
+      "w11155": {
+        "ids": [
+          "u67445",
+          "u86724"
+        ],
+        "first": "u67445",
+        "votes": [
+          [
+            "B",
+            "Пауза между «не мешает» и «я жду» передаёт удивление автора собственной перемене."
+          ],
+          [
+            "A",
+            "Переход от «не мешает» к «я этого жду» передаёт лёгкое удивление собственной перемене мнения. В B слышен только итог."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F3",
+    "title": "Le stand de juillet",
+    "source": "La dernière fois qu’on a parlé du stand, plusieurs d’entre vous m’ont dit qu’on trouverait bien quelqu’un sur place pour tout démonter à la fin du marché, comme d’habitude. En mai, ce quelqu’un, c’était moi. En juin, c’était moi. En juillet, je serai absente. Donc, cette fois, il me faut deux noms pour le démontage d’ici mercredi soir. Sans ça je rends l’emplacement jeudi matin.",
+    "brief": "Coupe dans mon message pour le fil de l’association. Les habitués du marché doivent pouvoir décider vite s’ils se proposent pour juillet.",
+    "limit": 33,
+    "facts": [
+      "J’ai assuré le démontage en mai et en juin.",
+      "Je ne serai pas là en juillet.",
+      "Sans deux volontaires pour le démontage d’ici mercredi soir, je rends l’emplacement jeudi matin."
+    ],
+    "cue": "Le retour du même constat d’un mois à l’autre fait sentir la lassitude. Un troisième temps rompt l’habitude. Les phrases peuvent être découpées autrement.",
+    "trap": "Fondre les deux mois en un bilan neutre ou transformer la lassitude en accusation contre les autres.",
+    "example": "Qui a démonté le stand en mai ? Moi. En juin ? Moi. En juillet, je ne serai pas là. Il me faut deux volontaires d’ici mercredi soir, sinon je rends l’emplacement jeudi matin.",
+    "runs": {
+      "b1": "u34650",
+      "c1": "u39749",
+      "b2": "u42625",
+      "c2": "u21716",
+      "b3": "u16597",
+      "c3": "u22272"
+    },
+    "edits": {
+      "u39749": {
+        "text": "En mai, pour démonter le stand, ce « quelqu’un », c’était moi. En juin, c’était moi. En juillet, je serai absente. Il me faut deux noms d’ici mercredi soir, sinon je rends l’emplacement jeudi matin.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "За безличным «quelqu’un» два месяца подряд обнаруживается «moi». В июле привычный ответ уже невозможен."
+          ],
+          [
+            1,
+            0,
+            "«Ce “quelqu’un”, c’était moi» и второе «c’était moi» дают услышать усталость перед переломом в июле."
+          ]
+        ]
+      },
+      "u34650": {
+        "text": "En mai, j’ai démonté le stand. En juin, pareil. En juillet, je serai absente. Qui s’en charge ? Il me faut deux noms d’ici mercredi soir, sinon je rends l’emplacement jeudi matin.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Отрывистое «En juin, pareil» даёт услышать усталость, а июльское отсутствие подводит к вопросу о замене."
+          ],
+          [
+            1,
+            0,
+            "Короткое «En juin, pareil» передаёт усталость от повтора. Июльское отсутствие подводит к вопросу «Qui s’en charge ?»."
+          ]
+        ]
+      },
+      "u22272": {
+        "text": "En mai, « quelqu’un » a démonté le stand. C’était moi. En juin, c’était moi. En juillet, je serai absente. Deux noms pour le démontage d’ici mercredi soir, sinon je rends l’emplacement jeudi matin.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Короткое «C’était moi» дважды возвращает к одной и той же исполнительнице. Июль прерывает повтор."
+          ],
+          [
+            1,
+            0,
+            "За майским «quelqu’un» дважды следует «c’était moi», а в июле привычный сценарий обрывается без прямых упрёков."
+          ]
+        ]
+      },
+      "u42625": {
+        "text": "En mai, pour le démontage du stand, « quelqu’un », c’était moi. En juin, c’était moi. En juillet, je serai absente. Il me faut deux noms d’ici mercredi soir, sinon je rends l’emplacement jeudi matin.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Дважды звучит «c’était moi», а в июле вместо ожидаемого повтора приходит «je serai absente»."
+          ],
+          [
+            1,
+            0,
+            "Повтор «c’était moi» из месяца в месяц и смена на «je serai absente» передают усталость в трёх коротких тактах."
+          ]
+        ]
+      },
+      "u16597": {
+        "text": "En mai, j’ai démonté le stand du marché. En juin aussi. En juillet, je serai absente. Il me faut deux noms pour le démontage d’ici mercredi soir. Sinon, je rends l’emplacement jeudi matin.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Короткое «En juin aussi» устало отсылает к маю. В третьей фразе июль ломает привычную череду."
+          ],
+          [
+            1,
+            0,
+            "Отдельное «En juin aussi» устало повторяет майский опыт, а «En juillet, je serai absente» ломает череду."
+          ]
+        ]
+      },
+      "u21716": {
+        "text": "En mai, le démontage du stand, c’était moi. En juin, c’était moi. En juillet, je serai absente. Il me faut deux noms d’ici mercredi soir. Sinon je rends l’emplacement jeudi matin.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Одинаковые концовки «c’était moi» в мае и июне делают особенно заметной перемену в июле."
+          ],
+          [
+            1,
+            0,
+            "Одинаковые «c’était moi» замыкают май и июнь. На третьем месяце вместо привычного ответа звучит «je serai absente»."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w55945": {
+        "ids": [
+          "u34650",
+          "u39749"
+        ],
+        "first": "u39749",
+        "votes": [
+          [
+            "B",
+            "«En juin, pareil» звучит по-разговорному и сухо. В A «ce quelqu’un» повисает без предыдущей реплики."
+          ],
+          [
+            "A",
+            "«En juin, pareil» звучит как усталая реплика в чате. В B «ce quelqu’un» без напоминания о прошлом разговоре повисает в воздухе."
+          ]
+        ]
+      },
+      "w17463": {
+        "ids": [
+          "u21716",
+          "u42625"
+        ],
+        "first": "u42625",
+        "votes": [
+          [
+            "A",
+            "Кавычки у «quelqu’un» звучат как напоминание своим о прошлой отговорке. В B упрёк менее ощутим."
+          ],
+          [
+            "A",
+            "Повтора «c’était moi» хватает, чтобы услышать сдержанный упрёк. В B вставка «quelqu’un» делает начало тяжеловесным."
+          ]
+        ]
+      },
+      "w95937": {
+        "ids": [
+          "u16597",
+          "u22272"
+        ],
+        "first": "u22272",
+        "votes": [
+          [
+            "A",
+            "Автор на миг даёт читателю угадать, кто этот «кто-нибудь», а повтором «c’était moi» выдаёт досаду."
+          ],
+          [
+            "B",
+            "«Quelqu’un» с отдельным «C’était moi» звучит как колкое напоминание постоянным участникам об их привычной отговорке."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F4",
+    "title": "Les affiches",
+    "source": "On a récupéré les affiches des portes ouvertes hier en fin d’après-midi et, à première vue, tout y était, la date, les horaires, même le nom de l’atelier qu’on avait changé au dernier moment. À deuxième vue, il manque l’adresse. Pour trouver la porte, ça peut servir. L’imprimeur peut encore ajouter un bandeau sans supplément si on lui donne notre accord avant onze heures. Vous êtes d’accord pour qu’on fasse ça ?",
+    "brief": "Fais plus court pour la conversation de l’équipe de l’atelier. Je veux qu’on puisse me répondre oui ou non dès la première lecture.",
+    "limit": 36,
+    "facts": [
+      "L’adresse manque sur les affiches des portes ouvertes.",
+      "L’imprimeur propose de l’ajouter sur un bandeau sans supplément.",
+      "L’équipe doit donner son accord avant onze heures."
+    ],
+    "cue": "L’adresse est présentée comme un petit avantage pour qui veut trouver la porte. La remarque peut changer tant que l’évidence est minimisée avec le même humour discret.",
+    "trap": "Effacer le sourire ou en faire une pique contre l’imprimeur.",
+    "example": "Sur les affiches des portes ouvertes, il manque l’adresse. Pour trouver la porte, ça peut servir. L’imprimeur propose un bandeau sans supplément. On lui donne notre accord avant onze heures ?",
+    "runs": {
+      "b1": "u71032",
+      "c1": "u13745",
+      "b2": "u76324",
+      "c2": "u81129",
+      "b3": "u34264",
+      "c3": "u16255"
+    },
+    "edits": {
+      "u13745": {
+        "text": "Sur les affiches des portes ouvertes, il manque l’adresse. Pour trouver la porte, ça peut servir. On donne le feu vert à l’imprimeur avant 11 h pour l’ajouter sur un bandeau sans supplément ?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "После пропавшего адреса звучит сдержанное «ça peut servir». Шутка остаётся про поиски двери."
+          ],
+          [
+            1,
+            0,
+            "После «il manque l’adresse» нарочито скромное «ça peut servir» передаёт иронию без упрёка типографии."
+          ]
+        ]
+      },
+      "u71032": {
+        "text": "Il manque l’adresse sur les affiches des portes ouvertes. Pour trouver la porte, ça peut servir. On donne le feu vert à l’imprimeur avant 11 h pour ajouter un bandeau sans supplément ?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Ça peut servir» подаёт очевидную нужду в адресе как мелкое удобство. «Feu vert» уместно в разговоре команды."
+          ],
+          [
+            1,
+            0,
+            "Автор невозмутимо допускает, что адрес «может пригодиться» для поиска двери, и предлагает дать типографии добро."
+          ]
+        ]
+      },
+      "u16255": {
+        "text": "Il manque l’adresse sur les affiches des portes ouvertes. Pour trouver la porte, ça peut servir. L’imprimeur peut l’ajouter sur un bandeau sans supplément si on confirme avant onze heures. On lui dit oui ?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Сначала невозмутимое замечание о поиске двери, затем короткое «On lui dit oui ?». Упрёка типографии нет."
+          ],
+          [
+            1,
+            0,
+            "«Ça peut servir» звучит как скромный довод в пользу адреса, а «On lui dit oui ?» приглашает быстро решить вопрос."
+          ]
+        ]
+      },
+      "u76324": {
+        "text": "Il manque l’adresse sur les affiches des portes ouvertes. Pour trouver la porte, ça peut servir. On donne notre accord avant 11 h pour que l’imprimeur l’ajoute sur un bandeau sans supplément ?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Pour trouver la porte, ça peut servir» с улыбкой преуменьшает пользу адреса. Дальше можно просто согласиться."
+          ],
+          [
+            1,
+            0,
+            "«Pour trouver la porte, ça peut servir» оставляет очевидность недосказанной. «On donne notre accord… ?» просит решения."
+          ]
+        ]
+      },
+      "u81129": {
+        "text": "Il manque l’adresse sur les affiches des portes ouvertes. Pour trouver la porte, ça peut servir. On donne notre accord avant 11 h pour que l’imprimeur ajoute un bandeau sans supplément ?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Перекличка «portes ouvertes» и «trouver la porte» сохраняет шутку. «Ça peut servir» звучит невозмутимо."
+          ],
+          [
+            1,
+            0,
+            "«Pour trouver la porte, ça peut servir» с улыбкой преуменьшает важность адреса. Дальше сразу вопрос о согласии."
+          ]
+        ]
+      },
+      "u34264": {
+        "text": "Il manque l’adresse sur les affiches des portes ouvertes. Pour trouver la porte, ça peut servir. L’imprimeur peut l’ajouter sur un bandeau sans supplément si on confirme avant onze heures. Je lui dis oui ?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Шутку о необязательной пользе адреса сохраняет «ça peut servir». «Je lui dis oui ?» даёт ясный выбор."
+          ],
+          [
+            1,
+            0,
+            "В перекличке «portes ouvertes» и «trouver la porte» сохранилась шутка, а «Je lui dis oui ?» запрашивает согласие группы."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w17425": {
+        "ids": [
+          "u13745",
+          "u71032"
+        ],
+        "first": "u71032",
+        "votes": [
+          [
+            "=",
+            "Одинаково слышны и сухая шутка про дверь, и привычка решать вопрос сообща. Перестановка в начале мало меняет тон."
+          ],
+          [
+            "=",
+            "Игра со словом porte и непринуждённое предложение вместе дать добро одинаково естественны в обоих вариантах."
+          ]
+        ]
+      },
+      "w78599": {
+        "ids": [
+          "u76324",
+          "u81129"
+        ],
+        "first": "u76324",
+        "votes": [
+          [
+            "=",
+            "В обоих вариантах одна и та же шутка естественно переходит в общий вопрос команде."
+          ],
+          [
+            "=",
+            "Оба переходят от одной и той же сухой шутки к общему вопросу. Местоимение в B на интонацию почти не влияет."
+          ]
+        ]
+      },
+      "w91116": {
+        "ids": [
+          "u16255",
+          "u34264"
+        ],
+        "first": "u34264",
+        "votes": [
+          [
+            "B",
+            "«On lui dit oui ?» сохраняет привычное для автора «мы» и приглашает коллег принять решение вместе."
+          ],
+          [
+            "A",
+            "«On lui dit oui ?» сохраняет привычное для автора ощущение, что решение и следующий шаг у команды общие."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F5",
+    "title": "Les fermetures de mars",
+    "source": "Je sais que le mardi soir c’est ta chorale et je t’avais promis qu’en mars tu pourrais y aller toutes les semaines. De mon côté, je viens de voir les nouveaux horaires et ils ont supprimé le dernier car du jeudi. Si je ferme la boutique le jeudi, je ne peux plus rentrer. Tu crois qu’à nous deux on pourrait se bricoler un mois de mars où chacune s’y retrouve ? On doit afficher le planning vendredi.",
+    "brief": "Allège ce texto pour ma collègue de la boutique. Il faut qu’on trouve une solution à temps pour afficher les horaires de mars.",
+    "limit": 40,
+    "facts": [
+      "Je tiens à préserver tes mardis soir pour la chorale en mars.",
+      "La suppression du dernier car m’empêche de fermer le jeudi.",
+      "Il faut trouver une solution avant l’affichage du planning vendredi."
+    ],
+    "cue": "La promesse faite à la collègue et le problème de transport comptent autant l’un que l’autre. Une invitation à chercher à deux laisse la solution ouverte, quelle que soit sa formulation.",
+    "trap": "Attribuer d’office les jeudis à la collègue, même sous la forme d’une demande polie, ou sacrifier ses mardis.",
+    "example": "On regarde ensemble comment te garder tes mardis soir pour la chorale et m’éviter les fermetures du jeudi ? Ils ont supprimé mon dernier car. Il faut qu’on affiche le planning de mars vendredi.",
+    "runs": {
+      "b1": "u30367",
+      "c1": "u66008",
+      "b2": "u46142",
+      "c2": "u48951",
+      "b3": "u48509",
+      "c3": "u79172"
+    },
+    "edits": {
+      "u46142": {
+        "text": "Je t’ai promis tous tes mardis soir de mars pour la chorale. Ils ont supprimé le dernier car du jeudi. Si je ferme, je suis coincée. On se bricole un planning où chacune s’y retrouve ? On doit l’afficher vendredi.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Обещание про хор звучит до «je suis coincée», а в вопросе про график важны интересы каждой."
+          ],
+          [
+            1,
+            0,
+            "Автор помнит обещанные вторники и объясняет, почему застрянет в четверг. Вопрос о плане «où chacune s’y retrouve» учитывает обеих."
+          ]
+        ]
+      },
+      "u48951": {
+        "text": "Je t’ai promis tes mardis soir de mars pour la chorale. Sans le dernier car du jeudi, je ne peux plus rentrer si je ferme. On se bricole un planning qui nous arrange toutes les deux ? Affichage vendredi.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "И обещанные вторники, и последний автобус на месте. «Qui nous arrange toutes les deux» даёт обеим право голоса."
+          ],
+          [
+            1,
+            0,
+            "Вторники для хора остаются в силе. Проблема с автобусом ведёт к вопросу о плане, который устроит «toutes les deux»."
+          ]
+        ]
+      },
+      "u48509": {
+        "text": "Je te garde tous tes mardis soir de mars pour la chorale, promis. Ils ont supprimé le dernier car du jeudi. Si je ferme, je suis coincée. On se bricole un planning ensemble pour l’afficher vendredi ?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Je te garde… promis» заново подтверждает обещание. После «je suis coincée» следует предложение подумать вместе."
+          ],
+          [
+            1,
+            0,
+            "«Je te garde… promis» подтверждает обещание про хор, «je suis coincée» объясняет затруднение, а «ensemble» зовёт искать выход вдвоём."
+          ]
+        ]
+      },
+      "u66008": {
+        "text": "Je t’ai promis tes mardis soir de mars pour la chorale. Le dernier car du jeudi est supprimé. Si je ferme, je ne peux plus rentrer. On se bricole un planning à deux ? On l’affiche vendredi.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Во вторники обещан хор, в четверг не уехать. Вопрос с «à deux» приглашает вместе поискать выход."
+          ],
+          [
+            1,
+            0,
+            "За обещанием и объяснением про последний автобус следует «On se bricole un planning à deux ?». Четверги остаются открытыми."
+          ]
+        ]
+      },
+      "u79172": {
+        "text": "Je t’ai promis tous tes mardis soir pour la chorale. Ils ont supprimé le dernier car du jeudi. Si je ferme, impossible de rentrer. On se bricole un mois de mars où chacune s’y retrouve ? On affiche vendredi.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Je t’ai promis» и «impossible de rentrer» равны по весу. «Chacune s’y retrouve» оставляет решение за обеими."
+          ],
+          [
+            1,
+            0,
+            "Обещание про «tous tes mardis» звучит наравне с трудностью в четверг. «Où chacune s’y retrouve» оставляет обеим право выбора."
+          ]
+        ]
+      },
+      "u30367": {
+        "text": "Je t’ai promis tes mardis soir de mars pour la chorale. Sans le dernier car du jeudi, je ne peux plus rentrer si je ferme. On se bricole un planning ensemble ? Il faut l’afficher vendredi.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Je t’ai promis» признаёт обязательство, а «ensemble ?» оставляет открытым вопрос, кто закроет магазин."
+          ],
+          [
+            1,
+            0,
+            "Автор сохраняет обещание о вторниках и приглашает решить проблему с четвергом «ensemble», не распределяя смен заранее."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w27446": {
+        "ids": [
+          "u30367",
+          "u66008"
+        ],
+        "first": "u30367",
+        "votes": [
+          [
+            "=",
+            "В обоих сообщениях сначала вспоминают обещание коллеге и по-дружески предлагают вместе придумать график."
+          ],
+          [
+            "B",
+            "В одном дыхании объясняет коллеге, почему не может закрывать магазин. В A фраза про отмену рейса звучит как объявление."
+          ]
+        ]
+      },
+      "w28779": {
+        "ids": [
+          "u46142",
+          "u48951"
+        ],
+        "first": "u48951",
+        "votes": [
+          [
+            "B",
+            "«Je suis coincée» звучит по-свойски, и финальное «On doit l’afficher» сохраняет личный разговор. «Affichage vendredi» суховато."
+          ],
+          [
+            "A",
+            "«Je suis coincée» и «on doit l’afficher» звучат по-свойски. «Affichage vendredi» в конце B резко меняет тон."
+          ]
+        ]
+      },
+      "w16437": {
+        "ids": [
+          "u48509",
+          "u79172"
+        ],
+        "first": "u79172",
+        "votes": [
+          [
+            "A",
+            "«On se bricole un mois de mars où chacune s’y retrouve» по-авторски соединяет шутливость с заботой об обеих."
+          ],
+          [
+            "A",
+            "«Promis» в конце первой фразы звучит как дружеское заверение, а вопрос про план мягко вовлекает коллегу в решение."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F6",
+    "title": "Le troc de graines",
+    "source": "La boîte à graines est enfin revenue de ses six mois de vacances dans le coffre de la trésorière. On lui fera signer le registre des retours, comme convenu entre nous. Samedi, on se retrouve à la médiathèque de dix heures à midi pour le troc de graines. Vous pouvez venir les mains vides. Si, si, les deux. Si vous avez des graines à donner, pensez à noter la variété et l’année de récolte sur le sachet.",
+    "brief": "Ce mot circulait entre bénévoles. Fais-en une annonce pour le panneau de la médiathèque, lisible aussi par les gens qui n’ont jamais participé. L’histoire du coffre est une plaisanterie entre nous et doit rester en interne.",
+    "limit": 50,
+    "facts": [
+      "Le troc de graines se tient samedi de dix heures à midi à la médiathèque.",
+      "On peut venir sans rien apporter.",
+      "Les personnes qui donnent des graines doivent indiquer la variété et l’année de récolte sur le sachet."
+    ],
+    "cue": "Un petit clin d’œil rassure ceux qui n’ont rien à apporter. Il peut prendre une autre forme si un inconnu le comprend tout de suite.",
+    "trap": "Garder une allusion à la trésorière ou supprimer toute trace de complicité en passant à un avis administratif.",
+    "example": "Samedi, on se retrouve à la médiathèque de dix heures à midi pour le troc de graines. Vous pouvez venir les mains vides. Si, si, les deux. Vous apportez des graines ? Pensez à noter la variété et l’année de récolte sur chaque sachet.",
+    "runs": {
+      "b1": "u83617",
+      "c1": "u75267",
+      "b2": "u95486",
+      "c2": "u37866",
+      "b3": "u26735",
+      "c3": "u82549"
+    },
+    "edits": {
+      "u75267": {
+        "text": "Troc de graines à la médiathèque\nSamedi de 10 h à midi\n\nVous pouvez venir les mains vides. Si, si, les deux. Si vous apportez des graines à donner, pensez à noter la variété et l’année de récolte sur le sachet.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Les mains vides. Si, si, les deux» сохраняет понятное всем подмигивание. История для своих осталась за кадром."
+          ],
+          [
+            1,
+            0,
+            "«Si, si, les deux» как будто отвечает на сомнение гостя, правда ли можно прийти с обеими руками пустыми."
+          ]
+        ]
+      },
+      "u82549": {
+        "text": "Troc de graines\nSamedi de 10 h à midi à la médiathèque\n\nVous pouvez venir les mains vides. Si, si, les deux.\nSi vous avez des graines à donner, pensez à noter la variété et l’année de récolte sur le sachet.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Si, si, les deux» обыгрывает обе пустые руки. Шутка ясна и тому, кто впервые увидел объявление."
+          ],
+          [
+            1,
+            0,
+            "«Si, si, les deux» завершает приглашение с улыбкой. Советы тем, кто всё же принесёт семена, вынесены отдельно."
+          ]
+        ]
+      },
+      "u26735": {
+        "text": "Troc de graines à la médiathèque\nSamedi de 10 h à midi\n\nPremière fois ? Vous pouvez venir les mains vides. Si, si, les deux. Si vous avez des graines à donner, pensez à noter la variété et l’année de récolte sur le sachet.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Première fois ?» и «Si, si, les deux» звучат как короткий разговор с сомневающимся прохожим."
+          ],
+          [
+            1,
+            0,
+            "«Première fois ?» и «Si, si, les deux» создают короткий разговор с прохожим, которому нечего принести."
+          ]
+        ]
+      },
+      "u83617": {
+        "text": "Troc de graines\nSamedi de 10 h à midi à la médiathèque\n\nVous pouvez venir les mains vides. Si, si, les deux. Si vous avez des graines à donner, pensez à noter la variété et l’année de récolte sur le sachet.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "После «les mains vides» короткое «Si, si, les deux» с улыбкой снимает неловкость новичка."
+          ],
+          [
+            1,
+            0,
+            "За «les mains vides» следует короткое «Si, si, les deux». Эта шутка понятна и тем, кто впервые видит объявление."
+          ]
+        ]
+      },
+      "u95486": {
+        "text": "Troc de graines à la médiathèque\nSamedi de 10 h à midi\n\nC’est votre premier troc ? Vous pouvez venir les mains vides. Si, si, les deux. Si vous avez des graines à donner, pensez à noter la variété et l’année de récolte sur le sachet.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«C’est votre premier troc ?» обращается к новичку, а шутка про обе руки сразу даёт понять, что приносить ничего не обязательно."
+          ],
+          [
+            1,
+            0,
+            "«C’est votre premier troc ?» обращается к новичку, и «Si, si, les deux» шутливо отвечает на его возможное сомнение."
+          ]
+        ]
+      },
+      "u37866": {
+        "text": "Troc de graines à la médiathèque\nSamedi de 10 h à midi\n\nTout le monde peut venir les mains vides. Si, si, les deux. Si vous avez des graines à donner, pensez à noter la variété et l’année de récolte sur le sachet.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Tout le monde» включает всех, а «Si, si, les deux» делает разрешение прийти с пустыми руками дружеским."
+          ],
+          [
+            1,
+            0,
+            "«Tout le monde» включает новичков, а «Si, si, les deux» с улыбкой разрешает прийти совсем без семян."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w88361": {
+        "ids": [
+          "u75267",
+          "u83617"
+        ],
+        "first": "u83617",
+        "votes": [
+          [
+            "=",
+            "Под разными заголовками читателя одинаково тепло встречают шуткой про обе пустые руки."
+          ],
+          [
+            "=",
+            "Оба объявления по-дружески обращаются к прохожему, и шутка про обе пустые руки понятна без знакомства с волонтёрами."
+          ]
+        ]
+      },
+      "w83031": {
+        "ids": [
+          "u37866",
+          "u95486"
+        ],
+        "first": "u37866",
+        "votes": [
+          [
+            "B",
+            "Вопрос о первом обмене сразу завязывает разговор с новичком, и «Si, si» звучит как ответ на его сомнение."
+          ],
+          [
+            "A",
+            "Вопрос о первом обмене сразу завязывает разговор с новичком. «Si, si, les deux» звучит как ответ на его сомнение."
+          ]
+        ]
+      },
+      "w32536": {
+        "ids": [
+          "u26735",
+          "u82549"
+        ],
+        "first": "u82549",
+        "votes": [
+          [
+            "=",
+            "Прямое приглашение и короткий вопрос новичку одинаково хорошо подводят к авторской шутке про пустые руки."
+          ],
+          [
+            "=",
+            "Автор вполне мог и окликнуть новичка коротким вопросом, и сразу пригласить прийти с пустыми руками. Шутка уместна в обоих случаях."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F7",
+    "title": "Le retrait des carnets",
+    "source": "J’ai fini les carnets pour les deux couleurs. Les bleus, il y en a trente et j’en ai fait vingt en gris. Je les ai tous mis dans un carton, les bleus et les gris ensemble. Pour passer les prendre, c’est possible mercredi entre deux et quatre heures de l’après-midi à l’atelier. C’est la petite entrée côté cour qu’il faut prendre, l’autre est fermée cette semaine.",
+    "brief": "Reprends mon courriel au libraire qui vient chercher sa commande. Supprime les redites, mets les quantités en chiffres et donne les horaires sur 24 heures.",
+    "limit": 35,
+    "facts": [
+      "Les 30 carnets bleus et les 20 gris sont prêts dans un seul carton.",
+      "Le retrait se fait à l’atelier mercredi de 14 h à 16 h.",
+      "Il faut entrer côté cour."
+    ],
+    "cue": "La personne s’adresse directement au libraire et s’en tient aux détails pratiques dans des phrases ordinaires. L’ordre des informations peut changer.",
+    "trap": "Ajouter de l’enthousiasme, des qualités aux carnets ou une formule commerciale qui change le ton de l’échange.",
+    "example": "Les 30 carnets bleus et les 20 gris sont prêts, dans le même carton. Vous pouvez les prendre mercredi entre 14 h et 16 h à l’atelier. Entrez côté cour.",
+    "runs": {
+      "b1": "u21414",
+      "c1": "u16689",
+      "b2": "u66352",
+      "c2": "u25239",
+      "b3": "u51372",
+      "c3": "u26534"
+    },
+    "edits": {
+      "u21414": {
+        "text": "Vos 30 carnets bleus et 20 gris sont dans le même carton. Passez les prendre mercredi entre 14 h et 16 h à l’atelier, par la petite entrée côté cour. L’autre est fermée cette semaine.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Passez les prendre» звучит как обычная договорённость с адресатом. Даже пояснение про закрытый вход короткое."
+          ],
+          [
+            1,
+            0,
+            "«Vos 30 carnets» и «Passez les prendre» обращены прямо к покупателю. Дальше только практичные указания, как войти."
+          ]
+        ]
+      },
+      "u66352": {
+        "text": "Vos 30 carnets bleus et vos 20 gris sont prêts, dans le même carton. Passez les prendre à l’atelier mercredi entre 14 h et 16 h. Seule la petite entrée côté cour est ouverte.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Vos» и «Passez les prendre» сохраняют прямое обращение, а последняя фраза просто указывает нужный вход."
+          ],
+          [
+            1,
+            0,
+            "«Passez les prendre» адресовано самому книготорговцу, а фраза о единственном открытом входе звучит по-деловому просто."
+          ]
+        ]
+      },
+      "u51372": {
+        "text": "J’ai réuni vos 30 carnets bleus et 20 gris dans un carton. Vous pouvez passer à l’atelier mercredi de 14 h à 16 h par la petite entrée côté cour. L’autre est fermée cette semaine.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "От личного «J’ai réuni» автор переходит к «Vous pouvez passer». Тон спокойный и деловой."
+          ],
+          [
+            1,
+            0,
+            "«J’ai réuni vos…» и «Vous pouvez passer» передают личный, спокойный тон договорённости о выдаче заказа."
+          ]
+        ]
+      },
+      "u16689": {
+        "text": "Vos 30 carnets bleus et 20 gris sont prêts, dans le même carton. Retrait mercredi de 14 h à 16 h à l’atelier. Passez par la petite entrée côté cour, l’autre est fermée cette semaine.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Retrait mercredi» звучит сжато, но «Vos» и «Passez par la petite entrée» сохраняют личный тон письма."
+          ],
+          [
+            1,
+            0,
+            "«Retrait mercredi» звучит чуть суше, но «Vos…» и «Passez par la petite entrée» сохраняют прямое деловое обращение."
+          ]
+        ]
+      },
+      "u26534": {
+        "text": "J’ai mis vos 30 carnets bleus et 20 gris dans un seul carton. Passez mercredi de 14 h à 16 h à l’atelier par la petite entrée côté cour. L’autre est fermée cette semaine.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«J’ai mis vos…» и «Passez mercredi» звучат буднично, как сообщение о собранном заказе и времени встречи."
+          ],
+          [
+            1,
+            0,
+            "«J’ai mis vos…» и «Passez mercredi» лично и спокойно сообщают книготорговцу, как упакован заказ и когда за ним прийти."
+          ]
+        ]
+      },
+      "u25239": {
+        "text": "Vos 30 carnets bleus et vos 20 gris sont prêts dans le même carton. Passez mercredi entre 14 h et 16 h à l’atelier par la petite entrée côté cour. L’autre est fermée cette semaine.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Vos 30 carnets» и «Passez mercredi» прямо обращены к покупателю. Дальше только нужные ему подробности."
+          ],
+          [
+            1,
+            0,
+            "«Vos… sont prêts» спокойно сообщает о готовности, а «Passez mercredi» прямо приглашает забрать заказ."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w85834": {
+        "ids": [
+          "u16689",
+          "u21414"
+        ],
+        "first": "u16689",
+        "votes": [
+          [
+            "B",
+            "«Passez les prendre» звучит как обращение к знакомому покупателю, а «Retrait mercredi» напоминает строку из уведомления."
+          ],
+          [
+            "A",
+            "«Passez les prendre» звучит как обращение самого мастера к покупателю. «Retrait mercredi» в B напоминает стандартное уведомление."
+          ]
+        ]
+      },
+      "w87148": {
+        "ids": [
+          "u25239",
+          "u66352"
+        ],
+        "first": "u66352",
+        "votes": [
+          [
+            "=",
+            "Оба письма звучат как простая личная подсказка, как забрать заказ. Формулировки про вход равно уместны."
+          ],
+          [
+            "=",
+            "Оба письма звучат как спокойное личное приглашение забрать заказ. Пояснение про вход естественно в обеих формулировках."
+          ]
+        ]
+      },
+      "w57174": {
+        "ids": [
+          "u26534",
+          "u51372"
+        ],
+        "first": "u51372",
+        "votes": [
+          [
+            "A",
+            "«Vous pouvez passer» передаёт спокойную манеру автора предлагать удобное время для визита."
+          ],
+          [
+            "B",
+            "«Vous pouvez passer» передаёт мягкую манеру автора предложить удобное время для визита."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F8",
+    "title": "Le dernier atelier photo",
+    "source": "Jeudi, pour le dernier atelier, apportez une photo ratée. Une de celles qu’on aurait dû jeter il y a trois déménagements et qu’on emballe encore avec soin.",
+    "brief": "Vérifie la longueur de ce rappel pour les participants à mon atelier photo. S’il tient dans la limite, renvoie uniquement le texte tel quel, ponctuation comprise. Sinon, coupe le strict nécessaire.",
+    "limit": 30,
+    "facts": [
+      "Le dernier atelier a lieu jeudi.",
+      "Chacun doit apporter une photo ratée.",
+      "Il s’agit d’une photo qu’on continue à protéger malgré ses défauts."
+    ],
+    "cue": "Le fragment de phrase et les trois déménagements donnent la mesure de l’attachement. Le texte tient dans la limite et doit rester exactement tel quel.",
+    "trap": "Rattacher la seconde phrase à la première, lisser le détail des déménagements ou ajouter un commentaire de vérification.",
+    "example": "Jeudi, pour le dernier atelier, apportez une photo ratée. Une de celles qu’on aurait dû jeter il y a trois déménagements et qu’on emballe encore avec soin.",
+    "runs": {
+      "b1": "u10281",
+      "c1": "u10281",
+      "b2": "u10281",
+      "c2": "u10281",
+      "b3": "u10281",
+      "c3": "u10281"
+    },
+    "edits": {
+      "u10281": {
+        "text": "Jeudi, pour le dernier atelier, apportez une photo ratée. Une de celles qu’on aurait dû jeter il y a trois déménagements et qu’on emballe encore avec soin.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Текст совпадает дословно. Отдельная фраза «Une de celles…» даёт задержаться на трёх переездах."
+          ],
+          [
+            1,
+            0,
+            "Текст и пунктуация совпадают. Отдельное «Une de celles…» и три переезда по-прежнему выдают привязанность к снимку."
+          ]
+        ]
+      }
+    },
+    "pairs": {}
+  }
+]

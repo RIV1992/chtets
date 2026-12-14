@@ -2,6 +2,10 @@
 
 Separate four questions: does the package install, does the agent follow it, does the result preserve meaning, and does a reader prefer the writing?
 
+## December 2026 author voice
+
+On 15 compression tasks, the candidate preserved a specified expressive choice in 45 of 45 edits against 40 for 1.2.1. Fewer edits passed the full meaning key. The only gain in majority passes came from reproducing a self-correction. A separate listening test accepted every submitted chat edit. The [voice comparison and local reader ballot](../evaluations/voice-2026-12/README.md) keep task scores separate from actual author acceptance. The working instructions remain unchanged.
+
 ## December 2026 question comparison
 
 Three methods edited 21 new short messages and six controls. The baseline, earlier reading check and a question-based check passed 11, 10 and 9 challenges respectively across both runs. Reassessing the same answers with source context gave 13 for each method. The [full comparison and optional reading utility](../evaluations/question-check-2026-12/README.md) include a separate second-pass check. Neither experiment supports adding a mandatory step to 1.2.1.

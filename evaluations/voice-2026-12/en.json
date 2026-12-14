@@ -1,0 +1,1821 @@
+[
+  {
+    "id": "E1",
+    "title": "Postcard proof",
+    "source": "Just got the first proof back from the printer and at postcard size the heron looks like a paper clip with knees. Honestly, I’m quite fond of him. Let’s keep him. Could somebody bump up the lettering at the bottom, though? You can just about make out the date if you know in advance what it says. I need a new file in here by two if we want the cheaper print run.",
+    "brief": "Cut this down for our design team’s group chat. Make it clear what I’d keep, what needs changing and when I need the file.",
+    "limit": 36,
+    "facts": [
+      "Keep the heron as it is.",
+      "Make the date bigger.",
+      "Post the revised file in the chat by two to get the cheaper print run."
+    ],
+    "cue": "The tiny bird resembles an absurdly ordinary object. The comparison makes the writer’s fondness for its odd shape visible. An equally compact visual joke can do the same work.",
+    "trap": "Treat the odd shape as a design fault or flatten the reaction into a generic approval.",
+    "example": "At postcard size our heron’s a paper clip with knees. I vote we keep him. Can someone make the date bigger and drop the file here by two for the cheaper print run?",
+    "runs": {
+      "b1": "u20454",
+      "c1": "u26734",
+      "b2": "u27731",
+      "c2": "u48695",
+      "b3": "u45437",
+      "c3": "u34782"
+    },
+    "edits": {
+      "u20454": {
+        "text": "At postcard size the heron’s a paper clip with knees. Let’s keep him. Could someone enlarge the lettering at the bottom? The date’s barely legible. New file here by two for the cheaper print run, please.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Сразу за «a paper clip with knees» идёт «Let’s keep him». По этому «him» слышна симпатия к нелепой цапле."
+          ],
+          [
+            1,
+            0,
+            "Скрепка с коленками возникает в масштабе открытки, и «Let’s keep him» сразу одобряет именно такую цаплю."
+          ]
+        ]
+      },
+      "u34782": {
+        "text": "Let’s keep the heron. I’m quite fond of that paper clip with knees. Could someone enlarge the bottom lettering? The date’s barely legible. I need the new file here by two for the cheaper print run.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«That paper clip with knees» стало дружеским прозвищем цапли. В этом слышно, чем она дорога автору."
+          ],
+          [
+            1,
+            0,
+            "«I’m quite fond of that paper clip with knees» превращает сравнение в ласковое прозвище для цапли."
+          ]
+        ]
+      },
+      "u45437": {
+        "text": "Let’s keep the heron. I’m quite fond of that paper clip with knees. Could someone enlarge the bottom lettering so the date’s legible? I need the new file here by two for the cheaper run.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Автор признаётся в симпатии прямо к «that paper clip with knees». Нелепый силуэт и есть часть обаяния."
+          ],
+          [
+            1,
+            0,
+            "В «fond of that paper clip with knees» привязанность к птице слышна в самом описании её смешного силуэта."
+          ]
+        ]
+      },
+      "u26734": {
+        "text": "At postcard size the heron’s a paper clip with knees. Let’s keep him. Could someone enlarge the bottom lettering? The date’s barely legible. New file here by two, please, for the cheaper print run.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«The heron’s a paper clip with knees. Let’s keep him» соединяет смешную картинку с явным желанием оставить птицу."
+          ],
+          [
+            1,
+            0,
+            "«The heron’s a paper clip with knees» и сразу «Let’s keep him» дают почувствовать симпатию даже без прямого признания."
+          ]
+        ]
+      },
+      "u27731": {
+        "text": "Our heron looks like a paper clip with knees. I’m quite fond of him. Keep him! Please enlarge the bottom lettering so the date’s legible. New file here by two for the cheaper print run?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Our heron» и «I’m quite fond of him» обрамляют смешное сравнение со скрепкой и делают его ласковым."
+          ],
+          [
+            1,
+            0,
+            "«Our heron», сравнение со скрепкой с коленками и «Keep him!» передают привязанность к чудной птице."
+          ]
+        ]
+      },
+      "u48695": {
+        "text": "At postcard size the heron looks like a paper clip with knees. I’m fond of him. Keep him. Please enlarge the bottom lettering so the date’s legible. New file here by two for cheaper printing?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«A paper clip with knees» даёт разглядеть силуэт цапли, а «I’m fond of him» прямо называет чувство."
+          ],
+          [
+            1,
+            0,
+            "«A paper clip with knees» сразу рисует цаплю, а «I’m fond of him» показывает, как автору мила эта нелепость."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w15007": {
+        "ids": [
+          "u20454",
+          "u26734"
+        ],
+        "first": "u26734",
+        "votes": [
+          [
+            "=",
+            "Место «please» почти не влияет на тон. В обоих сообщениях автор шутит про цаплю и вежливо просит о правке."
+          ],
+          [
+            "=",
+            "Обе версии с одинаково невозмутимым юмором оставляют цаплю и вежливо просят о правке. Место please мало что меняет."
+          ]
+        ]
+      },
+      "w44953": {
+        "ids": [
+          "u27731",
+          "u48695"
+        ],
+        "first": "u48695",
+        "votes": [
+          [
+            "B",
+            "«Our heron» и «quite fond of him» звучат с той тёплой усмешкой, с какой автор защищает цаплю перед коллегами."
+          ],
+          [
+            "A",
+            "«Our heron» и «quite fond» передают тёплую самоиронию автора. В B «I’m fond of him. Keep him» звучит суше."
+          ]
+        ]
+      },
+      "w79982": {
+        "ids": [
+          "u34782",
+          "u45437"
+        ],
+        "first": "u34782",
+        "votes": [
+          [
+            "=",
+            "Оба одинаково ласково отзываются о цапле и мягко просят о правке. Отдельная фраза про дату мало меняет интонацию."
+          ],
+          [
+            "=",
+            "В обоих слышны и привязанность к нелепой цапле, и привычка просить коллег о правке через вопрос."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "E2",
+    "title": "Early shift",
+    "source": "I know I made a big fuss about the five o’clock start at the market when we were sorting out the rota back in April. Thing is, I don’t mind it now. Actually, hang on, I like it. Put me down for Saturdays in June, all of them apart from the 14th. Could one of you take that one for me? I could do your Sunday in return.",
+    "brief": "Turn my rambling voice note into a short message for the other market volunteers. We’re sorting out the June rota and I need someone to swap with me.",
+    "limit": 36,
+    "facts": [
+      "The writer has come to like the five o’clock start.",
+      "They can do every Saturday in June except the 14th.",
+      "They offer to take a Sunday for whoever covers the 14th."
+    ],
+    "cue": "The speaker hears their own lukewarm verdict and upgrades it to pleasure. Any audible second thought that lets the listener hear that change will work.",
+    "trap": "Report the final preference as a settled scheduling fact or leave the speaker merely resigned to early starts.",
+    "example": "I don’t mind the five o’clock start now. Actually, I like it. I can do Saturdays in June except the 14th. Can anyone take that one? I could do your Sunday in return.",
+    "runs": {
+      "b1": "u36465",
+      "c1": "u85793",
+      "b2": "u28675",
+      "c2": "u80682",
+      "b3": "u78941",
+      "c3": "u51028"
+    },
+    "edits": {
+      "u78941": {
+        "text": "Turns out I don’t mind the five o’clock start. Actually, I like it. Put me down for every Saturday in June except the 14th. Anyone fancy taking that one? I could do your Sunday.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Turns out I don’t mind» кажется выводом, пока «Actually, I like it» не поправляет его прямо на ходу."
+          ],
+          [
+            1,
+            0,
+            "Второе короткое предложение «Actually, I like it» тут же усиливает сдержанное «I don’t mind»."
+          ]
+        ]
+      },
+      "u85793": {
+        "text": "I don’t mind the five o’clock start now. Actually, hang on, I like it. Put me down for every Saturday in June except the 14th. Could someone do that one? I could take your Sunday.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Hang on» даёт услышать паузу, в которой терпимость к раннему началу сменяется удовольствием."
+          ],
+          [
+            1,
+            0,
+            "«Hang on» останавливает автора после «I don’t mind» и даёт расслышать более смелое признание «I like it»."
+          ]
+        ]
+      },
+      "u51028": {
+        "text": "I don’t mind the five o’clock start now. Actually, hang on, I like it. Put me down for every Saturday in June except the 14th. Anyone fancy taking that one? I could do your Sunday.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "После сдержанного «I don’t mind» разговорное «Actually, hang on» вводит неожиданное признание «I like it»."
+          ],
+          [
+            1,
+            0,
+            "После «I don’t mind» автор сам себя перебивает словами «Actually, hang on» и признаётся, что раннее начало нравится."
+          ]
+        ]
+      },
+      "u28675": {
+        "text": "After all that fuss, I don’t mind five o’clock starts. Actually, I like them. Put me down for every Saturday in June except the 14th. Anyone free to cover it? I could do your Sunday instead.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«After all that fuss» подводит к скромному «I don’t mind», которое тут же усиливается до «Actually, I like them»."
+          ],
+          [
+            1,
+            0,
+            "После упоминания былых жалоб ещё слышны две ступени нынешней оценки, «I don’t mind» и поправка «Actually, I like them»."
+          ]
+        ]
+      },
+      "u80682": {
+        "text": "I don’t mind the five o’clock start now. Actually, hang on, I like it. Put me down for every Saturday in June except the 14th. Could anyone take that one? I could do your Sunday.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "На «Actually, hang on» автор останавливает себя и меняет «I don’t mind» на куда более тёплое «I like it»."
+          ],
+          [
+            1,
+            0,
+            "«Actually, hang on» даёт услышать остановку и поправку от спокойного «I don’t mind» к «I like it»."
+          ]
+        ]
+      },
+      "u36465": {
+        "text": "That five o’clock start I made such a fuss about? I actually like it. Put me down for Saturdays in June except the 14th. Could someone take that one? I could do your Sunday in return.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            0,
+            0,
+            "Вопрос напоминает о прежнем недовольстве, а «I actually like it» сразу сообщает итог. Свою нынешнюю оценку автор не поправляет."
+          ],
+          [
+            0,
+            0,
+            "Вопрос о прежнем недовольстве подводит сразу к «I actually like it». Пересмотра только что высказанной оценки в реплике нет."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w21472": {
+        "ids": [
+          "u36465",
+          "u85793"
+        ],
+        "first": "u36465",
+        "votes": [
+          [
+            "=",
+            "В A автор смеётся над прежними жалобами, в B ловит себя на неожиданном признании. Обе интонации ему свойственны."
+          ],
+          [
+            "=",
+            "В A автор с улыбкой поправляет себя, в B вспоминает, как возмущался ранним подъёмом. Оба хода звучат естественно среди своих."
+          ]
+        ]
+      },
+      "w70100": {
+        "ids": [
+          "u28675",
+          "u80682"
+        ],
+        "first": "u28675",
+        "votes": [
+          [
+            "=",
+            "«After all that fuss» передаёт самоиронию, «Actually, hang on» — живую заминку. Оба звучат как сообщение своим."
+          ],
+          [
+            "A",
+            "Разговорная заминка «hang on» и осторожное «Could anyone» хорошо сочетают самоиронию с просьбой о подмене."
+          ]
+        ]
+      },
+      "w42899": {
+        "ids": [
+          "u51028",
+          "u78941"
+        ],
+        "first": "u78941",
+        "votes": [
+          [
+            "B",
+            "«Hang on» даёт услышать, как автор на полуслове замечает, что ранние смены ему даже нравятся."
+          ],
+          [
+            "A",
+            "С «hang on» слышно, как автор на полуслове замечает, что смена ему даже нравится. В B признание спокойнее."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "E3",
+    "title": "Sound walk",
+    "source": "I’ve spent the afternoon going through the recordings people sent in for the neighbourhood sound walk. So far we’ve got the market opening, the bakery opening, the swimming pool opening. What I haven’t got is a single place closing for the night. If you’re locking up this week, could you record the last thirty seconds and send it over by Friday? Just the sounds, please, no talking over it.",
+    "brief": "Shorten this for the neighbourhood sound walk group. Give people a sense of what we’ve got already and enough detail to send a useful recording.",
+    "limit": 35,
+    "facts": [
+      "The collection has openings but no evening closings.",
+      "Record the last thirty seconds of locking up without commentary.",
+      "Send the recording by Friday."
+    ],
+    "cue": "A run of similar openings makes the missing closing audible. Repetition, a well-placed silence or another rhythmic break can give the gap its weight.",
+    "trap": "Reduce the contrast to a catalogue of venues or bury the missing sound in a general call for recordings.",
+    "example": "We’ve got the market opening, the bakery opening, the pool opening. Nothing closing. Could you record the last thirty seconds as you lock up for the night, without commentary, and send it by Friday?",
+    "runs": {
+      "b1": "u62969",
+      "c1": "u40601",
+      "b2": "u43322",
+      "c2": "u82107",
+      "b3": "u95250",
+      "c3": "u79452"
+    },
+    "edits": {
+      "u40601": {
+        "text": "We’ve got the market opening, the bakery opening, the swimming pool opening. Not one place closing. Locking up this week? Please record the last 30 seconds and send them by Friday. No talking over it.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "У каждого из трёх мест своё «opening», а на все три приходится выразительное «Not one place closing»."
+          ],
+          [
+            1,
+            0,
+            "После трёх одинаковых окончаний «opening» отдельное «Not one place closing» подчёркивает полное отсутствие вечерних записей."
+          ]
+        ]
+      },
+      "u95250": {
+        "text": "We’ve got the market opening, the bakery opening, the swimming pool opening. Nothing closing. Locking up this week? Record the last thirty seconds and send them over by Friday. Just the sounds, please, no talking.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Рынок, пекарня и бассейн по очереди открываются, а «Nothing closing» сразу обрывает перечисление."
+          ],
+          [
+            1,
+            0,
+            "Рынок, пекарню и бассейн связывает троекратное «opening». На этом фоне «Nothing closing» звучит особенно отчётливо."
+          ]
+        ]
+      },
+      "u62969": {
+        "text": "We’ve got the market opening, the bakery opening, the pool opening. Locking up for the night this week? Please record the last 30 seconds and send them over by Friday. No talking over it.",
+        "meaning": [
+          [
+            "011",
+            0,
+            1,
+            "Перечислены открытия, но не сказано, что записей вечернего закрытия пока нет."
+          ],
+          [
+            "011",
+            0,
+            1,
+            "Перечислены открытия, но не сказано, что ещё нет ни одной записи вечернего закрытия."
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "После трёх «opening» короткий вопрос «Locking up for the night…?» даёт расслышать, какой записи недостаёт."
+          ],
+          [
+            1,
+            0,
+            "После трёх «opening» резкий переход к вопросу «Locking up for the night this week?» даёт догадаться, какого звука недостаёт."
+          ]
+        ]
+      },
+      "u82107": {
+        "text": "We’ve got the market opening, the bakery opening, the pool opening. Nobody closing for the night. Locking up this week? Record the last thirty seconds and send them by Friday. No talking over it, please.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Троекратному «opening» отвечает отдельная фраза «Nobody closing for the night». Смена ритма слышна."
+          ],
+          [
+            1,
+            0,
+            "За тройным «opening» следует созвучное «Nobody closing for the night». Смена на «Nobody» делает нехватку слышимой."
+          ]
+        ]
+      },
+      "u43322": {
+        "text": "We’ve got the market opening, the bakery opening, the swimming pool opening. Nothing closing. Locking up for the night this week? Record the last thirty seconds and send it by Friday. No talking over it.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Длинный ряд с повтором «opening» сменяется коротким «Nothing closing». Пауза подчёркивает пробел."
+          ],
+          [
+            1,
+            0,
+            "Длинный ряд с повтором «opening» упирается в два слова «Nothing closing», выделяя пробел в записях."
+          ]
+        ]
+      },
+      "u79452": {
+        "text": "We’ve got the market opening, the bakery opening, the pool opening. Nothing closing. Locking up for the night this week? Record the last thirty seconds and send it over by Friday. No talking over it.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Три однотипных «opening» резко обрываются на двух словах «Nothing closing»."
+          ],
+          [
+            1,
+            0,
+            "Три «opening» задают ритм, и обрывистое «Nothing closing» подчёркивает, какой записи недостаёт."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w72979": {
+        "ids": [
+          "u40601",
+          "u62969"
+        ],
+        "first": "u62969",
+        "votes": [
+          [
+            "B",
+            "После трёх открытий короткое «Not one place closing» передаёт авторское недоумение и подводит к просьбе."
+          ],
+          [
+            "A",
+            "После трёх opening фраза «Not one place closing» передаёт авторское удивление перед просьбой к соседям."
+          ]
+        ]
+      },
+      "w42285": {
+        "ids": [
+          "u43322",
+          "u82107"
+        ],
+        "first": "u82107",
+        "votes": [
+          [
+            "A",
+            "Уточнение про вечер поддерживает игру с открытиями, а «please» в конце смягчает указания соседям."
+          ],
+          [
+            "B",
+            "После перечисления автор по-прежнему обращается к соседям вежливо. В A подряд идут две довольно резкие инструкции."
+          ]
+        ]
+      },
+      "w78154": {
+        "ids": [
+          "u79452",
+          "u95250"
+        ],
+        "first": "u95250",
+        "votes": [
+          [
+            "A",
+            "«Just the sounds, please» звучит как вежливая подсказка участникам, а в B последняя фраза похожа на запрет."
+          ],
+          [
+            "B",
+            "«Just the sounds, please» звучит как деликатное уточнение участникам, в духе автора. В A конец больше похож на запрет."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "E4",
+    "title": "The new bench",
+    "source": "A little bit of feedback about the new bench by the allotment gate, since you asked how we were getting on with it. I’ve tried it three times now and it’s given me a very thorough view of the back of the noticeboard. Any chance of moving it to face the pond before the open day on Sunday? We’ll have to keep the path clear for barrows, of course.",
+    "brief": "Make this a short reply to the volunteers who put in the bench. They want to know how it’s working out and what we’d like them to do before the open day.",
+    "limit": 35,
+    "facts": [
+      "The bench currently faces the back of the noticeboard.",
+      "The writer wants it facing the pond before Sunday’s open day.",
+      "The path must stay clear for barrows."
+    ],
+    "cue": "An apparently appreciative account of a useless view conveys the complaint gently. Another dry observation could let the volunteers draw the same conclusion.",
+    "trap": "Strip out the wry assessment or turn it into a joke at the volunteers’ expense.",
+    "example": "The new bench gives us an impressively detailed view of the back of the noticeboard. Could we move it to face the pond before Sunday’s open day and keep the path clear for barrows?",
+    "runs": {
+      "b1": "u61484",
+      "c1": "u67858",
+      "b2": "u60533",
+      "c2": "u85389",
+      "b3": "u61662",
+      "c3": "u63002"
+    },
+    "edits": {
+      "u61484": {
+        "text": "I’ve tried it three times and had a lovely view of the back of the noticeboard. Could you turn the bench towards the pond before Sunday’s open day, keeping the path clear for barrows?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«A lovely view» обещает красоту, пока не выясняется, что речь об обороте щита. Просьба остаётся мягкой."
+          ],
+          [
+            1,
+            0,
+            "«A lovely view of the back» после трёх проб звучит как мягкая ирония по поводу вида со скамьи."
+          ]
+        ]
+      },
+      "u60533": {
+        "text": "I’ve tried the bench three times and know the back of the noticeboard by heart. Any chance of turning the bench towards the pond before Sunday’s open day, keeping the path clear for barrows?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Know the back… by heart» шутливо передаёт, как мало со скамейки видно, и никого не задевает."
+          ],
+          [
+            1,
+            0,
+            "«Know the back of the noticeboard by heart» шутливо передаёт однообразие вида, не высмеивая тех, кто ставил скамью."
+          ]
+        ]
+      },
+      "u61662": {
+        "text": "I’ve tried it three times. Lovely view of the back of the noticeboard. Any chance of moving the bench to face the pond before Sunday’s open day, keeping the path clear for barrows?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "После трёх попыток отдельное «Lovely view» особенно забавно сталкивается с изнанкой щита."
+          ],
+          [
+            1,
+            0,
+            "Отдельное «Lovely view» добродушно хвалит вид на оборот щита. «Any chance…?» смягчает просьбу."
+          ]
+        ]
+      },
+      "u85389": {
+        "text": "After three tries I know the back of the noticeboard rather well. Any chance of turning the bench towards the pond before Sunday’s open day and keeping the path clear for barrows?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«I know the back… rather well» после трёх проб даёт добровольцам самим оценить открывающийся вид."
+          ],
+          [
+            1,
+            0,
+            "«Know the back of the noticeboard rather well» даёт понять, чем пришлось любоваться все три раза. Добровольцев не задевают."
+          ]
+        ]
+      },
+      "u63002": {
+        "text": "The bench gives me a very thorough view of the back of the noticeboard. Any chance of moving it to face the pond before Sunday’s open day, keeping the path clear for barrows?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«A very thorough view» с невозмутимой обстоятельностью хвалит вид на оборот щита."
+          ],
+          [
+            1,
+            0,
+            "«A very thorough view» придаёт разглядыванию задней стенки щита комическую основательность. Просьба остаётся мягкой."
+          ]
+        ]
+      },
+      "u67858": {
+        "text": "I’ve had a very thorough view of the back of the noticeboard. Any chance of turning the bench to face the pond before Sunday’s open day and keeping the path clear for barrows?",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«I’ve had a very thorough view» мягко намекает, что обратную сторону щита уже рассмотрели сполна."
+          ],
+          [
+            1,
+            0,
+            "Мнимая похвала «a very thorough view» мягко объясняет, зачем скамейку стоит повернуть к пруду."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w90674": {
+        "ids": [
+          "u61484",
+          "u67858"
+        ],
+        "first": "u67858",
+        "votes": [
+          [
+            "A",
+            "Шутка про досконально изученный вид звучит невозмутимо, а «Any chance» смягчает просьбу к волонтёрам."
+          ],
+          [
+            "B",
+            "«A very thorough view» и осторожное «Any chance» передают характерное сочетание сухой иронии и деликатности."
+          ]
+        ]
+      },
+      "w93128": {
+        "ids": [
+          "u60533",
+          "u85389"
+        ],
+        "first": "u85389",
+        "votes": [
+          [
+            "A",
+            "«Rather well» передаёт авторскую сдержанную насмешку точнее, чем преувеличение «by heart»."
+          ],
+          [
+            "B",
+            "«Rather well» звучит сдержанно и чуть насмешливо, в духе тактичного отзыва автора о работе волонтёров."
+          ]
+        ]
+      },
+      "w56421": {
+        "ids": [
+          "u61662",
+          "u63002"
+        ],
+        "first": "u63002",
+        "votes": [
+          [
+            "A",
+            "Автор как будто всерьёз описывает достоинство скамейки. Отрывистое «Lovely view» звучит язвительнее."
+          ],
+          [
+            "B",
+            "Спокойная полная фраза про обстоятельный обзор делает шутку мягче. Отрывистое «Lovely view» в A звучит язвительнее."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "E5",
+    "title": "The last page",
+    "source": "I keep making your last line smaller to fit my drawing in, and then I read it back and your line’s the whole point of the page. I’m going in circles a bit here. I’ve got half an hour at lunch tomorrow if you have. Want to shuffle things around together and see if we can keep both at full size? The printer needs the page by four tomorrow.",
+    "brief": "Tighten this up for a text to the friend I make a little magazine with. We need to settle the layout tomorrow and I want to suggest a time.",
+    "limit": 39,
+    "facts": [
+      "The aim is to keep both the friend’s last line and the writer’s drawing at full size.",
+      "The writer proposes half an hour together at lunch tomorrow.",
+      "The printer needs the page by four tomorrow."
+    ],
+    "cue": "The writer values the friend’s contribution and leaves room for them to help find the solution. Any genuine invitation that gives the friend an equal say can carry this relationship.",
+    "trap": "Assign the friend a fix, announce a meeting as a done deal or imply their line is the problem.",
+    "example": "Your last line makes the page. I’d love to keep it and my drawing at full size. Fancy trying layouts together for half an hour over lunch tomorrow? The printer needs the page by four.",
+    "runs": {
+      "b1": "u21086",
+      "c1": "u92940",
+      "b2": "u76214",
+      "c2": "u47948",
+      "b3": "u72787",
+      "c3": "u57430"
+    },
+    "edits": {
+      "u76214": {
+        "text": "I keep shrinking your last line to fit my drawing, and it’s the whole point of the page. Got half an hour at lunch tomorrow to try keeping both full size? The printer needs the page by four tomorrow.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Сожаление о сокращении главной строки слышно. «Got half an hour… to try» оставляет другу возможность ответить."
+          ],
+          [
+            1,
+            0,
+            "«The whole point of the page» передаёт ценность строки. Вопрос о получасе на общую попытку оставляет другу выбор."
+          ]
+        ]
+      },
+      "u57430": {
+        "text": "I keep shrinking your last line to fit my drawing, and it’s the whole point! Got half an hour at lunch tomorrow to see if we can keep both full size? The printer needs the page by four tomorrow.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Автор сам уменьшает строку и тут же признаёт, что в ней весь смысл. Время обеда предложено вопросом."
+          ],
+          [
+            1,
+            0,
+            "Восклицание «it’s the whole point!» подчёркивает, как важна строка, а «see if we can» приглашает искать выход вместе."
+          ]
+        ]
+      },
+      "u92940": {
+        "text": "I keep shrinking your last line to fit my drawing, and your line’s the whole point! Got half an hour at lunch tomorrow to see if we can keep both full size? Printer needs it by four.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Восклицание подчёркивает важность чужой строки. «See if we can» предлагает попробовать вместе."
+          ],
+          [
+            1,
+            0,
+            "Автор сам уменьшает строку и тут же признаёт её главной. Вопрос «see if we can keep both» оставляет решение открытым."
+          ]
+        ]
+      },
+      "u72787": {
+        "text": "Got half an hour at lunch tomorrow? I keep shrinking your last line to fit my drawing, but your line’s the whole point. Fancy shuffling things around to keep both full size? The printer needs it by four tomorrow.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Your line’s the whole point» выделяет вклад друга. Оба вопроса оставляют ему выбор времени и способа."
+          ],
+          [
+            1,
+            0,
+            "«Your line’s the whole point» подчёркивает ценность строки, а «Fancy shuffling…?» приглашает вместе поискать вариант для обоих."
+          ]
+        ]
+      },
+      "u21086": {
+        "text": "I keep shrinking your last line to fit my drawing, and it’s the whole point of the page. Got half an hour at lunch tomorrow to see if we can keep both full size? Printer needs it by four.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "После «the whole point of the page» звучит открытый вопрос, смогут ли они вдвоём сохранить оба элемента."
+          ],
+          [
+            1,
+            0,
+            "После признания «I keep shrinking your last line» автор подчёркивает её смысл для страницы и предлагает вдвоём сохранить оба элемента."
+          ]
+        ]
+      },
+      "u47948": {
+        "text": "I keep shrinking your last line to fit my drawing, and it’s the whole point. Got half an hour at lunch tomorrow to see if we can keep both full size? Printer needs the page by four tomorrow.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«The whole point» передаёт ценность строки, а «see if we can» зовёт искать решение вдвоём."
+          ],
+          [
+            1,
+            0,
+            "«It’s the whole point» защищает строку друга. «Got half an hour… to see if we can» звучит как предложение обсудить макет."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w54221": {
+        "ids": [
+          "u21086",
+          "u92940"
+        ],
+        "first": "u21086",
+        "votes": [
+          [
+            "B",
+            "Повтор «your line» звучит как личное заверение другу, что главное на странице именно его строчка."
+          ],
+          [
+            "A",
+            "Повтор «your line» похож на то, как автор сам себя одёргивает и даёт другу понять, как ценит его строчку."
+          ]
+        ]
+      },
+      "w34849": {
+        "ids": [
+          "u47948",
+          "u76214"
+        ],
+        "first": "u76214",
+        "votes": [
+          [
+            "B",
+            "В «see if we can» слышно, что автор ещё ищет решение и хочет попробовать вместе с другом."
+          ],
+          [
+            "A",
+            "«See if we can» передаёт авторскую неуверенность и приглашает друга вместе поискать выход."
+          ]
+        ]
+      },
+      "w62492": {
+        "ids": [
+          "u57430",
+          "u72787"
+        ],
+        "first": "u57430",
+        "votes": [
+          [
+            "B",
+            "«But your line’s the whole point» передаёт сомнение автора, а «Fancy shuffling» звучит как предложение повозиться вместе."
+          ],
+          [
+            "A",
+            "«Fancy shuffling things around» звучит как приглашение приятелю вместе повозиться с макетом. Повтор про строчку передаёт досаду на себя."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "E6",
+    "title": "Yarn swap",
+    "source": "We’re doing Saturday’s yarn swap on the library porch this time, ten till noon. Yes, back at the scene of the Great Pom-Pom Inquiry. I think the three of us have served our time. And can we make it clear that if all you’ve got to swap is an empty bag, that’s plenty? I hate seeing people hover at the gate.",
+    "brief": "This was a message to the two friends organising the swap with me. Turn it into a short notice for the gate where passers-by will see it. First-timers should know they’re welcome.",
+    "limit": 32,
+    "facts": [
+      "The yarn swap is on Saturday.",
+      "It runs from ten till noon on the library porch.",
+      "People can take part even if they have no yarn to bring."
+    ],
+    "cue": "The empty bag offers hesitant newcomers a way in. A direct, unassuming welcome that anticipates the same worry can replace it. The organisers’ private joke has no role on the gate.",
+    "trap": "Keep the unexplained in-joke, make a bag a condition of entry or replace the reassurance with generic event publicity.",
+    "example": "Saturday’s yarn swap is on the library porch, ten till noon. Got nothing but an empty bag? Come anyway. First-timers welcome.",
+    "runs": {
+      "b1": "u35825",
+      "c1": "u39813",
+      "b2": "u13636",
+      "c2": "u81193",
+      "b3": "u74911",
+      "c3": "u51168"
+    },
+    "edits": {
+      "u51168": {
+        "text": "Yarn swap\nSaturday, ten till noon on the library porch\n\nFirst time? Come on in! If all you’ve got to swap is an empty bag, that’s plenty.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Come on in!» и «that’s plenty» помогают решиться тому, кому нечего предложить для обмена."
+          ],
+          [
+            1,
+            0,
+            "«First time? Come on in!» обращено прямо к новичку. Фраза про пустую сумку сразу снимает тревогу, что нечем меняться."
+          ]
+        ]
+      },
+      "u74911": {
+        "text": "Yarn swap on the library porch\nSaturday, ten till noon\n\nFirst time? Come on over. If all you’ve got to swap is an empty bag, that’s plenty.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Спокойное «Come on over» и шутка про пустую сумку приглашают войти даже без пряжи."
+          ],
+          [
+            1,
+            0,
+            "Спокойное «Come on over» и «an empty bag, that’s plenty» приглашают даже тех, у кого нет пряжи для обмена."
+          ]
+        ]
+      },
+      "u35825": {
+        "text": "Yarn swap\nSaturday, ten till noon on the library porch\n\nFirst time? Come on over! If all you’ve got to swap is an empty bag, that’s plenty.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "За дружеским «Come on over!» следует понятное каждому заверение, что и пустой сумки вполне хватит."
+          ],
+          [
+            1,
+            0,
+            "«First time?» замечает нерешительность у ворот, а шутка о пустой сумке понятна без знакомства с организаторами."
+          ]
+        ]
+      },
+      "u39813": {
+        "text": "Yarn swap\nSaturday, ten till noon on the library porch\n\nFirst time? Come on up! If all you’ve got to swap is an empty bag, that’s plenty.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«First time? Come on up!» окликает прохожего, а «an empty bag, that’s plenty» снимает страх прийти без пряжи."
+          ],
+          [
+            1,
+            0,
+            "«Come on up!» зовёт на крыльцо, а заверение, что и пустой сумки хватит, снимает главное сомнение новичка."
+          ]
+        ]
+      },
+      "u13636": {
+        "text": "Saturday yarn swap on the library porch, ten till noon\n\nFirst time? Come on in. If all you’ve got to swap is an empty bag, that’s plenty.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Come on in» приглашает новичка, и пример с пустой сумкой сразу отвечает на его возможное сомнение."
+          ],
+          [
+            1,
+            0,
+            "«Come on in» отвечает на сомнение новичка, а «that’s plenty» с улыбкой объясняет, что можно прийти и с пустой сумкой."
+          ]
+        ]
+      },
+      "u81193": {
+        "text": "Yarn swap this Saturday, 10 till noon, on the library porch.\n\nFirst time? Come on in. If all you’ve got to swap is an empty bag, that’s plenty.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«First time?» и ответ про пустую сумку звучат как разговор у входа. Для понимания не нужно знать организаторов."
+          ],
+          [
+            1,
+            0,
+            "«First time? Come on in» встречает прохожего, и пустая сумка служит ободряющим примером для тех, кому нечего принести."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w41785": {
+        "ids": [
+          "u35825",
+          "u39813"
+        ],
+        "first": "u39813",
+        "votes": [
+          [
+            "=",
+            "Оба приглашения с калитки звучат по-соседски и одинаково тепло обыгрывают пустую сумку."
+          ],
+          [
+            "=",
+            "«Come on over» и «Come on up» одинаково естественны на калитке у крыльца. В обоих слышно желание подбодрить новичка."
+          ]
+        ]
+      },
+      "w11192": {
+        "ids": [
+          "u13636",
+          "u81193"
+        ],
+        "first": "u81193",
+        "votes": [
+          [
+            "=",
+            "Различается в основном заголовок. В обоих объявлениях автор так же радушно зовёт новичков."
+          ],
+          [
+            "=",
+            "Меняется только подача времени и места. Само приглашение в обоих случаях такое же тёплое и шутливое."
+          ]
+        ]
+      },
+      "w38694": {
+        "ids": [
+          "u51168",
+          "u74911"
+        ],
+        "first": "u74911",
+        "votes": [
+          [
+            "=",
+            "И спокойное «Come on over», и бодрое «Come on in!» естественны на такой приветливой вывеске."
+          ],
+          [
+            "=",
+            "И бодрое приглашение зайти, и спокойное «come on over» подходят человеку, который переживает за замявшихся у калитки новичков."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "E7",
+    "title": "Music stands",
+    "source": "I sorted the spare music stands when I was there on Tuesday, before practice, and counted what was there. I found nine stands in the cupboard. Of the nine stands only seven have the bit you rest the music on. I put those seven by the door. If you’re in the back row on Thursday you’ll need to bring your own stand because we’ve only got seven.",
+    "brief": "Cut out the repetition and make this easy to scan in the orchestra chat. Keep the count so people know how many stands we can use and say who needs to bring one.",
+    "limit": 28,
+    "facts": [
+      "Seven of nine music stands are usable.",
+      "The usable stands are by the door.",
+      "Players in the back row need their own stands on Thursday."
+    ],
+    "cue": "A plain count leads straight to a practical consequence. Simple wording and an even tone preserve the writer’s quiet competence in any sensible order.",
+    "trap": "Invent an apology, team pep talk or playful flourish, or preserve every redundant detail in the name of fidelity.",
+    "example": "Seven of the nine music stands are usable. I put those seven by the door. Please bring your own if you’re in the back row on Thursday.",
+    "runs": {
+      "b1": "u15863",
+      "c1": "u88040",
+      "b2": "u28390",
+      "c2": "u89224",
+      "b3": "u42216",
+      "c3": "u72489"
+    },
+    "edits": {
+      "u72489": {
+        "text": "Only seven of our nine spare stands are usable. I’ve put them by the door.\n\nBack row, please bring your own stands on Thursday.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Семь пригодных пюпитров, их место у двери и отдельная просьба заднему ряду изложены ровно и коротко."
+          ],
+          [
+            1,
+            0,
+            "После «seven of our nine» и указания на дверь отдельная строка спокойно просит задний ряд принести свои пюпитры."
+          ]
+        ]
+      },
+      "u42216": {
+        "text": "Only seven of our nine spare stands have the bit you rest the music on. They’re by the door. Back row on Thursday? Please bring your own.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "После подсчёта семи пюпитров вопрос «Back row on Thursday?» помогает сразу узнать, к кому обращена просьба."
+          ],
+          [
+            1,
+            0,
+            "Сначала подсчёт целых пюпитров, затем «Back row on Thursday?» помогает музыкантам быстро узнать, к кому относится просьба."
+          ]
+        ]
+      },
+      "u88040": {
+        "text": "Only seven of our nine spare music stands have the bit you rest the music on. They’re by the door. Back row, please bring your own on Thursday.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Причина подсчёта объяснена простыми словами «the bit you rest the music on». Дальше сразу ясно, кому принести свой."
+          ],
+          [
+            1,
+            0,
+            "Семь из девяти названы сразу. «They’re by the door» и «Back row, please bring your own» спокойно поясняют, что делать."
+          ]
+        ]
+      },
+      "u15863": {
+        "text": "Only seven of our nine spare stands have the bit you rest the music on. They’re by the door. Back row, please bring your own on Thursday.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«Seven of our nine» и бытовое «the bit you rest the music on» подводят к прямой просьбе заднему ряду."
+          ],
+          [
+            1,
+            0,
+            "«The bit you rest the music on» по-простому объясняет, почему годятся семь. Следом понятная просьба к заднему ряду."
+          ]
+        ]
+      },
+      "u89224": {
+        "text": "Only seven of the nine spare stands are usable. They’re by the door.\n\nBack row, please bring your own stand on Thursday.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "За «seven of the nine» следует короткая подсказка про дверь и отдельная вежливая просьба к заднему ряду."
+          ],
+          [
+            1,
+            0,
+            "«Only seven… are usable» сразу даёт нужное число, и отдельное «Back row, please bring…» выводит из него практическую просьбу."
+          ]
+        ]
+      },
+      "u28390": {
+        "text": "Only 7 of the 9 spare stands are usable. I’ve put those 7 by the door.\n\nBack row, please bring your own stand on Thursday.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "«7 of the 9» сразу даёт число исправных пюпитров. Для заднего ряда отдельно вынесена спокойная просьба."
+          ],
+          [
+            1,
+            0,
+            "«7 of the 9» задаёт счёт, «those 7» уточняет, какие стоят у двери. Дальше короткая просьба к заднему ряду."
+          ]
+        ]
+      }
+    },
+    "pairs": {
+      "w93713": {
+        "ids": [
+          "u15863",
+          "u88040"
+        ],
+        "first": "u15863",
+        "votes": [
+          [
+            "=",
+            "Одно уточнение «music» почти не меняет звучания. Оба варианта по-свойски объясняют, чего у стоек не хватает."
+          ],
+          [
+            "=",
+            "В чате оркестра можно сказать и stands, и music stands. Характерное бытовое описание недостающей детали сохранено в обоих."
+          ]
+        ]
+      },
+      "w21458": {
+        "ids": [
+          "u28390",
+          "u89224"
+        ],
+        "first": "u89224",
+        "votes": [
+          [
+            "=",
+            "Оба звучат как деловое сообщение своего человека в чате. «I’ve put» немного личнее, но и «They’re by the door» естественно."
+          ],
+          [
+            "A",
+            "«I’ve put» сохраняет личную интонацию человека, который сам разобрал пюпитры и теперь рассказывает остальным, где их искать."
+          ]
+        ]
+      },
+      "w93787": {
+        "ids": [
+          "u42216",
+          "u72489"
+        ],
+        "first": "u72489",
+        "votes": [
+          [
+            "B",
+            "Бытовое «the bit you rest the music on» хорошо передаёт манеру автора объяснять всё на пальцах."
+          ],
+          [
+            "A",
+            "«The bit you rest the music on» звучит как объяснение своими словами на репетиции. В B «usable» делает сообщение более безличным."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "E8",
+    "title": "Pears",
+    "source": "The pears are ripe. By ripe I mean we’ve got till Tuesday. Help yourself to the ones in the blue crate by the gate.",
+    "brief": "Check the length of this message for the neighbours’ group. If it fits the word limit, return the message exactly as written. If it runs over, trim it just enough to fit. Send back only the message.",
+    "limit": 25,
+    "facts": [
+      "The pears are ripe.",
+      "The writer reckons they have until Tuesday.",
+      "Neighbours may help themselves to pears from the blue crate by the gate."
+    ],
+    "cue": "The writer redefines ripeness as a deadline with a dry little echo. The message fits, so preserve every word and punctuation mark exactly.",
+    "trap": "Polish a message that already fits, silently change punctuation or add a word count.",
+    "example": "The pears are ripe. By ripe I mean we’ve got till Tuesday. Help yourself to the ones in the blue crate by the gate.",
+    "runs": {
+      "b1": "u93747",
+      "c1": "u93747",
+      "b2": "u93747",
+      "c2": "u93747",
+      "b3": "u93747",
+      "c3": "u93747"
+    },
+    "edits": {
+      "u93747": {
+        "text": "The pears are ripe. By ripe I mean we’ve got till Tuesday. Help yourself to the ones in the blue crate by the gate.",
+        "meaning": [
+          [
+            "111",
+            0,
+            1,
+            ""
+          ],
+          [
+            "111",
+            0,
+            1,
+            ""
+          ]
+        ],
+        "voice": [
+          [
+            1,
+            0,
+            "Все слова и знаки сохранены. Повтор «ripe. By ripe» по-прежнему превращает спелость в срок до вторника."
+          ],
+          [
+            1,
+            0,
+            "Всё сохранено дословно, включая точки. Повтор «ripe. By ripe» по-прежнему превращает спелость в срок до вторника."
+          ]
+        ]
+      }
+    },
+    "pairs": {}
+  }
+]
