@@ -4,6 +4,8 @@ Chtets draws on research about evidence, coherence, revision, and register. The 
 
 For the complete reading record, see the [34-source corpus](../research/2026-09-19/README.md). The [QuestBench audit](../research/2026-09-19/questbench-audit.md) preserves the initial benchmark review, record-level observations, and pinned dataset revision.
 
+[Thirty writers in print and conversation](../research/author-contrast-2026-12/README.md) is a separate study of naturalness. It pairs awarded work with interviews and includes 30 original Russian exercises for editorial review. The proposed procedure is experimental.
+
 ## 1. Put information in an order the reader can follow
 
 Gopen and Swan explain continuity and emphasis through worked scientific-prose examples. Their article is editorial exposition; it does not establish a universal sentence pattern. Chtets uses this perspective to check referents, paragraph purpose, and missing premises in [composition](../skills/chtets/references/composition.md). [Primary reprint, pp. 7–12](https://www.usenix.org/sites/default/files/gopen_and_swan_science_of_scientific_writing.pdf) · corpus COM01.
