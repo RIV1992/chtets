@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import ast
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -29,6 +30,52 @@ SOURCE_TOP_LEVEL = (
     "README.md", "LICENSE", "CHANGELOG.md", "CONTRIBUTING.md", ".gitignore",
     "NOTICE", "CITATION.cff", "SECURITY.md", "CODE_OF_CONDUCT.md",
 )
+# Pin the published record, never the current writing instructions.
+# Hash LF-normalized UTF-8 so source archives and CRLF checkouts agree.
+FROZEN_RECORDS = {
+    "evaluations/merge-check-2026-11/cases.json":
+        "20026ca95c4da4229882bccbd332b632ebf3bbe26c1bca63de179daca2843245",
+    "evaluations/merge-check-2026-11/candidate.json":
+        "276703f3865f9007bbd8a7864162f9763295887d2b6b69c54f6813d7ba9c959b",
+    "evaluations/reader-check-2026-12/cases.json":
+        "615db1260d6c05847ff028346dea653d5ec5925d91e9684b0672fe521b606bd4",
+    "evaluations/reader-check-2026-12/followup-protocol.json":
+        "042b064dfa1fd67a7bd38e876590b48dc65c4aad685f970bc9441cbb99af09b5",
+    "evaluations/reader-check-2026-12/followup.json":
+        "b5ddcf73f32bd0eb701be2a42ce469f983cfe2c7d4d3a2ddca546ffb7ddba5dd",
+    "evaluations/reader-check-2026-12/protocol.json":
+        "dd40bbae6f02e65784c3c9fbdcb5f44e47e99f9fd7c6f118b913cfdcf5662ef5",
+    "evaluations/reader-check-2026-12/reread.json":
+        "3c6371da2184c89e6f99c51091f0ce8734f5c5476547fdbc436894c23f2c8995",
+    "evaluations/question-check-2026-12/audit.json":
+        "c16ff7c47f39b4c077230a4fdc68b3a4909e9e6c02da341f927a3ee0cecf9b60",
+    "evaluations/question-check-2026-12/en.json":
+        "fed7e9f2f3960c03b758b6f4dcbdc48ab11d742580307c47d311c262b07bed34",
+    "evaluations/question-check-2026-12/fr.json":
+        "40f3c8e3dfbe6179bdb17bf6bc001c7368210d3028427cfc842dcfcfdaa61153",
+    "evaluations/question-check-2026-12/ordinary.json":
+        "7889bd87bdfe1553ccbd9890a8e88b2f11a9bc730255f20e6e7e5288f0947303",
+    "evaluations/question-check-2026-12/paired.json":
+        "e1b524245a862e2e1c817e9218c19b93df791afe1897532cf0014a990f34712b",
+    "evaluations/question-check-2026-12/protocol.json":
+        "60c74eb31eeb96e614a57fc00eaef02b31b1ac5ade05745f8d19174cd6b67ca6",
+    "evaluations/question-check-2026-12/ru.json":
+        "6cf7e33d23e7f552158fc0206a2c94c2fe036c833bc847627d08806dc636dc09",
+    "evaluations/voice-2026-12/brief.json":
+        "8b39e500910f3357cc51e2a5d0fe7750c5d5137c7beb35a82627cce62b0fd27b",
+    "evaluations/voice-2026-12/en.json":
+        "80ade516fdc347e72f19ebb4e7b26cb58e2f0fbea1bab9147c7895f6a6728bf2",
+    "evaluations/voice-2026-12/fr.json":
+        "b70c53746d269334b7e2cd49f6e6eb1b7c9e89dfb8f668f6f4ac88617554fd52",
+    "evaluations/voice-2026-12/protocol.json":
+        "5c9f9dc086c48422acf7b4db5b5c9c21ce7b4452372aad05c0553e5493609ae0",
+    "evaluations/voice-2026-12/repair.json":
+        "4f4542bd26728641c579573c8407870380f81183c39f755c7e22caf913c43a54",
+    "evaluations/voice-2026-12/ru.json":
+        "4eae93f2f0224945c8979785b75ef1d3304719c5e2b47610e4130cb3a72819d9",
+    "evaluations/voice-2026-12/spoken.json":
+        "e3803b4caa9b6a791e6836b0c8b0677a4827a42ed571732b2ba82c14644493d6",
+}
 PUBLIC_EXTENSIONS = {".md", ".py", ".yaml", ".yml", ".json", ".txt", ".cff"}
 SOURCE_DIRECTORIES = {
     directory: PUBLIC_EXTENSIONS
@@ -266,6 +313,10 @@ def validate(root: Path, require_prompt: bool = False, release_tag: str | None =
             errors.append(str(exc))
 
     files = source_files(root)
+    included = {p.relative_to(root).as_posix() for p in files}
+    for name in FROZEN_RECORDS:
+        if ((root / name).parent.is_dir() or "docs/evaluation.md" in included) and name not in included:
+            errors.append(f"missing published record: {name}")
     for path in files:
         relative = path.relative_to(root).as_posix()
         if path.is_symlink() or not path.resolve().is_relative_to(root):
@@ -276,6 +327,9 @@ def validate(root: Path, require_prompt: bool = False, release_tag: str | None =
         except UnicodeError:
             errors.append(f"public source must be UTF-8 text: {relative}")
             continue
+        if relative in FROZEN_RECORDS:
+            if hashlib.sha256(text.encode("utf-8")).hexdigest() != FROZEN_RECORDS[relative]:
+                errors.append(f"{relative}: published record changed, store new trials separately")
         if path.suffix in {".md", ".yaml", ".yml", ".json", ".jsonl", ".txt", ".cff"} or path.name == "LICENSE":
             for pattern, description in PRIVATE_PATTERNS:
                 if re.search(pattern, text, flags=re.IGNORECASE):

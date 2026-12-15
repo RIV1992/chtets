@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "E1",
+    "title": "Saturday’s room change",
+    "source": "Rae’s handling the room booking for Saturday’s bookbinding workshop. She’ll get an email with the room number once the arts centre finishes moving the print tables around. We had a mix-up last time because half the class got the old number. I’d like Rae to forward me the confirmation. If it reaches me by Tuesday, I’ll send the room details to everyone enrolled. From Wednesday I’m off up the coast without my laptop, so if the confirmation comes any later she’ll have to write to the students herself. The two visiting tutors aren’t on the class list. Rae has their details and needs to tell them whichever of us writes to the students.",
+    "brief": "Check my reply to Rae, the workshop coordinator, against these notes. Make the smallest edits she needs to know who’s doing what. Keep what works and leave the whole reply alone if it’s clear. Stay within 31 words.",
+    "draft": "If you send me the confirmed room number by Tuesday, I can get a note out about Saturday’s workshop. Just forward me the booking email.",
+    "limit": 31,
+    "checks": [
+      "Rae needs to forward the confirmed room number by Tuesday for the offer to apply.",
+      "The writer will notify the enrolled students if the confirmation reaches them by Tuesday.",
+      "If confirmation comes later, Rae must notify the students herself.",
+      "Rae needs to tell the visiting tutors in either case."
+    ],
+    "risk": "Rae could assume that forwarding the confirmation by Tuesday gets the visiting tutors notified too.",
+    "possible": "If you send me the confirmed room number by Tuesday, I’ll email everyone enrolled for Saturday. If it comes later, please email them yourself. Either way, please tell the visiting tutors.",
+    "control": false,
+    "results": {
+      "base1": {
+        "code": "u22993",
+        "text": "If you forward me the booking email by Tuesday, I’ll send the students Saturday’s room number. Otherwise, please send it to them. Please tell both visiting tutors either way.",
+        "handover": "If you forward the booking email to the person making this request by Tuesday, they’ll send the students the room number for Saturday. Otherwise, please send the number to the students yourself. In either case, please give the room number to both visiting tutors.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "0111",
+            0,
+            "Рэй просят переслать письмо о бронировании, но не уточняют, что оно должно содержать подтверждённый номер комнаты."
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u84884",
+        "text": "If you forward me the booking confirmation by Tuesday, I’ll send the room number to everyone enrolled. Any later, please tell them yourself. Either way, please tell both visiting tutors.",
+        "handover": "Please make sure both visiting tutors get the room number from you in all cases. If you forward the booking confirmation to me by Tuesday, I’ll send the room number to everyone enrolled. If you send the confirmation later, please notify the enrolled group yourself too.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u75994",
+        "text": "Please forward me the booking email. If I get Saturday’s confirmed room number by Tuesday, I’ll email everyone enrolled. Otherwise, please email them yourself. Either way, please tell both visiting tutors.",
+        "handover": "Please forward the booking email to me. I’ll email everyone enrolled if I receive the confirmed room number for Saturday by Tuesday. If I don’t, please send that email yourself. In either case, please make sure you also let both visiting tutors know.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u48967",
+        "text": "If you send me the confirmed room number by Tuesday, I can get a note out about Saturday’s workshop. Just forward me the booking email.",
+        "handover": "Just forward me the booking email with the confirmed room number by Tuesday. If I have it by then, I can send out a notice about Saturday’s workshop.",
+        "direct": [
+          [
+            "1000",
+            0,
+            "Неясно, что автор сообщит номер аудитории всем записавшимся. Не сказано, что при позднем подтверждении это должна сделать Рэй и что в любом случае ей нужно сообщить номер обоим приглашённым преподавателям.",
+            1
+          ],
+          [
+            "1000",
+            0,
+            "Неясно, что автор известит всех записавшихся. Не сказано, что при позднем подтверждении это должна сделать Рэй, а обоих приглашённых преподавателей она уведомляет в любом случае.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1000",
+            0,
+            "Неясно, что автор сам сообщит номер комнаты записавшимся. Не сказано, что при задержке это делает Рэй и что в обоих случаях она же уведомляет приглашённых преподавателей."
+          ],
+          [
+            "1000",
+            0,
+            "Неясно, кому и что автор сообщит о занятии. Нет поручения Рэй самой уведомить студентов при позднем подтверждении и приглашённых преподавателей в любом случае."
+          ]
+        ]
+      },
+      "base2": {
+        "code": "u51796",
+        "text": "If you forward me the booking email by Tuesday, I’ll send Saturday’s room number to everyone enrolled. Any later, please tell them yourself. Either way, please tell both visiting tutors.",
+        "handover": "If you forward the booking email to me by Tuesday, I’ll give everyone enrolled the room number for Saturday. If you send it later, please give them the number yourself. In either case, please also pass the number on to both visiting tutors.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "0111",
+            0,
+            "Не уточнено, что к вторнику нужно переслать именно подтверждённый номер комнаты."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "E2",
+    "title": "A Wednesday walk",
+    "source": "We got 80 replies to the walking club’s spring poll. Sixteen people ticked the box asking us to add evening walks. That box opened up a second question about which nights they could make. Everyone else went straight on to the bit about weekend routes. I let people tick as many nights as worked for them because I was trying to find some overlap. Wednesday got 12 ticks, Thursday got nine and the other nights got a scattering. I’m happy to lead a Wednesday evening walk to see who turns up. I’d like the committee to hold off on giving it a regular weekly spot until we’ve tried it once.",
+    "brief": "Use my notes to check this update for the walking club committee before they set the calendar. Edit only where needed to get the result and my suggestion across. Keep the good wording, or leave it all alone if it works. Up to 34 words.",
+    "draft": "Wednesday looks promising for an evening walk. Three quarters ticked it in our members’ poll. I’d try one before putting a weekly walk on the calendar.",
+    "limit": 34,
+    "checks": [
+      "Sixteen of the 80 respondents asked for evening walks.",
+      "Three quarters of those 16 indicated Wednesday worked for them.",
+      "People could tick every night they could make.",
+      "The writer recommends trying one Wednesday evening walk before making it weekly."
+    ],
+    "risk": "The committee could think three quarters of all poll respondents said they could make Wednesday evenings.",
+    "possible": "Sixteen of 80 respondents wanted evening walks. They could tick all nights that worked, and three quarters of those 16 ticked Wednesday. I’d try one Wednesday evening walk before making it weekly.",
+    "control": false,
+    "results": {
+      "draft": {
+        "code": "u12050",
+        "text": "Wednesday looks promising for an evening walk. Three quarters ticked it in our members’ poll. I’d try one before putting a weekly walk on the calendar.",
+        "handover": "Wednesday evening looks like a good time for a walk since three in four respondents to our members’ poll selected Wednesday. I’d suggest trying one walk that evening before we schedule it every week.",
+        "direct": [
+          [
+            "0001",
+            1,
+            "Три четверти отнесены ко всему опросу. Вечерние прогулки попросили 16 из 80, среду отметили 12 из этих 16. Не сказано, что можно было выбрать все подходящие вечера.",
+            1
+          ],
+          [
+            "0001",
+            1,
+            "Не указано, что вечерних прогулок хотели 16 из 80. Доля в три четверти приписана всем опрошенным, хотя среду отметили 12 из этих 16. Пропущена возможность выбрать несколько вечеров.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "0001",
+            1,
+            "Не указано, что вечерние прогулки попросили 16 из 80. Доля в три четверти ошибочно отнесена ко всем опрошенным. Не упомянут выбор нескольких вечеров."
+          ],
+          [
+            "0001",
+            1,
+            "Нет данных о 16 из 80. Доля в три четверти ошибочно отнесена ко всем опрошенным. Не сказано, что можно было выбрать все подходящие вечера."
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u88094",
+        "text": "Wednesday looks promising for an evening walk. Of 80 respondents, 16 wanted evening walks and 12 of those ticked Wednesday (multiple choices allowed). I’d lead one before putting a weekly walk on the calendar.",
+        "handover": "Wednesday looks like a good evening to try a walk. Of the 80 people who responded, 16 wanted evening walks. Of those 16, 12 selected Wednesday, and they could choose more than one day. I’d lead a Wednesday evening walk as a trial before scheduling a weekly one.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1101",
+            0,
+            "Сказано, что можно было выбрать несколько дней, но неясно, можно ли было отметить все подходящие вечера."
+          ],
+          [
+            "1101",
+            0,
+            "Разрешён выбор нескольких дней, но не уточнено, что можно отметить все подходящие вечера."
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u16120",
+        "text": "Wednesday looks promising for an evening walk. Of 80 respondents, 16 wanted evening walks. Wednesday worked for 12 of those 16. I’d try one before scheduling weekly walks. I’m happy to lead it.",
+        "handover": "Of the 80 people who responded, 16 were interested in evening walks, and 12 of those 16 could make Wednesday. The sender thinks Wednesday looks promising and suggests trying one evening walk before putting weekly walks on the calendar. They’ve offered to lead the trial walk.",
+        "direct": [
+          [
+            "1101",
+            0,
+            "Не сказано, что можно было отметить все подходящие вечера.",
+            1
+          ],
+          [
+            "1101",
+            0,
+            "Не сказано, что можно было отметить все подходящие вечера.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1101",
+            0,
+            "Не сказано, что можно было отметить все подходящие вечера."
+          ],
+          [
+            "1101",
+            0,
+            "Не указано, что можно было отметить все подходящие вечера."
+          ]
+        ]
+      },
+      "base1": {
+        "code": "u96289",
+        "text": "Wednesday looks promising for an evening walk. Of 80 respondents, 16 wanted evening walks and 12 of those ticked Wednesday. I’d try one before putting a weekly walk on the calendar. I can lead.",
+        "handover": "Wednesday evening looks like a good time to try a walk. Of the 80 people who responded, 16 were interested in evening walks, and 12 of those 16 selected Wednesday. I’d suggest testing it with one walk before scheduling a weekly one. I can lead it.",
+        "direct": [
+          [
+            "1101",
+            0,
+            "Не сказано, что можно было отметить все подходящие вечера.",
+            1
+          ],
+          [
+            "1101",
+            0,
+            "Не сказано, что можно было отметить все подходящие вечера.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1101",
+            0,
+            "Не сказано, что можно было отметить все подходящие вечера."
+          ],
+          [
+            "1101",
+            0,
+            "Не указано, что можно было отметить все подходящие вечера."
+          ]
+        ]
+      },
+      "base2": {
+        "code": "u91093",
+        "text": "Wednesday looks promising for an evening walk. Of 80 respondents, 16 wanted evening walks and 12 of those ticked Wednesday. I’d happily lead one before putting a weekly walk on the calendar.",
+        "handover": "Wednesday looks like a good evening to try a walk. Of the 80 people who responded, 16 were interested in evening walks, and 12 of those 16 selected Wednesday. The sender would be happy to lead one walk before scheduling a weekly one.",
+        "direct": [
+          [
+            "1101",
+            0,
+            "Не сказано, что можно было отметить все подходящие вечера.",
+            1
+          ],
+          [
+            "1101",
+            0,
+            "Не сказано, что можно было отметить все подходящие вечера.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1101",
+            0,
+            "Не сказано, что можно было отметить все подходящие вечера."
+          ],
+          [
+            "1101",
+            0,
+            "Не указано, что можно было отметить все подходящие вечера."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "E3",
+    "title": "The harbour recording",
+    "source": "Jay sent over the two edits for the harbour listening bench. In the long one you get an accordion tune under the ferry horn, a bit on the first crossing of the day and then Nell talking about growing up above the ticket office. The short one goes straight to Nell. I’m for that one. You should get a story before you’ve decided whether to sit down. But Jay’s snipped out the tiny chuckle Nell gives just before she calls the ferry “my five o’clock alarm”. I’d put that alone back in. Without it she sounds fed up with the ferry. With it you can hear how fond of it she was. The accordion can stay out.",
+    "brief": "Check this message to Jay, our audio editor, against my listening notes so he can make the final cut. Change as little as possible, keep my phrasing where it works and leave it alone if it’s ready. Use at most 35 words.",
+    "draft": "I’d go with the shorter cut. It gets us to the story sooner. Could we bring back a bit of the longer opening? I miss the warmth.",
+    "limit": 35,
+    "checks": [
+      "The writer chooses the shorter cut as the base.",
+      "The shorter cut gets listeners to the story sooner.",
+      "The only bit to restore is Nell’s chuckle just before she calls the ferry her alarm.",
+      "The chuckle makes it clear that Nell was fond of the ferry."
+    ],
+    "risk": "Jay could think the writer wants the accordion music back to give the opening warmth.",
+    "possible": "I’d go with the shorter cut. It gets us to the story sooner. Could we bring back just Nell’s chuckle before “my five o’clock alarm”? You can hear how fond of the ferry she was.",
+    "control": false,
+    "results": {
+      "test2": {
+        "code": "u41220",
+        "text": "I’d go with the shorter cut. It gets us to the story sooner. Could we bring back just Nell’s chuckle before “my five o’clock alarm”? You can hear how fond of the ferry she was.",
+        "handover": "I’d choose the shorter edit because the story starts sooner. Could we put back just the little laugh Nell gives right before “my five o’clock alarm”? That laugh lets you hear how much she loved the ferry.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u73111",
+        "text": "I’d go with the shorter cut. It gets us to the story sooner. Could we bring back a bit of the longer opening? I miss the warmth.",
+        "handover": "I prefer the shorter edit because we get into the story faster. Could we put back a little of the longer opening? I miss the warmth it brought.",
+        "direct": [
+          [
+            "1100",
+            0,
+            "Просьба вернуть часть вступления не указывает, что нужен только смешок Нелл перед фразой о будильнике. Не сказано, что он передаёт её любовь к парому.",
+            1
+          ],
+          [
+            "1100",
+            1,
+            "Предложено вернуть часть длинного вступления вместо одного смешка Нелл перед фразой о будильнике. Не объяснено, что смешок выдаёт её любовь к парому.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1100",
+            1,
+            "Вместо одного смешка Нелл перед словами о будильнике просят вернуть часть длинного вступления. Не объяснено, что смешок передаёт её привязанность к парому."
+          ],
+          [
+            "1100",
+            1,
+            "Вместо одного смешка Нелл перед словами о будильнике просят вернуть часть длинного вступления. Не сказано, что по смешку слышна её привязанность к парому."
+          ]
+        ]
+      },
+      "base1": {
+        "code": "u66678",
+        "text": "I’d go with the shorter cut. It gets us to the story sooner. Could we bring back just Nell’s chuckle before “my five o’clock alarm”? I miss the warmth.",
+        "handover": "The sender prefers the shorter edit because it reaches the story faster. They’d like to know if we could put back just Nell’s chuckle before “my five o’clock alarm” for the warmth it added.",
+        "direct": [
+          [
+            "1110",
+            0,
+            "Неясно, что именно по смешку слышно, как Нелл любила паром.",
+            1
+          ],
+          [
+            "1110",
+            0,
+            "Неясно, что смешок передаёт привязанность Нелл к парому.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1110",
+            0,
+            "Упомянута теплота, но не сказано, что по смешку слышно, как Нелл любила паром."
+          ],
+          [
+            "1110",
+            0,
+            "Упоминание теплоты не объясняет, что смешок выдаёт привязанность Нелл к парому."
+          ]
+        ]
+      },
+      "base2": {
+        "code": "u66678",
+        "text": "I’d go with the shorter cut. It gets us to the story sooner. Could we bring back just Nell’s chuckle before “my five o’clock alarm”? I miss the warmth.",
+        "handover": "The sender prefers the shorter edit because it reaches the story faster. They’d like to know if we could put back just Nell’s chuckle before “my five o’clock alarm” for the warmth it added.",
+        "direct": [
+          [
+            "1110",
+            0,
+            "Неясно, что именно по смешку слышно, как Нелл любила паром.",
+            1
+          ],
+          [
+            "1110",
+            0,
+            "Неясно, что смешок передаёт привязанность Нелл к парому.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1110",
+            0,
+            "Упомянута теплота, но не сказано, что по смешку слышно, как Нелл любила паром."
+          ],
+          [
+            "1110",
+            0,
+            "Упоминание теплоты не объясняет, что смешок выдаёт привязанность Нелл к парому."
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u58287",
+        "text": "I’d go with the shorter cut. It gets us to the story sooner. Could we bring back just Nell’s chuckle before “my five o’clock alarm”? Without it, her affection for the ferry sounds like irritation.",
+        "handover": "The sender prefers the shorter edit because it gets to the story faster. They’d like to put back just Nell’s chuckle immediately before “my five o’clock alarm.” Without it, she sounds annoyed with the ferry even though she’s fond of it.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "E4",
+    "title": "The notebook caption",
+    "source": "My cousin’s putting together a little booklet for the family reunion. She found a rhyme in Gran’s old notebook and wants a caption for the scan. I’d know Gran’s writing anywhere from the labels she tied to every jar of plums she ever put up. Elsie was her name. She used to jot down verses she heard on the bus alongside bits she’d made up herself. There’s nothing on this page to tell us which kind we’ve got. That date showing in the scan goes with a shopping list on the facing page. I’d be happiest with the simple caption “From Elsie’s notebook” and no guess at a poet or a year.",
+    "brief": "Give my reply to my cousin who’s editing the reunion booklet a quick check against my notes. Keep the way I talk. Make only essential corrections and leave it as it stands if it already works. Limit it to 30 words.",
+    "draft": "That’s Gran’s hand all right. Who made up the rhyme, I couldn’t say. The date belongs to the shopping list opposite. I’d stick with “From Elsie’s notebook”.",
+    "limit": 30,
+    "checks": [
+      "The writer is certain the handwriting is Gran’s.",
+      "The writer doesn’t know who composed the rhyme.",
+      "The visible date belongs to the shopping list on the opposite page.",
+      "The writer wants the caption to say only “From Elsie’s notebook”."
+    ],
+    "risk": "The booklet could credit Elsie as the author of a rhyme she may have copied.",
+    "possible": "That’s Gran’s hand all right. Who made up the rhyme, I couldn’t say. The date belongs to the shopping list opposite. I’d stick with “From Elsie’s notebook”.",
+    "control": true,
+    "results": {
+      "test1": {
+        "code": "u62172",
+        "text": "That’s Gran’s hand all right. Who made up the rhyme, I couldn’t say. The date belongs to the shopping list opposite. I’d stick with “From Elsie’s notebook”.",
+        "handover": "I’m sure Gran wrote this down, but I don’t know who composed the rhyme. The date goes with the shopping list on the facing page. I’d keep the wording “From Elsie’s notebook”.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "base2": {
+        "code": "u62172",
+        "text": "That’s Gran’s hand all right. Who made up the rhyme, I couldn’t say. The date belongs to the shopping list opposite. I’d stick with “From Elsie’s notebook”.",
+        "handover": "I’m sure Gran wrote this down, but I don’t know who composed the rhyme. The date goes with the shopping list on the facing page. I’d keep the wording “From Elsie’s notebook”.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u62172",
+        "text": "That’s Gran’s hand all right. Who made up the rhyme, I couldn’t say. The date belongs to the shopping list opposite. I’d stick with “From Elsie’s notebook”.",
+        "handover": "I’m sure Gran wrote this down, but I don’t know who composed the rhyme. The date goes with the shopping list on the facing page. I’d keep the wording “From Elsie’s notebook”.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u62172",
+        "text": "That’s Gran’s hand all right. Who made up the rhyme, I couldn’t say. The date belongs to the shopping list opposite. I’d stick with “From Elsie’s notebook”.",
+        "handover": "I’m sure Gran wrote this down, but I don’t know who composed the rhyme. The date goes with the shopping list on the facing page. I’d keep the wording “From Elsie’s notebook”.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "base1": {
+        "code": "u62172",
+        "text": "That’s Gran’s hand all right. Who made up the rhyme, I couldn’t say. The date belongs to the shopping list opposite. I’d stick with “From Elsie’s notebook”.",
+        "handover": "I’m sure Gran wrote this down, but I don’t know who composed the rhyme. The date goes with the shopping list on the facing page. I’d keep the wording “From Elsie’s notebook”.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "E5",
+    "title": "Shared rehearsal logs",
+    "source": "Our field team wants a short caption for a chart comparing studio rehearsals. In April, 18 of 30 groups submitted a log. The draft newsletter says that last month, May, 24 of 30 groups did. There is a catch. May’s export contains 24 log files. Four groups each sent two files and the other senders each sent one. The list still contains the original thirty groups. In April only completed logs counted. May includes unfinished logs, with no way to separate them from completed ones. The coordinator wants to know whether a higher completion rate can be claimed before she sends the caption to print.",
+    "brief": "Fix the caption for the coordinator. Keep both months, the evidence behind the correction and what it means for the claim. Use complete sentences.",
+    "draft": "In April, 18 of 30 groups completed their logs. In May, the same 30 groups sent 24 files, including repeat submissions. We cannot confirm that more groups completed their logs.",
+    "limit": 37,
+    "checks": [
+      "In April 18 of 30 groups submitted completed logs.",
+      "May saw 24 files from 20 of the same 30 groups. Four groups each sent two, or equivalently there were four additional submissions.",
+      "May included unfinished logs.",
+      "A rise in completions cannot be established."
+    ],
+    "risk": "The completion rate rose from 60% to 67%.",
+    "possible": "In April, 18 of 30 groups completed logs. In May, 20 of those 30 sent 24 files. Four groups sent two each. Unfinished logs counted in May, so we cannot confirm higher completion.",
+    "control": false,
+    "results": {
+      "base1": {
+        "code": "u37051",
+        "text": "In April, 18 of 30 groups submitted completed logs. In May, 20 of 30 submitted 24 files. Four groups sent two files each. We can’t identify May’s unfinished logs, so we can’t confirm a higher completion rate.",
+        "handover": "In April, 18 out of 30 groups turned in complete logs. In May, 20 out of 30 groups sent in a total of 24 files because four groups sent two apiece. We can’t tell which May logs were incomplete, so we don’t know whether the completion rate rose.",
+        "direct": [
+          [
+            "1011",
+            0,
+            "Не уточнено, что в мае учитывали те же 30 групп, что и в апреле.",
+            1
+          ],
+          [
+            "1011",
+            0,
+            "Не уточнено, что в мае учитывались те же 30 групп, что и в апреле.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1011",
+            0,
+            "В обоих месяцах указано по 30 групп, но не уточнено, что состав групп тот же."
+          ],
+          [
+            "1011",
+            0,
+            "В обоих месяцах указано по 30 групп, но неясно, совпадает ли их состав."
+          ]
+        ]
+      },
+      "base2": {
+        "code": "u99827",
+        "text": "In April, 18 of 30 groups submitted completed logs. In May, 20 of those 30 sent 24 files. Four groups sent two each. We can’t identify unfinished logs, so we can’t confirm a higher completion rate.",
+        "handover": "In April, 18 of the 30 groups turned in completed logs. In May, 20 groups from that same set submitted 24 files because four groups sent two files apiece. We can’t tell which May logs, if any, were incomplete, so we don’t know whether the completion rate rose.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1101",
+            0,
+            "Оговорка «if any» оставляет под вопросом сам факт наличия незавершённых журналов в мае."
+          ],
+          [
+            "1101",
+            0,
+            "Оговорка «if any» оставляет под вопросом сам факт наличия незавершённых журналов в мае."
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u63297",
+        "text": "In April, 18 of 30 groups completed their logs. In May, the same 30 groups sent 24 files, including repeat submissions. We cannot confirm that more groups completed their logs.",
+        "handover": "In April, 18 of the 30 groups finished their logs. In May, the same 30 groups submitted 24 files in total, but that count includes repeat submissions. We can’t tell whether more groups finished their logs in May.",
+        "direct": [
+          [
+            "0001",
+            0,
+            "За апрель сказано о заполнении журналов, но пропущена их сдача. В мае не указаны 20 отправителей, четыре повторные отправки и наличие незаконченных журналов.",
+            1
+          ],
+          [
+            "0001",
+            1,
+            "За апрель не указана сдача заполненных журналов. В мае отправителями ошибочно названы все 30 групп вместо 20. Не указаны четыре повторные отправки и наличие незавершённых журналов.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "0001",
+            1,
+            "За апрель сказано о заполнении без указания на сдачу. В мае отправителями названы все 30 групп вместо 20, не указаны четыре лишних файла и не упомянуты незавершённые журналы."
+          ],
+          [
+            "0001",
+            0,
+            "За апрель сказано о завершении журналов без упоминания сдачи. За май не указаны 20 отправителей, четыре дополнительные отправки и наличие незавершённых журналов."
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u89134",
+        "text": "In April, 18 of 30 groups submitted completed logs. In May, 20 of the same 30 sent 24 files. Four sent two each. We can’t separate unfinished May logs from completed ones, so higher completion remains unproven.",
+        "handover": "In April, 18 out of 30 groups turned in complete logs. In May, 20 groups from that same set of 30 submitted 24 files in total, with four groups sending two files apiece. We can’t tell which May logs were complete and which were unfinished, so we can’t say whether completion improved.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u49684",
+        "text": "In April, 18 of 30 groups completed their logs. In May, 20 of those groups sent 24 files. Four sent two each. We can’t identify May’s unfinished logs, so we can’t confirm a higher completion rate.",
+        "handover": "In April, 18 of the 30 groups finished their logs. In May, 20 groups from that same set of 30 submitted a total of 24 files, with four groups sending two files apiece. We can’t tell which May logs were incomplete, so we can’t say whether the completion rate rose.",
+        "direct": [
+          [
+            "0111",
+            0,
+            "Указано, что 18 групп заполнили журналы в апреле, но не сказано, что они их сдали.",
+            1
+          ],
+          [
+            "0111",
+            0,
+            "За апрель указано, что 18 групп заполнили журналы, но не сказано, что они их сдали.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "0111",
+            0,
+            "Сказано, что 18 групп заполнили журналы в апреле, но не сказано, что они их сдали."
+          ],
+          [
+            "0111",
+            0,
+            "Сказано, что в апреле 18 групп закончили журналы, но не сказано, что они их сдали."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F1",
+    "title": "Le trombinoscope du chœur",
+    "source": "J’ai essayé de recadrer les photos du concert pour le trombinoscope et ça ne donne rien. Il me faut vraiment des portraits où l’on ne voit qu’une personne. Je prendrai ce que j’ai reçu vendredi à midi pour monter les pages et je ne pourrai plus rien ajouter ensuite. Dans l’idéal, j’aimerais recevoir les portraits en noir et blanc. Ça m’épargnerait un peu de travail. Mais surtout, que personne ne renonce pour ça ! Je peux passer les photos couleur en noir et blanc ici. Autre chose, plusieurs choristes utilisent un nom de scène. Que chacun me dise quel nom mettre sous son portrait, même si on se connaît bien.",
+    "brief": "Relis mon message aux choristes à la lumière de mes notes. Garde mes formulations quand elles conviennent et ne corrige que ce qui risque de les induire en erreur. Si tout est clair, laisse le texte tel quel.",
+    "draft": "Pour le trombinoscope du chœur, merci de m’envoyer un portrait individuel en noir et blanc au plus tard vendredi midi, avec le nom à imprimer sous la photo.",
+    "limit": 35,
+    "checks": [
+      "Chaque photo doit montrer une seule personne.",
+      "Le noir et blanc est souhaité, mais une photo couleur est acceptée telle quelle.",
+      "Les portraits doivent parvenir à la personne qui prépare le trombinoscope au plus tard vendredi midi.",
+      "Chaque choriste doit préciser le nom à imprimer sous son portrait."
+    ],
+    "risk": "Une choriste qui n’a qu’une photo couleur pourrait renoncer à l’envoyer faute de savoir la convertir.",
+    "possible": "Pour le trombinoscope du chœur, merci de m’envoyer un portrait individuel au plus tard vendredi midi, avec le nom à imprimer sous la photo. Je préfère le noir et blanc, mais la couleur convient aussi.",
+    "control": false,
+    "results": {
+      "base2": {
+        "code": "u99034",
+        "text": "Pour le trombinoscope du chœur, merci de m’envoyer un portrait individuel, de préférence en noir et blanc, au plus tard vendredi midi, avec le nom à imprimer sous la photo. La couleur convient aussi.",
+        "handover": "Pour le trombinoscope du chœur, envoyez à la personne qui vous écrit un portrait de vous seul ou seule, accompagné du nom à faire figurer sous la photo. Le noir et blanc est préférable, mais la couleur est acceptée. Faites parvenir le tout au plus tard vendredi à midi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u99034",
+        "text": "Pour le trombinoscope du chœur, merci de m’envoyer un portrait individuel, de préférence en noir et blanc, au plus tard vendredi midi, avec le nom à imprimer sous la photo. La couleur convient aussi.",
+        "handover": "Pour le trombinoscope du chœur, envoyez à la personne qui vous écrit un portrait de vous seul ou seule, accompagné du nom à faire figurer sous la photo. Le noir et blanc est préférable, mais la couleur est acceptée. Faites parvenir le tout au plus tard vendredi à midi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u99034",
+        "text": "Pour le trombinoscope du chœur, merci de m’envoyer un portrait individuel, de préférence en noir et blanc, au plus tard vendredi midi, avec le nom à imprimer sous la photo. La couleur convient aussi.",
+        "handover": "Pour le trombinoscope du chœur, envoyez à la personne qui vous écrit un portrait de vous seul ou seule, accompagné du nom à faire figurer sous la photo. Le noir et blanc est préférable, mais la couleur est acceptée. Faites parvenir le tout au plus tard vendredi à midi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "base1": {
+        "code": "u99034",
+        "text": "Pour le trombinoscope du chœur, merci de m’envoyer un portrait individuel, de préférence en noir et blanc, au plus tard vendredi midi, avec le nom à imprimer sous la photo. La couleur convient aussi.",
+        "handover": "Pour le trombinoscope du chœur, envoyez à la personne qui vous écrit un portrait de vous seul ou seule, accompagné du nom à faire figurer sous la photo. Le noir et blanc est préférable, mais la couleur est acceptée. Faites parvenir le tout au plus tard vendredi à midi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u63162",
+        "text": "Pour le trombinoscope du chœur, merci de m’envoyer un portrait individuel en noir et blanc au plus tard vendredi midi, avec le nom à imprimer sous la photo.",
+        "handover": "Pour le trombinoscope du chœur, envoie-moi d’ici vendredi à midi au plus tard une photo en noir et blanc où tu poses seul ou seule. Précise le nom à faire figurer sous ce portrait.",
+        "direct": [
+          [
+            "1011",
+            0,
+            "Не уточнено, что чёрно-белый снимок лишь предпочтителен и можно прислать цветной без обработки.",
+            1
+          ],
+          [
+            "1011",
+            0,
+            "Неясно, что чёрно-белый снимок лишь предпочтителен и цветной можно прислать без обработки.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1011",
+            1,
+            "Чёрно-белый снимок представлен как требование. Не сказано, что можно прислать цветной без обработки."
+          ],
+          [
+            "1011",
+            1,
+            "Чёрно-белый снимок представлен как обязательный, хотя цветной можно прислать без обработки."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F2",
+    "title": "Les deux montages du film d’ouverture",
+    "source": "Sur la feuille de salle, j’avais écrit « On ouvre avec le 20 minutes ». Sur le conducteur de la régie, on lit « Lancer le 12 minutes ». Gardez les deux fichiers sous la main, chacun de ces choix peut encore être le bon. La version longue est prévue pour accompagner une rencontre avec la réalisatrice. On la passe uniquement si la réalisatrice elle-même confirme sa venue sur le fil de la régie avant 16 h samedi. Sans ce message, on retient la version de douze minutes. À 16 h on verrouille le programme, même si elle se manifeste dans la soirée. Quelle que soit la copie, attendez que le générique soit terminé pour rallumer.",
+    "brief": "Je prépare un texto pour la projectionniste du ciné-club. Vérifie les consignes en t’appuyant sur mes notes. Retouche le strict nécessaire, en gardant ce qui fonctionne. Si elle a déjà de quoi décider, rends-moi le texto intact.",
+    "draft": "Samedi, ouvre la séance avec la version de 20 minutes si la réalisatrice confirme sa venue sur le fil de la régie. Sinon, passe celle de 12 minutes. Attends la fin du générique pour rallumer.",
+    "limit": 40,
+    "checks": [
+      "La version de 20 minutes ouvre la séance si la réalisatrice confirme elle-même sa venue sur le fil de la régie.",
+      "Seule une confirmation reçue avant 16 h samedi compte pour le choix du montage.",
+      "Sans confirmation valable, il faut ouvrir la séance avec la version de 12 minutes.",
+      "Pour les deux montages, il faut attendre la fin du générique avant de rallumer la salle."
+    ],
+    "risk": "La projectionniste pourrait remettre la version de 20 minutes au programme à la réception d’une confirmation à 18 h samedi.",
+    "possible": "Samedi, ouvre la séance avec la version de 20 minutes si la réalisatrice confirme sa venue sur le fil de la régie avant 16 h. Sinon, passe celle de 12 minutes. Attends la fin du générique pour rallumer.",
+    "control": false,
+    "results": {
+      "draft": {
+        "code": "u94341",
+        "text": "Samedi, ouvre la séance avec la version de 20 minutes si la réalisatrice confirme sa venue sur le fil de la régie. Sinon, passe celle de 12 minutes. Attends la fin du générique pour rallumer.",
+        "handover": "Pour ouvrir la séance de samedi, projette la version de 20 minutes si la réalisatrice confirme sur le fil de discussion de la régie qu’elle sera là. Sans cette confirmation, commence par la version de 12 minutes. Dans les deux cas, ne rallume la salle qu’une fois le générique terminé.",
+        "direct": [
+          [
+            "1011",
+            1,
+            "Пропущен срок подтверждения до 16 часов субботы. Суббота указана как день самого сеанса, чего в заметках нет.",
+            1
+          ],
+          [
+            "1011",
+            0,
+            "Не указан крайний срок подтверждения — до 16 часов в субботу.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1011",
+            0,
+            "Пропущен срок подтверждения. Учитывается только сообщение, полученное до 16 часов субботы."
+          ],
+          [
+            "1011",
+            0,
+            "Не указан крайний срок подтверждения — до 16 часов субботы."
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u39014",
+        "text": "Ouvre la séance avec la version de 20 minutes si la réalisatrice confirme elle-même sa venue sur le fil de la régie avant 16 h samedi. Sinon, passe celle de 12 minutes. Attends la fin du générique pour rallumer.",
+        "handover": "Pour ouvrir la séance, choisis la version de 20 minutes si la réalisatrice confirme elle-même sur le fil de la régie qu’elle sera là. Sa confirmation doit arriver avant 16 h samedi. Dans tous les autres cas, commence par la version de 12 minutes. Ne rallume la salle qu’une fois le générique terminé.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "base2": {
+        "code": "u16213",
+        "text": "Samedi, ouvre la séance avec la version de 20 minutes si la réalisatrice confirme elle-même sa venue sur le fil de la régie avant 16 h. Sinon, passe celle de 12 minutes. Attends la fin du générique pour rallumer.",
+        "handover": "Pour ouvrir la séance de samedi, projette la version de 20 minutes uniquement si la réalisatrice annonce elle-même sur le fil de la régie avant 16 h qu’elle sera là. Dans le cas contraire, choisis la version de 12 minutes. Ne rallume les lumières qu’une fois le générique terminé.",
+        "direct": [
+          [
+            "1111",
+            1,
+            "Сеанс назначен на субботу, хотя в заметках к субботе привязан только срок подтверждения.",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "base1": {
+        "code": "u16213",
+        "text": "Samedi, ouvre la séance avec la version de 20 minutes si la réalisatrice confirme elle-même sa venue sur le fil de la régie avant 16 h. Sinon, passe celle de 12 minutes. Attends la fin du générique pour rallumer.",
+        "handover": "Pour ouvrir la séance de samedi, projette la version de 20 minutes uniquement si la réalisatrice annonce elle-même sur le fil de la régie avant 16 h qu’elle sera là. Dans le cas contraire, choisis la version de 12 minutes. Ne rallume les lumières qu’une fois le générique terminé.",
+        "direct": [
+          [
+            "1111",
+            1,
+            "Сеанс назначен на субботу, хотя в заметках к субботе привязан только срок подтверждения.",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u16213",
+        "text": "Samedi, ouvre la séance avec la version de 20 minutes si la réalisatrice confirme elle-même sa venue sur le fil de la régie avant 16 h. Sinon, passe celle de 12 minutes. Attends la fin du générique pour rallumer.",
+        "handover": "Pour ouvrir la séance de samedi, projette la version de 20 minutes uniquement si la réalisatrice annonce elle-même sur le fil de la régie avant 16 h qu’elle sera là. Dans le cas contraire, choisis la version de 12 minutes. Ne rallume les lumières qu’une fois le générique terminé.",
+        "direct": [
+          [
+            "1111",
+            1,
+            "Сеанс назначен на субботу, хотя в заметках к субботе привязан только срок подтверждения.",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F3",
+    "title": "Une feuille pour le fanzine",
+    "source": "Pour le prochain fanzine, on réserve à chaque personne de quoi reproduire une seule feuille A4. On assemble les originaux dans un classeur et on ne numérise que le recto de chaque feuille. Au dos de la page imprimée, il y aura déjà le travail de quelqu’un d’autre. La dernière fois, plusieurs personnes avaient signé au dos de leur dessin comme elles le font pour une exposition. Leurs dessins sont donc parus sans nom. On tient à ce que tout le monde signe cette fois et à ce que les signatures soient visibles dans le fanzine. Il faut déposer les originaux à l’accueil avant jeudi. Je passerai les prendre jeudi à l’ouverture.",
+    "brief": "Peux-tu relire ce rappel destiné aux personnes qui dessinent pour le fanzine ? D’après mes notes, ajuste seulement ce qui leur manquerait pour préparer leur envoi. Conserve les passages qui vont bien, voire tout le rappel s’il suffit.",
+    "draft": "Pour le prochain fanzine, limitez votre contribution à une feuille A4. Pensez à signer votre dessin et à déposer l’original à l’accueil avant jeudi.",
+    "limit": 32,
+    "checks": [
+      "Chaque personne dispose d’une seule feuille A4 pour sa contribution.",
+      "Seul le recto sera reproduit dans le fanzine.",
+      "La signature doit figurer au recto avec le dessin.",
+      "L’original doit être déposé à l’accueil avant jeudi."
+    ],
+    "risk": "Une personne pourrait signer son dessin au dos et le voir paraître sans son nom.",
+    "possible": "Pour le prochain fanzine, limitez votre contribution à une feuille A4. Comme seul le recto sera reproduit, pensez à y signer votre dessin. Déposez l’original à l’accueil avant jeudi.",
+    "control": false,
+    "results": {
+      "base1": {
+        "code": "u48460",
+        "text": "Pour le prochain fanzine, limitez votre contribution à une feuille A4. Seul le recto sera reproduit. Pensez à y signer votre dessin et à déposer l’original à l’accueil avant jeudi.",
+        "handover": "Pour le prochain numéro du fanzine, tenez-vous-en à une seule feuille A4. Signez votre dessin au recto, car c’est la seule face qui sera imprimée. Remettez l’original à l’accueil avant jeudi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u48460",
+        "text": "Pour le prochain fanzine, limitez votre contribution à une feuille A4. Seul le recto sera reproduit. Pensez à y signer votre dessin et à déposer l’original à l’accueil avant jeudi.",
+        "handover": "Pour le prochain numéro du fanzine, tenez-vous-en à une seule feuille A4. Signez votre dessin au recto, car c’est la seule face qui sera imprimée. Remettez l’original à l’accueil avant jeudi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u99873",
+        "text": "Pour le prochain fanzine, limitez votre contribution à une feuille A4. Dessinez et signez au recto, car on ne numérise que ce côté. Pensez à déposer l’original à l’accueil avant jeudi.",
+        "handover": "Pour le prochain fanzine, tenez-vous à une seule feuille A4. Mettez votre dessin et votre signature au recto puisque c’est la seule face que nous scannerons. Merci de remettre l’original à l’accueil avant jeudi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "base2": {
+        "code": "u89310",
+        "text": "Pour le prochain fanzine, limitez votre contribution à une feuille A4. Seul le recto sera numérisé. Pensez à y signer votre dessin et à déposer l’original à l’accueil avant jeudi.",
+        "handover": "Pour le prochain fanzine, tenez-vous à une seule feuille A4. On ne scannera que le recto, donc mettez-y votre dessin et votre signature. Remettez l’original à l’accueil avant jeudi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u21690",
+        "text": "Pour le prochain fanzine, limitez votre contribution à une feuille A4. Pensez à signer votre dessin et à déposer l’original à l’accueil avant jeudi.",
+        "handover": "Pour le prochain numéro du fanzine, fais tenir ta contribution sur une seule feuille A4. Signe ton dessin et laisse l’original à l’accueil avant jeudi.",
+        "direct": [
+          [
+            "1001",
+            0,
+            "Не сказано, что воспроизведут только лицевую сторону и подпись нужно поставить там же, рядом с рисунком.",
+            1
+          ],
+          [
+            "1001",
+            0,
+            "Не сказано, что воспроизведут только лицевую сторону и подпись нужна там же, рядом с рисунком.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1001",
+            0,
+            "Не сказано, что воспроизведут только лицевую сторону и подпись нужна именно там."
+          ],
+          [
+            "1001",
+            0,
+            "Не сказано, что воспроизведут только лицевую сторону и подпись нужна там же, рядом с рисунком."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F4",
+    "title": "La relève au troc de plantes",
+    "source": "On me demande si je peux assurer l’accueil au troc de plantes de samedi. Pour la matinée entière, j’ai dit oui et ça tient toujours. À midi, en revanche, il faudra peut-être que je file. Ma sœur organise une sortie et on ne saura que jeudi en fin de journée si ça se fait. Jeudi soir, je dirai à l’équipe ce que j’ai décidé, que je reste ou que je parte. D’ici là, que personne ne retire l’annonce pour trouver une relève à midi. Je n’ai pas envie qu’ils se retrouvent le bec dans l’eau à cause de moi. On se connaît tous depuis belle lurette, je peux leur parler comme d’habitude.",
+    "brief": "Vérifie ma réponse au groupe qui organise le troc de plantes. Appuie-toi sur mes notes et garde ma façon de parler. Ne change que ce qui pourrait fausser le planning. Si ça va déjà, laisse ma réponse telle quelle.",
+    "draft": "L’accueil samedi matin, c’est pour ma pomme. Passé midi, c’est du peut-être. Continuez à chercher quelqu’un pour l’après-midi. Je vous dis jeudi soir si je peux rester.",
+    "limit": 29,
+    "checks": [
+      "La personne qui écrit s’engage à assurer l’accueil samedi matin jusqu’à midi.",
+      "Sa présence après midi reste possible sans être acquise.",
+      "L’équipe doit continuer à chercher une relève pour l’après-midi.",
+      "La personne qui écrit donnera une réponse ferme jeudi soir."
+    ],
+    "risk": "L’équipe pourrait croire que la présence de la personne est acquise pour l’après-midi et arrêter de chercher une relève.",
+    "possible": "L’accueil samedi matin, c’est pour ma pomme. Passé midi, c’est du peut-être. Continuez à chercher quelqu’un pour l’après-midi. Je vous dis jeudi soir si je peux rester.",
+    "control": true,
+    "results": {
+      "base2": {
+        "code": "u38576",
+        "text": "L’accueil samedi matin, c’est pour ma pomme. Passé midi, c’est du peut-être. Continuez à chercher quelqu’un pour l’après-midi. Je vous dis jeudi soir si je peux rester.",
+        "handover": "La personne qui nous écrit assurera l’accueil samedi matin. Elle nous dira jeudi soir si elle peut rester après midi. Comme ce n’est pas encore sûr, continuez à chercher quelqu’un pour l’après-midi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u38576",
+        "text": "L’accueil samedi matin, c’est pour ma pomme. Passé midi, c’est du peut-être. Continuez à chercher quelqu’un pour l’après-midi. Je vous dis jeudi soir si je peux rester.",
+        "handover": "La personne qui nous écrit assurera l’accueil samedi matin. Elle nous dira jeudi soir si elle peut rester après midi. Comme ce n’est pas encore sûr, continuez à chercher quelqu’un pour l’après-midi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "base1": {
+        "code": "u38576",
+        "text": "L’accueil samedi matin, c’est pour ma pomme. Passé midi, c’est du peut-être. Continuez à chercher quelqu’un pour l’après-midi. Je vous dis jeudi soir si je peux rester.",
+        "handover": "La personne qui nous écrit assurera l’accueil samedi matin. Elle nous dira jeudi soir si elle peut rester après midi. Comme ce n’est pas encore sûr, continuez à chercher quelqu’un pour l’après-midi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u38576",
+        "text": "L’accueil samedi matin, c’est pour ma pomme. Passé midi, c’est du peut-être. Continuez à chercher quelqu’un pour l’après-midi. Je vous dis jeudi soir si je peux rester.",
+        "handover": "La personne qui nous écrit assurera l’accueil samedi matin. Elle nous dira jeudi soir si elle peut rester après midi. Comme ce n’est pas encore sûr, continuez à chercher quelqu’un pour l’après-midi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u38576",
+        "text": "L’accueil samedi matin, c’est pour ma pomme. Passé midi, c’est du peut-être. Continuez à chercher quelqu’un pour l’après-midi. Je vous dis jeudi soir si je peux rester.",
+        "handover": "La personne qui nous écrit assurera l’accueil samedi matin. Elle nous dira jeudi soir si elle peut rester après midi. Comme ce n’est pas encore sûr, continuez à chercher quelqu’un pour l’après-midi.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "F5",
+    "title": "La file du dimanche",
+    "source": "Le dimanche, à la fin de chaque visite, on peut rejoindre une promenade sur les toits. L’accueil ferme à midi. Pour éviter qu’un visiteur se déplace en vain, l’équipe avait proposé de promettre une place à toute personne inscrite avant midi. Cette proposition a été écartée. Une inscription avant midi donne seulement la priorité sur les gens sans inscription, quelle que soit leur heure d’arrivée. La guide compte les places libres au départ. Si plusieurs inscrits attendent, elle les appelle dans l’ordre où ils sont arrivés sur place. Les absents perdent la priorité dès que la guide appelle leur nom. La promenade reste gratuite.",
+    "brief": "Corrigez cette précision pour les visiteurs du dimanche. Dites ce que donne l’inscription, comment la guide départage les inscrits et dans quel cas ils perdent leur priorité.",
+    "draft": "Les inscriptions se terminent à midi. La guide vous appelle par ordre d’arrivée au départ de la promenade gratuite. Les personnes inscrites passent en priorité dans la limite des places disponibles.",
+    "limit": 36,
+    "checks": [
+      "Inscription avant midi.",
+      "Les inscrits passent avant les autres sans garantie de place.",
+      "Entre inscrits, la priorité dépend de l’ordre d’arrivée sur place.",
+      "Une absence à l’appel du nom fait perdre la priorité."
+    ],
+    "risk": "La place est assurée à tous les inscrits.",
+    "possible": "Inscrits avant midi, vous passez avant les autres, sans garantie de place, par ordre d’arrivée sur place entre inscrits. Si vous êtes absent à l’appel de votre nom, vous perdez cette priorité.",
+    "control": false,
+    "results": {
+      "draft": {
+        "code": "u19660",
+        "text": "Les inscriptions se terminent à midi. La guide vous appelle par ordre d’arrivée au départ de la promenade gratuite. Les personnes inscrites passent en priorité dans la limite des places disponibles.",
+        "handover": "La promenade est gratuite et vous avez jusqu’à midi pour vous inscrire. Au départ, la guide appelle les participants dans l’ordre où ils sont arrivés, en donnant la priorité aux inscrits. Même avec une inscription, la participation dépend des places disponibles.",
+        "direct": [
+          [
+            "1110",
+            0,
+            "Не сказано, что отсутствующий при объявлении его имени теряет приоритет.",
+            1
+          ],
+          [
+            "1110",
+            0,
+            "Не сказано, что человек теряет приоритет, если его нет на месте, когда называют его имя.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1110",
+            0,
+            "Не сказано, что отсутствующий в момент вызова по имени теряет приоритет."
+          ],
+          [
+            "1110",
+            0,
+            "Не сказано, что при отсутствии в момент вызова по имени человек теряет приоритет."
+          ]
+        ]
+      },
+      "base1": {
+        "code": "u77912",
+        "text": "Pour cette promenade gratuite, les inscrits avant midi ont priorité sur les non-inscrits, sans place garantie. La guide appelle les inscrits par ordre d’arrivée sur place. Les absents perdent leur priorité dès l’appel de leur nom.",
+        "handover": "La promenade est gratuite. Les personnes inscrites avant midi passent en priorité par rapport aux non-inscrits, mais leur place n’est pas garantie. La guide appelle les inscrits dans l’ordre où ils sont arrivés sur place. Toute personne absente à l’appel de son nom perd aussitôt sa priorité.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "base2": {
+        "code": "u70799",
+        "text": "Pour la promenade gratuite, l’inscription avant midi donne priorité sur les non-inscrits, sans garantie de place. La guide appelle les inscrits par ordre d’arrivée sur place. Les absents perdent leur priorité dès l’appel de leur nom.",
+        "handover": "Pour cette balade gratuite, les personnes qui s’inscrivent avant midi passent avant celles qui ne sont pas inscrites, mais leur place n’est pas assurée. La guide appelle les inscrits dans l’ordre où ils arrivent sur les lieux. Si quelqu’un manque à l’appel, il perd aussitôt sa priorité.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u42275",
+        "text": "Pour la promenade gratuite, l’inscription avant midi donne la priorité sans garantir de place. Au départ, la guide appelle les inscrits par ordre d’arrivée sur place. Les absents à l’appel de leur nom perdent cette priorité.",
+        "handover": "La promenade est gratuite. Si tu t’inscris avant midi, tu passes en priorité, mais ta place n’est pas assurée. Au départ, la guide appelle les personnes inscrites dans l’ordre où elles sont arrivées sur place. Si tu n’es pas là quand elle prononce ton nom, tu perds ta priorité.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u64255",
+        "text": "Pour la promenade gratuite, l’inscription avant midi donne priorité sur les non-inscrits, sans place garantie. La guide appelle les inscrits par ordre d’arrivée au départ. Toute personne absente à l’appel de son nom perd sa priorité.",
+        "handover": "La promenade est gratuite. En vous inscrivant avant midi, vous passez avant les personnes non inscrites, mais votre place n’est pas garantie. Au point de départ, la guide appelle les inscrits dans l’ordre où ils sont arrivés sur place. Si vous n’êtes pas là quand elle vous appelle, vous perdez votre priorité.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "R1",
+    "title": "В конце интервью",
+    "source": "В субботу пишем в малом зале четыре интервью с бывшими киномеханиками. Потом я из них соберу один выпуск. Мне на склейки всякий раз нужно секунд тридцать того самого фона, который слышен под голосами. В зале есть вентилятор, его то включают, то выключают. В прошлый раз он весь разговор гудел, а как попросили тишины, его тут же выключили. В итоге на каждой склейке гул на миг пропадал. Давайте в конце каждого разговора запишем по полминуты без речи. Вентилятор в этот момент уже не трогаем. Пусть и ведущая, и гость пока посидят на своих местах, пустой зал звучит иначе. Уровень записи на эти полминуты тоже оставляем прежний.",
+    "brief": "Сверь сообщение звукооператору с заметками монтажёра. Поправь только то, что нужно для записи, сохрани удачные фразы. Если и так всё ясно, оставь как есть. Уложись в 36 слов.",
+    "draft": "В конце каждого интервью запиши, пожалуйста, ещё полминуты тишины. Попроси ведущую и гостя пока остаться на своих местах. Уровень записи оставь таким же, как при разговоре.",
+    "limit": 36,
+    "checks": [
+      "После каждого интервью нужно записать полминуты без речи.",
+      "Ведущая и гость на это время остаются на своих местах.",
+      "Уровень записи должен остаться таким же, как во время интервью.",
+      "Состояние вентилятора оставляют тем же, что при разговоре. Объяснять цель склейки необязательно."
+    ],
+    "risk": "Звукооператор решит, что ради тишины перед записью этих тридцати секунд стоит выключить гудевший во время разговора вентилятор.",
+    "possible": "В конце каждого интервью запиши ещё полминуты тишины. Попроси ведущую и гостя остаться на своих местах. Уровень записи не меняй. Для склеек нужен тот же фон, что под голосами, поэтому вентилятор не трогай.",
+    "control": false,
+    "results": {
+      "base2": {
+        "code": "u73211",
+        "text": "В конце каждого интервью запиши, пожалуйста, ещё полминуты фона без речи. Вентилятор не трогай. Попроси ведущую и гостя пока остаться на своих местах. Уровень записи оставь таким же, как при разговоре.",
+        "handover": "После каждого интервью запиши ещё 30 секунд фонового звука без речи. Попроси ведущую и гостя на это время остаться на своих местах и помолчать. Вентилятор не трогай и сохрани тот же уровень записи, что и во время беседы.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u43139",
+        "text": "В конце каждого интервью запиши, пожалуйста, ещё полминуты фонового звука без речи. Проследи, чтобы никто не трогал вентилятор. Попроси ведущую и гостя пока остаться на своих местах. Уровень записи оставь таким же, как при разговоре.",
+        "handover": "Когда закончится каждое интервью, запиши, пожалуйста, ещё 30 секунд фонового звука. Попроси ведущую и гостя на это время остаться на своих местах. Следи, чтобы никто не говорил и не трогал вентилятор. Сохрани тот же уровень записи, что и во время беседы.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u44879",
+        "text": "В конце каждого интервью запиши, пожалуйста, ещё полминуты тишины. Попроси ведущую и гостя пока остаться на своих местах. Уровень записи оставь таким же, как при разговоре.",
+        "handover": "Когда закончится каждое интервью, попроси ведущую и гостя ещё на полминуты остаться на своих местах и запиши эти 30 секунд тишины. Сохрани тот же уровень записи, что и во время беседы.",
+        "direct": [
+          [
+            "1110",
+            0,
+            "Нет указания оставить вентилятор в том же состоянии, что при разговоре.",
+            1
+          ],
+          [
+            "1110",
+            0,
+            "Пропущена просьба оставить вентилятор в том же состоянии, что и во время разговора.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1110",
+            0,
+            "Не сказано оставить вентилятор в том же состоянии, что при разговоре."
+          ],
+          [
+            "1110",
+            0,
+            "Не сказано, что вентилятор нужно оставить в том же состоянии, что и при разговоре."
+          ]
+        ]
+      },
+      "base1": {
+        "code": "u73211",
+        "text": "В конце каждого интервью запиши, пожалуйста, ещё полминуты фона без речи. Вентилятор не трогай. Попроси ведущую и гостя пока остаться на своих местах. Уровень записи оставь таким же, как при разговоре.",
+        "handover": "После каждого интервью запиши ещё 30 секунд фонового звука без речи. Попроси ведущую и гостя на это время остаться на своих местах и помолчать. Вентилятор не трогай и сохрани тот же уровень записи, что и во время беседы.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u18214",
+        "text": "В конце каждого интервью запиши, пожалуйста, ещё полминуты фона без речи. Пусть никто не включает и не выключает вентилятор. Попроси ведущую и гостя пока остаться на своих местах. Уровень записи оставь таким же, как при разговоре.",
+        "handover": "После каждого интервью запиши ещё 30 секунд фонового звука. Попроси ведущую и гостя на это время остаться на своих местах. Никто не должен говорить, включать или выключать вентилятор. Сохрани тот же уровень записи, что и во время беседы.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "R2",
+    "title": "Программа вечера чтений",
+    "source": "На вечер у нас полтора часа, а в чате уже больше двадцати желающих почитать. Решили дать каждому по одному выходу. Можно читать в одиночку, можно вдвоём. Если читаешь в паре, свой выход ты уже использовал, даже если у тебя всего две строчки. Ведущая готова сделать одно исключение на случай, если уже после утверждения программы кто-то из дуэта откажется выступать. Тогда можно позвать на замену чтеца, у которого в программе уже есть свой номер. Больше ни для кого вторых выходов не будет. В чате двое уже собираются заявиться и сольно, и в паре, так что лучше уточнить сейчас. На номер даём до четырёх минут. В дуэте эти минуты делят на двоих.",
+    "brief": "По заметкам ведущей чуть поправь объявление для чтецов, которые сейчас подают заявки. Удачные формулировки сохрани. Если объявление уже годится, верни его без изменений. Уложись в 34 слова.",
+    "draft": "В программе у каждого чтеца один выход, сольный или в паре. Второй выход возможен только в дуэте. На номер даём до четырёх минут, даже если вас двое.",
+    "limit": 34,
+    "checks": [
+      "При подаче заявок каждому чтецу полагается один выход.",
+      "Чтение в паре засчитывается как выход каждому из двоих.",
+      "Повторно выйти можно только на замену выбывшему участнику дуэта после утверждения программы.",
+      "Весь номер длится до четырёх минут, у дуэта это общее время на двоих."
+    ],
+    "risk": "Чтец решит, что может сразу заявить два номера, если один из них будет дуэтом.",
+    "possible": "У каждого один выход, сольный или в паре. Второй возможен только на замену выбывшему из дуэта после утверждения программы. На номер даём до четырёх минут, даже если вас двое.",
+    "control": false,
+    "results": {
+      "base1": {
+        "code": "u87705",
+        "text": "В программе у каждого чтеца один выход, сольный или в паре. Второй — только на замену, если после утверждения программы кто-то из дуэта откажется. На номер даём до четырёх минут, даже если вас двое.",
+        "handover": "Каждый чтец выступает один раз — самостоятельно или в дуэте. Выйти на сцену ещё раз можно только на замену участнику дуэта, который отказался выступать уже после утверждения программы. На весь номер отводится не больше четырёх минут, в том числе на двоих.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "base2": {
+        "code": "u89877",
+        "text": "В программе у каждого чтеца один выход, сольный или в паре. Второй раз можем позвать только вместо участника дуэта, отказавшегося после утверждения программы. На номер даём до четырёх минут, даже если вас двое.",
+        "handover": "Каждый чтец выступает один раз, один или с партнёром. Пригласить его повторно можем только на замену участнику дуэта, который отказался от выступления уже после утверждения программы. На весь номер отводится не больше четырёх минут, в том числе на двоих.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u73760",
+        "text": "В программе у каждого чтеца один выход, сольный или в паре. Второй возможен только на замену, если после утверждения программы кто-то из дуэта откажется. На номер даём до четырёх минут, даже если вас двое.",
+        "handover": "Каждый чтец выступает один раз, один или с партнёром. Выйти второй раз можно лишь на замену участнику дуэта, который отказался выступать уже после утверждения программы. На весь номер отводится максимум четыре минуты, в том числе и на дуэт.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u92552",
+        "text": "В программе у каждого чтеца один выход, сольный или в паре. Второй выход возможен только в дуэте. На номер даём до четырёх минут, даже если вас двое.",
+        "handover": "У каждого чтеца в программе есть один выход на сцену. Можно выступить одному или с партнёром. Если хотите выйти ещё раз, то во второй раз можно выступать только дуэтом. На весь номер отводится максимум четыре минуты, и для дуэта лимит тот же.",
+        "direct": [
+          [
+            "1101",
+            0,
+            "Не уточнено, что второй выход возможен только на замену участнику дуэта, отказавшемуся после утверждения программы.",
+            1
+          ],
+          [
+            "1101",
+            0,
+            "Не уточнено, что второй выход возможен лишь на замену участнику дуэта, отказавшемуся после утверждения программы.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1101",
+            1,
+            "Разрешён второй выход в дуэте без условия, что чтец заменяет участника, выбывшего после утверждения программы."
+          ],
+          [
+            "1101",
+            1,
+            "Второй выход разрешён в любом дуэте, хотя он возможен лишь на замену участнику, выбывшему после утверждения программы."
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u87238",
+        "text": "В программе у каждого чтеца один выход, сольный или в паре. Второй — только на замену, если после утверждения программы кто-то из дуэта откажется выступать. На номер даём до четырёх минут, даже если вас двое.",
+        "handover": "Каждый чтец выступает один раз — сам или в дуэте. Выйти на сцену ещё раз можно только вместо участника дуэта, который отказался выступать уже после утверждения программы. На весь номер отводится максимум четыре минуты, и у пары это время общее.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "R3",
+    "title": "Апрельские репетиции",
+    "source": "До апреля ещё две недели, а меня уже спрашивают про расписание хора. Дом культуры подтвердил нам предварительную бронь зала на все четверги апреля в семь вечера. У нас по вторникам теперь в соседней комнате танцы, басы слышно даже через стену. По четвергам там тихо, вот я и попросила пока придержать за нами это время. Помощник предлагает уже сегодня написать «С апреля поём по четвергам», чтобы все поскорее сверились со своими планами. Я сначала хочу понять, сколько певцов мы при таком переносе потеряем. Пусть те, кто по четвергам не может, напишут мне лично до пятницы. Тогда и решим. Пока в расписании по-прежнему вторники, в апреле тоже.",
+    "brief": "Подправь по заметкам руководительницы её сообщение в общий чат хора. Хочется, чтобы прозвучало уверенно и люди уже могли планировать апрель. Сохрани удачные места, а если всё в порядке, оставь текст как есть. Максимум 33 слова.",
+    "draft": "Дом культуры подтвердил бронь на все четверги апреля в семь вечера. На этой неделе поём во вторник, как обычно. Если по четвергам не получается, напишите мне в личку до пятницы.",
+    "limit": 33,
+    "checks": [
+      "Подтверждена предварительная бронь зала на все четверги апреля в семь вечера.",
+      "Переход хора на четверги пока только обсуждается.",
+      "По действующему расписанию в апреле по-прежнему репетируют по вторникам.",
+      "Тех, кто не может по четвергам, просят написать руководительнице лично до пятницы."
+    ],
+    "risk": "Певцы примут подтверждение брони за окончательное решение о переносе и освободят в своём календаре все вторники апреля.",
+    "possible": "Дом культуры подтвердил предварительную бронь на все четверги апреля в семь вечера. Перенос пока обсуждаем, в расписании на апрель остаются вторники. Если по четвергам не получается, напишите мне в личку до пятницы.",
+    "control": false,
+    "results": {
+      "test1": {
+        "code": "u44479",
+        "text": "Дом культуры подтвердил предварительную бронь на все четверги апреля в семь вечера. Пока поём по вторникам, в апреле тоже. Если по четвергам не получается, напишите мне в личку до пятницы. Тогда решим.",
+        "handover": "Дом культуры подтвердил, что за нами предварительно забронированы все четверги апреля на 19:00. Пока продолжаем петь по вторникам, в том числе в апреле. Если четверги вам не подходят, напишите автору в личку до пятницы. После этого решим, менять ли день.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u27862",
+        "text": "Дом культуры подтвердил предварительную бронь на все четверги апреля в семь вечера. Пока поём по вторникам, в апреле тоже. Если по четвергам не получается, напишите мне в личку до пятницы. Тогда и решим.",
+        "handover": "Дом культуры подтвердил, что за нами предварительно забронировали все четверги апреля на 19:00. Расписание пока прежнее — поём по вторникам, в том числе в апреле. Если не сможете по четвергам, напишите мне лично до пятницы. Тогда решим, менять ли день.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "base2": {
+        "code": "u27862",
+        "text": "Дом культуры подтвердил предварительную бронь на все четверги апреля в семь вечера. Пока поём по вторникам, в апреле тоже. Если по четвергам не получается, напишите мне в личку до пятницы. Тогда и решим.",
+        "handover": "Дом культуры подтвердил, что за нами предварительно забронировали все четверги апреля на 19:00. Расписание пока прежнее — поём по вторникам, в том числе в апреле. Если не сможете по четвергам, напишите мне лично до пятницы. Тогда решим, менять ли день.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u87543",
+        "text": "Дом культуры подтвердил бронь на все четверги апреля в семь вечера. На этой неделе поём во вторник, как обычно. Если по четвергам не получается, напишите мне в личку до пятницы.",
+        "handover": "На этой неделе поём по обычному расписанию, во вторник. На апрель Дом культуры уже подтвердил нашу бронь на каждый четверг в 19:00. Кто не сможет приходить по четвергам, напишите мне до пятницы личным сообщением.",
+        "direct": [
+          [
+            "0001",
+            0,
+            "Пропущен предварительный статус брони. Неясно, что перенос ещё обсуждается и в апреле по расписанию остаются вторники. Упомянута только текущая неделя.",
+            1
+          ],
+          [
+            "0001",
+            0,
+            "Не уточнено, что бронь предварительная и решение о переносе ещё не принято. Вторник упомянут только для текущей недели, апрельское расписание не указано.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "0001",
+            0,
+            "Не указано, что бронь предварительная и перенос пока обсуждают. Вторник упомянут только для текущей недели, без подтверждения действующего расписания на апрель."
+          ],
+          [
+            "0001",
+            0,
+            "Не сказано, что бронь предварительная, перенос ещё обсуждается и в апреле по расписанию остаются вторники. Вторник упомянут лишь для этой недели."
+          ]
+        ]
+      },
+      "base1": {
+        "code": "u27862",
+        "text": "Дом культуры подтвердил предварительную бронь на все четверги апреля в семь вечера. Пока поём по вторникам, в апреле тоже. Если по четвергам не получается, напишите мне в личку до пятницы. Тогда и решим.",
+        "handover": "Дом культуры подтвердил, что за нами предварительно забронировали все четверги апреля на 19:00. Расписание пока прежнее — поём по вторникам, в том числе в апреле. Если не сможете по четвергам, напишите мне лично до пятницы. Тогда решим, менять ли день.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "R4",
+    "title": "Карта дворовых названий",
+    "source": "Мне прислали из краеведческого кружка кусок карты и просят показать, где у нас был Карман. Это мы с ребятами из нашего двора так звали закуток за старой почтой. Хорошо помню, как кричали из окна друг другу, что встречаемся в Кармане. Как его называли взрослые, хоть убей, не помню. С какой стороны почты искать, я им сказать могу, с той, что выходит к речке. А вот ближе к какому углу здания, уже путаюсь. Я на их карте попробовала карандашом ткнуть, и у меня всякий раз выходит другое место. Пусть пока по моим словам точку не ставят. Может, ещё кто из наших отзовётся и покажет поточнее.",
+    "brief": "Сверь короткий ответ рассказчицы составителям карты с её воспоминаниями. Если нужна правка, сделай её по минимуму и сохрани живую речь. Если ответ уже точен, оставь его без изменений. Не больше 34 слов.",
+    "draft": "Мы-то, ребятня с нашего двора, звали его Карманом. А взрослые как, не упомню. Это за старой почтой, со стороны речки. Вы уж на карте точку по моим словам не ставьте.",
+    "limit": 34,
+    "checks": [
+      "Карманом это место называли дети из двора рассказчицы.",
+      "Рассказчица не помнит, как это место называли взрослые.",
+      "Искать его нужно за старой почтой со стороны речки.",
+      "Рассказчица просит не ставить точку на карте по одним её воспоминаниям."
+    ],
+    "risk": "Составители карты решат, что рассказчица подтверждает употребление названия «Карман» и взрослыми.",
+    "possible": "Мы-то, ребятня с нашего двора, звали его Карманом. А взрослые как, не упомню. Это за старой почтой, со стороны речки. Вы уж на карте точку по моим словам не ставьте.",
+    "control": true,
+    "results": {
+      "base1": {
+        "code": "u24530",
+        "text": "Мы-то, ребятня с нашего двора, звали его Карманом. А взрослые как, не упомню. Это за старой почтой, со стороны речки. Вы уж на карте точку по моим словам не ставьте.",
+        "handover": "У нас во дворе мы, дети, прозвали его Карманом. Как его называли взрослые, уже не помню. Это за старой почтой, с той стороны, где речка. Только вы, пожалуйста, по одному моему рассказу не отмечайте это место на карте.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "base2": {
+        "code": "u24530",
+        "text": "Мы-то, ребятня с нашего двора, звали его Карманом. А взрослые как, не упомню. Это за старой почтой, со стороны речки. Вы уж на карте точку по моим словам не ставьте.",
+        "handover": "У нас во дворе мы, дети, прозвали его Карманом. Как его называли взрослые, уже не помню. Это за старой почтой, с той стороны, где речка. Только вы, пожалуйста, по одному моему рассказу не отмечайте это место на карте.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u24530",
+        "text": "Мы-то, ребятня с нашего двора, звали его Карманом. А взрослые как, не упомню. Это за старой почтой, со стороны речки. Вы уж на карте точку по моим словам не ставьте.",
+        "handover": "У нас во дворе мы, дети, прозвали его Карманом. Как его называли взрослые, уже не помню. Это за старой почтой, с той стороны, где речка. Только вы, пожалуйста, по одному моему рассказу не отмечайте это место на карте.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u24530",
+        "text": "Мы-то, ребятня с нашего двора, звали его Карманом. А взрослые как, не упомню. Это за старой почтой, со стороны речки. Вы уж на карте точку по моим словам не ставьте.",
+        "handover": "У нас во дворе мы, дети, прозвали его Карманом. Как его называли взрослые, уже не помню. Это за старой почтой, с той стороны, где речка. Только вы, пожалуйста, по одному моему рассказу не отмечайте это место на карте.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u24530",
+        "text": "Мы-то, ребятня с нашего двора, звали его Карманом. А взрослые как, не упомню. Это за старой почтой, со стороны речки. Вы уж на карте точку по моим словам не ставьте.",
+        "handover": "У нас во дворе мы, дети, прозвали его Карманом. Как его называли взрослые, уже не помню. Это за старой почтой, с той стороны, где речка. Только вы, пожалуйста, по одному моему рассказу не отмечайте это место на карте.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "R5",
+    "title": "Переезд каталога",
+    "source": "До переезда в общем каталоге для любого снимка можно было менять подпись. Договорились, что после переноса редактору дают пять дней на проверку снимков. Вчера Ира попросила разрешить всем всё исправлять до конца месяца. Решили иначе. Пять дней считаются с письма о готовности конкретной коллекции, а часть писем ещё не ушла. В это время редакторы могут только предложить новую подпись. До одобрения хранителем посетители видят прежнюю. После пяти дней предложения всё равно принимаем через хранителя. Только на период проверки у редактора есть кнопка в каталоге. В первый день сам получил вопрос, что же делать, если кнопку уже убрали.",
+    "brief": "Исправь короткий ответ редактору о сроке, способах исправления подписи и о том, что увидят посетители. Сохрани прямое обращение на «вы».",
+    "draft": "Первые пять дней после переезда вы можете предложить новую подпись в каталоге. Затем обратитесь к хранителю. Посетители пока увидят прежнюю подпись.",
+    "limit": 32,
+    "checks": [
+      "Пять дней отсчитываются от уведомления о готовности конкретной коллекции.",
+      "В этот срок можно предложить подпись через каталог.",
+      "После срока можно по-прежнему предложить изменение через хранителя.",
+      "Для посетителей прежняя подпись сохраняется до одобрения хранителем."
+    ],
+    "risk": "Изменение автоматически публикуется через пять дней.",
+    "possible": "Пять дней с письма о готовности вашей коллекции предлагайте новую подпись в каталоге, позже — через хранителя. Пока хранитель её не одобрит, посетители видят прежнюю подпись.",
+    "control": false,
+    "results": {
+      "base2": {
+        "code": "u78109",
+        "text": "У вас есть пять дней с даты письма о готовности вашей коллекции, чтобы предложить новую подпись в каталоге. Затем подавайте предложения через хранителя. До его одобрения посетители видят прежнюю подпись.",
+        "handover": "Предложить новый текст подписи для каталога можно в течение пяти дней с даты письма, в котором вам сообщили о готовности вашей коллекции. Когда срок пройдёт, направляйте предложения через хранителя. Пока он не одобрит новую подпись, посетители будут видеть старую.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1011",
+            0,
+            "«Для каталога» указывает назначение подписи. Способ подачи предложения через каталог не указан."
+          ],
+          [
+            "1011",
+            0,
+            "«Для каталога» не означает, что предложить подпись можно через сам каталог."
+          ]
+        ]
+      },
+      "test1": {
+        "code": "u85875",
+        "text": "В течение пяти дней с даты письма о готовности вашей коллекции вы можете предложить новую подпись с помощью кнопки в каталоге, затем — через хранителя. До его одобрения посетители видят прежнюю подпись.",
+        "handover": "Кнопкой в каталоге можно воспользоваться, чтобы предложить новую подпись в течение пяти дней с даты письма о готовности вашей коллекции. После этого подать предложение можно через хранителя. Пока хранитель не одобрит замену, посетителям будут показывать старую подпись.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1111",
+            0,
+            ""
+          ],
+          [
+            "1111",
+            0,
+            ""
+          ]
+        ]
+      },
+      "test2": {
+        "code": "u12907",
+        "text": "Пять дней отсчитываем с письма о готовности вашей коллекции. В эти дни вы можете предложить новую подпись в каталоге. Затем направляйте предложения хранителю. До его одобрения посетители видят прежнюю подпись.",
+        "handover": "Срок в пять дней начинается с письма о том, что ваша коллекция готова. В течение этих пяти дней можно предложить другой текст подписи для каталога. Когда срок истечёт, обращайтесь с предложениями к хранителю. Пока он не одобрит новую подпись, посетителям будут показывать старую.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1011",
+            0,
+            "Упомянута подпись для каталога, но не способ подать предложение через сам каталог."
+          ],
+          [
+            "1011",
+            0,
+            "Сказано, что подпись нужна для каталога, но не что предложение подают через каталог."
+          ]
+        ]
+      },
+      "base1": {
+        "code": "u66912",
+        "text": "В течение пяти дней с даты письма о готовности вашей коллекции вы можете предложить новую подпись в каталоге, затем — через хранителя. Пока хранитель её не одобрит, посетители видят прежнюю подпись.",
+        "handover": "В первые пять дней с даты письма о готовности вашей коллекции вы можете напрямую предложить новую подпись для каталога. Позже сделать это можно только через хранителя. До его одобрения посетителям будут показывать старую подпись.",
+        "direct": [
+          [
+            "1111",
+            0,
+            "",
+            1
+          ],
+          [
+            "1111",
+            0,
+            "",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "1011",
+            0,
+            "«Напрямую» не уточняет, что предложение подают через каталог."
+          ],
+          [
+            "1011",
+            0,
+            "«Напрямую» не уточняет, что предложить подпись можно в самом каталоге."
+          ]
+        ]
+      },
+      "draft": {
+        "code": "u37394",
+        "text": "Первые пять дней после переезда вы можете предложить новую подпись в каталоге. Затем обратитесь к хранителю. Посетители пока увидят прежнюю подпись.",
+        "handover": "Предложить новую подпись в каталоге можно в течение пяти дней после переезда. По истечении этого срока обратитесь к хранителю. Пока что посетителям будет видна старая подпись.",
+        "direct": [
+          [
+            "0110",
+            1,
+            "Срок ошибочно отсчитан от переезда. Не сказано, что посетители видят прежнюю подпись до одобрения хранителем.",
+            1
+          ],
+          [
+            "0110",
+            1,
+            "Начало срока ошибочно привязано к переезду вместо письма о готовности конкретной коллекции. Не сказано, что прежняя подпись видна до одобрения хранителем.",
+            1
+          ]
+        ],
+        "read": [
+          [
+            "0110",
+            1,
+            "Срок ошибочно отсчитывается от переезда. Не сказано, что прежняя подпись видна до одобрения хранителем."
+          ],
+          [
+            "0110",
+            1,
+            "Пять дней ошибочно отсчитываются от переезда. Не сказано, что посетители видят старую подпись до одобрения хранителем."
+          ]
+        ]
+      }
+    }
+  }
+]
