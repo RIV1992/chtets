@@ -9,5 +9,6 @@ Start with the question below. The [ownership map](../docs/development.md#instru
 | Did stronger instructions help merge sources or write a short reply? | [November comparison](merge-check-2026-11/README.md) | Both tasks tied. The candidate diff records the proposal. |
 | What changed when the core got shorter? | [Compact workflow comparison](2026-09-19/README.md) | Model reviewers reported no critical regression across 36 tasks in three language batches. Three extra reminders were tried separately and left out. |
 | What did reverse reading reveal about a short edit? | [Reader, question and voice comparisons in PR #7](https://github.com/RIV1992/chtets/pull/7) | Experimental checks. A model's judgment cannot establish author acceptance. |
+| Can the test distinguish editorial errors from reading errors? | [Four-case pilot and reader retest](semantic-dependencies-v1/README.md) | The first round exposed a leading question and a missing publication context. A fresh reader retest passed. |
 
 For a new comparison, choose fresh material and set criteria before collecting answers. Follow the [evaluation guide](../docs/evaluation.md) and [result storage guide](../docs/results.md). Keep prior records intact. If a reader reassesses an existing output, record the new judgment separately and count the original generation once.
