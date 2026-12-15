@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.2 — 2026-12-15
+
+- Check the installable ZIP against an explicit file list. Check source paths against the Git index or the inventory in the exported source archive.
+- Enable test discovery from the repository root and add checks for stray drafts and reproducible offline builds.
+- Link the current editing rules to examples, evaluations and their limits. Index research separately and support reuse of results across runs.
+- Keep the installed instructions, both portable prompts and previous evaluation records unchanged.
+
 **19 November 2026 · Evaluation update for 1.2.1**
 
 Added a repeatable source-merging check and a short French email control. Both the published instructions and the experimental revision preserved the dated exception and the original observation in the bulletin. The email replies matched exactly. The published editorial instructions remain at 1.2.1. [Cases, first outputs and trial limits](evaluations/merge-check-2026-11/README.md).

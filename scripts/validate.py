@@ -8,18 +8,24 @@ import ast
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL_REL = Path("skills/chtets")
+SKILL_EXTENSIONS = {".md", ".yaml", ".yml", ".json", ".txt"}
+MANIFEST = "scripts/manifest.json"
+SOURCE_INVENTORY = "SOURCE-FILES.json"
 REQUIRED_FILES = (
+    MANIFEST,
     "README.md", "LICENSE", "CHANGELOG.md", "CONTRIBUTING.md",
     "skills/chtets/SKILL.md", "skills/chtets/agents/openai.yaml",
     "scripts/validate.py", "scripts/package.py", ".github/workflows/check.yml",
     ".gitignore",
 )
 SOURCE_TOP_LEVEL = (
+    "AGENTS.md",
     "README.md", "LICENSE", "CHANGELOG.md", "CONTRIBUTING.md", ".gitignore",
     "NOTICE", "CITATION.cff", "SECURITY.md", "CODE_OF_CONDUCT.md",
 )
@@ -50,20 +56,73 @@ PRIVATE_PATTERNS = (
 )
 
 
-def source_files(root: Path) -> list[Path]:
-    """Return the explicit public source set, never build output or Git data."""
-    files = {root / name for name in SOURCE_TOP_LEVEL if (root / name).is_file()}
+def is_public(path: Path) -> bool:
+    """Apply the same directory and file type policy to the index and the disk."""
+    if path.as_posix() in SOURCE_TOP_LEVEL:
+        return True
     for directory, extensions in SOURCE_DIRECTORIES.items():
-        base = root / directory
-        if not base.is_dir():
-            continue
-        for path in base.rglob("*"):
-            relative_parts = path.relative_to(base).parts
-            if any(part.startswith(".") or part == "__pycache__" for part in relative_parts):
-                continue
-            if path.is_file() and path.suffix in extensions:
-                files.add(path)
+        if path.is_relative_to(directory):
+            return path.suffix in extensions and not any(
+                part.startswith(".") or part == "__pycache__"
+                for part in path.relative_to(directory).parts
+            )
+    return False
+
+
+def source_files(root: Path) -> list[Path]:
+    files = [root / name for name in SOURCE_TOP_LEVEL if (root / name).is_file()]
+    for directory in SOURCE_DIRECTORIES:
+        files.extend(p for p in (root / directory).rglob("*")
+                     if p.is_file() and is_public(p.relative_to(root)))
     return sorted(files, key=lambda p: p.relative_to(root).as_posix())
+
+
+def read_inventory(path: Path) -> set[str]:
+    """Inventory strings are compared with observed paths, never opened directly."""
+    if path.is_symlink() or not path.is_file():
+        raise ValueError(f"missing or unsafe inventory: {path.name}")
+    names = json.loads(path.read_text(encoding="utf-8"))
+    if (not isinstance(names, list) or not names
+            or not all(isinstance(n, str) and n and "\\" not in n and ":" not in n
+                       and not {"", ".", ".."}.intersection(n.split("/")) for n in names)
+            or len(names) != len(set(names))):
+        raise ValueError(f"{path.name} must list unique relative file names")
+    return set(names)
+
+
+def public_inventory(root: Path) -> set[str]:
+    if not (root / ".git").exists():
+        # The source ZIP carries its own inventory for repeat builds without Git.
+        return read_inventory(root / SOURCE_INVENTORY)
+    result = subprocess.run(["git", "ls-files", "--cached", "-z"], cwd=root,
+                            capture_output=True, check=True)
+    names = result.stdout.decode("utf-8").split("\0")
+    return {name for name in names if name and is_public(Path(name))}
+
+
+def check_inventories(root: Path, files: list[Path], require_prompt: bool) -> list[str]:
+    errors = []
+    skill = root / SKILL_REL
+    actual = {"LICENSE"} | {p.relative_to(skill).as_posix() for p in files if p.is_relative_to(skill)}
+    try:
+        expected = read_inventory(root / MANIFEST)
+        errors.extend(f"unexpected installed file: {name}" for name in actual - expected)
+        errors.extend(f"missing installed file: {name}" for name in expected - actual)
+    except (OSError, ValueError) as exc:
+        errors.append(f"{MANIFEST}: {exc}")
+
+    try:
+        public = public_inventory(root)
+    except (OSError, ValueError, subprocess.CalledProcessError) as exc:
+        errors.append(f"cannot check public sources: {exc}. Use a Git checkout or the source ZIP.")
+        return errors
+    found = {p.relative_to(root).as_posix() for p in files}
+    missing = public - found
+    if not require_prompt:
+        missing.difference_update((*GENERATED_PROMPTS, "docs/context-size.json"))
+    errors.extend(f"missing public file: {name}" for name in missing)
+    errors.extend(f"unlisted public file: {name}" for name in found - public)
+    return errors
 
 
 def parse_frontmatter(text: str) -> tuple[dict[str, str], str]:
@@ -172,7 +231,9 @@ def validate_release_metadata(root: Path, release_tag: str | None = None) -> lis
     return errors
 
 
-def validate(root: Path, require_prompt: bool = False, release_tag: str | None = None) -> list[str]:
+def validate(root: Path, require_prompt: bool = False, release_tag: str | None = None,
+             *, collect: list[Path] | None = None) -> list[str]:
+    """Collect only the paths that passed all checks for use by the builder."""
     root = root.resolve()
     errors: list[str] = []
     for name in REQUIRED_FILES:
@@ -182,10 +243,11 @@ def validate(root: Path, require_prompt: bool = False, release_tag: str | None =
     for directory in ("docs", "examples", "skills/chtets/references"):
         if not any((root / directory).glob("*.md")):
             errors.append(f"{directory}/ must contain at least one Markdown file")
-    if require_prompt:
-        for name in (*GENERATED_PROMPTS, "docs/context-size.json"):
-            if not (root / name).is_file():
-                errors.append(f"missing generated {name}")
+    for name in (*GENERATED_PROMPTS, "docs/context-size.json"):
+        if (root / name).is_symlink() or (root / "docs").is_symlink():
+            errors.append(f"unsafe generated path: {name}")
+        elif require_prompt and not (root / name).is_file():
+            errors.append(f"missing generated {name}")
 
     skill = root / SKILL_REL
     entrypoint = skill / "SKILL.md"
@@ -269,12 +331,18 @@ def validate(root: Path, require_prompt: bool = False, release_tag: str | None =
                 for module in modules:
                     if module not in sys.stdlib_module_names and module not in {"package", "validate"}:
                         errors.append(f"{relative}: non-stdlib import: {module}")
+    errors.extend(check_inventories(root, files, require_prompt))
     if skill.exists():
+        if (root / "skills").is_symlink() or skill.is_symlink():
+            errors.append("skill root must not be a symlink")
+        listed = set(files)
         for path in skill.rglob("*"):
             if path.is_symlink():
                 errors.append(f"skill must not contain symlinks: {path.relative_to(root)}")
-            elif path.is_file() and path.suffix not in {".md", ".yaml", ".yml", ".json", ".txt"}:
+            elif path.is_file() and (path not in listed or path.suffix not in SKILL_EXTENSIONS):
                 errors.append(f"unexpected runtime or binary file in static skill: {path.relative_to(root)}")
+    if collect is not None and not errors:
+        collect.extend(files)
     return sorted(set(errors))
 
 
@@ -284,13 +352,14 @@ def main() -> int:
     parser.add_argument("--require-prompt", action="store_true", help="also require both standalone prompts and their size report")
     parser.add_argument("--release-tag", help="also require this tag to match the source package version")
     args = parser.parse_args()
-    errors = validate(args.root, require_prompt=args.require_prompt, release_tag=args.release_tag)
+    files: list[Path] = []
+    errors = validate(args.root, require_prompt=args.require_prompt, release_tag=args.release_tag, collect=files)
     if errors:
         for error in errors:
             print(f"ERROR: {error}", file=sys.stderr)
         return 1
     references = list((args.root / SKILL_REL / "references").rglob("*.md"))
-    print(f"Validated {len(source_files(args.root))} public source files and {len(references)} skill references.")
+    print(f"Validated {len(files)} public source files and {len(references)} skill references.")
     return 0
 
 

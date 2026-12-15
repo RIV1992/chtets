@@ -2,6 +2,8 @@
 
 Improve a decision the agent makes, and show which writing task benefits.
 
+Start with the [instruction map](docs/development.md#instruction-ownership). The [evaluation index](evaluations/README.md) links to preserved trials. See [recording new results](docs/results.md) for experiments with repeated outputs.
+
 ## Propose a focused change
 
 1. Describe the task, audience, source facts, and constraints.
@@ -21,11 +23,11 @@ If reporting an improvement, include the prompts, outputs, model and tool condit
 
 Edit `skills/chtets/SKILL.md` and its references. Regenerate `docs/portable-prompt.md`, `docs/portable-prompt-extended.md`, and `docs/context-size.json` instead of editing them directly.
 
-Repository checks and packaging use Python 3.10 or later. Run:
+List each installed file in [the manifest](scripts/manifest.json). Stage new public source paths before packaging in Git. Run these checks from the root with Python 3.10 or later.
 
 ```bash
 python3 scripts/validate.py
-python3 -m unittest discover -s tests
+python3 -m unittest discover
 python3 scripts/package.py
 ```
 

@@ -4,7 +4,7 @@ Chtets is a portable writing and editing skill for AI agents. It guides the agen
 
 Use it for everyday correspondence, articles, technical reports, translation, and creative prose. The instructions are written in English and include guidance for English, French, and Russian.
 
-**Current version: [1.2.1](https://github.com/RIV1992/chtets/releases/tag/v1.2.1)** · [Install](docs/installation.md) · [Use in a chat](docs/portable-prompt.md) · [Examples](examples/tasks.md)
+Source · **Current version: [1.2.2](https://github.com/RIV1992/chtets/releases/tag/v1.2.2)** · [Install](docs/installation.md) · [Use in a chat](docs/portable-prompt.md) · [Examples](examples/tasks.md)
 
 ## Start with your text
 
@@ -24,7 +24,7 @@ Make the reasoning easy to follow. Return the finished text first.
 [Draft and supporting material]
 ```
 
-You can also [copy the skill folder](docs/installation.md#option-2-copy-the-skill-folder) or download the [installable archive](https://github.com/RIV1992/chtets/releases/download/v1.2.1/chtets-v1.2.1.zip). Keep the whole folder so its references remain available.
+You can also [copy the skill folder](docs/installation.md#option-2-copy-the-skill-folder). For a published version, use the [latest release](https://github.com/RIV1992/chtets/releases/latest). After publication, the [1.2.2 archive](https://github.com/RIV1992/chtets/releases/download/v1.2.2/chtets-v1.2.2.zip) includes all references. Keep the folder intact.
 
 **Chtets is Markdown guidance. Using it requires no Python, server, or executable code from this repository.** Its host agent supplies the model and any tools needed for your task.
 
@@ -76,11 +76,13 @@ Chtets guides the agent's work. Accuracy still depends on source access, interpr
 
 ## Repository guide
 
+Start with the [maintainer guide](AGENTS.md). Use the [instruction map](docs/development.md#instruction-ownership) to find a rule, a related check and the limits of the evidence.
+
 | Location | Purpose |
 | --- | --- |
 | [skills/chtets](skills/chtets/) | Installable core, operational references, and agent metadata |
 | [docs](docs/) and [examples](examples/) | Installation, manual prompts, explanations, and sample requests |
-| [research](research/2026-09-19/) and [evaluations](evaluations/) | Research provenance and preserved evaluation evidence |
+| [research](research/README.md) and [evaluations](evaluations/README.md) | Research provenance and preserved evaluation evidence |
 | [scripts](scripts/) and [tests](tests/) | Python tools for maintainers: validation, packaging, and regression checks |
 
 To contribute, bring a concrete writing failure and the smallest useful correction. [Contribution guide](CONTRIBUTING.md) · [Development and releases](docs/development.md) · [Changelog](CHANGELOG.md).

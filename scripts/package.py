@@ -12,10 +12,11 @@ import sys
 import zipfile
 
 from validate import (
-    DEFINITION_RE, LINK_RE, ROOT, SKILL_REL, local_target, parse_frontmatter, source_files, validate,
+    DEFINITION_RE, LINK_RE, ROOT, SKILL_REL, SOURCE_INVENTORY, local_target, parse_frontmatter,
+    validate,
 )
 
-DEFAULT_VERSION = "1.2.1"
+DEFAULT_VERSION = "1.2.2"
 ZIP_TIMESTAMP = (2020, 1, 1, 0, 0, 0)
 RUNTIME_REFERENCES = (
     "author-voice.md", "composition.md", "evidence.md", "genres.md", "meaning-map.md", "review.md",
@@ -209,7 +210,8 @@ def main() -> int:
         ("docs/context-size.json", json.dumps(report, indent=2, ensure_ascii=False) + "\n"),
     ):
         (root / name).write_text(content, encoding="utf-8", newline="\n")
-    errors = validate(root, require_prompt=True)
+    files: list[Path] = []
+    errors = validate(root, require_prompt=True, collect=files)
     if errors:
         for error in errors:
             print(f"ERROR: {error}", file=sys.stderr)
@@ -220,13 +222,17 @@ def main() -> int:
     skill = root / SKILL_REL
     skill_entries = {
         "chtets/" + path.relative_to(skill).as_posix(): normalized_bytes(path)
-        for path in source_files(root) if path.is_relative_to(skill)
+        for path in files if path.is_relative_to(skill)
     }
     skill_entries["chtets/LICENSE"] = normalized_bytes(root / "LICENSE")
     source_entries = {
         "chtets-source/" + path.relative_to(root).as_posix(): normalized_bytes(path)
-        for path in source_files(root)
+        for path in files
     }
+    inventory = sorted(path.relative_to(root).as_posix() for path in files)
+    source_entries["chtets-source/" + SOURCE_INVENTORY] = (
+        json.dumps(inventory, ensure_ascii=False, indent=2) + "\n"
+    ).encode("utf-8")
     archives = [
         (output / f"chtets-v{args.version}.zip", skill_entries),
         (output / f"chtets-source-v{args.version}.zip", source_entries),
