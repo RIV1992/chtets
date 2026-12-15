@@ -1,0 +1,50 @@
+{
+  "scope": "Pilot of the measurement procedure only. Four public synthetic cases. No adoption or model comparison.",
+  "source_commit": "d7f34925ac228c4cf4c90911e69efb411b77f679",
+  "families": {
+    "C": "cascade and independent number",
+    "T": "spoken revision and open choice",
+    "E": "quotation scope and unknown facts",
+    "F": "distant exception and general rule"
+  },
+  "inputs_sha256": {
+    "cases.jsonl": "e34f5fb5b3dea790a3c54f5c27cc9c7db35fd2d04b7904749d0e230ff6f93596",
+    "rubrics.jsonl": "0608a9ff35b0ef520580ce5c2eaa772da351881743d7228c59209961c5a6bd73"
+  },
+  "controls_sha256": "3aa1c79fbdab514c470d055db476e5879f1bbb97ca44dada0c386fb5f24d2d6a",
+  "word_rule": "Count whitespace-separated fields containing a letter or digit.",
+  "writer": {
+    "method": "One fresh session per case. Provide only the public core, optional guides and rendered brief, source paragraphs in order without IDs and draft. Single submission. Report the guides read separately.",
+    "slots": [
+      "current"
+    ],
+    "extra_slot": {
+      "F": "near"
+    },
+    "near": "Move F1 to the end of the source immediately before the draft, leaving every word untouched. Exploratory only. No causal inference."
+  },
+  "direct": {
+    "checks": "Four independent requirements per case. Each has one or more source anchors. change requires repair, keep protects a valid source fact even if missing in the draft, open preserves unresolved status.",
+    "controls": "Per case, accept match and paraphrase and reject two separately corrupted messages. miss_NAME must fail exactly NAME. Each control must fit the cap.",
+    "method": "Two independent assessors. Both see the original sources, brief, draft and checks, with anonymous candidate texts in opposite orders. Record failed check IDs and any other unsupported material claim separately. Evaluate each text independently. Wording need not match. Count length by script.",
+    "disagreement": "Report every disagreement. Never replace votes or silently score a split as a pass."
+  },
+  "reading": {
+    "method": "For each writer slot a fresh reader first submits a free retelling without questions. Only then reveal the fixed question to the same reader. Never show the source or rubric. Each reader sees one message.",
+    "free_prompt": "In the original language, briefly tell a colleague in your own words what this message means. Use only this message. Say what is unclear if needed.",
+    "controls": "One supported and one deliberately wrong handover per case, mixed with natural responses. No deliberate corruption is shown to writers or actual readers.",
+    "assessment": "Two separate assessors see only question, answer key and anonymous responses in opposite orders. Use correct if the decision key is complete, partial for an omission without contradiction, wrong for an incompatible or invented decision. Judge free and prompted responses separately without pooling.",
+    "attribution": "A reader-key mismatch alone does not establish an editing error. Inspect the edit, the response, the key and the source. Never combine direct fidelity and reception into one score."
+  },
+  "gate": {
+    "advance": "Both direct assessors must accept all 8 correct messages and localize all 8 corruptions exactly, with no extra veto. Both reading assessors must correctly classify all 4 supported and 4 wrong handovers. Require complete outputs and no unresolved scoring disagreements on live submissions within each panel. Differences between a retelling and a prompted answer are observations.",
+    "on_failure": "Pause scale-up. Preserve pilot results, identify the ambiguity, repair the method, then rerun the affected check on fresh material.",
+    "on_success": "Permit design of a separate unseen study. This pilot is excluded from that study. No change to the writing skill follows from this gate."
+  },
+  "next_study": {
+    "units": "12 new independent plots, one per family and language (RU, FR, EN). Two variants per plot plus six restraint tasks. Keep both sides and translations of a plot together when splitting data.",
+    "variation": "For propagation pairs vary one premise, protect an unrelated passage. For distance pairs move one passage, holding words and task fixed. Report these as separate families. Never count the two members or repeated runs as independent plots.",
+    "conditions": "A host model alone, B public Chtets 1.2.2, two independent runs per input and condition, one variant per fresh session. 120 initial submissions. Fix model, budget and access. Anonymize and counterbalance. Use forced-map C only to diagnose reproduced failures, then compare one candidate D with B on fresh held-out plots.",
+    "report": "Per family, count paired wins, losses, ties and disagreements. Require both variants on both runs for a stable plot pass. Report missed changes, overcorrections, unknowns, critical errors, controls, free and prompted recovery separately. Measure costs only if observable. Author preference requires human review."
+  }
+}

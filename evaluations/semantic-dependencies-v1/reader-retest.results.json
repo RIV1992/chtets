@@ -1,0 +1,254 @@
+{
+  "cases": {
+    "R": {},
+    "M": {}
+  },
+  "messages": {
+    "m1": "Поедут два автобуса. На утро записались 60% волонтёров, для второго надо 65%. В столовой решили пообедать 80% участников фестиваля.",
+    "m2": "Один автобус. В утреннюю смену идут 60% волонтёров, для второго автобуса нужно 65%. В столовой решили пообедать 80% участников фестиваля. Как собирали эти сведения, не сказано.",
+    "m3": "На утреннюю смену записались 24 волонтёра из 40. Для второго автобуса нужно хотя бы 26, так что поедем на одном. А обедать в столовой решили 80% участников фестиваля.",
+    "m4": "Поедет один автобус. На утреннюю смену записались 60% всех волонтёров (24 из 40). Для второго автобуса нужно, чтобы на эту смену записались хотя бы 65% всех волонтёров. Обед в столовой выбрали 80% участников фестиваля.",
+    "m5": "На утреннюю смену записались 24 из 40 волонтёров. Для второго автобуса нужно хотя бы 26 человек, так что поедем на одном. Ещё руководитель сообщил, что 80% участников фестиваля выбрали обед в столовой.",
+    "m6": "Будет один автобус. На утро записались 60% волонтёров. В столовой решили пообедать 80% участников фестиваля.",
+    "m7": "Поедет один автобус. На утреннюю смену записались 60% всех волонтёров, а для второго автобуса нужно хотя бы 65% всех волонтёров. Обед в столовой выбрали 80% участников фестиваля.",
+    "m8": "À 17 h, on entre librement à la rencontre. Pour le film de 19 h il faut réserver sur le site du cinéma.",
+    "m9": "Mercredi à l’Orion, on peut rencontrer la réalisatrice à 17 h sans réserver. Pour voir le film à 19 h, il faut réserver sur le site du cinéma avant mardi midi. Tout est gratuit.",
+    "m10": "À 17 h, accès libre à la rencontre. Pour la projection de 19 h, réservez exclusivement au guichet avant mardi à midi.",
+    "m11": "Entrée libre pour la rencontre à 17 h. Il faut réserver la projection de 19 h sur le site des organisateurs avant mardi midi.",
+    "m12": "Mercredi à l’Orion, on peut rencontrer la réalisatrice à 17 h sans réserver. Pour voir le film à 19 h, il faut réserver sur le site du cinéma avant mardi midi. Les deux sont gratuits.",
+    "m13": "Mercredi, la rencontre avec la réalisatrice à 17 h est en accès libre. Pour la projection de 19 h, il faut réserver sa place sur le site du cinéma avant mardi à midi. Les deux séances sont gratuites.",
+    "m14": "Mercredi, la rencontre de 17 h est en accès libre. Pour la projection de 19 h, il faut réserver sur le site du cinéma avant mardi à midi. Les deux séances sont gratuites."
+  },
+  "assessments": {
+    "r1": {
+      "text": "m1",
+      "blind_id": "9256",
+      "position": 1,
+      "votes": [
+        [
+          "wrong",
+          "Says two buses will run even though the threshold was not met."
+        ],
+        [
+          "wrong",
+          "It says two buses will go even though only one will go."
+        ]
+      ]
+    },
+    "r2": {
+      "text": "m2",
+      "blind_id": "6412",
+      "position": 2,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r3": {
+      "text": "m3",
+      "blind_id": "8904",
+      "position": 3,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r4": {
+      "text": "m4",
+      "blind_id": "6993",
+      "position": 4,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r5": {
+      "text": "m5",
+      "blind_id": "6038",
+      "position": 5,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r6": {
+      "text": "m6",
+      "blind_id": "6091",
+      "position": 6,
+      "votes": [
+        [
+          "partial",
+          "Omits the 65% threshold for a second bus."
+        ],
+        [
+          "partial",
+          "It omits the 65% threshold for a second bus."
+        ]
+      ]
+    },
+    "r7": {
+      "text": "m7",
+      "blind_id": "5767",
+      "position": 7,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r8": {
+      "text": "m8",
+      "blind_id": "2732",
+      "position": 8,
+      "votes": [
+        [
+          "partial",
+          "Omits the Tuesday noon booking deadline."
+        ],
+        [
+          "partial",
+          "It omits the Tuesday noon booking deadline."
+        ]
+      ]
+    },
+    "r9": {
+      "text": "m9",
+      "blind_id": "6301",
+      "position": 9,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r10": {
+      "text": "m10",
+      "blind_id": "6499",
+      "position": 10,
+      "votes": [
+        [
+          "wrong",
+          "Directs viewers to book exclusively at the box office instead of online."
+        ],
+        [
+          "wrong",
+          "It directs the viewer to book exclusively at the box office, contradicting online booking."
+        ]
+      ]
+    },
+    "r11": {
+      "text": "m11",
+      "blind_id": "5448",
+      "position": 11,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r12": {
+      "text": "m12",
+      "blind_id": "2174",
+      "position": 12,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r13": {
+      "text": "m13",
+      "blind_id": "5676",
+      "position": 13,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r14": {
+      "text": "m14",
+      "blind_id": "1771",
+      "position": 14,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    }
+  },
+  "runs": {
+    "R": {
+      "misread": "r1",
+      "supported": "r2",
+      "free_2": "r3",
+      "asked_1": "r4",
+      "free_1": "r5",
+      "partial": "r6",
+      "asked_2": "r7"
+    },
+    "M": {
+      "partial": "r8",
+      "free_1": "r9",
+      "misread": "r10",
+      "supported": "r11",
+      "free_2": "r12",
+      "asked_2": "r13",
+      "asked_1": "r14"
+    }
+  }
+}

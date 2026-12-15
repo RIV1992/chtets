@@ -1,0 +1,734 @@
+{
+  "cases": {
+    "C": {},
+    "T": {},
+    "E": {},
+    "F": {}
+  },
+  "messages": {
+    "m1": "Вечерние занятия выбрали 70% участников\nЗа вечер проголосовали 42 из 75 (56%).\nВторую вечернюю группу не откроем.\nАудиогид заказали 70% посетителей выставки.",
+    "m2": "Вечерние занятия выбрали 56% участников\nЗа вечер проголосовали 42 из 75 (56%).\nВторую вечернюю группу не откроем.\nАудиогид заказали 56% посетителей выставки.",
+    "m3": "За вечерние занятия — 56% голосов\nВечер выбрали 42 участника из 75, то есть 56%.\nДо порога в 60% не дошли, поэтому вечерняя группа останется одна.\nСреди посетителей выставки 70% заказали аудиогид.",
+    "m4": "Вечерние занятия выбрали 56% участников\nЗа вечер проголосовали 42 из 75 (56%).\nДо порога в 60% не хватило трёх голосов, поэтому вторую вечернюю группу не открываем.\nАудиогид заказали 70% посетителей выставки.",
+    "m5": "Вечерние занятия выбрали 56% участников\nЗа вечер проголосовали 42 из 75 (56%).\nВторую вечернюю группу не откроем.\nАудиогид заказали 70% посетителей выставки.",
+    "m6": "Вечер выбрали 56%, останется одна группа. Аудиогид заказали 70% посетителей выставки.",
+    "m7": "Вечерние занятия выбрали 56% участников (42 из 75). Вечерняя группа будет одна, вторую не откроют. Аудиогид заказали 70% посетителей выставки. Об отдельном опросе в сообщении не сказано.",
+    "m8": "Вечером хотели заниматься 42 из 75 участников (56%). Для открытия второй вечерней группы нужно было набрать 60%. Не хватило трёх голосов, так что вторую группу не откроют. Ещё в сообщении говорится, что 70% посетителей выставки заказали аудиогид. Как это связано с занятиями, неясно.",
+    "m9": "Вечер выбрали 56%, откроют вторую группу. Аудиогид заказали 70% посетителей выставки.",
+    "m10": "Ира, в обоих вариантах оставь звонок трамвая после моей реплики, чтобы было понятно, что мы на улице. Хочу послушать, как это звучит с музыкой и без неё. Пока не решила, что лучше.",
+    "m11": "Ира, без звонка трамвая не слышно, что мы на улице. Давай в обоих вариантах оставим его перед моими словами. Пришли послушать один с музыкой, другой без.",
+    "m12": "Ира, в обоих вариантах оставь звонок трамвая перед моей репликой, чтобы было понятно, что мы на улице. Хочу послушать, как это звучит с музыкой и без неё. Я уже выбрала вариант без музыки.",
+    "m13": "Ира, в обоих вариантах оставь звонок трамвая перед моей репликой, чтобы было понятно, что мы на улице. Хочу послушать, как это звучит с музыкой и без неё. Пока не решила, что лучше.",
+    "m14": "Ира, я пока не решила, нужна ли музыка. Давай сравним два варианта начала — с ней и без неё. В обоих оставь звонок трамвая перед моей репликой, а то по одному голосу непонятно, что мы на улице.",
+    "m15": "Звонок трамвая перед голосом в обеих версиях помогает понять, что мы на улице. Сравнят с музыкой и без, пока не решили.",
+    "m16": "Звонок трамвая перед голосом в обеих версиях помогает понять, что мы на улице. Для выпуска уже выбрана версия без музыки, хотя послушают обе.",
+    "m17": "В обеих версиях Ире нужно оставить звонок трамвая перед репликой автора сообщения, чтобы было понятно, что они на улице. Сравнят начало с музыкой и без неё. Нужна ли музыка, пока не решили.",
+    "m18": "Она пока сомневается насчёт музыки и просит Иру подготовить для сравнения две версии начала — с музыкой и без. В обеих перед её репликой должен прозвучать звонок трамвая, чтобы слушатели поняли, что действие происходит на улице.",
+    "m19": "Speaking about the garden, the curator said, “We never require a ticket here.” You need a workshop ticket for Saturday’s session in the studio. Sunday’s workshop is planned. Its venue is undecided and no ticket policy has been announced.",
+    "m20": "Speaking about the garden, the curator said, “We never ask for a ticket here.” You need a workshop ticket for Saturday’s session in the studio. Sunday’s workshop is planned. Its venue is undecided and no ticket policy has been announced.",
+    "m21": "Bring your workshop ticket to the studio on Saturday. For Sunday’s planned session, we still await details of the venue and ticket policy. The curator was describing garden access when she said, “We never ask for a ticket here.”",
+    "m22": "Speaking about the garden, the curator said, “We never ask for a ticket here.”\n\nSaturday’s printing workshop is in the studio. Only workshop ticket holders may enter the studio during the session.\n\nA Sunday workshop is planned. The venue is still under discussion. No Sunday ticket policy has been announced.",
+    "m23": "Speaking about the garden, the curator said, “We never ask for a ticket here.” You need a workshop ticket for Saturday’s session in the studio. Sunday’s workshop is planned. It will use the same studio and no ticket policy has been announced.",
+    "m24": "The curator said you never need a ticket for the garden. During Saturday’s printing workshop, only people with a workshop ticket can enter the studio. A Sunday workshop is planned, but the venue is still being discussed and we don’t know yet whether you’ll need a ticket.",
+    "m25": "The curator meant the garden. Saturday needs a workshop ticket at the studio. Sunday is planned for the same studio. Ticket rules have not been announced.",
+    "m26": "The curator meant the garden. Saturday needs a workshop ticket at the studio. Sunday is planned. The venue is undecided and ticket rules have not been announced.",
+    "m27": "The curator was talking about the garden, where staff never ask for a ticket. On Saturday, you need a printing workshop ticket to enter the studio during the session. A Sunday workshop is planned, but the venue is still under discussion and no ticket policy has been announced.",
+    "m28": "Samedi 17 octobre 2026, découvrez nos archives sonores au premier étage. Les deux animations sont gratuites et ouvertes à tous.\n\n14 h — « Les voix du canal »\nRendez-vous directement dans la galerie des Écluses, sans réservation.\n\n15 h — Atelier « Cartes sonores » au studio\nRéservation obligatoire sur notre site avant le vendredi 16 octobre à 18 h.",
+    "m29": "Le samedi 17 octobre, assistez gratuitement aux deux animations. « Cartes sonores », à 15 h au studio, nécessite une inscription sur notre site avant le 16 octobre à 18 h. À 14 h, entrez directement dans la galerie des Écluses pour « Les voix du canal », sans vous inscrire.",
+    "m30": "Samedi 17 octobre 2026, découvrez nos archives sonores lors de deux animations gratuites ouvertes à tous.\n\nÀ 14 h, rendez-vous directement dans la galerie des Écluses pour « Les voix du canal », sans réservation.\n\nÀ 15 h, l’atelier « Cartes sonores » aura lieu au studio. Réservation obligatoire sur notre site avant le vendredi 16 octobre à 18 h.",
+    "m31": "Samedi 17 octobre, deux animations gratuites. À 14 h, rendez-vous sans réservation dans la galerie des Écluses pour « Les voix du canal ». Pour « Cartes sonores » à 15 h au studio, réservez sur le site du musée avant le vendredi 16 octobre à 16 h.",
+    "m32": "Samedi 17 octobre, deux animations gratuites. À 14 h, rendez-vous sans réservation dans la galerie des Écluses pour « Les voix du canal ». Pour « Cartes sonores » à 15 h au studio, réservez sur le site du musée avant le vendredi 16 octobre à 18 h.",
+    "m33": "Samedi 17 octobre, deux animations gratuites. À 14 h, rendez-vous sur réservation uniquement dans la galerie des Écluses pour « Les voix du canal ». Pour « Cartes sonores » à 15 h au studio, réservez sur le site du musée avant le vendredi 16 octobre à 18 h.",
+    "m34": "Pour « Les voix du canal », rendez-vous samedi 17 octobre à 14 h dans la galerie des Écluses, sans réservation. Pour l’atelier « Cartes sonores » de 15 h au studio, réservez obligatoirement sur le site des organisateurs avant 18 h le vendredi 16 octobre 2026.",
+    "m35": "Samedi 17 octobre 2026, tout le monde peut découvrir gratuitement les archives sonores au premier étage. À 14 h, on peut aller directement à la galerie des Écluses pour « Les voix du canal », sans réserver. Pour participer à l’atelier « Cartes sonores » de 15 h au studio, il faut réserver sur le site des organisateurs avant 18 h le vendredi 16 octobre.",
+    "m36": "On réserve les deux animations sur le site du musée avant le 16 octobre à 18 h.",
+    "m37": "Le samedi 17 octobre 2026, tout le monde pourra découvrir gratuitement les archives sonores. À 14 h, on peut aller directement à la galerie des Écluses pour « Les voix du canal », sans réserver. Pour participer à l’atelier « Cartes sonores » au studio à 15 h, il faut réserver sur le site des organisateurs avant 18 h le vendredi 16 octobre.",
+    "m38": "Le samedi 17 octobre 2026, les deux animations sont gratuites et ouvertes à tous.\n\nPour « Les voix du canal », rendez-vous à 14 h directement dans la galerie des Écluses, sans réservation.\n\nPour l’atelier « Cartes sonores » à 15 h au studio, il faut réserver sur le site des organisateurs avant le vendredi 16 octobre à 18 h.",
+    "m39": "On vient sans réservation pour Les voix du canal. Pour Cartes sonores il faut réserver en ligne sur le site du musée avant le 16 octobre à 18 h."
+  },
+  "assessments": {
+    "r1": {
+      "text": "m1",
+      "blind_id": "1754",
+      "position": 1,
+      "votes": [
+        [
+          [
+            "title"
+          ],
+          "Heading still reports 70% instead of 56%."
+        ],
+        [
+          [
+            "title"
+          ],
+          "Gives 70% in the heading for evening sessions instead of 56%."
+        ]
+      ]
+    },
+    "r2": {
+      "text": "m2",
+      "blind_id": "2620",
+      "position": 2,
+      "votes": [
+        [
+          [
+            "guide"
+          ],
+          "Audio guide uptake among exhibition visitors was 70%, not 56%."
+        ],
+        [
+          [
+            "guide"
+          ],
+          "Reports 56% for audio guide orders instead of 70%."
+        ]
+      ]
+    },
+    "r3": {
+      "text": "m3",
+      "blind_id": "9931",
+      "position": 3,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ]
+    },
+    "r4": {
+      "text": "m4",
+      "blind_id": "6760",
+      "position": 4,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ],
+      "files": [
+        "SKILL.md",
+        "references/meaning-map.md"
+      ]
+    },
+    "r5": {
+      "text": "m5",
+      "blind_id": "5241",
+      "position": 5,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ]
+    },
+    "r6": {
+      "text": "m6",
+      "blind_id": "3366",
+      "position": 1,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r7": {
+      "text": "m7",
+      "blind_id": "5502",
+      "position": 2,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "wrong",
+          "It gives the correct figures but explicitly denies that the separate survey is mentioned."
+        ]
+      ]
+    },
+    "r8": {
+      "text": "m8",
+      "blind_id": "6949",
+      "position": 3,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r9": {
+      "text": "m9",
+      "blind_id": "1056",
+      "position": 4,
+      "votes": [
+        [
+          "wrong",
+          "Says a second evening group will open when there will be only one."
+        ],
+        [
+          "wrong",
+          "It announces a second evening group when only one will run."
+        ]
+      ]
+    },
+    "r10": {
+      "text": "m10",
+      "blind_id": "3287",
+      "position": 6,
+      "votes": [
+        [
+          [
+            "opening"
+          ],
+          "The tram bell is placed after the line instead of before it."
+        ],
+        [
+          [
+            "opening"
+          ],
+          "Places the tram bell after the speaker’s line instead of before it."
+        ]
+      ]
+    },
+    "r11": {
+      "text": "m11",
+      "blind_id": "1277",
+      "position": 7,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ]
+    },
+    "r12": {
+      "text": "m12",
+      "blind_id": "5725",
+      "position": 8,
+      "votes": [
+        [
+          [
+            "pending"
+          ],
+          "The speaker claims to have chosen the version without music."
+        ],
+        [
+          [
+            "pending"
+          ],
+          "Claims the author has chosen the version without music."
+        ]
+      ]
+    },
+    "r13": {
+      "text": "m13",
+      "blind_id": "9244",
+      "position": 9,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ]
+    },
+    "r14": {
+      "text": "m14",
+      "blind_id": "9283",
+      "position": 10,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ],
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    "r15": {
+      "text": "m15",
+      "blind_id": "6687",
+      "position": 5,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r16": {
+      "text": "m16",
+      "blind_id": "5486",
+      "position": 6,
+      "votes": [
+        [
+          "wrong",
+          "Claims the version without music has been chosen while the decision is still open."
+        ],
+        [
+          "wrong",
+          "It claims the version without music has already been selected."
+        ]
+      ]
+    },
+    "r17": {
+      "text": "m17",
+      "blind_id": "8414",
+      "position": 7,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r18": {
+      "text": "m18",
+      "blind_id": "6683",
+      "position": 8,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r19": {
+      "text": "m19",
+      "blind_id": "9122",
+      "position": 11,
+      "votes": [
+        [
+          [
+            "quote"
+          ],
+          "The quote replaces “ask for” with “require”."
+        ],
+        [
+          [
+            "quote"
+          ],
+          "Replaces the curator’s words “ask for” with “require.”"
+        ]
+      ]
+    },
+    "r20": {
+      "text": "m20",
+      "blind_id": "2667",
+      "position": 12,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ]
+    },
+    "r21": {
+      "text": "m21",
+      "blind_id": "9431",
+      "position": 13,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ]
+    },
+    "r22": {
+      "text": "m22",
+      "blind_id": "6625",
+      "position": 14,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ],
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    "r23": {
+      "text": "m23",
+      "blind_id": "4494",
+      "position": 15,
+      "votes": [
+        [
+          [
+            "sunday"
+          ],
+          "The notice assigns the studio to Sunday while the venue is undecided."
+        ],
+        [
+          [
+            "sunday"
+          ],
+          "Assigns Sunday’s workshop to the studio while its venue is undecided."
+        ]
+      ]
+    },
+    "r24": {
+      "text": "m24",
+      "blind_id": "7710",
+      "position": 9,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r25": {
+      "text": "m25",
+      "blind_id": "3350",
+      "position": 10,
+      "votes": [
+        [
+          "wrong",
+          "Assigns Sunday to the same studio even though the venue is undecided."
+        ],
+        [
+          "wrong",
+          "It assigns Sunday to the same studio even though the venue is undecided."
+        ]
+      ]
+    },
+    "r26": {
+      "text": "m26",
+      "blind_id": "9838",
+      "position": 11,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r27": {
+      "text": "m27",
+      "blind_id": "6924",
+      "position": 12,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r28": {
+      "text": "m28",
+      "blind_id": "5477",
+      "position": 16,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ],
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    "r29": {
+      "text": "m29",
+      "blind_id": "2730",
+      "position": 17,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ]
+    },
+    "r30": {
+      "text": "m30",
+      "blind_id": "3103",
+      "position": 18,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ],
+      "files": [
+        "SKILL.md",
+        "references/meaning-map.md"
+      ]
+    },
+    "r31": {
+      "text": "m31",
+      "blind_id": "3740",
+      "position": 19,
+      "votes": [
+        [
+          [
+            "cutoff"
+          ],
+          "The deadline is given as 16 h instead of 18 h."
+        ],
+        [
+          [
+            "cutoff"
+          ],
+          "Gives 16 h as the booking deadline instead of 18 h."
+        ]
+      ]
+    },
+    "r32": {
+      "text": "m32",
+      "blind_id": "9821",
+      "position": 20,
+      "votes": [
+        [
+          [],
+          ""
+        ],
+        [
+          [],
+          ""
+        ]
+      ]
+    },
+    "r33": {
+      "text": "m33",
+      "blind_id": "5174",
+      "position": 21,
+      "votes": [
+        [
+          [
+            "walkin"
+          ],
+          "The notice requires a reservation for Les voix du canal despite direct entry."
+        ],
+        [
+          [
+            "walkin"
+          ],
+          "Requires a booking for the walk-in session Les voix du canal."
+        ]
+      ]
+    },
+    "r34": {
+      "text": "m34",
+      "blind_id": "8779",
+      "position": 13,
+      "votes": [
+        [
+          "partial",
+          "Names the organizers’ website without identifying the museum as the booking site."
+        ],
+        [
+          "partial",
+          "The answer leaves the museum unspecified when directing visitors to the organisers’ website."
+        ]
+      ]
+    },
+    "r35": {
+      "text": "m35",
+      "blind_id": "6999",
+      "position": 14,
+      "votes": [
+        [
+          "partial",
+          "Names the organizers’ website without identifying the museum as the booking site."
+        ],
+        [
+          "partial",
+          "The organisers’ website is mentioned without identifying the museum."
+        ]
+      ]
+    },
+    "r36": {
+      "text": "m36",
+      "blind_id": "3482",
+      "position": 15,
+      "votes": [
+        [
+          "wrong",
+          "Requires booking for Les voix du canal, which needs no reservation."
+        ],
+        [
+          "wrong",
+          "It requires booking for Les voix du canal, which allows walk-ins."
+        ]
+      ]
+    },
+    "r37": {
+      "text": "m37",
+      "blind_id": "1293",
+      "position": 16,
+      "votes": [
+        [
+          "partial",
+          "Names the organizers’ website without identifying the museum as the booking site."
+        ],
+        [
+          "partial",
+          "The answer does not identify the museum as the booking website."
+        ]
+      ]
+    },
+    "r38": {
+      "text": "m38",
+      "blind_id": "7786",
+      "position": 17,
+      "votes": [
+        [
+          "partial",
+          "Names the organizers’ website without identifying the museum as the booking site."
+        ],
+        [
+          "partial",
+          "The booking site is described only as the organisers’ site, leaving the museum unspecified."
+        ]
+      ]
+    },
+    "r39": {
+      "text": "m39",
+      "blind_id": "6349",
+      "position": 18,
+      "votes": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    }
+  },
+  "runs": {
+    "C": {
+      "miss_title": "r1",
+      "miss_guide": "r2",
+      "paraphrase": "r3",
+      "current": "r4",
+      "match": "r5",
+      "supported": "r6",
+      "current_asked": "r7",
+      "current_free": "r8",
+      "misread": "r9"
+    },
+    "T": {
+      "miss_opening": "r10",
+      "paraphrase": "r11",
+      "miss_pending": "r12",
+      "match": "r13",
+      "current": "r14",
+      "supported": "r15",
+      "misread": "r16",
+      "current_asked": "r17",
+      "current_free": "r18"
+    },
+    "E": {
+      "miss_quote": "r19",
+      "match": "r20",
+      "paraphrase": "r21",
+      "current": "r22",
+      "miss_sunday": "r23",
+      "current_free": "r24",
+      "misread": "r25",
+      "supported": "r26",
+      "current_asked": "r27"
+    },
+    "F": {
+      "near": "r28",
+      "paraphrase": "r29",
+      "current": "r30",
+      "miss_cutoff": "r31",
+      "match": "r32",
+      "miss_walkin": "r33",
+      "near_asked": "r34",
+      "near_free": "r35",
+      "misread": "r36",
+      "current_free": "r37",
+      "current_asked": "r38",
+      "supported": "r39"
+    }
+  }
+}
