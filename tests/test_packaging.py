@@ -3,19 +3,22 @@
 from __future__ import annotations
 
 import hashlib
+import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 import zipfile
 
 REPOSITORY = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPOSITORY / "scripts"))
 
 from package import DEFAULT_VERSION, RUNTIME_REFERENCES, portable_prompt  # noqa: E402
-from validate import local_target, LINK_RE, validate  # noqa: E402
+from validate import GENERATED_PROMPTS, LINK_RE, SOURCE_INVENTORY, local_target, source_files, validate  # noqa: E402
 
 
 class PackagingTests(unittest.TestCase):
@@ -36,7 +39,7 @@ class PackagingTests(unittest.TestCase):
         self.write("skills/chtets/agents/openai.yaml", "interface:\n  display_name: Chtets\n")
         self.write("docs/reference.md", "# Documentation\n")
         self.write("examples/example.md", "# Example\n")
-        for name in ("package.py", "validate.py"):
+        for name in ("package.py", "validate.py", "manifest.json"):
             destination = self.root / "scripts" / name
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(REPOSITORY / "scripts" / name, destination)
@@ -47,6 +50,14 @@ class PackagingTests(unittest.TestCase):
                    "# Chtets\n\nPreserve facts and commitments.\n\n## Read selectively\n\n"
                    "[Composition](references/composition.md)\n[Research](references/foundations.md)\n\n"
                    "## Deliver\n\nDo not claim verification you did not perform.\n")
+
+        self.record_source_paths()
+
+    def record_source_paths(self) -> None:
+        # Simulate the inventory shipped in an unpacked source ZIP without Git.
+        paths = {p.relative_to(self.root).as_posix() for p in source_files(self.root)}
+        paths.update((*GENERATED_PROMPTS, "docs/context-size.json"))
+        self.write(SOURCE_INVENTORY, json.dumps(sorted(paths)))
 
     def write(self, relative: str, content: str) -> None:
         destination = self.root / relative
@@ -59,6 +70,75 @@ class PackagingTests(unittest.TestCase):
             capture_output=True, text=True, check=False,
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def assert_rejected(self, reason: str) -> None:
+        report = self.root / "docs/context-size.json"
+        before = report.read_bytes() if report.exists() else None
+        result = subprocess.run([sys.executable, str(self.root / "scripts/package.py")],
+                                text=True, capture_output=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn(reason, result.stderr)
+        self.assertFalse((self.root / "dist").exists())
+        self.assertEqual(before, report.read_bytes() if report.exists() else None)
+
+    def test_even_a_listed_public_draft_cannot_join_the_skill(self) -> None:
+        self.write("skills/chtets/references/local-draft.md", "Scratch")
+        self.record_source_paths()
+        self.assert_rejected("unexpected installed file: references/local-draft.md")
+
+    def test_hidden_and_missing_files(self) -> None:
+        self.write("skills/chtets/.draft.md", "Scratch")
+        self.assert_rejected(".draft.md")
+        (self.skill / ".draft.md").unlink()
+        (self.skill / "references/foundations.md").unlink()
+        self.assert_rejected("missing installed file: references/foundations.md")
+
+    def test_duplicate_and_invalid_manifest_entries(self) -> None:
+        for bad in (["LICENSE", "LICENSE"], ["../private.md"], {}, [False], [""]):
+            with self.subTest(bad=bad):
+                self.write("scripts/manifest.json", json.dumps(bad))
+                self.assert_rejected("manifest.json")
+
+    def test_generated_prompt_cannot_write_through_a_dangling_link(self) -> None:
+        outside = self.root / "scratch.md"
+        try:
+            (self.root / GENERATED_PROMPTS[0]).symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f"cannot create symbolic links here: {exc}")
+        self.assert_rejected("unsafe generated path")
+        self.assertFalse(outside.exists())
+
+    def test_offline_build_rejects_unlisted_notes_or_missing_inventory(self) -> None:
+        self.write("docs/local-notes.txt", "Scratch")
+        self.assert_rejected("unlisted public file: docs/local-notes.txt")
+        (self.root / SOURCE_INVENTORY).unlink()
+        self.assert_rejected("cannot check public sources")
+
+    @unittest.skipUnless(shutil.which("git"), "Git unavailable")
+    def test_git_index_and_offline_archive_have_the_same_boundaries(self) -> None:
+        # A caller such as a Git hook may have exported its own repository paths.
+        context = patch.dict(os.environ, {k: v for k, v in os.environ.items()
+                                         if not k.startswith("GIT_")}, clear=True)
+        context.start()
+        self.addCleanup(context.stop)
+        (self.root / SOURCE_INVENTORY).unlink()
+        for path in (*GENERATED_PROMPTS, "docs/context-size.json"):
+            self.write(path, "{}")
+        subprocess.run(["git", "init", "-q"], cwd=self.root, check=True)
+        subprocess.run(["git", "add", "."], cwd=self.root, check=True)
+        self.write("docs/local-notes.txt", "Scratch")
+        self.record_source_paths()  # A local inventory cannot override the Git index.
+        self.assert_rejected("unlisted public file: docs/local-notes.txt")
+        (self.root / "docs/local-notes.txt").unlink()
+        self.build()
+        with zipfile.ZipFile(self.root / f"dist/chtets-source-v{DEFAULT_VERSION}.zip") as archive:
+            archive.extractall(self.root / "unpacked")
+        unpacked = self.root / "unpacked/chtets-source"
+        self.assertFalse((unpacked / ".git").exists())
+        subprocess.run([sys.executable, str(unpacked / "scripts/package.py")],
+                       capture_output=True, check=True)
+        for artifact in (self.root / "dist").iterdir():
+            self.assertEqual(artifact.read_bytes(), (unpacked / "dist" / artifact.name).read_bytes())
 
     def test_compact_keeps_core_without_local_reference_dependencies(self) -> None:
         prompt = portable_prompt(self.root)
@@ -136,6 +216,7 @@ class PackagingTests(unittest.TestCase):
         self.write("research/corpus.jsonl", '{"id":"source-1"}\n')
         self.write("research/methodology.md", "# Original research notes\n")
         self.write("evaluations/cases.jsonl", '{"id":"case-1"}\n')
+        self.record_source_paths()
         self.write("research/downloaded.pdf", "Excluded downloaded paper")
         self.write("research/scratch.csv", "Excluded scratch table")
         self.write("scratch/private.json", '{"private":true}\n')
@@ -144,6 +225,8 @@ class PackagingTests(unittest.TestCase):
         source = self.root / f"dist/chtets-source-v{DEFAULT_VERSION}.zip"
         with zipfile.ZipFile(install) as archive:
             names = set(archive.namelist())
+            manifest = json.loads((self.root / "scripts/manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual(sorted(archive.namelist()), sorted("chtets/" + name for name in manifest))
             self.assertIn("chtets/SKILL.md", names)
             self.assertIn("chtets/LICENSE", names)
             self.assertIn("chtets/references/meaning-map.md", names)
