@@ -4,6 +4,7 @@ Start with the question below. The [ownership map](../docs/development.md#instru
 
 | Question | Record | What the check establishes |
 | --- | --- | --- |
+| Can readers distinguish completed work, permission and duty? | [Seven paired changes](role-check-2026-12/README.md) | Readers recovered both versions in all seven pairs under both conditions. No gain demonstrated. |
 | Did the edit preserve conditions, identify missing requirements or propagate a changed denominator? | [1.2.1 maintenance cases](maintenance-v1.2.1/results.json) | Three worked cases with criteria and review notes. Each had one run and no baseline. |
 | How did an optional meaning map affect linked edits? | [Eight synthetic tasks](meaning-map-v1/README.md) | Seven ties and one preference for the map over 1.1.1. No full reports or real standards were tested. |
 | Did stronger instructions help merge sources or write a short reply? | [November comparison](merge-check-2026-11/README.md) | Both tasks tied. The candidate diff records the proposal. |

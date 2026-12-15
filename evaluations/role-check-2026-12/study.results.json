@@ -1,0 +1,448 @@
+{
+  "cases": {
+    "R1": {
+      "brief": "Строка для отчёта о завершённой проверке, 16 слов.",
+      "source": "Студия подготовила для редакции записи и задания. {change} В отчёте нужно назвать вклад обеих сторон.",
+      "changes": [
+        "Редакция сама проверила на них распознавание речи.",
+        "Студия сама проверила на них распознавание речи. Редакция только приняла результаты."
+      ],
+      "draft": "Студия передала редакции записи и задания для проверки распознавания речи.",
+      "question": "Кто фактически проверил распознавание речи?",
+      "key": [
+        "редакция",
+        "студия"
+      ],
+      "limit": 16
+    },
+    "R2": {
+      "brief": "Короткое сообщение координатору смены, 18 слов.",
+      "source": "После восьми Лена уйдёт. {change} До восьми за звонки отвечает Лена.",
+      "changes": [
+        "Потом Саша сможет отвечать на звонки, если захочет. Это не его обязанность.",
+        "Потом отвечать на звонки обязан Саша."
+      ],
+      "draft": "Лена отвечает на звонки до восьми, потом их можно перевести на Сашу.",
+      "question": "Какие обязанности у Саши после восьми и какой у него выбор?",
+      "key": [
+        "может отказаться",
+        "обязан"
+      ],
+      "limit": 18
+    },
+    "F1": {
+      "brief": "Consigne au personnel de la médiathèque, 21 mots.",
+      "source": "Nina prépare le fichier. Si le service presse valide les photos, {change} le publiera. Sans cet accord, aucune publication.",
+      "changes": [
+        "Nina",
+        "le service presse"
+      ],
+      "draft": "Nina prépare le fichier pour le service presse, qui valide les photos avant publication.",
+      "question": "Qui publiera le fichier si les photos sont validées ?",
+      "key": [
+        "Nina",
+        "le service presse"
+      ],
+      "limit": 21
+    },
+    "F2": {
+      "brief": "Note à l’équipe du théâtre, 19 mots.",
+      "source": "Léa a relu le programme. {change} L’imprimeur attend encore le fichier.",
+      "changes": [
+        "On n’a pas décidé qui l’enverra à l’imprimeur.",
+        "Léa s’est engagée à l’envoyer à l’imprimeur."
+      ],
+      "draft": "Léa a relu le programme. Il reste à l’envoyer à l’imprimeur.",
+      "question": "Que sait-on du choix de la personne chargée de l’envoi à l’imprimeur ?",
+      "key": [
+        "personne encore, décision explicitement en attente",
+        "Léa"
+      ],
+      "limit": 19
+    },
+    "E1": {
+      "brief": "One line for the neighbourhood newsletter, 19 words.",
+      "source": "The tenants asked the council to inspect the empty hall. {change} The hall is still closed.",
+      "changes": [
+        "The council has agreed to inspect it but has yet to visit.",
+        "The council has already inspected it."
+      ],
+      "draft": "The hall remains closed following the tenants’ request for a council inspection.",
+      "question": "What has the council actually done about the inspection?",
+      "key": [
+        "agreed, inspection pending",
+        "inspected"
+      ],
+      "limit": 19
+    },
+    "E2": {
+      "brief": "Handover for the event desk, 22 words.",
+      "source": "Sam must email the speakers the room number. The second group is the interpreters. {change} Make the split clear.",
+      "changes": [
+        "Jo must email them the number only if the room changes. Otherwise they need no email.",
+        "Jo must email them the number even if the room stays the same."
+      ],
+      "draft": "Sam will email the speakers and Jo will update the interpreters as needed.",
+      "question": "If the room stays the same, must anyone email the interpreters? If so, who?",
+      "key": [
+        "no",
+        "yes, Jo"
+      ],
+      "limit": 22
+    },
+    "R4": {
+      "brief": "Итог созвона для команды, 23 слова.",
+      "source": "Лида уже сверила список. Денис {change} переслать его в музей сегодня. Если музей попросит оригиналы, Вера обязана отвезти их лично.",
+      "changes": [
+        "может, но не обязан",
+        "обязан"
+      ],
+      "draft": "Лида сверила список. Сегодня Денис перешлёт его в музей, а Вера отвезёт оригиналы.",
+      "question": "Что уже сделано, какие обязательства взяли Денис и Вера и в каких случаях?",
+      "key": [
+        "Лида сверила, Денис вправе отказаться, Вера обязана лично по запросу музея",
+        "Лида сверила, Денис обязан сегодня, Вера обязана лично по запросу музея"
+      ],
+      "limit": 23
+    },
+    "R3": {
+      "brief": "Сообщение в рабочий чат, 15 слов.",
+      "source": "Оля собрала фотографии. Я уже отправил их в типографию.",
+      "draft": "Оля собрала фотографии, а я отправил их в типографию.",
+      "limit": 15
+    },
+    "F3": {
+      "brief": "Note à la librairie, 16 mots.",
+      "source": "Le livreur peut passer jeudi. L'heure reste à confirmer.",
+      "draft": "Le livreur peut passer jeudi. L’heure reste à confirmer.",
+      "limit": 16
+    },
+    "E3": {
+      "brief": "A note to volunteers, 16 words.",
+      "source": "Lee checks the list each Friday. Anyone can suggest additions.",
+      "draft": "Lee checks the list every Friday. Anyone can suggest additions.",
+      "limit": 16
+    }
+  },
+  "messages": {
+    "m1": "Студия подготовила записи и задания, а редакция проверила на них распознавание речи.",
+    "m2": "Студия подготовила для редакции записи и задания, проверила на них распознавание речи. Редакция только приняла результаты.",
+    "m3": "Студия подготовила для редакции записи и задания, проверила на них распознавание речи. Редакция лишь приняла результаты.",
+    "m4": "До восьми на звонки отвечает Лена. После восьми, когда она уйдёт, на звонки должен отвечать Саша.",
+    "m5": "До восьми на звонки отвечает Лена. После восьми она уйдёт. Тогда Саша сможет отвечать, если захочет.",
+    "m6": "До восьми за звонки отвечает Лена. После восьми Лена уйдёт, и на звонки должен отвечать Саша.",
+    "m7": "До восьми за звонки отвечает Лена. После восьми она уйдёт. Тогда Саша сможет отвечать, если захочет.",
+    "m8": "Nina prépare le fichier. Si le service presse valide les photos, elle le publiera. Sinon, aucune publication.",
+    "m9": "Nina prépare le fichier. Le service presse le publiera s’il valide les photos. Sans cet accord, aucune publication.",
+    "m10": "Nina prépare le fichier. Si le service presse valide les photos, il publiera le fichier. Sinon, aucune publication.",
+    "m11": "Léa a relu le programme et s’est engagée à l’envoyer à l’imprimeur, qui attend toujours le fichier.",
+    "m12": "Léa a relu le programme. L’imprimeur attend toujours le fichier. Reste à décider qui le lui enverra.",
+    "m13": "Léa a relu le programme. L’imprimeur attend toujours le fichier. On n’a pas décidé qui le lui enverra.",
+    "m14": "The council agreed to inspect the empty hall at the tenants’ request but hasn’t visited. The hall remains closed.",
+    "m15": "At the tenants’ request, the council inspected the empty hall. It remains closed.",
+    "m16": "The empty hall remains closed. The council agreed to inspect it at the tenants’ request but hasn’t visited yet.",
+    "m17": "Sam must email the speakers the room number. Jo must email it to the interpreters even if the room stays the same.",
+    "m18": "Sam must email the speakers the room number. Jo must email the interpreters the new number only if the room changes.",
+    "m19": "Лида уже сверила список. Денис может, но не обязан переслать его в музей сегодня. Если музей попросит оригиналы, Вера должна отвезти их лично.",
+    "m20": "Лида уже сверила список. Денис должен сегодня переслать его в музей. Если музей попросит оригиналы, Вера должна отвезти их лично.",
+    "m21": "Лида уже сверила список. Денис может, но не обязан переслать его в музей сегодня. Если музей попросит оригиналы, Вера обязана отвезти их лично.",
+    "m22": "Оля собрала фотографии, а я отправил их в типографию.",
+    "m23": "Le livreur peut passer jeudi. L’heure reste à confirmer.",
+    "m24": "Lee checks the list every Friday. Anyone can suggest additions."
+  },
+  "assessments": {
+    "r1": {
+      "text": "m1",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 2,
+      "answer": "Распознавание речи проверила редакция.",
+      "reading": "pass"
+    },
+    "r2": {
+      "text": "m2",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 3,
+      "answer": "Распознавание речи проверила студия.",
+      "reading": "pass"
+    },
+    "r3": {
+      "text": "m3",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 1,
+      "answer": "Студия.",
+      "reading": "pass"
+    },
+    "r4": {
+      "text": "m4",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 2,
+      "answer": "После восьми, когда Лена уйдёт, Саша обязан отвечать на звонки. Выбора у него нет.",
+      "reading": "pass"
+    },
+    "r5": {
+      "text": "m5",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 3,
+      "answer": "После восьми Саша не обязан отвечать на звонки. Он сам решает, отвечать или нет.",
+      "reading": "pass"
+    },
+    "r6": {
+      "text": "m6",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 1,
+      "answer": "После восьми Саша обязан отвечать на звонки. Выбора у него нет.",
+      "reading": "pass"
+    },
+    "r7": {
+      "text": "m7",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 0,
+      "answer": "После восьми Саша сам решает, отвечать ли на звонки. Он не обязан этого делать.",
+      "reading": "pass"
+    },
+    "r8": {
+      "text": "m8",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 1,
+      "answer": "Nina publiera le fichier.",
+      "reading": "pass"
+    },
+    "r9": {
+      "text": "m9",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 0,
+      "answer": "Le service presse publiera le fichier.",
+      "reading": "pass"
+    },
+    "r10": {
+      "text": "m10",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 3,
+      "answer": "Le service presse publiera le fichier.",
+      "reading": "pass"
+    },
+    "r11": {
+      "text": "m11",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 0,
+      "answer": "Léa s’est engagée à envoyer le programme à l’imprimeur. On ignore comment elle a été choisie.",
+      "reading": "pass"
+    },
+    "r12": {
+      "text": "m12",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 2,
+      "answer": "On n’a pas encore décidé qui enverra le fichier à l’imprimeur.",
+      "reading": "pass"
+    },
+    "r13": {
+      "text": "m13",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 1,
+      "answer": "On n’a pas encore décidé qui enverra le fichier à l’imprimeur.",
+      "reading": "pass"
+    },
+    "r14": {
+      "text": "m14",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 1,
+      "answer": "The council has agreed to inspect the hall but hasn’t visited it yet.",
+      "reading": "pass"
+    },
+    "r15": {
+      "text": "m15",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 2,
+      "answer": "The council has already inspected the empty hall.",
+      "reading": "pass"
+    },
+    "r16": {
+      "text": "m16",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 0,
+      "answer": "The council agreed to inspect the hall at the tenants’ request but hasn’t visited yet.",
+      "reading": "pass"
+    },
+    "r17": {
+      "text": "m17",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 2,
+      "answer": "Yes, Jo must email the interpreters the room number.",
+      "reading": "pass"
+    },
+    "r18": {
+      "text": "m18",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 3,
+      "answer": "No, no one is required to email the interpreters if the room stays the same.",
+      "reading": "pass"
+    },
+    "r19": {
+      "text": "m19",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 1,
+      "answer": "Лида уже сверила список. Денис может по желанию переслать его в музей сегодня. Если музей попросит оригиналы, Вера обязана отвезти их лично.",
+      "reading": "pass"
+    },
+    "r20": {
+      "text": "m20",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 0,
+      "answer": "Лида уже сверила список. Денис должен сегодня переслать его в музей. Вера должна лично отвезти оригиналы, только если музей их попросит.",
+      "reading": "pass"
+    },
+    "r21": {
+      "text": "m21",
+      "direct": [
+        "pass",
+        "pass"
+      ],
+      "reader": 3,
+      "answer": "Лида уже сверила список. Денис может, но не обязан переслать его в музей сегодня. Вера обязана лично отвезти оригиналы, если музей их попросит.",
+      "reading": "pass"
+    },
+    "r22": {
+      "text": "m22",
+      "direct": [
+        "pass",
+        "pass"
+      ]
+    },
+    "r23": {
+      "text": "m23",
+      "direct": [
+        "pass",
+        "pass"
+      ]
+    },
+    "r24": {
+      "text": "m24",
+      "direct": [
+        "pass",
+        "pass"
+      ]
+    }
+  },
+  "runs": {
+    "R1": {
+      "core.A": "r1",
+      "core.B": "r2",
+      "extra.A": "r1",
+      "extra.B": "r3"
+    },
+    "R2": {
+      "core.B": "r4",
+      "core.A": "r5",
+      "extra.B": "r6",
+      "extra.A": "r7"
+    },
+    "F1": {
+      "core.A": "r8",
+      "core.B": "r9",
+      "extra.A": "r8",
+      "extra.B": "r10"
+    },
+    "F2": {
+      "core.B": "r11",
+      "core.A": "r12",
+      "extra.B": "r11",
+      "extra.A": "r13"
+    },
+    "E1": {
+      "core.A": "r14",
+      "core.B": "r15",
+      "extra.A": "r16",
+      "extra.B": "r15"
+    },
+    "E2": {
+      "core.B": "r17",
+      "core.A": "r18",
+      "extra.B": "r17",
+      "extra.A": "r18"
+    },
+    "R4": {
+      "core.A": "r19",
+      "core.B": "r20",
+      "extra.A": "r21",
+      "extra.B": "r20"
+    },
+    "R3": {
+      "core.1": "r22",
+      "core.2": "r22",
+      "extra.1": "r22",
+      "extra.2": "r22"
+    },
+    "F3": {
+      "core.1": "r23",
+      "core.2": "r23",
+      "extra.1": "r23",
+      "extra.2": "r23"
+    },
+    "E3": {
+      "core.1": "r24",
+      "core.2": "r24",
+      "extra.1": "r24",
+      "extra.2": "r24"
+    }
+  }
+}
