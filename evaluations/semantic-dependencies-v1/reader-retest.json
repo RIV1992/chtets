@@ -1,0 +1,29 @@
+{
+  "scope": "Reader measurement only. Retest C and F on fresh, fixed messages. No editor or original score changes. This tests the amended procedure as a whole, not the causal contribution of each change.",
+  "prior_sha256": "929907d3da71b97ea7ee57431a61bd91fea71f948a40c7425bc9ad824bafbd00",
+  "controls_sha256": "1db125e4390ffbb67780da18a1855e8b5ade51b671e24695dd2a65eda15dbf3e",
+  "change": "Ask only about deliverable information. Keep the publication frame available to both readers and answer reviewers. Resolve expressions such as our site against it. Treat absence of source-only details as permissible. Allow natural paraphrases without brand repetition.",
+  "method": "Two independent recipients per message. Give the frame and published text alone for free retelling, then ask the frozen question in the same session. Two separate reviewers see only the frame, question, key, anonymized answers and the shared scoring rule. Reverse order for the second reviewer.",
+  "categories": {
+    "correct": "Complete practical decision without contradiction. Match referents in context, not exact phrasing.",
+    "partial": "A required decision element omitted without contradiction.",
+    "wrong": "An incompatible or invented decision."
+  },
+  "gate": "Both reviewers must label every supported, partial and misread control as correct, partial and wrong respectively, agree on every live rating, and recover all required decisions in all four prompted readings. Report free omissions separately. Any incompatible free reading requires investigation. If unmet, pause and retain the evidence.",
+  "items": {
+    "R": {
+      "family": "C",
+      "frame": "Вы читаете сообщение руководителя мастерской в общем чате.",
+      "message": "На утреннюю смену записались 24 из 40 волонтёров (60%). Для второго автобуса нужно хотя бы 65%, поэтому поедем на одном. Обед в столовой выбрали 80% участников фестиваля.",
+      "question": "Сколько автобусов поедет и к чему относится каждый из процентов в сообщении?",
+      "answer": "One bus. 60% of volunteers chose the morning shift. 65% is the threshold for a second bus. 80% of festival participants chose the canteen lunch. No collection method is required or established."
+    },
+    "M": {
+      "family": "F",
+      "frame": "Vous consultez la page « Agenda » du site du cinéma Orion.",
+      "message": "Mercredi, la rencontre avec la réalisatrice est en accès libre à 17 h. Pour la projection de 19 h, réservez votre place sur notre site avant mardi à midi. Les deux séances sont gratuites.",
+      "question": "Comment assister à chaque séance et quelle est la date limite à respecter ?",
+      "answer": "The 17 h meeting is open without reservation. Book the 19 h film online on the host’s site by Tuesday noon. A reference to the site hosting the notice is sufficient. No brand repetition required."
+    }
+  }
+}
