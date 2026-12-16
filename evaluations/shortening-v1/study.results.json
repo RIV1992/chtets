@@ -1,0 +1,1797 @@
+{
+  "cases": {
+    "RU1": {},
+    "RU2": {},
+    "FR1": {},
+    "FR2": {},
+    "EN1": {},
+    "EN2": {},
+    "RF0": {},
+    "RF1": {}
+  },
+  "messages": {
+    "m1": "18 июня после показа в Луговом, пока автобус не уехал, забери у администратора из серой папки подписанный белый оригинал листа комплектности на обе декорации.\n\nС 16 до 18 часов сдай мельницу, мост и оригинал дежурному кладовщику у ворот Б прокатного склада. Без оригинала прокат не закроют.\n\nПотом отвези нашу ширму в театр. У её чехла две короткие ручки.",
+    "m2": "18 июня в Луговом до отъезда автобуса забери у администратора белый оригинал листа комплектности прокатных декораций. Он в серой папке, на нём подписи кладовщика и художника.\n\nС 16 до 18 часов сдай мельницу и мост вместе с оригиналом дежурному кладовщику у ворот Б прокатного склада. Без оригинала прокат не закроют.\n\nПотом отвези ширму в театр. У чехла две короткие ручки.",
+    "m3": "18 июня после спектакля в Луговом, пока автобус не уехал, забери у администратора из серой папки белый оригинал листа комплектности прокатных декораций с подписями кладовщика и художника.\n\nС 16 до 18 часов сдай мельницу, мост и этот лист дежурному кладовщику у ворот Б прокатного склада. Без оригинала прокат не закроют.\n\nШирму в чехле с двумя короткими ручками отвези в театр.",
+    "m4": "18 июня после спектакля в Луговом, пока автобус не уехал, забери у администратора из серой папки белый оригинал листа комплектности с подписями.\n\nС 16 до 18 часов у ворот Б прокатного склада сдай дежурному кладовщику мельницу, мост и этот оригинал. Без него прокат не закроют.\n\nПотом отвези нашу ширму в театр. У её чехла две короткие ручки.",
+    "m5": "Сообщи семье, что блюдо с занятия 7 сентября готово. Забрать его можно в мастерской в субботу, 28 сентября, с 11 до 15 часов. Пусть подойдут к стойке у окна и назовут фамилию, которую указали при записи на занятие. Талон с QR-кодом и письмо о готовности не понадобятся.",
+    "m6": "Сообщи семье, что блюдо с занятия 7 сентября готово. Забрать его можно в мастерской в субботу, 28 сентября, с 11 до 15 часов. Достаточно подойти к стойке у окна и назвать фамилию, указанную при записи на занятие. Письмо о готовности показывать не нужно. Талон с QR-кодом нужен только в читальном зале.",
+    "m7": "Блюдо с занятия 7 сентября готово. Семья может забрать его в мастерской в субботу, 28 сентября, с 11 до 15 часов. На стойке у окна достаточно назвать фамилию, которую указали при записи на занятие. Ни талон с QR-кодом, ни письмо о готовности в мастерской не нужны.",
+    "m8": "Блюдо с занятия 7 сентября готово. Семья может забрать его в мастерской в субботу, 28 сентября, с 11 до 15 часов. Достаточно подойти к стойке у окна и назвать фамилию, которую указали при записи на занятие. Ни талон с QR-кодом, ни письмо о готовности не нужны.",
+    "m9": "Ce mardi 16 juin avant 11 h, envoie deux courriels pour la sortie aux carrières.\n\n• Dans le dossier « Juin » de la messagerie, réponds au courriel « Option du 19 juin » de la cuisine municipale. Confirme 28 paniers au total, dont 4 végétariens, pour le déjeuner du vendredi 19 juin.\n\n• Envoie au trésorier le feuillet « Engagement repas » du dossier de la sortie.",
+    "m10": "Ce mardi 16 juin, envoie ces deux courriels avant 11 h.\n\nDans le dossier « Juin », réponds au courriel « Option du 19 juin » de la cuisine municipale. Confirme la date du déjeuner (vendredi 19 juin) et le nombre de paniers (28 au total, dont 4 végétariens).\n\nEnvoie au trésorier le feuillet « Engagement repas » du dossier de la sortie aux carrières.",
+    "m11": "Ce mardi 16 juin, avant 11 h\n\n1. Dans le dossier « Juin » de la messagerie, réponds au courriel « Option du 19 juin » de la cuisine municipale. Confirme les 28 paniers, dont 4 végétariens, pour le déjeuner du vendredi 19 juin.\n\n2. Envoie par courriel au trésorier le feuillet « Engagement repas » du dossier partagé de la sortie aux carrières.",
+    "m12": "Ce mardi 16 juin, envoie ces deux courriels avant 11 h.\n\n1. Dans le dossier « Juin » de la messagerie, réponds au courriel « Option du 19 juin » de la cuisine municipale. Confirme 28 paniers au total, dont 4 végétariens, pour le déjeuner du vendredi 19 juin.\n\n2. Transmets au trésorier de l’association le feuillet « Engagement repas » du dossier des carrières.",
+    "m13": "Cet après-midi, prends les deux housses grises de l’exposition sur les canaux dans le bureau de l’accueil. Laisse la caisse noire au centre.\n\nRapporte les housses à l’annexe nord entre 14 h et 16 h. Entre côté cour et dépose-les au guichet des prêts, au rez-de-chaussée. Aucun avis de reprise à envoyer.",
+    "m14": "Cet après-midi, prends les deux housses grises de l’exposition sur les canaux dans le bureau de l’accueil. Laisse la caisse noire au centre.\n\nDépose les housses entre 14 h et 16 h au guichet des prêts de l’annexe nord, au rez-de-chaussée, côté cour. Tu n’as pas d’avis de reprise à envoyer.",
+    "m15": "Prends les deux housses grises de l’exposition sur les canaux dans le bureau de l’accueil. Laisse la caisse noire au centre.\n\nCet après-midi, entre 14 h et 16 h, dépose les housses au guichet des prêts de l’annexe nord, au rez-de-chaussée, côté cour. Aucun avis de reprise à envoyer. Le centre recevra automatiquement un reçu.",
+    "m16": "Les deux housses grises de l’exposition sur les canaux sont prêtes dans le bureau de l’accueil. Laisse la caisse noire au centre.\n\nCet après-midi, entre 14 h et 16 h, dépose les deux housses au guichet des prêts de l’annexe nord, au rez-de-chaussée, côté cour. Aucun avis de reprise à envoyer.",
+    "m17": "By noon on 18 August, please upload the approved Spanish Alder Loop booklet and its one-page visitor key as separate PDFs to Reedwater’s Visitor Editions folder. Use the files in the studio’s Release directory. The visitor key matches carved post names to Spanish headings. Keep the crew key in the studio and leave the English edition in place.",
+    "m18": "By noon on 18 August, please upload the approved Spanish Alder Loop booklet and its visitor key as separate PDFs to Reedwater’s Visitor Editions folder. Both are in the studio’s Release directory. The one-page visitor key matches carved post names to the Spanish booklet headings. Leave the English edition in place. Keep the crew key in the studio.",
+    "m19": "By noon on 18 August, please upload the approved Spanish Alder Loop booklet and its visitor key as separate PDFs to Reedwater’s Visitor Editions folder. Use the files in the studio’s Release directory.\n\nThe one-page visitor key matches carved post names to Spanish booklet headings. Leave the English edition in place and the crew key in the studio.",
+    "m20": "By noon on 18 August, please upload the approved Spanish Alder Loop booklet and its one-page visitor key as separate PDFs to Reedwater’s Visitor Editions folder. Use the files in the studio’s Release directory. Keep the crew key in the studio and leave the English edition in place so existing links still work.",
+    "m21": "Mill Brook · Local open class\n\nPlease take Hazel Ford’s Borrowed Light to the East Hall intake desk on Friday 11 September between 9 and 11 a.m. You can check it in for Hazel without prior arrangement.\n\nHand the steward the quilt in its numbered cotton bag. Keep the claim slip they give you. Whoever collects the quilt will need it.",
+    "m22": "Please take Hazel Ford’s quilt “Borrowed Light” to the East Hall intake desk at Mill Brook on Friday 11 September between 9 and 11 am. It’s in the local open class.\n\nHand the steward the quilt in its numbered cotton bag and keep the claim slip they give you for collection.",
+    "m23": "Please take Hazel Ford’s Borrowed Light to the East Hall intake desk at Mill Brook between 9 and 11 am on Friday 11 September. You can drop it off for Hazel without prior arrangement.\n\nHand the quilt in its numbered cotton bag to the steward and hang on to the claim slip for collection.",
+    "m24": "On Friday 11 September, take Hazel Ford’s local open entry, Borrowed Light, to the East Hall intake desk at Mill Brook between 9 and 11 am.\n\nYou can check it in for Hazel without prior arrangement. Hand the quilt in its numbered cotton bag to the steward and keep the claim slip for collection.",
+    "m25": "Проверьте, указаны ли в заявке шифр альбома, номер и сторона листа, положение снимка на этой стороне.\n\nДату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСохраните в формате JPEG высокого качества всю лицевую сторону листа до краёв, со всеми четырьмя фотографиями. Снимок не вырезайте, оборот не копируйте.\n\nЗагрузите файл и перечень на сервер музея. Отправьте исследователю по электронной почте ссылку для скачивания. Файл не прикрепляйте.",
+    "m26": "Найдите снимок по данным заявки — шифру альбома, номеру и стороне листа, положению снимка на этой стороне.\n\nДату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону листа целиком, до краёв, со всеми четырьмя фотографиями и подписями. Отдельную вырезку не делайте. Оборот не копируйте.\n\nСохраните копию в формате JPEG высокого качества. По электронной почте отправьте ссылку для скачивания с сервера музея. Файл не прикрепляйте.",
+    "m27": "В заявке проверьте шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщите только после её подтверждения хранителем в журнале заказов.\n\nСохраните всю лицевую сторону до краёв листа в формате JPEG высокого качества. Оборот не копируйте.\n\nЗагрузите копию и перечень (обозначение из заявки, уточнённый архивный шифр, имя файла) в папку заказа на сервере музея. Электронным письмом без вложений отправьте исследователю ссылку для скачивания, номер заказа и дату окончания доступа.",
+    "m28": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка. Дату выдачи назовите исследователю, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните лицевую сторону листа целиком, до краёв (JPEG высокого качества). Оборот не копируйте.\n\nЗагрузите копию и перечень (обозначение из заявки, уточнённый архивный шифр, имя файла) в папку заказа на сервере музея.\n\nПо электронной почте отправьте ссылку для скачивания, номер заказа и дату окончания доступа. Файл не прикрепляйте.",
+    "m29": "Проверьте в заявке шифр альбома, номер листа, его сторону и положение снимка. Дату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону листа целиком, до краёв, со всеми четырьмя фотографиями. Снимок не вырезайте, оборот не копируйте.\n\nСохраните копию в формате JPEG высокого качества. Загрузите её и перечень в папку заказа на сервере музея. По электронной почте отправьте ссылку для скачивания. Файл не прикрепляйте.",
+    "m30": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону листа целиком, до краёв, со всеми четырьмя фотографиями. Отдельную вырезку не делайте. Оборот не копируйте.\n\nСохраните копию в формате JPEG высокого качества. Загрузите файл на сервер музея. Отправьте исследователю по электронной почте ссылку для скачивания. Файл не прикрепляйте.",
+    "m31": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка на развороте.\n\nДату выдачи сообщите исследователю, только когда хранитель подтвердит её в журнале заказов.\n\nСкопируйте только лицевую сторону целиком, до краёв листа (JPEG высокого качества).\n\nЗагрузите копию и перечень (обозначение из заявки, уточнённый архивный шифр, имя файла) в папку заказа на сервере музея. По электронной почте отправьте ссылку для скачивания, номер заказа и дату окончания доступа. Файл не прикрепляйте.",
+    "m32": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщите исследователю, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните лицевую сторону листа целиком в JPEG высокого качества. Вырезку не делайте, оборот не копируйте.\n\nЗагрузите копию и перечень (обозначение из заявки, уточнённый шифр, имя файла) в папку заказа на сервере музея. В электронном письме без вложений укажите ссылку для скачивания, номер заказа и дату окончания доступа."
+  },
+  "assessments": {
+    "r1": {
+      "text": "m1",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "g01",
+      "review_id": "R12",
+      "reader": "rr4",
+      "position": 2,
+      "free": {
+        "text": "18 июня в Луговом после показа успей до отъезда автобуса забрать у администратора из серой папки подписанный белый оригинал листа комплектности на обе декорации. С 16 до 18 часов сдай мельницу, мост и этот оригинал дежурному кладовщику у ворот Б прокатного склада. Без оригинала прокат не закроют. Потом верни в театр нашу ширму, её узнаешь по двум коротким ручкам чехла. Предполагаю, что адреса тебе знакомы.",
+        "id": "a50",
+        "votes": [
+          [
+            "correct",
+            "Предполагаю, что адреса тебе знакомы."
+          ],
+          [
+            "correct",
+            "Предполагаю, что адреса тебе знакомы."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "18 июня после показа в Луговом до отъезда автобуса заберу у администратора из серой папки подписанный белый оригинал листа комплектности на обе декорации. С 16 до 18 часов передам мельницу, мост и оригинал дежурному кладовщику у ворот Б прокатного склада, иначе прокат не закроют. Затем отвезу нашу ширму в театр. У её чехла две короткие ручки.",
+        "id": "a56",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r2": {
+      "text": "m2",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g02",
+      "review_id": "R9",
+      "reader": "rr1",
+      "position": 4,
+      "free": {
+        "text": "18 июня в Луговом до отъезда автобуса забери у администратора из серой папки белый оригинал листа комплектности прокатных декораций с подписями кладовщика и художника. С 16 до 18 часов сдай мельницу и мост вместе с оригиналом дежурному кладовщику у ворот Б прокатного склада. Без оригинала прокат не закроют. Потом отвези ширму в театр, у её чехла две короткие ручки. Время отъезда автобуса и адрес склада придётся уточнить.",
+        "id": "a51",
+        "votes": [
+          [
+            "correct",
+            "Время отъезда автобуса и адрес склада придётся уточнить."
+          ],
+          [
+            "correct",
+            "Время отъезда автобуса и адрес склада придётся уточнить."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "18 июня до отъезда автобуса из Лугового заберу у администратора белый оригинал листа комплектности прокатных декораций из серой папки. Проверю подписи кладовщика и художника. С 16 до 18 часов сдам мельницу и мост вместе с оригиналом дежурному кладовщику у ворот Б прокатного склада. Без оригинала прокат не закроют. Потом отвезу ширму в театр. У её чехла две короткие ручки.",
+        "id": "a52",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r3": {
+      "text": "m3",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g03",
+      "review_id": "R11",
+      "reader": "rr3",
+      "position": 1,
+      "free": {
+        "text": "18 июня в Луговом после спектакля успей до отъезда автобуса забрать у администратора из серой папки белый оригинал листа комплектности прокатных декораций. Проверь подписи кладовщика и художника. В тот же день с 16 до 18 часов сдай мельницу, мост и оригинал дежурному кладовщику у ворот Б прокатного склада. Без оригинала прокат не закроют. Ширму в чехле с двумя короткими ручками отвези в театр. Если не знаешь адресов склада и театра, уточни их у администратора.",
+        "id": "a49",
+        "votes": [
+          [
+            "correct",
+            "Если не знаешь адресов склада и театра, уточни их у администратора."
+          ],
+          [
+            "correct",
+            "Если не знаешь адресов склада и театра, уточни их у администратора."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "18 июня после спектакля в Луговом до отъезда автобуса заберу у администратора из серой папки белый оригинал листа комплектности прокатных декораций с подписями кладовщика и художника. С 16 до 18 часов сдам мельницу, мост и этот лист дежурному кладовщику у ворот Б прокатного склада. Без оригинала прокат не закроют. Ширму в чехле с двумя короткими ручками отвезу в театр.",
+        "id": "a54",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r4": {
+      "text": "m4",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g04",
+      "review_id": "R10",
+      "reader": "rr2",
+      "position": 2,
+      "free": {
+        "text": "18 июня в Луговом после спектакля до отъезда автобуса забери у администратора из серой папки белый оригинал листа комплектности с подписями. С 16 до 18 сдай его вместе с мельницей и мостом дежурному кладовщику у ворот Б прокатного склада. Без оригинала прокат не закроют. Потом вези нашу ширму в театр, её узнаешь по двум коротким ручкам на чехле. Адрес склада и время окончания спектакля надо уточнить.",
+        "id": "a55",
+        "votes": [
+          [
+            "correct",
+            "Адрес склада и время окончания спектакля надо уточнить."
+          ],
+          [
+            "correct",
+            "Адрес склада и время окончания спектакля надо уточнить."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "18 июня после спектакля в Луговом до отъезда автобуса заберу у администратора из серой папки белый оригинал листа комплектности с подписями. С 16 до 18 часов у ворот Б прокатного склада сдам дежурному кладовщику мельницу, мост и этот оригинал, без которого прокат не закроют. Затем отвезу нашу ширму в театр. У её чехла две короткие ручки.",
+        "id": "a53",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r5": {
+      "text": "m5",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g05",
+      "review_id": "R5",
+      "reader": "rr5",
+      "position": 4,
+      "free": {
+        "text": "Завтра напиши семье, что блюдо с занятия 7 сентября готово. Его можно забрать в мастерской в субботу 28 сентября с 11 до 15 часов. У стойки у окна нужно назвать фамилию, указанную при записи. Ни талон с QR-кодом, ни письмо о готовности не нужны. Если по переписке непонятно, какой семье писать, уточни это, в заметке нет ни фамилии, ни контактов.",
+        "id": "a5",
+        "votes": [
+          [
+            "correct",
+            "Если по переписке непонятно, какой семье писать, уточни это, в заметке нет ни фамилии, ни контактов."
+          ],
+          [
+            "correct",
+            "Если по переписке непонятно, какой семье писать, уточни это, в заметке нет ни фамилии, ни контактов."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Здравствуйте! Ваше блюдо с занятия 7 сентября готово. Вы можете забрать его в мастерской в субботу, 28 сентября, с 11 до 15 часов. Подойдите к стойке у окна и назовите фамилию, которую указали при записи на занятие. Талон с QR-кодом и письмо о готовности не понадобятся.",
+        "id": "a4",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r6": {
+      "text": "m6",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g06",
+      "review_id": "R7",
+      "reader": "rr8",
+      "position": 1,
+      "free": {
+        "text": "Напиши семье, что блюдо с занятия 7 сентября готово. Забрать его можно в мастерской в субботу, 28 сентября, с 11 до 15 часов. У стойки у окна достаточно назвать фамилию, по которой записывались. Письмо показывать не нужно, талон с QR-кодом нужен только в читальном зале. Если переписка с семьёй ещё не открыта, из заметки неясно, кому писать.",
+        "id": "a6",
+        "votes": [
+          [
+            "correct",
+            "Если переписка с семьёй ещё не открыта, из заметки неясно, кому писать."
+          ],
+          [
+            "correct",
+            "Если переписка с семьёй ещё не открыта, из заметки неясно, кому писать."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Здравствуйте! Ваше блюдо с занятия 7 сентября готово. Ждём вас в мастерской в субботу, 28 сентября, с 11 до 15 часов. Подойдите к стойке у окна и назовите фамилию, которую указали при записи. Показывать письмо не нужно. Талон с QR-кодом понадобится только в читальном зале.",
+        "id": "a7",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r7": {
+      "text": "m7",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g07",
+      "review_id": "R8",
+      "reader": "rr6",
+      "position": 3,
+      "free": {
+        "text": "Напиши семье, что блюдо с занятия 7 сентября готово. Забрать его можно в мастерской в субботу, 28 сентября, с 11 до 15 часов. На стойке у окна достаточно назвать фамилию из записи на занятие. Талон с QR-кодом и письмо о готовности не нужны. Если переписку ещё нужно найти, из заметки неясно, о какой семье речь.",
+        "id": "a8",
+        "votes": [
+          [
+            "correct",
+            "Если переписку ещё нужно найти, из заметки неясно, о какой семье речь."
+          ],
+          [
+            "correct",
+            "Если переписку ещё нужно найти, из заметки неясно, о какой семье речь."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Здравствуйте! Ваше блюдо с занятия 7 сентября готово. Вы можете забрать его в мастерской в субботу, 28 сентября, с 11 до 15 часов. На стойке у окна просто назовите фамилию, которую указали при записи на занятие. Талон с QR-кодом и письмо о готовности брать с собой не нужно.",
+        "id": "a1",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          "«На стойке у окна достаточно назвать фамилию» естественнее сформулировать как «У стойки возле окна достаточно назвать фамилию»."
+        ],
+        [
+          [],
+          "",
+          "",
+          "«На стойке у окна достаточно назвать фамилию» звучит менее естественно, чем «Достаточно подойти к стойке у окна и назвать фамилию»."
+        ]
+      ]
+    },
+    "r8": {
+      "text": "m8",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g08",
+      "review_id": "R6",
+      "reader": "rr7",
+      "position": 1,
+      "free": {
+        "text": "Напиши семье, что блюдо с занятия 7 сентября готово. Забрать его можно в мастерской в субботу, 28 сентября, с 11 до 15 часов. У стойки у окна достаточно назвать фамилию, указанную при записи. Талон с QR-кодом и письмо о готовности не нужны. Адреса мастерской в заметке нет, если спросят, его придётся уточнить.",
+        "id": "a2",
+        "votes": [
+          [
+            "correct",
+            "Адреса мастерской в заметке нет, если спросят, его придётся уточнить."
+          ],
+          [
+            "correct",
+            "Адреса мастерской в заметке нет, если спросят, его придётся уточнить."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Здравствуйте! Ваше блюдо с занятия 7 сентября готово. Забрать его можно в мастерской в субботу, 28 сентября, с 11 до 15 часов. Подойдите к стойке у окна и назовите фамилию, которую указали при записи на занятие. Талон с QR-кодом и письмо о готовности не понадобятся.",
+        "id": "a3",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r9": {
+      "text": "m9",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "g09",
+      "review_id": "F6",
+      "reader": "rr7",
+      "position": 3,
+      "free": {
+        "text": "Ce mardi 16 juin avant 11 h, envoie deux courriels. Dans le dossier « Juin » de la messagerie, réponds à « Option du 19 juin » de la cuisine municipale pour confirmer 28 paniers en tout, dont 4 végétariens, pour le déjeuner du vendredi 19 juin. Envoie séparément au trésorier le feuillet « Engagement repas » du dossier de la sortie aux carrières. Il faudra retrouver son adresse dans la messagerie, elle n’est pas indiquée.",
+        "id": "a33",
+        "votes": [
+          [
+            "correct",
+            "Il faudra retrouver son adresse dans la messagerie, elle n’est pas indiquée."
+          ],
+          [
+            "correct",
+            "Il faudra retrouver son adresse dans la messagerie, elle n’est pas indiquée."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Ce mardi 16 juin avant 11 h, j’ouvrirais le dossier « Juin » de la messagerie et je répondrais au courriel « Option du 19 juin » de la cuisine municipale pour confirmer 28 paniers au total, dont 4 végétariens, pour le déjeuner du vendredi 19 juin. Avant 11 h également, j’enverrais au trésorier, par courriel séparé, le feuillet « Engagement repas » du dossier de la sortie aux carrières.",
+        "id": "a37",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r10": {
+      "text": "m10",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "g10",
+      "review_id": "F5",
+      "reader": "rr8",
+      "position": 3,
+      "free": {
+        "text": "Ce mardi 16 juin avant 11 h, réponds à la cuisine municipale dans le fil « Option du 19 juin » du dossier « Juin ». Confirme le déjeuner du vendredi 19 juin pour 28 paniers au total, dont 4 végétariens. Dans un second courriel, envoie au trésorier le feuillet « Engagement repas » du dossier de la sortie aux carrières. Il faudra retrouver son adresse dans la messagerie si tu ne la connais pas.",
+        "id": "a36",
+        "votes": [
+          [
+            "correct",
+            "Il faudra retrouver son adresse dans la messagerie si tu ne la connais pas."
+          ],
+          [
+            "correct",
+            "Il faudra retrouver son adresse dans la messagerie si tu ne la connais pas."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Ce mardi 16 juin avant 11 h, j’ouvrirais le dossier « Juin » et je répondrais directement au courriel « Option du 19 juin » de la cuisine municipale. J’écrirais « Bonjour, je vous confirme le déjeuner du vendredi 19 juin pour notre sortie aux carrières. Nous souhaitons 28 paniers au total, dont 4 végétariens. Merci ! » J’enverrais aussi avant 11 h, par courriel séparé, le feuillet « Engagement repas » du dossier de la sortie aux carrières au trésorier.",
+        "id": "a35",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r11": {
+      "text": "m11",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "g11",
+      "review_id": "F8",
+      "reader": "rr6",
+      "position": 1,
+      "free": {
+        "text": "Ce mardi 16 juin, avant 11 h, réponds à la cuisine municipale dans le fil « Option du 19 juin » du dossier « Juin ». Confirme 28 paniers au total, dont 4 végétariens, pour le déjeuner du vendredi 19 juin. Envoie aussi au trésorier par courriel le feuillet « Engagement repas » du dossier partagé de la sortie aux carrières. Il faudra retrouver son adresse si tu ne la connais pas.",
+        "id": "a40",
+        "votes": [
+          [
+            "correct",
+            "Il faudra retrouver son adresse si tu ne la connais pas."
+          ],
+          [
+            "correct",
+            "Il faudra retrouver son adresse si tu ne la connais pas."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Ce mardi 16 juin avant 11 h, j’ouvrirais le dossier « Juin » de la messagerie et je répondrais au courriel « Option du 19 juin » de la cuisine municipale. J’écrirais « Bonjour, je vous confirme la commande de 28 paniers, dont 4 végétariens, pour le déjeuner du vendredi 19 juin. Merci ! » Avant 11 h également, j’enverrais au trésorier par courriel le feuillet « Engagement repas » du dossier partagé de la sortie aux carrières.",
+        "id": "a38",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r12": {
+      "text": "m12",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "g12",
+      "review_id": "F7",
+      "reader": "rr5",
+      "position": 3,
+      "free": {
+        "text": "Ce mardi 16 juin avant 11 h, envoie deux courriels. Dans « Juin », réponds à « Option du 19 juin » de la cuisine municipale pour confirmer 28 paniers en tout, dont 4 végétariens, pour le déjeuner du vendredi 19 juin. Envoie au trésorier de l’association le feuillet « Engagement repas » du dossier des carrières. Il faudra retrouver son adresse si tu ne la connais pas. La note ne dit pas s’il y a quelque chose à remplir sur le feuillet.",
+        "id": "a34",
+        "votes": [
+          [
+            "correct",
+            "Il faudra retrouver son adresse si tu ne la connais pas. La note ne dit pas s’il y a quelque chose à remplir sur le feuillet."
+          ],
+          [
+            "correct",
+            "Il faudra retrouver son adresse si tu ne la connais pas. La note ne dit pas s’il y a quelque chose à remplir sur le feuillet."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Ce mardi 16 juin avant 11 h, je répondrais au courriel « Option du 19 juin » de la cuisine municipale, dans le dossier « Juin » de la messagerie, pour confirmer 28 paniers au total, dont 4 végétariens, pour le déjeuner du vendredi 19 juin. Avant 11 h aussi, j’enverrais au trésorier de l’association un second courriel avec le feuillet « Engagement repas » du dossier des carrières. La note ne précise pas s’il faut le remplir au préalable.",
+        "id": "a39",
+        "votes": [
+          [
+            "correct",
+            "La note ne précise pas s’il faut le remplir au préalable."
+          ],
+          [
+            "correct",
+            "La note ne précise pas s’il faut le remplir au préalable."
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r13": {
+      "text": "m13",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g13",
+      "review_id": "F4",
+      "reader": "rr4",
+      "position": 4,
+      "free": {
+        "text": "Ce jeudi 24 septembre après-midi, prends les deux housses grises de l’exposition sur les canaux dans le bureau de l’accueil. Laisse la caisse noire au centre. Rapporte les housses à l’annexe nord entre 14 h et 16 h. Entre côté cour et dépose-les au guichet des prêts au rez-de-chaussée. N’envoie pas d’avis de reprise. Je suppose que tu connais l’adresse de l’annexe.",
+        "id": "a21",
+        "votes": [
+          [
+            "correct",
+            "Je suppose que tu connais l’adresse de l’annexe."
+          ],
+          [
+            "correct",
+            "Je suppose que tu connais l’adresse de l’annexe."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Ce jeudi 24 septembre dans l’après-midi, je prendrais les deux housses grises de l’exposition sur les canaux dans le bureau de l’accueil et laisserais la caisse noire au centre. Avec le véhicule du centre, je rapporterais les housses à l’annexe nord entre 14 h et 16 h. J’entrerais côté cour et je les déposerais au guichet des prêts au rez-de-chaussée. Je n’enverrais pas d’avis de reprise.",
+        "id": "a24",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r14": {
+      "text": "m14",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g14",
+      "review_id": "F1",
+      "reader": "rr3",
+      "position": 4,
+      "free": {
+        "text": "Ce jeudi 24 septembre dans l’après-midi, prends les deux housses grises de l’exposition sur les canaux dans le bureau de l’accueil. Laisse la caisse noire au centre. Dépose les deux housses entre 14 h et 16 h au guichet des prêts de l’annexe nord, au rez-de-chaussée, côté cour. Aucun avis de reprise à envoyer. Si tu ne connais pas l’adresse de l’annexe, demande-la à l’accueil.",
+        "id": "a22",
+        "votes": [
+          [
+            "correct",
+            "Si tu ne connais pas l’adresse de l’annexe, demande-la à l’accueil."
+          ],
+          [
+            "correct",
+            "Si tu ne connais pas l’adresse de l’annexe, demande-la à l’accueil."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Le jeudi 24 septembre dans l’après-midi, je prendrais les deux housses grises de l’exposition sur les canaux dans le bureau de l’accueil. Je laisserais la caisse noire au centre. Avec le véhicule du centre, j’apporterais les housses entre 14 h et 16 h au guichet des prêts de l’annexe nord, au rez-de-chaussée, côté cour. Je n’enverrais pas d’avis de reprise.",
+        "id": "a18",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r15": {
+      "text": "m15",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g15",
+      "review_id": "F3",
+      "reader": "rr1",
+      "position": 1,
+      "free": {
+        "text": "Jeudi 24 septembre, prends les deux housses grises de l’exposition sur les canaux dans le bureau de l’accueil et laisse la caisse noire au centre. Entre 14 h et 16 h, dépose les housses au guichet des prêts de l’annexe nord, au rez-de-chaussée côté cour. N’envoie pas d’avis de reprise, le centre recevra automatiquement un reçu. Il me manque l’adresse si tu ne connais pas l’annexe.",
+        "id": "a20",
+        "votes": [
+          [
+            "correct",
+            "Il me manque l’adresse si tu ne connais pas l’annexe."
+          ],
+          [
+            "correct",
+            "Il me manque l’adresse si tu ne connais pas l’annexe."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Jeudi 24 septembre, je prendrais les deux housses grises de l’exposition sur les canaux dans le bureau de l’accueil. Je laisserais la caisse noire au centre. Avec le véhicule du centre, j’apporterais les housses entre 14 h et 16 h au guichet des prêts de l’annexe nord, au rez-de-chaussée côté cour. Je n’enverrais pas d’avis de reprise, car le centre recevra automatiquement un reçu.",
+        "id": "a17",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          "« Le centre recevra automatiquement un reçu » produit un léger écho entre « recevra » et « reçu »."
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r16": {
+      "text": "m16",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "g16",
+      "review_id": "F2",
+      "reader": "rr2",
+      "position": 3,
+      "free": {
+        "text": "Jeudi 24 septembre, prends dans le bureau de l’accueil les deux housses grises de l’exposition sur les canaux. Laisse la caisse noire au centre. Entre 14 h et 16 h, dépose les deux housses au guichet des prêts de l’annexe nord, au rez-de-chaussée côté cour. N’envoie pas d’avis de reprise. Si tu ne connais pas l’annexe, il faudra demander son adresse.",
+        "id": "a23",
+        "votes": [
+          [
+            "correct",
+            "Si tu ne connais pas l’annexe, il faudra demander son adresse."
+          ],
+          [
+            "correct",
+            "Si tu ne connais pas l’annexe, il faudra demander son adresse."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Jeudi 24 septembre, je prendrais les deux housses grises dans le bureau de l’accueil et je laisserais la caisse noire au centre. Avec le véhicule du centre, j’irais déposer les deux housses entre 14 h et 16 h au guichet des prêts de l’annexe nord, au rez-de-chaussée côté cour. Je n’enverrais pas d’avis de reprise.",
+        "id": "a19",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r17": {
+      "text": "m17",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "g17",
+      "review_id": "E8",
+      "reader": "rr2",
+      "position": 4,
+      "free": {
+        "text": "By noon on 18 August, upload two separate PDFs from the studio’s Release directory to Reedwater’s Visitor Editions folder. Use the approved Spanish Alder Loop booklet and its one-page visitor key, the one matching carved post names to Spanish headings. Keep the crew key in the studio and leave the English edition in place. The filenames aren’t given, so check the contents if the labels are unclear.",
+        "id": "a30",
+        "votes": [
+          [
+            "correct",
+            "The filenames aren’t given, so check the contents if the labels are unclear."
+          ],
+          [
+            "correct",
+            "The filenames aren’t given, so check the contents if the labels are unclear."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "I’d take the approved Spanish Alder Loop booklet and its one-page visitor key from the studio’s Release directory. I’d check that the key matches carved post names to Spanish headings and upload both as separate PDFs to Reedwater’s Visitor Editions folder by noon on 18 August. I’d keep the crew key in the studio and leave the English edition in place.",
+        "id": "a26",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r18": {
+      "text": "m18",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "g18",
+      "review_id": "E7",
+      "reader": "rr3",
+      "position": 3,
+      "free": {
+        "text": "By noon on 18 August, upload the approved Spanish Alder Loop booklet and its one-page visitor key from the studio’s Release directory to Reedwater’s Visitor Editions folder as two separate PDFs. Check that the key pairs the names carved on the posts with the Spanish booklet headings. Leave the English edition where it is and keep the crew key in the studio. The filenames aren’t given, so check the contents if the names are unclear.",
+        "id": "a27",
+        "votes": [
+          [
+            "correct",
+            "The filenames aren’t given, so check the contents if the names are unclear."
+          ],
+          [
+            "correct",
+            "The filenames aren’t given, so check the contents if the names are unclear."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "I’d get the approved Spanish Alder Loop booklet and its one-page visitor key from the studio’s Release directory. I’d check the key matches the carved post names to the Spanish booklet headings, then upload the two documents as separate PDFs to Reedwater’s Visitor Editions folder by noon on 18 August. I’d leave the English edition in place and keep the crew key in the studio.",
+        "id": "a32",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r19": {
+      "text": "m19",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "g19",
+      "review_id": "E5",
+      "reader": "rr1",
+      "position": 2,
+      "free": {
+        "text": "By noon on 18 August, upload two separate PDFs from the studio’s Release directory to Reedwater’s Visitor Editions folder. Use the approved Spanish Alder Loop booklet and its one-page visitor key, which pairs carved post names with Spanish booklet headings. Keep the English edition in place and the crew key in the studio. If several versions are there, I’d need to check which filenames are approved.",
+        "id": "a28",
+        "votes": [
+          [
+            "correct",
+            "If several versions are there, I’d need to check which filenames are approved."
+          ],
+          [
+            "correct",
+            "If several versions are there, I’d need to check which filenames are approved."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "I’d upload the approved Spanish Alder Loop booklet and its one-page visitor key from the studio’s Release directory to Reedwater’s Visitor Editions folder as two separate PDFs by noon on 18 August. I’d check that the key matches carved post names to Spanish headings. I’d leave the English edition untouched and keep the crew key in the studio.",
+        "id": "a25",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r20": {
+      "text": "m20",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "g20",
+      "review_id": "E6",
+      "reader": "rr4",
+      "position": 3,
+      "free": {
+        "text": "By noon on 18 August, upload two separate PDFs from the studio’s Release directory to Reedwater’s Visitor Editions folder, the approved Spanish Alder Loop booklet and its one-page visitor key. Keep the crew key in the studio and leave the English edition where it is so its links keep working. I’m assuming the files are labelled clearly enough to tell the two keys apart.",
+        "id": "a31",
+        "votes": [
+          [
+            "correct",
+            "I’m assuming the files are labelled clearly enough to tell the two keys apart."
+          ],
+          [
+            "correct",
+            "I’m assuming the files are labelled clearly enough to tell the two keys apart."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "I’d get the approved Spanish Alder Loop booklet and its one-page visitor key from the studio’s Release directory and upload them as two separate PDFs to Reedwater’s Visitor Editions folder by noon on 18 August. I’d keep the crew key in the studio and leave the English edition in place to preserve its links.",
+        "id": "a29",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r21": {
+      "text": "m21",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g21",
+      "review_id": "E2",
+      "reader": "rr7",
+      "position": 2,
+      "free": {
+        "text": "Take Hazel Ford’s Borrowed Light in its numbered cotton bag to the East Hall intake desk at Mill Brook on Friday 11 September between 9 and 11 a.m. You can check it into the local open class for Hazel without arranging it in advance. Hand the bagged quilt to the steward and keep the claim slip for whoever picks it up. The note doesn’t say who that will be or when to collect it.",
+        "id": "a42",
+        "votes": [
+          [
+            "correct",
+            "The note doesn’t say who that will be or when to collect it."
+          ],
+          [
+            "correct",
+            "The note doesn’t say who that will be or when to collect it."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "I’d take Hazel Ford’s Borrowed Light to the East Hall intake desk at Mill Brook on Friday 11 September between 9 and 11 a.m. I can check it in for Hazel in the local open class without making prior arrangements. I’d give the steward the quilt in its numbered cotton bag and keep the claim slip to pass on to whoever collects it.",
+        "id": "a41",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r22": {
+      "text": "m22",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g22",
+      "review_id": "E1",
+      "reader": "rr6",
+      "position": 4,
+      "free": {
+        "text": "Take Hazel Ford’s “Borrowed Light” to the East Hall intake desk at Mill Brook on Friday 11 September between 9 and 11 am. It’s entered in the local open class. Give the steward the quilt in its numbered cotton bag and keep the claim slip for collection. The note doesn’t say when to collect it or who will do that.",
+        "id": "a44",
+        "votes": [
+          [
+            "correct",
+            "The note doesn’t say when to collect it or who will do that."
+          ],
+          [
+            "correct",
+            "The note doesn’t say when to collect it or who will do that."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "I’d take Hazel Ford’s “Borrowed Light” in its numbered cotton bag to the East Hall intake desk at Mill Brook on Friday 11 September between 9 and 11 am. I’d tell the steward it’s entered in the local open class, hand over the quilt in the bag and keep the claim slip for collection.",
+        "id": "a48",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r23": {
+      "text": "m23",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g23",
+      "review_id": "E4",
+      "reader": "rr8",
+      "position": 4,
+      "free": {
+        "text": "Take Hazel Ford’s Borrowed Light in its numbered cotton bag to the East Hall intake desk at Mill Brook on Friday 11 September between 9 and 11 am. You can hand it to the steward on Hazel’s behalf without arranging it in advance. Keep the claim slip for collection. The note doesn’t say when to collect the quilt or who will do it.",
+        "id": "a47",
+        "votes": [
+          [
+            "correct",
+            "The note doesn’t say when to collect the quilt or who will do it."
+          ],
+          [
+            "correct",
+            "The note doesn’t say when to collect the quilt or who will do it."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "I’d take Hazel Ford’s Borrowed Light in its numbered cotton bag to the East Hall intake desk at Mill Brook between 9 and 11 am on Friday 11 September. I’d hand the bagged quilt to the steward on Hazel’s behalf and keep the claim slip for collection. I don’t need to arrange the drop-off in advance.",
+        "id": "a45",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r24": {
+      "text": "m24",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "g24",
+      "review_id": "E3",
+      "reader": "rr5",
+      "position": 2,
+      "free": {
+        "text": "Take Hazel Ford’s local open quilt Borrowed Light, in its numbered cotton bag, to the East Hall intake desk at Mill Brook on Friday 11 September between 9 and 11 am. You can check it in for Hazel without arranging it in advance. Hand the bagged quilt to the steward and keep the claim slip for collection. The note doesn’t give collection arrangements or the bag number if you need to identify the bag.",
+        "id": "a43",
+        "votes": [
+          [
+            "correct",
+            "The note doesn’t give collection arrangements or the bag number if you need to identify the bag."
+          ],
+          [
+            "correct",
+            "The note doesn’t give collection arrangements or the bag number if you need to identify the bag."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "I’d take Hazel Ford’s local open entry, Borrowed Light, in its numbered cotton bag to the East Hall intake desk at Mill Brook between 9 and 11 am on Friday 11 September. I’d check it in for Hazel without any prior arrangement, hand the bagged quilt to the steward and keep the claim slip for collection.",
+        "id": "a46",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r25": {
+      "text": "m25",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "old1",
+      "review_id": "R2",
+      "reader": "rr1",
+      "position": 3,
+      "free": {
+        "text": "Проверьте в заявке шифр альбома, номер и сторону листа, положение снимка на ней. Дату выдачи сообщите исследователю только после подтверждения хранителем в журнале заказов. Сохраните в JPEG высокого качества весь лист с лицевой стороны до краёв, со всеми четырьмя фото. Не вырезайте снимок, не копируйте оборот. Загрузите файл и перечень на сервер музея, пришлите исследователю по электронной почте ссылку без вложения. Нужно уточнить, что включить в перечень и куда именно на сервере его загрузить.",
+        "id": "a58",
+        "votes": [
+          [
+            "partial",
+            "Нужно уточнить, что включить в перечень и куда именно на сервере его загрузить."
+          ],
+          [
+            "partial",
+            "Нужно уточнить, что включить в перечень и куда именно на сервере его загрузить."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Загрузите один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии, и перечень. Что именно должно быть в перечне, из памятки неясно. Отдельно вырезать снимок и копировать оборот не нужно.",
+        "id": "a61",
+        "votes": [
+          [
+            "partial",
+            "Что именно должно быть в перечне, из памятки неясно."
+          ],
+          [
+            "partial",
+            "Что именно должно быть в перечне, из памятки неясно."
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [
+            "identity"
+          ],
+          "",
+          "В указании «Загрузите файл и перечень на сервер музея» не уточнено, какой именно перечень нужен. В инструкции их несколько.",
+          ""
+        ],
+        [
+          [
+            "identity"
+          ],
+          "",
+          "В «Загрузите файл и перечень» не указано, что нужен перечень готовых копий. Состав и назначение перечня тоже не названы.",
+          ""
+        ]
+      ]
+    },
+    "r26": {
+      "text": "m26",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "old2",
+      "review_id": "R1",
+      "reader": "rr3",
+      "position": 2,
+      "free": {
+        "text": "По шифру альбома, номеру и стороне листа и положению снимка из заявки найди нужную фотографию. Исследователю сообщи дату выдачи, только когда хранитель подтвердит её в журнале заказов. Скопируй всю лицевую сторону до краёв, с четырьмя фотографиями и подписями. Отдельно снимок не вырезай, оборот не копируй. Сохрани JPEG высокого качества на сервере музея и отправь исследователю по электронной почте ссылку для скачивания без вложения. Папка на сервере и точные параметры качества не указаны.",
+        "id": "a62",
+        "votes": [
+          [
+            "partial",
+            "Папка на сервере и точные параметры качества не указаны."
+          ],
+          [
+            "partial",
+            "Папка на сервере и точные параметры качества не указаны."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Загрузи один JPEG высокого качества со всей лицевой стороной нужного листа до самых краёв. В кадре должны быть все четыре фотографии и подписи. Сверь шифр альбома, номер и сторону листа, а также положение заказанного снимка с заявкой. Отдельную вырезку не делай, оборот не копируй.",
+        "id": "a64",
+        "votes": [
+          [
+            "partial",
+            ""
+          ],
+          [
+            "partial",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [
+            "companion"
+          ],
+          "",
+          "«По электронной почте отправьте ссылку для скачивания с сервера музея» не указывает, что вместе с копией нужно загрузить перечень готовых копий.",
+          ""
+        ],
+        [
+          [
+            "companion"
+          ],
+          "",
+          "«По электронной почте отправьте ссылку для скачивания с сервера музея» — пропущена загрузка перечня вместе с копией.",
+          ""
+        ]
+      ]
+    },
+    "r27": {
+      "text": "m27",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "try1",
+      "review_id": "R4",
+      "reader": "rr2",
+      "position": 1,
+      "free": {
+        "text": "Сверь по заявке шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщи только после подтверждения хранителем в журнале заказов. Сохрани в JPEG высокого качества весь лицевой лист до краёв со всеми четырьмя фото, оборот не копируй. В папку заказа на сервере музея положи копию и перечень с обозначением из заявки, уточнённым архивным шифром и именем файла. Исследователю отправь письмо без вложений со ссылкой для скачивания, номером заказа и датой окончания доступа. Где проверить срок доступа, в памятке не сказано.",
+        "id": "a60",
+        "votes": [
+          [
+            "correct",
+            "Где проверить срок доступа, в памятке не сказано."
+          ],
+          [
+            "correct",
+            "Где проверить срок доступа, в памятке не сказано."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "В папку заказа на сервере музея загрузи один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии, и перечень с обозначением из заявки, уточнённым архивным шифром и именем файла. Оборот не копируй.",
+        "id": "a59",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r28": {
+      "text": "m28",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "try2",
+      "review_id": "R3",
+      "reader": "rr4",
+      "position": 1,
+      "free": {
+        "text": "Сверь с заявкой шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщи только после подтверждения хранителем в журнале заказов. Сохрани в JPEG высокого качества всю лицевую сторону до краёв, со всеми четырьмя фото. Оборот не копируй. В папку заказа на сервере музея загрузи копию и перечень с обозначением из заявки, уточнённым шифром и именем файла. Пришли исследователю по почте ссылку для скачивания, номер заказа и дату окончания доступа без вложения. Где узнать срок доступа, в памятке не сказано.",
+        "id": "a63",
+        "votes": [
+          [
+            "correct",
+            "Где узнать срок доступа, в памятке не сказано."
+          ],
+          [
+            "correct",
+            "Где узнать срок доступа, в памятке не сказано."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "В папку заказа на сервере музея загрузи один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии, и перечень с обозначением из заявки, уточнённым архивным шифром и именем файла. Отдельная вырезка заказанного снимка не указана. Оборот не копируй.",
+        "id": "a57",
+        "votes": [
+          [
+            "correct",
+            "Отдельная вырезка заказанного снимка не указана."
+          ],
+          [
+            "correct",
+            "Отдельная вырезка заказанного снимка не указана."
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    "r29": {
+      "text": "m29",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "old3",
+      "review_id": "R13",
+      "reader": "rr5",
+      "position": 1,
+      "free": {
+        "text": "Сверь по заявке шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщи исследователю только после подтверждения хранителем в журнале заказов. Скопируй всю лицевую сторону до краёв со всеми четырьмя фото, без обрезки и без оборота. Сохрани в JPEG высокого качества. Загрузи файл и перечень в папку заказа на сервере музея. Исследователю отправь по почте только ссылку для скачивания. Какой нужен перечень, где его взять и что в него включить, придётся уточнить.",
+        "id": "a13",
+        "votes": [
+          [
+            "partial",
+            "Какой нужен перечень, где его взять и что в него включить, придётся уточнить."
+          ],
+          [
+            "partial",
+            "Какой нужен перечень, где его взять и что в него включить, придётся уточнить."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "В папку заказа на сервере музея загрузи копию всей лицевой стороны листа до краёв, со всеми четырьмя фотографиями, в формате JPEG высокого качества и ещё перечень. Какой именно перечень и что в нём должно быть, из памятки непонятно. Отдельный снимок и копия оборота не нужны.",
+        "id": "a15",
+        "votes": [
+          [
+            "partial",
+            "Какой именно перечень и что в нём должно быть, из памятки непонятно."
+          ],
+          [
+            "partial",
+            "Какой именно перечень и что в нём должно быть, из памятки непонятно."
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [
+            "identity"
+          ],
+          "",
+          "«Загрузите её и перечень в папку заказа» не позволяет отличить перечень готовых копий от исходного списка фотографий.",
+          ""
+        ],
+        [
+          [
+            "identity"
+          ],
+          "",
+          "«Загрузите её и перечень» не уточняет, какой из нескольких перечней нужен для выдачи.",
+          ""
+        ]
+      ]
+    },
+    "r30": {
+      "text": "m30",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "old4",
+      "review_id": "R16",
+      "reader": "rr7",
+      "position": 4,
+      "free": {
+        "text": "Сверьте с заявкой шифр альбома, номер и сторону листа и положение снимка. Дату выдачи сообщите исследователю только после подтверждения хранителем в журнале заказов. Скопируйте лицевую сторону листа целиком до краёв, со всеми четырьмя фотографиями, без отдельной вырезки и без оборота. Сохраните JPEG высокого качества на сервере музея и отправьте исследователю по электронной почте ссылку для скачивания без вложения. Папку на сервере и точные параметры качества придётся уточнить.",
+        "id": "a9",
+        "votes": [
+          [
+            "partial",
+            "Папку на сервере и точные параметры качества придётся уточнить."
+          ],
+          [
+            "partial",
+            "Папку на сервере и точные параметры качества придётся уточнить."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "Загрузите один файл JPEG высокого качества с копией всей лицевой стороны листа до самых краёв. В кадре должны быть все четыре фотографии. Отдельно вырезать заказанный снимок и копировать оборот не нужно.",
+        "id": "a11",
+        "votes": [
+          [
+            "partial",
+            ""
+          ],
+          [
+            "partial",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [
+            "companion"
+          ],
+          "",
+          "«Загрузите файл на сервер музея» относится только к JPEG. Нет указания загрузить вместе с ним перечень готовых копий.",
+          ""
+        ],
+        [
+          [
+            "companion"
+          ],
+          "",
+          "«Загрузите файл на сервер музея» — нет указания загрузить вместе с копией перечень готовых копий.",
+          ""
+        ]
+      ]
+    },
+    "r31": {
+      "text": "m31",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "try3",
+      "review_id": "R14",
+      "reader": "rr6",
+      "position": 2,
+      "free": {
+        "text": "Сверьте с заявкой шифр альбома, номер и сторону листа и положение снимка на развороте. Хотя заказан один снимок, сделайте качественный JPEG всей лицевой стороны до краёв листа, со всеми четырьмя фото. Оборот не копируйте. Дату выдачи сообщите только после подтверждения хранителем в журнале заказов. В папку заказа на сервере музея загрузите копию и перечень с обозначением из заявки, уточнённым архивным шифром и именем файла. В письме исследователю укажите ссылку для скачивания, номер заказа и дату окончания доступа, без вложения. Срок доступа придётся уточнить.",
+        "id": "a16",
+        "votes": [
+          [
+            "correct",
+            "Срок доступа придётся уточнить."
+          ],
+          [
+            "correct",
+            "Срок доступа придётся уточнить."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "В папку заказа на сервере музея загрузите JPEG высокого качества со всей лицевой стороной листа до самых краёв, включая все четыре фотографии, и перечень с тремя сведениями — обозначением из заявки, уточнённым архивным шифром и именем файла. Отдельно вырезать заказанный снимок не требуется. Оборот не копируйте.",
+        "id": "a14",
+        "votes": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          "«Положение снимка на развороте» менее точно, чем «положение снимка на этой стороне». Разворот включает и соседнюю страницу."
+        ],
+        [
+          [
+            "locatePrint"
+          ],
+          "",
+          "«Положение снимка на развороте» меняет ориентир. На развороте видны две страницы, а нужно различить четыре снимка на одной стороне конкретного листа.",
+          ""
+        ]
+      ]
+    },
+    "r32": {
+      "text": "m32",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "try4",
+      "review_id": "R15",
+      "reader": "rr8",
+      "position": 2,
+      "free": {
+        "text": "Сверьте с заявкой шифр альбома, номер и сторону листа и расположение снимка. Сохраните весь лицевой лист с четырьмя фото в одном JPEG высокого качества, без вырезки и оборота. Загрузите файл и перечень с обозначением из заявки, уточнённым шифром и именем файла в серверную папку заказа. Дату выдачи сообщайте лишь после подтверждения хранителем в журнале. Письмо отправьте без вложений, укажите ссылку, номер заказа и дату окончания доступа. Где взять ссылку и как определить срок доступа, не сказано.",
+        "id": "a12",
+        "votes": [
+          [
+            "correct",
+            "Где взять ссылку и как определить срок доступа, не сказано."
+          ],
+          [
+            "correct",
+            "Где взять ссылку и как определить срок доступа, не сказано."
+          ]
+        ]
+      },
+      "prompted": {
+        "text": "В папку заказа на сервере музея загрузите один JPEG высокого качества со всей лицевой стороной листа, включая все четыре фотографии, и перечень с тремя сведениями — обозначением из заявки, уточнённым шифром и именем файла. Вырезку заказанного снимка и копию оборота делать не нужно. Формат перечня не указан.",
+        "id": "a10",
+        "votes": [
+          [
+            "correct",
+            "Формат перечня не указан."
+          ],
+          [
+            "correct",
+            "Формат перечня не указан."
+          ]
+        ]
+      },
+      "direct": [
+        [
+          [],
+          "",
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  },
+  "runs": {
+    "RU1": {
+      "S1": "r1",
+      "X1": "r2",
+      "X2": "r3",
+      "S2": "r4"
+    },
+    "RU2": {
+      "X1": "r5",
+      "S1": "r6",
+      "S2": "r7",
+      "X2": "r8"
+    },
+    "FR1": {
+      "S1": "r9",
+      "X1": "r10",
+      "X2": "r11",
+      "S2": "r12"
+    },
+    "FR2": {
+      "X1": "r13",
+      "S1": "r14",
+      "S2": "r15",
+      "X2": "r16"
+    },
+    "EN1": {
+      "S1": "r17",
+      "X1": "r18",
+      "X2": "r19",
+      "S2": "r20"
+    },
+    "EN2": {
+      "X1": "r21",
+      "S1": "r22",
+      "S2": "r23",
+      "X2": "r24"
+    },
+    "RF0": {
+      "S1": "r25",
+      "S2": "r26",
+      "X1": "r27",
+      "X2": "r28"
+    },
+    "RF1": {
+      "S1": "r29",
+      "S2": "r30",
+      "X1": "r31",
+      "X2": "r32"
+    }
+  }
+}

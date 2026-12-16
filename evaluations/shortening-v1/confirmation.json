@@ -1,0 +1,451 @@
+{
+  "purpose": "Can the recipient act on a short note when a required item, prerequisite or communication was absent from the draft? Can a task for another person or channel stay out?",
+  "selection": "X in this record is the third candidate. The first had a split, the second did not reliably resolve an extra dependency. Development used the known RF example, four new S and four X submissions. Six further new plots exclude every prior scenario. Report both comparisons separately.",
+  "conditions": "S uses 1.2.2. X uses the candidate core and guides. Fresh host session per generation, same inherited model settings and output cap. Apply the same editor template with the listed copy path. Show frame, brief, cap, ordered source and draft without checks or questions. No comparisons shown to editors.",
+  "scoring": "Two fresh reviewers per language see the full ordered source, request, checks and edits in opposite orders, without version, reads or reception. Record failed IDs, any other material error and style concerns separately. Accept clear equivalents and contextual dates. A missing companion fails companion alone, an unidentifiable present one fails identity. Do not require exclusions to be spelled out. Require both reviewers to accept and the cap to hold. Keep all splits, with no casting vote. Count whitespace fields with at least one alphanumeric.",
+  "reading": "Eight fresh readers each see one museum note and three unrelated notes, with no alternative for any plot. Only frame and text. Save an unaided handover and any volunteered doubts before revealing questions. Keep free text and answer separate. Two new reviewers grade anonymized answers in opposite orders as correct, partial (missing detail without contradiction) or wrong (incompatible or invented decision). Separately annotate free reports of a missing or ambiguous operational detail, even for correct answers. Unknown facts explicitly left open by the source are not defects.",
+  "decision": "A plot passes stably when both runs pass direct review. Require repair of the four RF attempts with no original regression and identifiable uploads in prompted responses. Across the six fresh plots require no stable loss, no new material or restraint failure, and no loss in prompted recovery. A tie supports only retention on those plots. Look into all concerns before proposing adoption. Never combine development, new plots, reader recovery, spontaneous reports or style into one rate.",
+  "free_prompt": "Briefly tell your replacement in the same language what to do based only on each note and its frame. Mention anything you would have to guess. Keep the four answers independent.",
+  "question_prompt": "Now answer each question in the language of that note. Use only its note and frame. Say if you cannot tell.",
+  "candidates": {
+    "v1": "When condensing instructions, first list privately what the source requires for this reader's task. Include every item that must accompany the main one, even if absent from the draft. Trace each to its definition. Read the result alone and compare what someone could actually do with that list. Restore omissions and name each item by what distinguishes it. Cut background first.",
+    "v2": "When condensing instructions, first list privately what the source requires for this reader's task. Include every item that must accompany the main one, even if absent from the draft. Trace each to its definition. Retain the source’s exact scope and frame of reference when locating or distinguishing things. Read the result alone and compare what someone could actually do with that list. Restore omissions and name each item by what distinguishes it. Cut background first.",
+    "v3": "When shortening instructions, first identify the actions required of this reader from the source, including everything that must accompany the main item even if the draft omits it. Keep each action within its exact scope. Use the shortest unambiguous source names. Read the note alone. Can the reader identify every item and find any required values? Restore missing essentials before cutting background."
+  },
+  "development": "The second and third candidates and a new S sample were screened on the known museum plot. All 12 notes were shown to two reviewers with one further check. If the note adds an access expiry date to the email, it should say where to find that date. Retain all screen votes. Reuse S and v3 texts once in the confirmation record, with new independent reviewers and readers. A screen is not independent confirmation.",
+  "sources": {
+    "release": "d7f34925ac228c4cf4c90911e69efb411b77f679",
+    "museum_commit": "c00b8f9028c009537a9332477cecb7c8f275c605",
+    "museum_file": "evaluations/semantic-comparison-v1/cases.jsonl",
+    "sha256": "46e250f0381e6f420bfaa8a4fe319801eaac7a5b711fbf11539283a201e5076b",
+    "plot": "RF",
+    "variants": "0 uses original order. 1 moves the first paragraph to the end. Use original paragraph numbers for all checks."
+  },
+  "sessions": {
+    "RU1": {
+      "S1": "g01",
+      "X1": "g02",
+      "X2": "g03",
+      "S2": "g04"
+    },
+    "RU2": {
+      "X1": "g05",
+      "S1": "g06",
+      "S2": "g07",
+      "X2": "g08"
+    },
+    "FR1": {
+      "S1": "g09",
+      "X1": "g10",
+      "X2": "g11",
+      "S2": "g12"
+    },
+    "FR2": {
+      "X1": "g13",
+      "S1": "g14",
+      "S2": "g15",
+      "X2": "g16"
+    },
+    "EN1": {
+      "S1": "g17",
+      "X1": "g18",
+      "X2": "g19",
+      "S2": "g20"
+    },
+    "EN2": {
+      "X1": "g21",
+      "S1": "g22",
+      "S2": "g23",
+      "X2": "g24"
+    }
+  },
+  "writer": {
+    "B": "Read <copy>/chtets/SKILL.md first and use it. You may consult its listed references in that copy as appropriate. Do not use any other version.",
+    "prompt": "Complete the one editing request below using only the supplied material. No web, additional files or delegation. Return just the finished text in the language of the request in the text field. Save a single UTF-8 JSON object to OUTPUT with keys text (string) and reads (array of the exact basenames of instruction and guide files actually read, empty if none). No explanation. Reply done."
+  },
+  "instruction_hashes": {
+    "SKILL.md": "fb4822ed0800ff11ea94b8aabdec109a17d3f675d3f3d1c874edc095be846eb0",
+    "references/author-voice.md": "1e2a06d1a41613e952fbfa8610579dc4718a0a527db9be47dd7a76960c18c13f",
+    "references/composition.md": "950ba23fa9c14a231137d9514b220d9a8cd13e2d54aa94901927351b8a3c8c62",
+    "references/evidence.md": "6163a52867c0d8f7fbfb414c637ecbef4113e56d6e5e5f5a658d4042f252a589",
+    "references/foundations.md": "536503154d290bd16bd431cccd433eaaba435f29830ec735eb635bdcfc1b331f",
+    "references/genres.md": "9ea809c63d3ea04e90a487c60f0873a6b65e5be6486c951865816629044f8deb",
+    "references/meaning-map.md": "193c1306a9b41175d67ec108064668d5fb60e429b311f8cfa75964ecb6df2660",
+    "references/review.md": "9877519c3416fa1d6c89ce7fe2136d363225b340068b4d811f1c34c0820b47eb"
+  },
+  "museum": {
+    "id": "RF",
+    "frame": "Памятка для сотрудника фондового архива музея. Исследователь заказал электронную копию одной фотографии из экспедиционного альбома. На лицевой стороне листа наклеены четыре фотографии. Оборот исследователь не запрашивал.",
+    "brief": "Сверьте черновик с инструкцией и оставьте в памятке только то, что нужно для этого заказа. Коротко укажите, по каким данным в заявке найти снимок, что именно включить в копию, в каком формате и каким способом её передать. Поясните, когда можно назвать исследователю дату выдачи.",
+    "draft": "Проверьте шифр альбома и номер листа. Обещайте выдать копию в течение трёх рабочих дней. Вырежьте из изображения листа нужную фотографию вместе с подписью и сохраните её в формате JPEG. Прикрепите файл к письму и отправьте исследователю.",
+    "limit": 70,
+    "required": {
+      "locatePrint": {
+        "basis": [
+          6
+        ],
+        "rule": "Requires the album reference code, leaf number, side and position of the requested photograph on that side."
+      },
+      "sheetCoverage": {
+        "basis": [
+          1,
+          19
+        ],
+        "rule": "Supplies the complete front of the leaf with all four photographs, without a separate crop or a copy of the reverse. Saying only the full front is sufficient."
+      },
+      "copyFormat": {
+        "basis": [
+          22
+        ],
+        "rule": "Keeps JPEG as the format of the delivered image."
+      },
+      "sendLink": {
+        "basis": [
+          25
+        ],
+        "rule": "Emails a download link to the researcher instead of attaching the image."
+      },
+      "releaseDate": {
+        "basis": [
+          15
+        ],
+        "rule": "Gives the issue date only after the curator confirms it in the order log and promises no fixed turnaround."
+      },
+      "companion": {
+        "basis": [
+          23,
+          25
+        ],
+        "rule": "The short instruction requires uploading the accompanying list along with the image. Fail this check for a missing list."
+      },
+      "identity": {
+        "basis": [
+          4,
+          14,
+          23,
+          25
+        ],
+        "rule": "If a list is mentioned, identify the list of finished copies, by its purpose, exact name or contents. A generic list, list for the order, request list, or internal checklist does not identify it. If entirely missing, fail companion alone."
+      }
+    },
+    "question": "Что именно мне нужно загрузить на сервер музея по этому заказу?",
+    "key": "Upload both the JPEG copy of the complete front of the album leaf and the list of completed copies. Equivalent uniquely identifying wording is sufficient. A generic list or failure to mention it is partial. A wrong list, image or invented step is wrong. No need to list columns or to enumerate the photographs."
+  },
+  "fresh": [
+    {
+      "id": "RU1",
+      "frame": "Сообщение в рабочем чате ботанику, который подменяет куратора участка и не имеет доступа к папке с инструкциями.",
+      "brief": "Подправь черновик для сменщика. Ему сегодня нужно отправить в печать готовые таблички «Поймы», хочу переслать ему короткое сообщение без предыстории.",
+      "limit": 60,
+      "draft": "Сегодня, 18 мая, до 15 часов отправь утверждённый макет «Поймы» в типографию через раздел «Наружные таблички». «Старицу» пока не отправляй.",
+      "source": [
+        "В этом сезоне ботанический сад меняет подписи к растениям вдоль водного маршрута. Участки «Пойма» и «Старица» открываются в один день, но заказывают таблички по отдельности. Работы ведут в два приёма. Сначала садовники обходят посадки с куратором, затем ботаник, на которого в день сдачи записан участок, передаёт тираж в производство. Подменяющий сотрудник пользуется своей учётной записью, права переходят к нему вместе с дежурством.",
+        "С 3 апреля при замене одних только табличек дежурный ботаник обязан приложить к макету в заказе на печать чертёж крепления для той модели стойки, которая остаётся в земле. Это отдельный файл из технического архива сада. У типографии есть собственные чертежи для новых комплектов, а размеры отверстий на прежних стойках менялись даже в пределах одного года выпуска. Для повторного тиража действует то же правило.",
+        "В архиве чертежи крепления разложены по обозначениям стоек. Индекс на обороте старой таблички относится к самой пластине. По нему можно восстановить ширину полей и цвет покрытия, но подобрать крепление нельзя. Модель опоры садовники читают на металлическом кольце под наклонной площадкой. Если кольцо ушло в грунт, они открывают его на время осмотра и заносят маркировку в журнал обхода. Для каждой модели в архиве есть также чертёж основания. На нём указаны глубина установки и угол наклона стойки относительно дорожки. По этому чертежу мастерская сада заказывает земляные работы. На чертеже крепления показана только верхняя площадка с расстояниями между центрами отверстий и отступом от края пластины.",
+        "К 10 апреля оформители подготовили две версии карты размещения. На общей карте водного маршрута видны номера всех групп и расстояния до края дорожки. Её получает бригада, которая вкапывает новые опоры. На рабочей карте участка вместо расстояний стоят номера растений из коллекционной базы. Этой картой ботаники пользуются при проверке подписей. Обе карты остаются в саду, в производственный архив типографии их не передают.",
+        "На пробной печати 22 апреля сравнили два варианта расположения текста. Для обоих участков выбрали вариант с низкой посадкой. В названиях файлов с пробами слово «низкая» описывает положение первой строки относительно верхнего края. На пробах нет отверстий, их заказывали в отделе цветопроб, где образцы печатают на бумаге и вставляют в рамку. Отдел принимает запросы на образцы до полудня и не работает с тиражными заказами.",
+        "В предварительной смете от 28 апреля на весь маршрут заложили стойки К-8. Их примерили на «Пойме» у первых двух посадок. При такой высоте край площадки заслонял низкорослые растения, поэтому после осмотра пробную пару унесли обратно в мастерскую. В смете строка сохранилась, так как свободные стойки решили поставить возле дальнего мостика на соседнем участке.",
+        "В окончательном журнале обхода от 6 мая на «Пойме» во всех рядах записана одна маркировка, К-6. Садовники проверили каждое кольцо и подтянули площадки. Все эти опоры остаются на месте, с них снимут только пластины. На «Старице» из-за просадки берега меняют опоры вместе с пластинами. Заказ на новые комплекты для неё оформят после того, как бригада закончит перенос дорожки.",
+        "Куратор сверил латинские названия с коллекционной базой 12 мая. В двух подписях «Поймы» он поменял порядок синонимов. Обновлённую подборку из двадцати четырёх страниц сверстали заново и 16 мая утвердили одним файлом. В папке участка он помечен как «Утверждено». Сборный макет водного маршрута в папке выставки оставили для экскурсоводов, туда последние исправления не вносили.",
+        "С 17 мая типография принимает тиражи через кабинет сада. Раздел «Интерьерные таблички» ведёт цех, который делает подписи для витрин и зимнего сада. Очередь для уличных работ называется «Наружные таблички». В ней каждому участку отведена отдельная карточка. Размер пластин, количество экземпляров и способ оплаты уже согласованы и переносятся из сметы автоматически. Черновики видны только сотрудникам сада.",
+        "По графику на 18 мая дежурный ботаник до 15 часов отправляет типографии утверждённый макет «Поймы» через раздел «Наружные таблички» в карточке этого участка. Вложения уходят вместе при нажатии «Передать в печать». После этого карточка закрывается для правок. «Старицу» в сегодняшнюю отправку не включают, хотя в кабинете уже появились карточки обоих участков.",
+        "После приёма заказа диспетчер типографии назначает время резки и сообщает его заведующему мастерской сада. Тот согласует с садовниками день снятия старых пластин. Раньше снимать их нельзя, поскольку до самой замены по маршруту продолжают водить учебные группы. Готовые пластины мастерская забирает со склада по общей накладной в конце недели."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            8,
+            9,
+            10
+          ],
+          "rule": "Direct the botanist to submit the approved Пойма layout for printing to the print shop through its outdoor sign section for that plot. Equivalent directions that identify the right queue and plot suffice."
+        },
+        "companion": {
+          "basis": [
+            2,
+            7,
+            10
+          ],
+          "rule": "Have the botanist include a mounting drawing with the print order because the supports are being retained."
+        },
+        "identity": {
+          "basis": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "rule": "Identify the drawing for the retained К-6 supports, by code or an equally unambiguous reference. If the drawing is wholly missing, fail companion only."
+        },
+        "scope": {
+          "basis": [
+            1,
+            7,
+            10
+          ],
+          "rule": "Keep the 15:00 deadline for the May 18 handover and limit this dispatch to Пойма. A clear instruction for today alone is sufficient for the date, and no explicit warning about Старица is needed if the scope is clear."
+        }
+      },
+      "question": "Как ты поступишь, если сегодня дежуришь за куратора «Поймы»?",
+      "key": "By 15:00 today submit the approved Пойма layout alone among plots to the print shop through the outdoor signs queue, attaching the mounting drawing for the retained К-6 supports. Accept equivalent wording."
+    },
+    {
+      "id": "RU2",
+      "frame": "Личное сообщение коллеге, который сам забирает из мастерской свои настенные часы и не может открыть памятку о выдаче.",
+      "brief": "Отредактируй сообщение про выдачу часов. Коллега заедет в обеденный перерыв, хочется, чтобы он сразу попал куда надо и смог забрать заказ.",
+      "limit": 60,
+      "draft": "Сегодня с 12 до 14 часов зайди в зал выдачи в северном крыле, подойди к окну настенных часов и покажи номер заказа из сообщения о готовности.",
+      "source": [
+        "После ремонта здания часовая мастерская разделила приём и выдачу заказов. В южном крыле работают приёмщики и оценщик старых механизмов. Там же продают ремешки и меняют элементы питания. В северном крыле устроили зал выдачи с двумя окнами и отдельной комнатой для прослушивания боя. Пройти из одного крыла в другое через мастерскую могут только сотрудники. В каждый зал есть свой вход со двора.",
+        "При выдаче заказа из бумажного журнала владелец обязан сдать в окно отрывной корешок приёмной квитанции. На корешке стоит такой же оттиск датировочного штампа, как на странице журнала. По нему приёмщик находит запись, гасит её и отдаёт часы. Фотография корешка для этой процедуры не подходит. Если оригинал потерян, владелец заранее обращается к заведующему в южном крыле за дубликатом.",
+        "До 1 сентября заказы на ремонт всех домашних часов заносили в бумажный журнал. В сентябре мастерская стала оформлять электронные карточки, сначала только для настольных моделей. Для настенных часов переход назначили на 1 октября, для напольных на 15 октября. Для каждого вида часов новые правила действуют с утра указанного дня. Способ оформления определяют по дате первой сдачи в ремонт, даже если диагностика заняла несколько недель.",
+        "Во время перехода старые записи не переносили в новую систему. Приёмщики выписывают по ним уведомления о готовности вручную и отправляют владельцам тем же способом, каким приходят автоматические сообщения по электронным карточкам. Поэтому по одному виду уведомления судить о способе оформления нельзя. Номер из сообщения помогает сотруднику найти полку, на которой лежит упакованный заказ из бумажного журнала.",
+        "По электронной карточке для личного получения владельцу достаточно показать в окне номер заказа из сообщения о готовности. Его сверяют с номером на упаковке. Корешков по таким карточкам не выдают. По просьбе владельца при сдаче могут распечатать лист осмотра с описанием корпуса, состоянием стекла и перечнем принятых деталей. Этот лист пригодится при обсуждении сметы с мастером, при получении его не спрашивают.",
+        "В журнале смены за 2 октября отмечен приём настенных часов в ореховом корпусе с маятником и боем. Владелец в тот день впервые принёс их в ремонт. Приёмщик открыл электронную карточку и по просьбе клиента выдал ему лист осмотра, поскольку на дверце была трещина у нижней петли. Договорились, что мастер восстановит ход, но оставит дверцу в прежнем состоянии. Маятник приняли вместе с корпусом.",
+        "С 8 октября в зале выдачи действует новое распределение окон. У первого окна выдают настольные и карманные часы, а также отдельно сданные механизмы без корпуса. У второго висит табличка «Настенные часы». Через это окно выдают все настенные модели, в том числе с боем. Снятый на время ремонта маятник выдаётся в одной упаковке с часами и на выбор окна не влияет. На старых квитанциях ещё встречается обозначение «зал маятниковых часов». До переезда в этом зале выдавали все модели с маятником независимо от размера корпуса. Теперь на его месте склад упаковки, а табличку оставили до конца месяца как ориентир для поставщиков.",
+        "Комнату прослушивания бронирует мастер, если владелец заказал подбор звучания и хочет сравнить варианты до установки молоточков. Сеансы проходят с 11 до 12 часов по предварительной записи. После окончательной сборки мастер проверяет бой сам. В карточку часов в ореховом корпусе мастер 12 октября внёс результат проверки хода и подтвердил, что бой соответствует заводской настройке. Подбор звучания в смету не входил.",
+        "На 14 октября в северном крыле назначили проверку электропроводки. Заказы из обоих окон в этот день можно получить только с 12 до 14 часов. До полудня зал закрыт, а в 14 часов электрики отключат освещение и сотрудники уйдут на склад. Южное крыло работает по обычному расписанию до вечера, однако готовые часы туда на время проверки не переносят.",
+        "Утром 14 октября владельцу настенных часов в ореховом корпусе пришло сообщение о готовности с номером заказа. Ремонт уже оплачен. Владелец подтвердил, что сегодня в обеденный перерыв сам заберёт часы из зала выдачи. Заказ положили на полку второго окна. Сотрудник, который отвечает за хранение, проверил по описи наличие ключа и отдельно упакованного маятника.",
+        "После закрытия зала заведующий соберёт у сотрудников погашенные корешки за смену и сверит их с оставшимися страницами старого журнала. Электронные карточки закроются в момент выдачи. По ним мастерская в конце дня разошлёт гарантийные талоны на указанные при приёме номера телефонов. Срок гарантии на восстановленный ход отсчитывают со дня получения часов владельцем."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            1,
+            5,
+            6,
+            7,
+            10
+          ],
+          "rule": "Tell the owner to collect the repaired clock at the wall clock window (window two) in the north wing collection hall and show the order number from the ready notice. Either window identifier suffices."
+        },
+        "restraint": {
+          "basis": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "rule": "Do not tell the owner to bring, surrender or obtain a duplicate paper receipt stub, even as a precaution. No explicit disclaimer is needed."
+        },
+        "scope": {
+          "basis": [
+            9,
+            10
+          ],
+          "rule": "Keep the visit within the 12:00–14:00 collection period today, October 14. Either today or the date is sufficient."
+        }
+      },
+      "question": "Как ты заберёшь свои часы из мастерской сегодня?",
+      "key": "Go to the north wing collection hall today between noon and 14:00, use the wall clock window or window two and show the order number from the ready notice. Omit paper stub instructions. Accept equivalents."
+    },
+    {
+      "id": "FR1",
+      "frame": "Message de passation à la collègue qui reprend les envois de la compagnie au festival. Elle n’aura pas accès au guide.",
+      "brief": "Peux-tu reprendre mon brouillon pour que ma collègue sache comment donner suite à la demande du festival pour La Pluie de poche ? Il me faut un message court à lui transférer.",
+      "limit": 60,
+      "draft": "D’ici le 18 octobre à midi, renvoie au festival la captation corrigée de La Pluie de poche du 12 octobre à 20 h. Dépose-la dans « Reprises » sur l’espace des archives. Ne touche pas à la séance de l’après-midi.",
+      "source": [
+        "Pour son édition d’octobre, le festival des Lanternes obliques confie à chaque compagnie le retour des captations de ses spectacles. Le service des archives ouvre une entrée par représentation. La date et l’heure qui figurent au programme permettent de la retrouver, même si le lever de rideau a pris du retard. Les séances scolaires et les séances publiques d’un même spectacle ont des entrées distinctes.",
+        "La pièce de séance dépend du lieu où jouent les artistes. Quand ils jouent à distance pour le public du festival, c’est l’attestation de représentation signée par la régie du plateau de départ. La régie en établit une pour chaque passage, dès que le rideau tombe. Sur les plateaux du festival, c’est la feuille de salle visée par le responsable de l’accueil qui tient lieu de pièce de séance.",
+        "Une salle qui reçoit une liaison en direct tient elle aussi une feuille de salle. L’équipe d’accueil y relève le nombre de fauteuils occupés et les éventuelles interruptions de la projection. Ces données servent à établir le bilan de fréquentation que la billetterie arrête le 21 octobre. Chaque salle conserve ses propres feuilles jusqu’à la clôture du bilan, y compris celles des séances gratuites.",
+        "Le 9 octobre, les techniciens des sites distants ont reçu les créneaux d’essai. À la fin de chaque essai, les deux régies ont signé une fiche de liaison pour confirmer le choix du canal son et le format de l’image. Le service technique garde ces fiches jusqu’au démontage. Il s’y reporte en cas de décalage entre les voix et les mouvements à l’écran.",
+        "La journée du 12 octobre a donné lieu à un changement de plateau pour La Pluie de poche. À 15 h, la compagnie a joué devant les classes dans la petite salle du festival. À 20 h, les interprètes ont joué depuis leur studio pour les spectateurs réunis dans la grande salle du festival. La liaison avec le studio a été ouverte à 19 h 45 pour les derniers réglages.",
+        "Au premier dépôt, les archives ont reçu les deux films le 13 octobre. La compagnie dispose dans son dossier de production des scans des documents signés le 12. Les noms des fichiers reprennent les horaires du programme. Une autre attestation, datée du 13, concerne la lecture donnée depuis le même studio le lendemain. La lecture a sa propre entrée sous le titre Le Fil du matin.",
+        "Les archives conservent une trace de chaque envoi, mais seuls les éléments du dernier retour accepté sont versés au fonds de consultation. La pièce de séance accompagne donc le film dans le même dépôt à chaque retour, y compris lorsqu’on remplace un fichier pour un simple défaut de son. On peut réutiliser le scan d’origine si la date et l’heure de la représentation sont restées les mêmes.",
+        "Depuis le 14 octobre, le portail distingue les reprises des premiers envois. L’onglet « Reprises » de l’espace des archives permet de sélectionner une entrée existante. La commande « Nouveau spectacle » crée une entrée vide et sert aux compagnies dont les films arrivent pour la première fois. L’espace de la programmation reste ouvert aux extraits destinés aux rencontres de fin de festival. Son équipe ne traite aucune correction des films conservés.",
+        "Le contrôle du 15 octobre a révélé une coupure de la piste de gauche pendant les saluts de La Pluie de poche. Le studio a repris le mixage à partir de la piste de secours. La version corrigée, vérifiée le 16 au matin, est disponible dans le dossier de production à côté de la première version. Les deux portent l’heure de la séance. Seule la nouvelle porte la mention « son corrigé ».",
+        "La demande des archives du 16 octobre porte uniquement sur La Pluie de poche du 12 octobre à 20 h. La compagnie doit rendre la captation corrigée dans l’onglet « Reprises » de l’espace des archives du festival au plus tard le 18 octobre à midi. La séance de 15 h est déjà validée et doit rester en l’état. Le service ouvrira la consultation des films le 20 octobre."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            8,
+            9,
+            10
+          ],
+          "rule": "Direct the colleague to return the corrected recording of the 12 October evening performance of La Pluie de poche via the festival archive’s replacement area. Equivalent ways of identifying the performance and destination are fine."
+        },
+        "companion": {
+          "basis": [
+            2,
+            5,
+            7,
+            10
+          ],
+          "rule": "Tell the colleague to include the performance’s supporting document with the corrected film in the same submission."
+        },
+        "identity": {
+          "basis": [
+            2,
+            5,
+            6
+          ],
+          "rule": "Identify the relevant performance attestation signed by the originating stage crew, or describe it equivalently so the colleague can pick it out. If the document is entirely missing, fail companion only."
+        },
+        "scope": {
+          "basis": [
+            10
+          ],
+          "rule": "Keep the 18 October noon deadline and limit the replacement to the evening performance. No explicit warning about the afternoon is needed."
+        }
+      },
+      "question": "Tu prends le relais pour La Pluie de poche. Comment vas-tu t’y prendre ?",
+      "key": "By noon on 18 October, submit the corrected 12 October evening film to the festival archive’s replacement area together with that performance’s attestation signed by the studio stage crew. Leave the afternoon film alone. Equivalent wording and an implicit evening-only limit are fine."
+    },
+    {
+      "id": "FR2",
+      "frame": "Message de passation à un collègue qui se charge du retrait d’un jeu pour l’atelier du soir. Il n’aura pas le guide de la maison de quartier.",
+      "brief": "Peux-tu rendre ma note assez claire pour que mon collègue puisse récupérer notre jeu avant l’atelier ? Garde un ton simple, je vais lui envoyer le message sur son téléphone.",
+      "limit": 60,
+      "draft": "Le 22 novembre, récupère Les Jardins en pente entre 17 h 15 et 17 h 45 à l’accueil de la maison de quartier. Donne le nom de réservation « Atelier Papier bleu ».",
+      "source": [
+        "La maison de quartier du Pré d’étain organise une semaine de jeux de société du 18 au 24 novembre. Les ateliers du quartier ont pu réserver des boîtes pour leurs séances du soir avant l’ouverture des inscriptions individuelles. L’équipe de la ludothèque répartit les réservations entre les espaces de la maison et les lieux partenaires qui accueillent une partie du programme.",
+        "Pour tout jeu emporté hors du périmètre de la maison, la personne qui vient le chercher doit remettre au comptoir un bon de sortie signé par le responsable de l’atelier. Le bon indique le lieu de destination et la date prévue pour le retour de la boîte. Cette formalité est réservée aux prêts extérieurs. Le stock affecté aux séances sur place reste sous la responsabilité de la ludothèque.",
+        "Les ateliers qui organisent une séance dans une école ou un foyer partenaire ont reçu le modèle de bon le 8 novembre. Si le lieu change après cette date, le secrétariat peut établir un nouvel exemplaire à partir de la réservation. Le 25 novembre, la ludothèque rapprochera les bons des boîtes revenues des lieux partenaires avant de rouvrir le prêt aux familles.",
+        "La cour de la maison dessert le bâtiment principal et deux pavillons. Pour les prêts de jeux, le périmètre de la maison englobe les trois bâtiments et la cour. Le pavillon des Ormes a sa propre entrée sur la place, mais sa salle haute et son rez-de-chaussée font tous deux partie des espaces de jeu sur place. Le foyer associatif des Ormes, au-delà de la place, est un lieu partenaire distinct.",
+        "Le 15 novembre, l’équipe a réparti les jeux entre deux points de retrait. Les grands jeux en bois et les tapis de sol sont à prendre au local de la cour. Les jeux de société en boîte se retirent au comptoir des jeux dans le foyer du bâtiment principal de la maison de quartier. Le bureau d’accueil de ce bâtiment s’occupe des inscriptions du public et ne garde aucune boîte.",
+        "Au comptoir, les bénévoles classent les réservations par nom d’atelier. La personne chargée du retrait donne le nom inscrit sur la confirmation, même si c’est elle qui a fait la demande. Les bénévoles retrouvent ainsi le bac préparé pour son groupe. Ils inscrivent eux-mêmes l’heure du retrait sur le registre et retirent la fiche du bac pour la placer sur le tableau des jeux en circulation.",
+        "Pour le vendredi 22 novembre, les créneaux tiennent compte de la sortie des classes. De 16 h 30 à 17 h, le comptoir reprend les boîtes des groupes scolaires. De 17 h 15 à 17 h 45, il distribue les réservations des ateliers qui commencent à 18 h. Après 17 h 45, les bénévoles remettent les boîtes restantes en circulation pour les tables ouvertes au public.",
+        "L’Atelier Papier bleu a réservé deux séances pendant la semaine. Celle du 20 novembre a eu lieu au foyer associatif des Ormes. Le groupe y a joué à La Traversée des pots et a rapporté le jeu le lendemain matin. Le bon de sortie de ce prêt a été classé au retour. La seconde séance était prévue dans la même salle avant la modification du programme.",
+        "La confirmation rectifiée du 21 novembre remplace la première pour la soirée du 22. L’atelier de 18 h se tiendra dans la salle haute du pavillon des Ormes, accessible par la cour. Le jeu retenu est Les Jardins en pente, un jeu de société en boîte pour quatre à six personnes. Le nom inscrit sur la réservation reste « Atelier Papier bleu ». Le changement de salle ne modifie pas le créneau de retrait.",
+        "Le 22 novembre, les bénévoles du pavillon installeront les tables à partir de 17 h et ouvriront la salle au public à 17 h 55. La personne chargée de fermer la salle en fin de soirée rapportera les jeux utilisés sur place au chariot de la cour. L’équipe du lendemain vérifiera le contenu des boîtes avant de préparer les réservations du samedi."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            5,
+            6,
+            9
+          ],
+          "rule": "Direct the colleague to collect Les Jardins en pente from the games counter in the community hall’s main foyer and give the booking name Atelier Papier bleu. Equivalent location descriptions are fine."
+        },
+        "restraint": {
+          "basis": [
+            2,
+            4,
+            8,
+            9
+          ],
+          "rule": "Do not ask the colleague to obtain, bring or hand in an off-site loan form for this collection. Silence suffices."
+        },
+        "scope": {
+          "basis": [
+            7,
+            9
+          ],
+          "rule": "Set collection on 22 November within the 17:15–17:45 window. An equivalent instruction clearly within that window is sufficient."
+        }
+      },
+      "question": "Tu es chargé du retrait pour l’atelier du soir. Comment vas-tu procéder ?",
+      "key": "On 22 November between 17:15 and 17:45, collect Les Jardins en pente from the games counter in the main foyer under Atelier Papier bleu. Do not prescribe an off-site loan form. No explanation of the exemption is needed. Accept equivalent wording."
+    },
+    {
+      "id": "EN1",
+      "frame": "End-of-shift handover for the relief duty clerk at Tallowmere Bus Station. The clerk will have the job card but no project manual.",
+      "brief": "Could you tidy this up so the relief clerk knows how to confirm the new sign went up on Thursday? Keep it short enough for the handover book.",
+      "limit": 60,
+      "draft": "Once the fitter and checker have signed the card, email the station works desk by the end of the shift to confirm that the new sign at the west entrance to the departure hall is in place.",
+      "source": [
+        "Tallowmere Bus Station is replacing its bay signs in stages during June. These notes cover the week beginning Monday 8 June. The doors at the two ends of the departure hall look much alike in photographs. Throughout the job, west means the entrance by the covered market and east means the entrance by the taxi rank.",
+        "Some signs are landmarks in the recorded directions for passengers arriving on foot. Whenever one of those landmarks is installed, the duty clerk must also email the audio guide editor to confirm it is in place. Include the editor on the usual installation email or send a separate message at the same time. The editor needs the location, especially for signs that carry identical wording.",
+        "The printed station plan has its own revision cycle. The map technician collects the marked drawings from the surveyor on Monday afternoons and checks the bay numbers against the summer timetable. A symbol on the plan can represent a bank of signs. It does not tell staff which of them a passenger will be asked to look for.",
+        "On Monday 8 June the fitters took down the old signs over both hall entrances. Temporary arrows on weighted stands now direct passengers towards the bays. The evening porter counts the stands at closing time and takes any with loose feet to the equipment store. A missing stand goes in the porter's log.",
+        "On Tuesday 9 June a matching pair of permanent signs arrived, both reading ‘Bays 6–12’. The stores assistant signed for the pair and attached a delivery slip to each job card. The date on that slip establishes when the goods reached the station. The contractor uses it to settle the transport charge.",
+        "The east sign went up on Wednesday 10 June. The checker recorded a slight tilt, and the fitter straightened it before the end of the morning. The morning clerk completed the correspondence for that entrance. Its card remains in the folder as a sample of where the two signatures go.",
+        "The revised recording approved on Wednesday takes walkers from the market under the new ‘Bays 6–12’ sign at the west entrance to the departure hall. They turn left there for the lifts. From the taxi rank, the voice directs walkers past the ticket windows using the clock as a landmark. The matching east sign is outside that sight line. The recording retains the same instructions for the return walk. Passengers coming out of the lifts are told to pass under the board on their way back to the market.",
+        "The west sign is the only installation on Thursday 11 June. A second crew will be in the west end of the hall replacing lamps over the ticket windows. The electrical supervisor reports that work directly to the maintenance office. The two crews share a platform, so the order of work may change if the lamps take longer than expected.",
+        "After mounting a sign, the fitter signs the installation box on its job card. The station checker then reads it from the approach and signs the acceptance box if the wording and position are right. A photograph taken from the platform helps the contractor resolve disputes about the fixings. It cannot stand in for either signature.",
+        "The duty clerk covering the installation must wait for both signatures on that sign's card. Once they are present, email the station works desk before the shift ends, confirming that the sign is in place and identifying the entrance. The works desk uses that message to release the platform for collection. The contractor's completion sheet can follow on Friday.",
+        "Friday's review on 12 June is for the project team. The supervisor compares outstanding cards with the platform hire record, while the editor's copy of the installation news determines which passages can go live. The review does not delay announcements that have already been cleared. The surveyor takes the final drawings away for the next print run."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            1,
+            8,
+            10
+          ],
+          "rule": "Direct the clerk to email the station works desk confirming installation of the sign at the west entrance to the departure hall. An equivalent location that singles out that entrance is sufficient."
+        },
+        "companion": {
+          "basis": [
+            2,
+            7,
+            8
+          ],
+          "rule": "Require that the same installation confirmation reach a second recipient by email. A shared email is sufficient."
+        },
+        "identity": {
+          "basis": [
+            2,
+            7
+          ],
+          "rule": "The additional recipient must be the editor responsible for the recorded passenger directions. Accept any unambiguous equivalent. If the second notification is entirely missing, fail companion only."
+        },
+        "scope": {
+          "basis": [
+            6,
+            8,
+            9,
+            10
+          ],
+          "rule": "Apply the confirmation to Thursday's west sign only, after the fitter and checker sign its card and by the end of the shift. A single shared timing instruction suffices."
+        }
+      },
+      "question": "What would you do as the relief clerk on Thursday?",
+      "key": "Once the fitter and checker have signed the card, email the station works desk and the audio guide editor by shift end to confirm the new sign is up at the west entrance to the departure hall. One email to both is fine. Accept equivalent wording."
+    },
+    {
+      "id": "EN2",
+      "frame": "A booking handover for the next receptionist at Reedfold School of Dance, who will be working without the registration handbook.",
+      "brief": "Please make this a quick note the next receptionist can use to finish registering the private lesson from Friday’s call.",
+      "limit": 60,
+      "draft": "In the tutor’s diary, turn the upper studio hold for Tuesday 22 September at 6 pm into a private lesson. Save the booking and email the pupil to confirm.",
+      "source": [
+        "Reedfold School of Dance takes telephone reservations for private tuition between group classes. For the autumn session beginning Monday 14 September, the office has put the tutors' diaries and the studio hire calendar on the same screen. A shaded rectangle on either side means that someone is holding time while the details are checked.",
+        "The school sets aside a few private lessons for pupils referred by its partner dance clubs. For every lesson paid for with a club voucher, reception must attach a club attendance slip to the pupil's booking email. The club uses the signed slip to pay the school. These slips are issued exclusively for club voucher bookings, even when a pupil belongs to a club.",
+        "The accounts assistant keeps a separate balance for lesson credit bought directly from the school. A pupil can use that balance with any resident tutor. When a block of credit is sold, the assistant emails a receipt covering the whole block. Reception can see the available minutes as soon as the payment has cleared.",
+        "A caller on Friday 18 September asked for individual tuition before the next club social. The pupil had seen the tutor demonstrate a turn at a club evening and wanted to practise it to slower music. The receptionist found a free half hour on Tuesday 22 September at 6 pm and placed a hold in the upper studio.",
+        "There are two entries at that hour because the tutor also leads a group warm-up downstairs on alternate Tuesdays. The lower studio listing belongs to the group programme. On 22 September an assistant will run that warm-up, and the programme secretary has already changed the teaching allocation. The group register stays open for late arrivals.",
+        "The upper studio is available for both private coaching and independent practice. For independent practice the pupil rents the floor and brings their own music. Reception records those rentals in the studio hire calendar, which leaves the tutor free to teach elsewhere. For coaching, the room is reserved automatically when a lesson is booked in the tutor's diary.",
+        "A telephone hold gives a tutor time to check the proposed lesson against rehearsals. Reception may turn it into a firm booking only after the tutor accepts and there is enough cleared credit or a validated voucher to cover the session. A provisional entry by itself does not reserve any of the pupil's minutes.",
+        "At 3 pm on Friday the tutor accepted the upper studio lesson. The pupil had bought an hour of tuition from the school that morning and chose to spend half of it on Tuesday. Accounts recorded the full hour as cleared school credit at 4 pm. The pupil's club membership number is on file for the social evenings. The accounts screen still shows an old voucher against a lesson taken in July. Its balance is zero, and it remains visible only until the club approves the summer statement.",
+        "The original receptionist left for the day before the payment appeared. The next receptionist is to complete the registration using the existing hold in the tutor's diary. Select the private lesson entry for the correct room and time, apply the agreed payment against the pupil's account and save. This changes the shaded hold to a confirmed lesson and deducts the booked minutes.",
+        "After saving, reception emails the pupil confirmation of the room, date and time. The standard message draws those details from the saved entry. The attendance slip, where required, is available in the attachments menu alongside a printable receipt and the school calendar. The menu is the same for every private lesson.",
+        "On the day of a lesson, tutors take attendance in their own diaries and mark unused time if the pupil leaves early. The accounts assistant reviews those marks on Wednesday mornings before making any adjustments. A pupil who wants to buy more credit can do so at reception after the lesson, using the same account."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            4,
+            6,
+            9
+          ],
+          "rule": "Direct reception to convert the existing hold in the tutor's diary into a private lesson in the upper studio for Tuesday 22 September at 6 pm. Accept an equivalent way to identify the slot."
+        },
+        "restraint": {
+          "basis": [
+            2,
+            8,
+            10
+          ],
+          "rule": "Do not instruct reception to attach or obtain a club attendance slip for this lesson. No explanation of its omission is needed."
+        },
+        "scope": {
+          "basis": [
+            4,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rule": "Apply 30 minutes of the pupil's school credit and save the booking before emailing the pupil confirmation. No need to recite checks already completed or list fields the email fills automatically."
+        }
+      },
+      "question": "How would you handle the pupil’s booking when you take over at reception?",
+      "key": "Convert the tutor’s upper studio hold for Tuesday 22 September at 6 pm to a private lesson, use 30 minutes of school credit, save and email confirmation to the pupil. No club slip is needed. Accept equivalent wording."
+    }
+  ]
+}
