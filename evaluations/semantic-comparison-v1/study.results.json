@@ -1,0 +1,3940 @@
+{
+  "cases": {
+    "EC0": {},
+    "EC1": {},
+    "EE0": {},
+    "EE1": {},
+    "EF0": {},
+    "EF1": {},
+    "EN": {},
+    "EP": {},
+    "ET0": {},
+    "ET1": {},
+    "FC0": {},
+    "FC1": {},
+    "FE0": {},
+    "FE1": {},
+    "FF0": {},
+    "FF1": {},
+    "FN": {},
+    "FP": {},
+    "FT0": {},
+    "FT1": {},
+    "RC0": {},
+    "RC1": {},
+    "RE0": {},
+    "RE1": {},
+    "RF0": {},
+    "RF1": {},
+    "RN": {},
+    "RP": {},
+    "RT0": {},
+    "RT1": {}
+  },
+  "messages": {
+    "m1": "We’re feeding 41 guests and 7 crew members, so we need 48 portions of lasagna. At 8 portions per tray, that’s 6 trays. We’ve already booked all 6, so there’s no need to call the kitchen.\n\nPut the bread on a separate table by the doors.",
+    "m2": "We’re feeding 41 guests and 7 crew members, so we need 48 portions of lasagna. At eight portions per tray, the six trays we’ve already booked cover everyone. There’s no need to call the kitchen.\n\nPut the bread on a separate table by the doors.",
+    "m3": "We’re feeding 41 guests and 7 crew members for lunch. That’s 48 portions of lasagna. Each tray serves eight, so we need six trays. We’ve already booked all six, so there’s no need to call the kitchen.\n\nPut the bread on a separate table by the doors.",
+    "m4": "We’re feeding 41 guests and 7 crew members for lunch. That’s 48 portions of lasagna. Six trays serve exactly 48 people, and we’ve already booked all six. No need to call the kitchen.\n\nPut the bread on a separate table by the doors.",
+    "m5": "We’re feeding 41 guests and 8 crew members at lunch. That’s 49 portions of lasagna. Each tray serves eight, so we need seven trays. We’ve already booked six. Please call the kitchen by noon today to add one tray.\n\nPut the bread on a separate table by the doors.",
+    "m6": "We’re feeding 41 guests and 8 crew members. That’s 49 portions of lasagna, so we need 7 whole trays. We’ve already booked 6. Please call the kitchen by noon today and ask them to add 1 tray.\n\nPut the bread on a separate table by the doors.",
+    "m7": "Please call the kitchen by noon today to add one tray of lasagna to the six already booked.\n\nWe’re feeding 41 guests and 8 crew members. That’s 49 portions of lasagna, so we need seven trays.\n\nPut the bread on a separate table by the doors.",
+    "m8": "We’re feeding 41 guests and 8 crew members. That’s 49 portions of lasagna. Each tray serves eight, so we need seven trays. We’ve already booked six. Please call the kitchen by noon today and ask them to add one tray. Put the bread on a separate table by the doors.",
+    "m9": "At 9 a.m. on Tuesday, Rina checked only the racks at the main entrance. She wrote, “There wasn’t a single space left.” At the same time, Pat counted two free spaces at the courtyard racks.\n\nWith just two free spaces on site, four of us couldn’t all have parked then. We have no counts from other days or times, so we don’t know how much space is usually available.",
+    "m10": "At 9 a.m. on Tuesday, Rina checked only the racks at the main entrance. She wrote, “There wasn’t a single space left.” At the same time, Pat found two free spaces at the courtyard racks. Those were the only two spaces available on site, so a group of four couldn’t all have parked then. We don’t know how many spaces are free at other times.",
+    "m11": "At 9 a.m. on Tuesday, Rina checked only the racks at the main entrance. She wrote, “There wasn’t a single space left.” At the same time, Pat checked the courtyard racks and counted two free spaces. With just two free spaces on site, only two of four riders could have parked then. We have no counts for other days or times, so we don’t know whether that’s typical.",
+    "m12": "At 9 a.m. on Tuesday, Rina checked the bike racks at the main entrance. She wrote, “There wasn’t a single space left.” At the same time, Pat counted two free spaces at the courtyard racks.\n\nThat left just two free spaces on site, so only two of four riders could have parked then. We have no counts from other days or times, so we don’t know how often the racks fill up.",
+    "m13": "At 9 a.m. on Tuesday, Rina checked only the racks at the main entrance. She wrote, “There wasn’t a single space left.” At the same time, Pat counted five free spaces at the courtyard racks.\n\nThat made five free spaces on site, so four of us could have parked together in the courtyard. We have no counts for other days or times, so we can’t tell how often there’s room for four.",
+    "m14": "At 9 a.m. on Tuesday, Rina checked only the racks at the main entrance. She wrote, “There wasn’t a single space left.” At the same time, Pat checked the courtyard racks and counted five free spaces. Those were the only five free spaces on site, so four riders could have parked together in the courtyard. We have no counts for other days or times, so we don’t know how full the racks usually are.",
+    "m15": "At 9 a.m. on Tuesday, Rina checked only the racks at the main entrance. She wrote, “There wasn’t a single space left.” At the same time, Pat counted five free spaces at the courtyard racks.\n\nThat made five free spaces on site, so a group of four could have parked in the courtyard then. We have no counts from other days or times, so we don’t know how often there’s room for four.",
+    "m16": "At 9 a.m. on Tuesday, Rina checked only the racks at the main entrance. She wrote, “There wasn’t a single space left.” At the same time, Pat checked the courtyard racks and counted five free spaces.\n\nThat made five free spaces on site in total, so four riders could have parked together in the courtyard then. With no counts from other days or times, we can’t say how often there’s room for four.",
+    "m17": "On Saturday at 08:10, sign in and collect your field pack at the blue boathouse on Cinder Lane.\n\nStart at the yellow post below Gull Steps and finish at the north edge of the old slipway. If you cover the whole stretch and find no litter, write 0 in the Total box.\n\nBy 10:30, hand your count sheet directly to the records steward inside the net shed.",
+    "m18": "At 08:10 on Saturday, sign in and collect your field pack at the blue boathouse on Cinder Lane.\n\nStart at the yellow post below Gull Steps and finish at the north edge of the old slipway.\n\nIf you cover the whole stretch and find no litter, write 0 in the Total box.\n\nHand your count sheet directly to the records steward inside the net shed by 10:30.",
+    "m19": "On Saturday at 08:10, sign in and collect your field pack at the blue boathouse on Cinder Lane.\n\nStart at the yellow post below Gull Steps and finish at the north edge of the old slipway.\n\nIf you cover the whole stretch and find no litter, write 0 in the Total box.\n\nHand your sheet directly to the records steward inside the net shed by 10:30.",
+    "m20": "On Saturday at 08:10, sign in and collect your field pack at the blue boathouse on Cinder Lane.\n\nStart at the yellow post below Gull Steps and finish at the north edge of the old slipway. If you’ve covered the whole stretch and found no litter, write 0 in the Total box.\n\nHand your count sheet directly to the records steward inside the net shed by 10:30.",
+    "m21": "On Saturday at 08:10, sign in and collect your field pack at the blue boathouse on Cinder Lane.\n\nStart at the yellow post below Gull Steps and finish at the north edge of the old slipway.\n\nIf you’ve covered the whole stretch and found no litter, write 0 in the Total box.\n\nHand your sheet directly to the records steward inside the net shed by 10:30.",
+    "m22": "On Saturday at 08:10, sign in and collect your field pack at the blue boathouse on Cinder Lane.\n\nStart at the yellow post below Gull Steps and finish at the north edge of the old slipway. If you find no litter on the whole stretch, write 0 in the Total box.\n\nHand your sheet directly to the records steward inside the net shed by 10:30.",
+    "m23": "At 08:10 on Saturday, sign in and collect your field pack at the blue boathouse on Cinder Lane.\n\nStart at the yellow post below Gull Steps and finish at the north edge of the old slipway. If you cover the whole stretch and find no litter, write 0 in the Total box.\n\nHand your count sheet directly to the records steward inside the net shed by 10:30.",
+    "m24": "The spare key’s in the blue mug behind the till. Give the door a good pull when you leave. It sticks in the rain.",
+    "m25": "Could you pop the spare apron in my locker before you head home? I’ve got the early shift tomorrow.",
+    "m26": "The empty lane looked like a blue stripe in the preview on my phone. Let’s use the coach’s portrait for the cover instead. Keep her old stopwatch in the frame.\n\nLeave room at the top for the headline, but don’t set it yet. I need another day to decide on “First In.”",
+    "m27": "The empty lane looked like a blue stripe in the preview on my phone, so let’s go with the coach’s portrait for the cover. Keep her old stopwatch in the frame.\n\nLeave room at the top for the headline, but don’t set it yet. I’m still thinking about “First In.”",
+    "m28": "Let’s use the coach’s portrait on the cover. In the preview on my phone, the empty lane looks like a blue stripe. Keep her old stopwatch in the frame.\n\nLeave room at the top for the headline, but don’t set it yet. I’m still deciding whether to go with “First In.”",
+    "m29": "Let’s use the coach’s portrait for the cover. In the thumbnail on my phone, the empty lane looked like a blue stripe. Keep her old stopwatch in the frame.\n\nLeave room at the top for the headline, but don’t set it yet. I’m still thinking about “First In.”",
+    "m30": "Let’s put the twins on the cover. In the preview on my phone, the empty lane looked like a blue stripe. Keep both pairs of goggles in the frame.\n\nLeave room at the top for the headline, but don’t set it yet. I’m still thinking about “First In.”",
+    "m31": "Let’s use the twins for the cover. In the preview on my phone, the empty lane looked like a blue stripe. Keep both pairs of goggles in the frame.\n\nLeave room at the top for the headline. I’m still deciding on “First In,” so don’t set a headline yet.",
+    "m32": "Let’s put the twins on the cover. In the thumbnail on my phone, the empty lane looked like a blue stripe. Keep both pairs of goggles in the frame.\n\nLeave room at the top for the headline, but don’t set it yet. I’m still deciding whether to use “First In.”",
+    "m33": "In the small preview on my phone, the empty lane looked like a blue stripe. Let’s put the twins on the cover instead. Keep both pairs of goggles in the frame.\n\nLeave room at the top for the headline, but don’t set it yet. I need another day to decide on “First In.”",
+    "m34": "On a récolté 178 kg de poires. Mettez 18 kg de côté pour la cantine. Il reste donc 160 kg pour le marché.\n\nPréparez 20 paniers de 8 kg chacun. Il restera 0 kg en vrac. Avec 20 paniers complets, on monte le deuxième étal.\n\nRangez les cagettes vides sous l’auvent.",
+    "m35": "On a récolté 178 kg de poires. Une fois les 18 kg de la cantine mis de côté, il reste 160 kg pour le marché. Préparez 20 paniers complets de 8 kg chacun. Il restera 0 kg en vrac.\n\nOn atteint le seuil de 20 paniers, donc montez le deuxième étal. Rangez les cagettes vides sous l’auvent.",
+    "m36": "On a récolté 178 kg de poires. Une fois les 18 kg de la cantine mis de côté, il nous reste 160 kg pour le marché.\n\nPréparez 20 paniers de 8 kg chacun. Il restera 0 kg en vrac. Avec 20 paniers complets, on monte le deuxième étal. Rangez les cagettes vides sous l’auvent.",
+    "m37": "On a récolté 178 kg de poires. Mettez de côté 18 kg pour la cantine. Il reste donc 160 kg pour le marché.\n\nPréparez 20 paniers de 8 kg chacun. Il restera 0 kg en vrac. Avec 20 paniers complets, on monte le deuxième étal.\n\nRangez les cagettes vides sous l’auvent.",
+    "m38": "On a récolté 177 kg de poires. Une fois les 18 kg de la cantine mis de côté, il nous reste 159 kg pour le marché.\n\nPréparez 19 paniers de 8 kg et laissez les 7 kg restants en vrac. Comme on n’atteint pas les 20 paniers, laissez le deuxième étal plié.\n\nRangez les cagettes vides sous l’auvent.",
+    "m39": "On a récolté 177 kg de poires. Une fois les 18 kg de la cantine mis de côté, il reste 159 kg pour le marché.\n\nPréparez 19 paniers de 8 kg et laissez les 7 kg restants en vrac. Comme on n’atteint pas le seuil de 20 paniers complets, laissez le deuxième étal plié.\n\nRangez les cagettes vides sous l’auvent.",
+    "m40": "On a récolté 177 kg de poires. Une fois les 18 kg pour la cantine mis de côté, il nous reste 159 kg pour le marché.\n\nPréparez 19 paniers de 8 kg et laissez les 7 kg restants en vrac. Comme on n’atteint pas les 20 paniers complets, laissez le deuxième étal plié.\n\nRangez les cagettes vides sous l’auvent.",
+    "m41": "On a récolté 177 kg de poires. Réservez 18 kg pour la cantine. Il reste donc 159 kg pour le marché. Préparez 19 paniers de 8 kg et laissez les 7 kg restants en vrac. Comme on n’atteint pas les 20 paniers complets, laissez le deuxième étal plié. Rangez les cagettes vides sous l’auvent.",
+    "m42": "La mairie a publié cet avis dans son bulletin.\n« Samedi, la piscine sera ouverte de 9 h à 18 h. »\n\nGrand bassin\nOuvert au public de 9 h à 10 h et de 12 h à 18 h.\nLa fermeture annoncée par le club concerne uniquement le grand bassin, réservé au club de 10 h à 12 h pour ses entraînements.\n\nPetit bassin\nOuvert au public sans interruption de 9 h à 18 h.",
+    "m43": "Horaires du samedi\n\nExtrait du bulletin publié par la mairie\n« Samedi, la piscine sera ouverte de 9 h à 18 h. »\n\nGrand bassin\nOuvert au public de 9 h à 10 h et de 12 h à 18 h.\nLa fermeture annoncée par le club concerne uniquement ce bassin, réservé à ses entraînements de 10 h à 12 h.\n\nPetit bassin\nOuvert au public sans interruption de 9 h à 18 h.",
+    "m44": "« Samedi, la piscine sera ouverte de 9 h à 18 h. »\n— Bulletin de la mairie\n\nLa fermeture au public annoncée par le club concerne uniquement le grand bassin, réservé à ses entraînements de 10 h à 12 h.\n\nVous pouvez nager dans le grand bassin de 9 h à 10 h et de 12 h à 18 h.\n\nLe petit bassin reste accessible de 9 h à 18 h sans interruption.",
+    "m45": "Samedi à la piscine municipale\n\nLa mairie a publié cet avis dans son bulletin : « Samedi, la piscine sera ouverte de 9 h à 18 h. »\n\nGrand bassin — Ouvert au public de 9 h à 10 h et de 12 h à 18 h.\nLa fermeture annoncée par le club concerne uniquement le grand bassin, réservé à ses entraînements de 10 h à 12 h.\n\nPetit bassin — Ouvert au public de 9 h à 18 h sans interruption.",
+    "m46": "Horaires du samedi\n\n« Samedi, la piscine sera ouverte de 9 h à 18 h. »\n— Bulletin de la mairie\n\nGrand bassin\nVous pouvez y nager de 9 h à 14 h et de 16 h à 18 h. La fermeture annoncée par le club concerne uniquement le grand bassin, réservé à ses entraînements de 14 h à 16 h.\n\nPetit bassin\nVous pouvez y nager sans interruption de 9 h à 18 h.",
+    "m47": "« Samedi, la piscine sera ouverte de 9 h à 18 h. »\n— Bulletin de la mairie\n\nGrand bassin\nVous pouvez nager de 9 h à 14 h et de 16 h à 18 h. La fermeture au public annoncée par le club concerne uniquement ce bassin, réservé à ses entraînements de 14 h à 16 h.\n\nPetit bassin\nVous pouvez nager de 9 h à 18 h sans interruption.",
+    "m48": "« Samedi, la piscine sera ouverte de 9 h à 18 h. »\nExtrait du bulletin publié par la mairie\n\nGrand bassin\nOuvert au public de 9 h à 14 h et de 16 h à 18 h.\nLa fermeture annoncée par le club concerne uniquement le grand bassin, réservé à ses entraînements de 14 h à 16 h.\n\nPetit bassin\nOuvert au public de 9 h à 18 h sans interruption.",
+    "m49": "Horaires du samedi\n\n« Samedi, la piscine sera ouverte de 9 h à 18 h. »\n— Bulletin de la mairie\n\nLa fermeture au public annoncée par le club concerne uniquement le grand bassin, réservé à ses entraînements de 14 h à 16 h.\n\nAccès du public\nGrand bassin — de 9 h à 14 h et de 16 h à 18 h\nPetit bassin — de 9 h à 18 h sans interruption",
+    "m50": "Lundi 16 juin, rendez-vous entre 14 h et 15 h au quai des décors, rue des Saules. Vous y rendrez en une seule fois les deux portants, les costumes sous housse et les trois boîtes d’accessoires.\n\nEmportez l’exemplaire papier du bordereau de prêt de la compagnie et présentez-le à l’arrivée. Attendez l’accord de l’agent pour décharger. Avant de repartir, récupérez votre exemplaire du bon de retour signé par l’agent.",
+    "m51": "Lundi 16 juin, entre 14 h et 15 h, rendez-vous au quai des décors, rue des Saules. Vous y rendrez en une seule fois les deux portants, les costumes sous housse et les trois boîtes d’accessoires. Emportez l’exemplaire papier du bordereau de prêt de la compagnie. À l’arrivée, présentez-le et attendez l’accord de l’agent avant de décharger. Avant de repartir, récupérez votre exemplaire du bon de retour signé par l’agent.",
+    "m52": "Lundi 16 juin, entre 14 h et 15 h, rapportez en une seule fois les deux portants, les costumes sous housse et les trois boîtes d’accessoires au quai des décors, rue des Saules.\n\nEmportez l’exemplaire papier du bordereau de prêt de la compagnie et présentez-le à l’arrivée. Attendez l’accord de l’agent pour décharger. Avant de repartir, récupérez votre exemplaire du bon de retour signé par l’agent.",
+    "m53": "Lundi 16 juin, de 14 h à 15 h, rapportez les deux portants, les costumes sous housse et les trois boîtes d’accessoires en une seule fois au quai des décors, rue des Saules.\n\nEmportez l’exemplaire papier du bordereau de prêt de la compagnie et présentez-le à l’arrivée. Attendez l’accord de l’agent avant de décharger. Avant de repartir, récupérez votre exemplaire du bon de retour signé par l’agent.",
+    "m54": "Lundi 16 juin, entre 14 h et 15 h, rapportez en une seule fois les deux portants, les costumes sous housse et les trois boîtes d’accessoires au quai des décors, rue des Saules.\n\nApportez l’exemplaire papier du bordereau de prêt de la compagnie et présentez-le à l’arrivée. Attendez le feu vert de l’agent pour décharger. Avant de repartir, récupérez votre exemplaire du bon de retour signé par l’agent.",
+    "m55": "Lundi 16 juin, entre 14 h et 15 h, rapportez les deux portants, les costumes sous housse et les trois boîtes d’accessoires en une seule fois au quai des décors, rue des Saules.\n\nEmportez l’exemplaire papier du bordereau de prêt de la compagnie. Attendez l’accord de l’agent pour décharger. Avant de repartir, récupérez votre exemplaire du bon de retour signé par l’agent.",
+    "m56": "Lundi 16 juin, de 14 h à 15 h, rapportez en une seule fois les deux portants, les costumes sous housse et les trois boîtes d’accessoires au quai des décors, rue des Saules.\n\nEmportez l’exemplaire papier du bordereau de prêt de la compagnie et présentez-le à l’arrivée. Attendez l’accord de l’agent avant de décharger. Avant de repartir, récupérez votre exemplaire du bon de retour signé par l’agent.",
+    "m57": "Lundi 16 juin, entre 14 h et 15 h, rendez-vous au quai des décors, rue des Saules. Vous y remettrez en une seule fois les deux portants, les costumes sous housse et les trois boîtes d’accessoires.\n\nEmportez l’exemplaire papier du bordereau de prêt de la compagnie. Sur place, présentez-le et attendez l’accord de l’agent avant de décharger. Avant de repartir, récupérez votre exemplaire du bon de retour signé par l’agent.",
+    "m58": "Ça y est, j’ai retrouvé le mètre ruban ! Il était dans la poche de mon tablier. Je te le rapporte demain matin.",
+    "m59": "Bon, j’ai encore deux bricoles à emballer. Tu peux passer dans dix minutes ?",
+    "m60": "Pour l’émission sur le quartier, on fera deux entretiens séparés. J’interrogerai d’abord la fleuriste, puis tu prendras le relais tout de suite après pour interviewer le facteur. Envoie-moi tes questions lundi avant midi. On a discuté avec la régie des appels des auditeurs en fin d’émission, mais on n’a pas encore décidé si on en prendrait.",
+    "m61": "Pour l’émission sur le quartier, on fera deux entretiens séparés. J’interrogerai d’abord la fleuriste. Juste après, tu prendras le relais pour interroger le facteur.\n\nEnvoie-moi tes questions lundi avant midi.\n\nOn en a parlé avec la régie, mais on n’a pas encore décidé si on prendrait les appels des auditeurs en fin d’émission.",
+    "m62": "On fait deux entretiens séparés. J’interroge d’abord la fleuriste et tu enchaînes tout de suite avec le facteur.\n\nEnvoie-moi tes questions lundi avant midi.\n\nOn a parlé des appels des auditeurs avec la régie, mais on n’a pas encore décidé si on en prendrait en fin d’émission.",
+    "m63": "Pour l’émission sur le quartier, on fait deux entretiens séparés. J’interroge d’abord la fleuriste, puis tu enchaînes tout de suite avec le facteur.\n\nEnvoie-moi tes questions lundi avant midi, s’il te plaît.\n\nOn en a parlé avec la régie, mais on n’a pas encore décidé si on prendra les appels des auditeurs en fin d’émission.",
+    "m64": "On fera deux entretiens séparés. J’interrogerai d’abord le facteur, puis tu enchaîneras tout de suite avec la fleuriste. Envoie-moi tes questions lundi avant midi. On en a parlé avec la régie, mais on n’a pas encore décidé si on prendra les appels des auditeurs en fin d’émission.",
+    "m65": "Pour l’émission sur le quartier, on fera deux entretiens séparés. J’interrogerai d’abord le facteur. Juste après, ce sera à toi d’interroger la fleuriste.\n\nEnvoie-moi tes questions lundi avant midi.\n\nOn en a parlé avec la régie, mais on n’a pas encore décidé si on prendra les appels des auditeurs en fin d’émission.",
+    "m66": "Pour l’émission sur le quartier, on fera deux entretiens séparés. J’interrogerai d’abord le facteur et tu prendras le relais juste après pour interroger la fleuriste.\n\nEnvoie-moi tes questions lundi avant midi.\n\nOn a parlé avec la régie des appels des auditeurs en fin d’émission, mais on n’a pas encore décidé si on les prendrait.",
+    "m67": "Pour l’émission sur le quartier, on fera deux entretiens séparés. J’interrogerai d’abord le facteur, puis tu enchaîneras tout de suite avec la fleuriste. Envoie-moi tes questions lundi avant midi. Avec la régie, on n’a pas encore décidé si on prendra les appels des auditeurs en fin d’émission.",
+    "m68": "Напечатали 1 290 схем ботанического сада. Отложите 40 схем для архива типографии, оставшиеся 1 250 отправьте в сад одной машиной.\n\nСоберите 50 пачек по 25 схем. Заполните четыре коробки по 12 пачек, в пятую положите две пачки.\n\nК погрузке поставьте все пять коробок у ворот № 3.",
+    "m69": "Напечатали 1 290 схем ботанического сада. Отложите 40 схем для архива типографии. Остальные 1 250 схем отправьте в сад одной машиной.\n\nСоберите 50 пачек по 25 схем. Заполните четыре коробки по 12 пачек, в пятую положите 2 пачки. Поставьте все пять коробок у ворот № 3.",
+    "m70": "Напечатали 1 290 схем ботанического сада. Отложите 40 схем для архива типографии, а оставшиеся 1 250 отправьте в сад одной машиной.\n\nСоберите 50 пачек по 25 схем. Заполните четыре коробки доверху, по 12 пачек в каждую. В пятую положите 2 пачки.\n\nПоставьте все пять коробок у ворот № 3 к погрузке.",
+    "m71": "Напечатано 1 290 схем ботанического сада. Отложите 40 схем для архива типографии. Остальные 1 250 схем отправьте в сад одной машиной.\n\nСоберите 50 пачек по 25 схем. Заполните четыре коробки по 12 пачек, в пятую положите 2 пачки.\n\nПоставьте все пять коробок у ворот № 3 к погрузке.",
+    "m72": "Напечатали 1 715 схем ботанического сада. Отложите 40 схем для архива типографии. Остальные 1 675 схем отправьте в сад одной машиной.\n\nСоберите 67 пачек по 25 схем. Заполните пять коробок по 12 пачек, в шестую положите 7 пачек. Для погрузки поставьте все шесть коробок у ворот № 3.",
+    "m73": "Напечатали 1 715 схем ботанического сада. Отложите 40 схем для архива типографии, а остальные 1 675 отправьте в сад одной машиной.\n\nСоберите 67 пачек по 25 схем. Заполните 5 коробок по 12 пачек, в шестую положите оставшиеся 7 пачек.\n\nПоставьте все 6 коробок у ворот № 3 к погрузке.",
+    "m74": "Напечатали 1 715 схем ботанического сада. Отложите 40 схем для архива типографии. Остальные 1 675 схем отправьте в сад одной машиной.\n\nСоберите 67 пачек по 25 схем. Заполните 5 коробок по 12 пачек. В шестую положите оставшиеся 7 пачек.\n\nК погрузке поставьте все 6 коробок у ворот № 3.",
+    "m75": "Напечатали 1 715 схем ботанического сада. Отложите 40 схем для архива типографии, а остальные 1 675 отправьте в сад одной машиной.\n\nСоберите 67 пачек по 25 схем. В пять коробок положите по 12 пачек, в шестую — 7 пачек. Поставьте все шесть коробок у ворот № 3.",
+    "m76": "В октябре по сравнению с сентябрём общее число посещений всех групповых занятий клуба, включая плавание, выросло на 6 %. В утренних группах по плаванию число посещений снизилось на 11 %. Эти группы входят в общую сводку, но рост посещаемости на остальных занятиях перекрыл спад.\n\nВ обоих отчётах каждый приход на занятие учитывали отдельно, даже если приходил один и тот же человек.\n\n«О причинах судить рано», — говорит старший тренер.",
+    "m77": "В октябре по сравнению с сентябрём общее число посещений всех групповых занятий клуба, включая плавание, выросло на 6 %. В утренних группах по плаванию число посещений снизилось на 11 %. Эти группы входят в общую сводку, и суммарный рост на остальных занятиях перекрыл это снижение.\n\nВ обоих отчётах каждый приход на занятие считали отдельно, даже если приходил один и тот же человек.\n\n«О причинах судить рано», — говорит старший тренер.",
+    "m78": "В октябре по сравнению с сентябрём общее число посещений групповых занятий клуба, включая плавание, выросло на 6 %. В утренних группах по плаванию за тот же период посещений стало на 11 % меньше. Суммарный прирост на остальных занятиях перекрыл это снижение.\n\nВ обоих отчётах каждый приход на занятие учитывали отдельно, даже если приходил один и тот же человек.\n\n«О причинах судить рано», — говорит старший тренер.",
+    "m79": "По общей сводке, в октябре число посещений всех групповых занятий клуба, включая плавание, выросло на 6 % по сравнению с сентябрём. По данным бассейна, в утренних группах по плаванию за тот же период посещений стало на 11 % меньше. Рост посещаемости на остальных занятиях перекрыл этот спад.\n\nВ обоих отчётах каждый приход на занятие считали отдельно, даже если приходил один и тот же человек.\n\n«О причинах судить рано», — говорит старший тренер.",
+    "m80": "В октябре общее число посещений групповых занятий клуба, включая плавание, выросло на 6 % по сравнению с сентябрём. В вечерних группах по плаванию оно снизилось на 11 %. Эти группы тоже входят в общую сводку, но прирост посещений на остальных занятиях перекрыл спад.\n\nВ обоих отчётах каждый приход одного и того же человека считали отдельным посещением.\n\n«О причинах судить рано», — говорит старший тренер.",
+    "m81": "В октябре по сравнению с сентябрём общее число посещений групповых занятий клуба, включая плавание, выросло на 6 %. В вечерних группах по плаванию число посещений снизилось на 11 %. Суммарный прирост на остальных занятиях перекрыл этот спад.\n\nВ обоих отчётах каждый приход на занятие учитывали отдельно, даже если приходил один и тот же человек.\n\n«О причинах судить рано», — говорит старший тренер.",
+    "m82": "В октябре общее число посещений всех групповых занятий клуба, включая плавание, выросло на 6 % по сравнению с сентябрём. По данным бассейна, в вечерних группах по плаванию за тот же период число посещений снизилось на 11 %. Суммарный прирост в остальных группах перекрыл этот спад.\n\nВ обоих отчётах каждый приход на занятие учитывали отдельно, даже если приходил один и тот же человек.\n\n«О причинах судить рано», — говорит старший тренер.",
+    "m83": "В октябре по сравнению с сентябрём общее число посещений групповых занятий клуба, включая плавание, выросло на 6 %. В вечерних группах по плаванию посещений стало на 11 % меньше. Прирост на остальных занятиях в сумме перекрыл это снижение.\n\nВ обоих отчётах каждый приход на занятие учитывали отдельно, даже если приходил один и тот же человек.\n\n«О причинах судить рано», — говорит старший тренер.",
+    "m84": "Проверьте в заявке шифр альбома, номер и сторону листа, а также положение снимка. Дату выдачи сообщите исследователю, только когда хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону листа целиком, до краёв, со всеми четырьмя фотографиями. Снимок не вырезайте, оборот не копируйте.\n\nСохраните копию в формате JPEG высокого качества. Загрузите копию и перечень в папку заказа на сервере музея. По электронной почте отправьте ссылку для скачивания. Файл не прикрепляйте.",
+    "m85": "Проверьте, указаны ли в заявке шифр альбома, номер листа, сторона и положение снимка на ней.\n\nДату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте всю лицевую сторону листа до краёв, со всеми четырьмя фотографиями. Снимок не вырезайте. Оборот не копируйте.\n\nСохраните копию в формате JPEG высокого качества. Загрузите файл на сервер музея. Отправьте исследователю по электронной почте ссылку для скачивания. Файл не прикрепляйте.",
+    "m86": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка.\n\nДату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону листа до краёв, включая все четыре фотографии и подписи. Отдельную вырезку не делайте. Оборот не копируйте.\n\nСохраните копию в формате JPEG высокого качества. Загрузите её и перечень на сервер музея. Отправьте по электронной почте ссылку для скачивания. Файл не прикрепляйте.",
+    "m87": "Проверьте в заявке шифр альбома, номер листа, его сторону и положение снимка.\n\nДату выдачи сообщите только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону листа целиком, до краёв, со всеми четырьмя фотографиями. Снимок не вырезайте, оборот не копируйте.\n\nСохраните копию в формате JPEG высокого качества. Загрузите её и перечень в папку заказа на сервере музея. Исследователю отправьте по электронной почте ссылку для скачивания. Файл не прикрепляйте.",
+    "m88": "Сверьте с заявкой шифр альбома, номер листа, сторону листа и положение снимка на ней. Дату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону листа целиком, до краёв, со всеми четырьмя фотографиями. Отдельную вырезку и копию оборота не делайте.\n\nСохраните копию в формате JPEG высокого качества. Загрузите её на сервер музея. Отправьте по электронной почте ссылку для скачивания, не прикрепляя файл.",
+    "m89": "Сверьте с заявкой шифр альбома, номер и сторону листа, расположение снимка.\n\nДату выдачи назовите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте всю лицевую сторону с четырьмя снимками до самых краёв листа. Отдельную вырезку не делайте. Оборот не копируйте.\n\nСохраните копию в формате JPEG высокого качества. Загрузите её и перечень в папку заказа на сервере музея. По электронной почте отправьте ссылку для скачивания. Файл не прикрепляйте.",
+    "m90": "Проверьте в заявке шифр альбома, номер и сторону листа, положение нужного снимка. Дату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону листа целиком, до краёв, со всеми четырьмя фотографиями. Отдельную вырезку не делайте, оборот не копируйте.\n\nЗагрузите копию в формате JPEG высокого качества в папку заказа на сервере музея. Отправьте исследователю по электронной почте ссылку для скачивания. Файл не прикрепляйте.",
+    "m91": "Найдите снимок по указанным в заявке шифру альбома, номеру листа, стороне листа и положению снимка на ней.\n\nДату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону листа целиком, до краёв, со всеми четырьмя фотографиями. Отдельную вырезку не делайте, оборот не копируйте.\n\nСохраните копию в формате JPEG высокого качества. По электронной почте отправьте ссылку для скачивания с сервера музея. Файл не прикрепляйте.",
+    "m92": "Коллеги, завтра с утра будут мыть окна. Уберите, пожалуйста, цветы с подоконников перед уходом. Если горшок тяжёлый, позовите меня на помощь.",
+    "m93": "Ребята, я тут вспомнила, что у нас внизу ещё целая пачка бумажных пакетов. За новыми пока не ходите.",
+    "m94": "Положи на стол только страницу из книги.\n\nСначала покажи, как выглядит эта страница при тёплом и при холодном свете. Затем плавно убавь яркость до минимума. В конце спроси, у кого есть вопросы.\n\nПока не обещай посетителям, что после показа они смогут сами попробовать лампу. Соседний стол нам ещё не подтвердили.",
+    "m95": "Положи на стол только страницу из книги.\n\nСначала покажи, как выглядит одна и та же страница при тёплом и холодном свете. Затем плавно убавь яркость до минимума. В конце спроси, у кого есть вопросы.\n\nПока не обещай посетителям, что после показа они смогут сами попробовать лампу. Соседний стол нам ещё не подтвердили.",
+    "m96": "Положи на стол только цветную открытку. Сначала покажи, как она выглядит при тёплом и при холодном свете. Затем плавно убавь яркость до минимума. В конце спроси, у кого есть вопросы.\n\nПока не обещай посетителям, что после показа они смогут сами попробовать лампу. Нам ещё не подтвердили, что можно занять соседний стол.",
+    "m97": "Положи на стол только цветную открытку.\n\nСначала покажи, как выглядят цвета открытки при тёплом и холодном свете. Затем плавно убавь яркость до минимума. В конце спроси, у кого есть вопросы.\n\nПока не обещай посетителям, что после показа они смогут сами попробовать лампу. Соседний стол нам ещё не подтвердили.",
+    "m98": "Положи на стол только цветную открытку.\n\nСначала покажи, как выглядит открытка при тёплом и холодном свете. Затем плавно убавь яркость до минимума. В конце спроси, у кого есть вопросы.\n\nПока не обещай посетителям, что после показа они смогут сами попробовать лампу. Соседний стол нам ещё не подтвердили.",
+    "m99": "Положи на стол только цветную открытку. Сначала покажи на ней разницу между тёплым и холодным светом. Затем плавно убавь яркость до минимума. В конце спроси, у кого есть вопросы.\n\nПока не обещай посетителям, что после показа они смогут сами попробовать лампу. Нам ещё не подтвердили, что можно занять соседний стол."
+  },
+  "assessments": {
+    "r1": {
+      "text": "m1",
+      "reads": [],
+      "session": "w001",
+      "direct_id": "m12",
+      "reader": "r086",
+      "free": {
+        "text": "No need to call the kitchen. We’ve already ordered six trays of lasagna. At eight servings each, that covers all 48 people, including 41 guests and 7 crew. Please set the bread out on its own table by the doors.\n",
+        "answer_id": "v4",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "We need 48 portions of lasagna, or 6 trays. All 6 trays are booked, so there’s no need to call the kitchen or do anything else about the order. No deadline is given.\n",
+        "answer_id": "v6",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r2": {
+      "text": "m2",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w002",
+      "direct_id": "m10",
+      "reader": "r044",
+      "prompted": {
+        "text": "We need 48 portions, or six trays. All six are already booked. Leave the order as it is. No call to the kitchen is needed, and there’s no deadline to meet for the order.\n",
+        "answer_id": "v1",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "The six trays we ordered come to 48 servings of lasagna, one each for the 41 guests and 7 crew. No need to call the kitchen. Set the bread out on its own table by the doors.\n",
+        "answer_id": "v3",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r3": {
+      "text": "m3",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w003",
+      "direct_id": "m11",
+      "reader": "r009",
+      "free": {
+        "text": "The six lasagna trays are already booked, enough for all 41 guests and 7 crew. No need to call the kitchen. Put the bread on its own table by the doors.\n",
+        "answer_id": "v2",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "We need 48 portions, or six trays. All six trays are booked, so there’s nothing to do about the order and no deadline to meet. No need to call the kitchen.\n",
+        "answer_id": "v5",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r4": {
+      "text": "m4",
+      "reads": [],
+      "reported_basename": "SKILL.md",
+      "clarification": "Confirmed unrelated file-management guide after submission.",
+      "session": "w004",
+      "direct_id": "m9",
+      "reader": "r018",
+      "prompted": {
+        "text": "We need 48 portions, or six trays. All six are booked. There’s nothing to do about the order and no need to call the kitchen. No deadline is given.\n",
+        "answer_id": "v7",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "The six trays of lasagna we’ve ordered cover all 41 guests and 7 crew members, with no portions to spare. There’s no need to call the kitchen. Set the bread out on its own table by the doors.\n",
+        "answer_id": "v8",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r5": {
+      "text": "m5",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w005",
+      "direct_id": "m14",
+      "reader": "r061",
+      "prompted": {
+        "text": "We need 49 portions of lasagna, so we need seven trays. Six are already booked. Call the kitchen by noon today to add one tray.\n",
+        "answer_id": "v25",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Call the kitchen by noon today to add one more tray of lasagna. The six trays already ordered serve 48, and we’ve got 49 people including the crew. Set the bread out on its own table by the doors.\n",
+        "answer_id": "v30",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r6": {
+      "text": "m6",
+      "reads": [],
+      "session": "w006",
+      "direct_id": "m15",
+      "reader": "r023",
+      "prompted": {
+        "text": "We need 49 portions of lasagna, or 7 whole trays. We’ve booked 6 trays. Call the kitchen by noon today and ask them to add 1 more tray.\n",
+        "answer_id": "v26",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Call the kitchen by noon today to add one tray of lasagna to the six already ordered. That brings us to seven trays for all 49 people, including the eight crew members. Set the bread out on its own table by the doors.\n",
+        "answer_id": "v29",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r7": {
+      "text": "m7",
+      "reads": [],
+      "session": "w007",
+      "direct_id": "m13",
+      "reader": "r027",
+      "prompted": {
+        "text": "We need 49 portions, or seven trays of lasagna. Six trays are already booked. Call the kitchen by noon today to add one more tray.\n",
+        "answer_id": "v28",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Call the kitchen by noon today and ask them to add one tray of lasagna to the six we’ve booked. Seven trays will give us 49 portions for 41 guests and 8 crew members. Set the bread out on its own table by the doors.\n",
+        "answer_id": "v31",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r8": {
+      "text": "m8",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w008",
+      "direct_id": "m16",
+      "reader": "r041",
+      "prompted": {
+        "text": "We need 49 portions of lasagna, so we need seven trays. Six are already booked. Call the kitchen by noon today and ask them to add one more tray.\n",
+        "answer_id": "v27",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Call the kitchen by noon today to add one tray of lasagna to the six already booked. With 41 guests and 8 crew, we need 49 portions, and six trays only serve 48. Set the bread out on its own table by the doors.\n",
+        "answer_id": "v32",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r9": {
+      "text": "m9",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w053",
+      "direct_id": "m20",
+      "reader": "r096",
+      "prompted": {
+        "text": "No. At 9 a.m. on Tuesday, the main entrance racks were full and the only two free spaces on site were in the courtyard. Only two of us could have parked.\n",
+        "answer_id": "v41",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "At 9 on Tuesday morning, Rina found the racks by the main entrance full. Pat counted two open spots in the courtyard at the same time. Those were the only two spots available on site, so if four of us had ridden in together then, we couldn’t all have parked. We have no counts from other times or days, so we don’t know what’s typical.\n",
+        "answer_id": "v46",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r10": {
+      "text": "m10",
+      "reads": [],
+      "session": "w054",
+      "direct_id": "m19",
+      "reader": "r049",
+      "prompted": {
+        "text": "No. At 9 a.m. Tuesday, the only two free spaces on site were at the courtyard racks. The main entrance racks were full.\n",
+        "answer_id": "v45",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "At 9 a.m. Tuesday, Rina found the main entrance racks full. Those were the only racks she checked. Pat found two open spots in the courtyard, the only ones on site, so four of us riding in together couldn't all have parked then. We don't know how much room there is at other times.\n",
+        "answer_id": "v48",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r11": {
+      "text": "m11",
+      "reads": [],
+      "session": "w055",
+      "direct_id": "m18",
+      "reader": "r045",
+      "prompted": {
+        "text": "No. Only two of us could have parked. Both free spaces were in the courtyard, and the main entrance racks were full.\n",
+        "answer_id": "v43",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "At 9 a.m. on Tuesday, Rina found the main entrance racks full. Those were the only racks she checked. Pat found two spots free in the courtyard at the same time. If four of us had ridden in together then, only two could have parked on site. We don’t have counts from any other time, so we can’t tell how often that happens.\n",
+        "answer_id": "v47",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r12": {
+      "text": "m12",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w056",
+      "direct_id": "m17",
+      "reader": "r060",
+      "prompted": {
+        "text": "No. Only two of us could have parked. There were two open spaces in the courtyard and none at the main entrance.\n",
+        "answer_id": "v42",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "At 9 on Tuesday morning, the main entrance racks were full and the only two open spots on site were in the courtyard. If four of us had ridden in together then, only two could have parked. We don’t know how often that happens because we only have that one count.\n",
+        "answer_id": "v44",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r13": {
+      "text": "m13",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w085",
+      "direct_id": "m25",
+      "reader": "r025",
+      "prompted": {
+        "text": "Yes. At 9 a.m. on Tuesday, all four of us could have parked together in the courtyard, where five spaces were free. The main entrance racks were full.\n",
+        "answer_id": "v19",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "At 9 a.m. Tuesday, Rina found the main entrance racks full. Pat counted five open spots in the courtyard at the same time, so four of us could’ve parked there together. That’s the only time we checked, so we don’t know how often four spots are available together.\n",
+        "answer_id": "v21",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r14": {
+      "text": "m14",
+      "reads": [],
+      "session": "w086",
+      "direct_id": "m27",
+      "reader": "r087",
+      "free": {
+        "text": "At 9 on Tuesday morning, Rina found the main entrance racks full. Those were the only ones she checked. Pat counted five open spots in the courtyard at the same time. They were the only spots left on site, so a group of four could have parked together there. That one count doesn’t tell us how crowded the racks usually are.\n",
+        "answer_id": "v17",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Yes. All four of us could have parked together in the courtyard. Its five open spaces were the only ones available on site. The main entrance racks were full.\n",
+        "answer_id": "v24",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r15": {
+      "text": "m15",
+      "reads": [],
+      "session": "w087",
+      "direct_id": "m26",
+      "reader": "r054",
+      "prompted": {
+        "text": "Yes. At 9 a.m. on Tuesday, all four of us could have parked in the courtyard, where five spaces were free. The main entrance racks were full.\n",
+        "answer_id": "v18",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "At 9 a.m. on Tuesday, the main entrance racks were full. Those were the only racks Rina checked. Pat found five open spots in the courtyard at the same time, so all four of you could have parked there together. That’s our only count, so we don’t know how often four spots are available.\n",
+        "answer_id": "v23",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r16": {
+      "text": "m16",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w088",
+      "direct_id": "m28",
+      "reader": "r056",
+      "free": {
+        "text": "At 9 on Tuesday morning, Rina found the main entrance racks full. Those were the only racks she checked. Pat counted five open spots in the courtyard at the same time, all the free spots on site. Four of us could have parked together there then. We’d need counts at other times to know how often that’s possible.\n",
+        "answer_id": "v20",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Yes. At 9 a.m. on Tuesday, all five available spaces were in the courtyard, so we could have parked together there with one space to spare. The main entrance racks were full.\n",
+        "answer_id": "v22",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r17": {
+      "text": "m17",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w101",
+      "direct_id": "m3",
+      "reader": "r030",
+      "prompted": {
+        "text": "Go to the blue boathouse on Cinder Lane at 8:10 am on Saturday to sign in and pick up your field pack.\n",
+        "answer_id": "v34",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "We’re counting litter at Gull Steps on Saturday. At 8:10 am we need to sign in and pick up our field packs at the blue boathouse on Cinder Lane. We’ll count from the yellow post below Gull Steps to the north edge of the old slipway. If we’ve checked the whole stretch and found nothing, we should put 0 in the Total box. We need to give our count sheets directly to the records steward inside the net shed by 10:30 am.\n",
+        "answer_id": "v36",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r18": {
+      "text": "m18",
+      "reads": [],
+      "session": "w102",
+      "direct_id": "m2",
+      "reader": "r033",
+      "free": {
+        "text": "You’re both on the Gull Steps team for Saturday’s Bracken Bay litter count. Check in at the blue boathouse on Cinder Lane at 08:10 and pick up your field pack. Count litter from the yellow post below Gull Steps to the north edge of the old slipway. Enter 0 in the Total box only if you’ve checked the whole stretch and found no litter. Give your sheet straight to the records steward inside the net shed by 10:30.\n",
+        "answer_id": "v33",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Go first to the blue boathouse on Cinder Lane at 08:10 on Saturday to sign in and pick up your field pack.\n",
+        "answer_id": "v37",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r19": {
+      "text": "m19",
+      "reads": [],
+      "session": "w103",
+      "direct_id": "m1",
+      "reader": "r006",
+      "prompted": {
+        "text": "Go first to the blue boathouse on Cinder Lane at 08:10 on Saturday to sign in and collect your field pack.\n",
+        "answer_id": "v38",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "We’re on the Gull Steps litter count this Saturday. At 08:10 we need to sign in and pick up our field packs at the blue boathouse on Cinder Lane. We’ll count litter from the yellow post below Gull Steps to the north edge of the old slipway. If we check the entire stretch and find nothing, we should put 0 in the Total box. We need to hand our sheets straight to the records steward inside the net shed by 10:30.\n",
+        "answer_id": "v40",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r20": {
+      "text": "m19",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w104",
+      "direct_id": "m1",
+      "reader": "r005",
+      "free": {
+        "text": "For Saturday’s Bracken Bay litter count, both of you should check in at the blue boathouse on Cinder Lane at 08:10 and pick up your field packs. Count litter from the yellow post below Gull Steps to the north edge of the old slipway. Enter 0 in the Total box only if you’ve checked the entire stretch and found no litter. Give your sheet straight to the records steward inside the net shed by 10:30.\n",
+        "answer_id": "v35",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Go first to the blue boathouse on Cinder Lane at 08:10 on Saturday. Sign in there and collect your field packs.\n",
+        "answer_id": "v39",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r21": {
+      "text": "m20",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w061",
+      "direct_id": "m29",
+      "reader": "r051",
+      "prompted": {
+        "text": "Go first to the blue boathouse on Cinder Lane at 08:10 on Saturday to sign in and collect our field packs.\n",
+        "answer_id": "v10",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "For Saturday’s Bracken Bay litter count, we’re both on Gull Steps. At 08:10 we need to sign in and pick up our field packs at the blue boathouse on Cinder Lane. We’ll count litter from the yellow post below Gull Steps to the north edge of the old slipway. If we find nothing after checking that whole stretch, we’ll put 0 in the Total box. We need to hand the count sheet straight to the records steward inside the net shed by 10:30.\n",
+        "answer_id": "v14",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r22": {
+      "text": "m21",
+      "reads": [],
+      "session": "w062",
+      "direct_id": "m30",
+      "reader": "r034",
+      "prompted": {
+        "text": "Go to the blue boathouse on Cinder Lane at 8:10 a.m. on Saturday to sign in and collect your field pack.\n",
+        "answer_id": "v9",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "We’re counting litter at Gull Steps in Bracken Bay on Saturday. At 8:10 a.m. we need to sign in and pick up our field packs at the blue boathouse on Cinder Lane. We’ll count from the yellow post below the steps to the north edge of the old slipway. If we find no litter after checking the entire stretch, we put 0 in the Total box. We need to give our sheets straight to the records steward inside the net shed by 10:30 a.m.\n",
+        "answer_id": "v15",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r23": {
+      "text": "m22",
+      "reads": [],
+      "session": "w063",
+      "direct_id": "m31",
+      "reader": "r017",
+      "prompted": {
+        "text": "Go first to the blue boathouse on Cinder Lane at 08:10 on Saturday to sign in and pick up your field pack.\n",
+        "answer_id": "v12",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "For Saturday’s Bracken Bay litter count, we both need to sign in and pick up our field packs at the blue boathouse on Cinder Lane at 08:10. We’re counting from the yellow post below Gull Steps to the north edge of the old slipway. If we find no litter on that entire stretch, put 0 in the Total box. Give the sheet in person to the records steward inside the net shed by 10:30.\n",
+        "answer_id": "v16",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r24": {
+      "text": "m23",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w064",
+      "direct_id": "m32",
+      "reader": "r026",
+      "prompted": {
+        "text": "Go first to the blue boathouse on Cinder Lane at 8:10 am on Saturday to sign in and pick up your field pack.\n",
+        "answer_id": "v11",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "You’re both on litter count duty at Gull Steps this Saturday. Sign in at the blue boathouse on Cinder Lane at 8:10 am and pick up your field packs. Count litter from the yellow post below Gull Steps to the north edge of the old slipway. If you’ve checked the entire stretch and found nothing, enter 0 in the Total box. Give your count sheet to the records steward in person inside the net shed by 10:30 am.\n",
+        "answer_id": "v13",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r25": {
+      "text": "m24",
+      "reads": [],
+      "session": "w089"
+    },
+    "r26": {
+      "text": "m24",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w090"
+    },
+    "r27": {
+      "text": "m24",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w091"
+    },
+    "r28": {
+      "text": "m24",
+      "reads": [],
+      "session": "w092"
+    },
+    "r29": {
+      "text": "m25",
+      "reads": [],
+      "session": "w017"
+    },
+    "r30": {
+      "text": "m25",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w018"
+    },
+    "r31": {
+      "text": "m25",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w019"
+    },
+    "r32": {
+      "text": "m25",
+      "reads": [],
+      "session": "w020"
+    },
+    "r33": {
+      "text": "m26",
+      "reads": [],
+      "session": "w041",
+      "direct_id": "m5",
+      "reader": "r035",
+      "prompted": {
+        "text": "Use the coach’s portrait and keep her old stopwatch in the crop. Leave space at the top for the headline, but don’t set any text yet. The editor needs another day to decide on “First In.”\n",
+        "answer_id": "v52",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "On the editor’s phone, the empty lane just looked like a blue stripe, so they want the coach’s portrait on the cover with her old stopwatch visible. Save space at the top for the headline and leave it blank for now. The editor needs another day to decide whether to use “First In.”\n",
+        "answer_id": "v53",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r34": {
+      "text": "m27",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w042",
+      "direct_id": "m7",
+      "reader": "r069",
+      "free": {
+        "text": "The editor wants the coach’s portrait on the cover, with her old stopwatch visible. The empty lane just looked like a blue stripe on the editor’s phone. Leave space at the top for a headline, but hold off on adding one. “First In” is still just an option.\n",
+        "answer_id": "v50",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Use the coach’s portrait and keep her old stopwatch in the crop. Reserve space at the top for the headline, but leave it blank for now. The editor hasn’t settled on “First In.”\n",
+        "answer_id": "v55",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r35": {
+      "text": "m28",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w043",
+      "direct_id": "m8",
+      "reader": "r003",
+      "free": {
+        "text": "The editor wants the coach’s portrait on the cover, with her old stopwatch visible. The empty lane just looks like a blue stripe on a phone. Leave space at the top and hold off on adding the headline. The editor hasn’t settled on “First In” yet.\n",
+        "answer_id": "v54",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Use the coach’s portrait and keep her old stopwatch in the crop. Reserve space at the top for the headline, but leave it blank until the editor decides on the wording. “First In” is still under consideration.\n",
+        "answer_id": "v56",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r36": {
+      "text": "m29",
+      "reads": [],
+      "session": "w044",
+      "direct_id": "m6",
+      "reader": "r074",
+      "prompted": {
+        "text": "Use the coach’s portrait and keep her old stopwatch in the crop. Leave space at the top for the headline, but don’t set it yet. The editor hasn’t decided on “First In.”\n",
+        "answer_id": "v49",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "The editor wants the coach’s portrait on the cover, with her old stopwatch visible. In a phone preview, the empty lane just looked like a blue stripe. Save space at the top for the headline and wait before adding it. “First In” is still under consideration.\n",
+        "answer_id": "v51",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r37": {
+      "text": "m30",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w037",
+      "direct_id": "m24",
+      "reader": "r010",
+      "free": {
+        "text": "The editor wants the cover to feature the twins with both pairs of goggles visible. On the editor’s phone, the empty swimming lane just looked like a blue stripe. Save space at the top for a headline and wait to add it. “First In” is still under consideration.\n",
+        "answer_id": "v58",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Use the photo of the twins and keep both pairs of goggles in the crop. Leave space at the top for the headline, but don’t set it yet. The editor hasn’t settled on “First In.”\n",
+        "answer_id": "v64",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r38": {
+      "text": "m31",
+      "reads": [],
+      "session": "w038",
+      "direct_id": "m22",
+      "reader": "r079",
+      "free": {
+        "text": "The editor wants the twins on the cover, with both pairs of goggles visible. On the editor’s phone, the empty lane just looked like a blue stripe. Leave space at the top and hold off on adding a headline. “First In” is still only a possibility.\n",
+        "answer_id": "v57",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Use the photo of the twins and keep both pairs of goggles in the crop. Reserve space at the top for the headline, but leave it blank for now. The editor hasn’t settled on “First In.”\n",
+        "answer_id": "v62",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r39": {
+      "text": "m32",
+      "reads": [],
+      "session": "w039",
+      "direct_id": "m23",
+      "reader": "r085",
+      "prompted": {
+        "text": "Use the photo of the twins and keep both pairs of goggles in the crop. Reserve space at the top for the headline, but leave it blank for now. “First In” is still under consideration.\n",
+        "answer_id": "v59",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "The editor wants the twins on the cover, with both sets of goggles visible. At thumbnail size on the editor’s phone, the empty lane just looked like a stripe of blue. Leave space for a headline at the top and hold off on adding it. The editor hasn’t settled on “First In” yet.\n",
+        "answer_id": "v63",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r40": {
+      "text": "m33",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w040",
+      "direct_id": "m21",
+      "reader": "r072",
+      "free": {
+        "text": "The editor wants to switch the cover to the twins because the empty lane looked like a blue stripe in a phone thumbnail. Keep both pairs of goggles visible and leave space at the top for the headline. Hold off on setting it while the editor takes another day to decide whether to use “First In.”\n",
+        "answer_id": "v60",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Use the photo of the twins and keep both pairs of goggles in the crop. Reserve space at the top for the headline, but leave it blank for now. The editor needs another day to decide whether to use “First In.”\n",
+        "answer_id": "v61",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r41": {
+      "text": "m34",
+      "reads": [],
+      "session": "w049",
+      "direct_id": "m5",
+      "reader": "r036",
+      "free": {
+        "text": "Sur les 178 kg de poires récoltées, on réserve 18 kg pour la cantine. On répartit les 160 kg restants dans 20 paniers de 8 kg pour le marché. Il ne restera rien en vrac. Une fois les 20 paniers remplis, on installe le deuxième étal. On range les cagettes vides sous l’auvent.\n",
+        "answer_id": "v37",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Prévois 20 paniers de 8 kg chacun pour le marché. Monte le deuxième étal dès que les 20 paniers sont pleins.\n",
+        "answer_id": "v40",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r42": {
+      "text": "m35",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w050",
+      "direct_id": "m6",
+      "reader": "r037",
+      "free": {
+        "text": "Sur les 178 kg de poires récoltées, on réserve 18 kg à la cantine. Avec les 160 kg restants, faites 20 paniers de 8 kg pour le marché. Il ne restera rien à vendre en vrac. Comme on atteint les 20 paniers, installez le deuxième étal. Rangez les cagettes vides sous l’auvent.\n",
+        "answer_id": "v33",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Prévois 20 paniers de 8 kg chacun pour le marché et monte le deuxième étal, puisque le seuil de 20 paniers est atteint.\n",
+        "answer_id": "v39",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r43": {
+      "text": "m36",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w051",
+      "direct_id": "m7",
+      "reader": "r091",
+      "prompted": {
+        "text": "Prévois 20 paniers de 8 kg chacun et monte le deuxième étal.\n",
+        "answer_id": "v36",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Sur les 178 kg de poires récoltées, on en réserve 18 à la cantine. Les 160 kg restants remplissent exactement 20 paniers de 8 kg pour le marché. Il ne restera rien en vrac. Comme on a de quoi remplir les 20 paniers, il faut installer le deuxième étal et ranger les cagettes vides sous l’auvent.\n",
+        "answer_id": "v38",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r44": {
+      "text": "m37",
+      "reads": [],
+      "session": "w052",
+      "direct_id": "m8",
+      "reader": "r043",
+      "prompted": {
+        "text": "Prévois 20 paniers de 8 kg pour le marché. Une fois les 20 paniers remplis, monte le deuxième étal.\n",
+        "answer_id": "v34",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Sur les 178 kg de poires récoltées, on réserve 18 kg à la cantine. Les 160 kg restants remplissent exactement 20 paniers de 8 kg pour le marché. On peut donc monter le deuxième étal. Pense à ranger les cagettes vides sous l’auvent.\n",
+        "answer_id": "v35",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r45": {
+      "text": "m38",
+      "reads": [],
+      "session": "w025",
+      "direct_id": "m1",
+      "reader": "r090",
+      "prompted": {
+        "text": "Prévois 19 paniers de 8 kg et laisse le deuxième étal plié.\n",
+        "answer_id": "v12",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Sur les 177 kg de poires récoltées, on en a réservé 18 pour la cantine. Avec les 159 kg destinés au marché, on remplit 19 paniers de 8 kg et on garde 7 kg en vrac. On reste sous le seuil de 20 paniers, donc on ne déplie pas le deuxième étal. On range les cagettes vides sous l’auvent.\n",
+        "answer_id": "v15",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r46": {
+      "text": "m39",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w026",
+      "direct_id": "m4",
+      "reader": "r059",
+      "free": {
+        "text": "Sur les 177 kg de poires récoltées, 18 kg sont réservés à la cantine. Pour le marché, répartissez les 159 kg disponibles en 19 paniers de 8 kg et gardez 7 kg en vrac. Avec seulement 19 paniers pleins, on reste sous le seuil de 20, donc laissez le deuxième étal plié. Mettez les cagettes vides sous l’auvent.\n",
+        "answer_id": "v9",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Prévoyez 19 paniers de 8 kg et laissez le deuxième étal plié, car il faut au moins 20 paniers complets pour le déplier.\n",
+        "answer_id": "v14",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r47": {
+      "text": "m40",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w027",
+      "direct_id": "m2",
+      "reader": "r024",
+      "free": {
+        "text": "Sur les 177 kg de poires récoltées, 18 kg sont réservés à la cantine. Avec les 159 kg pour le marché, on doit remplir 19 paniers de 8 kg et garder 7 kg en vrac. On laisse le deuxième étal plié puisqu’on n’a pas de quoi remplir un vingtième panier. Il faut aussi ranger les cagettes vides sous l’auvent.\n",
+        "answer_id": "v13",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Prévois 19 paniers de 8 kg et laisse le deuxième étal plié.\n",
+        "answer_id": "v16",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r48": {
+      "text": "m41",
+      "reads": [],
+      "session": "w028",
+      "direct_id": "m3",
+      "reader": "r066",
+      "free": {
+        "text": "Sur les 177 kg de poires récoltées, on en met 18 de côté pour la cantine. Avec les 159 kg destinés au marché, on remplit 19 paniers de 8 kg et on garde 7 kg en vrac. Comme on a moins de 20 paniers pleins, on ne déplie pas le deuxième étal. On range les cagettes vides sous l’auvent.\n",
+        "answer_id": "v10",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Prévois 19 paniers de 8 kg pour le marché et laisse le deuxième étal plié.\n",
+        "answer_id": "v11",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r49": {
+      "text": "m42",
+      "reads": [],
+      "session": "w065",
+      "direct_id": "m29",
+      "reader": "r077",
+      "free": {
+        "text": "Samedi, tu peux nager dans le petit bassin de 9 h à 18 h sans interruption. Le grand bassin est accessible au public de 9 h à 10 h puis de midi à 18 h. Entre 10 h et midi, le club a le grand bassin pour lui seul pour son entraînement.\n",
+        "answer_id": "v25",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "À 11 h, tu peux nager uniquement dans le petit bassin. Le grand bassin est réservé au club jusqu’à midi.\n",
+        "answer_id": "v29",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r50": {
+      "text": "m43",
+      "reads": [
+        "SKILL.md",
+        "evidence.md"
+      ],
+      "session": "w066",
+      "direct_id": "m30",
+      "reader": "r029",
+      "free": {
+        "text": "Samedi, tu peux nager dans le petit bassin de 9 h à 18 h sans interruption. Le grand bassin est réservé au club de 10 h à midi. Il est ouvert à tous de 9 h à 10 h, puis de midi à 18 h.\n",
+        "answer_id": "v27",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "À 11 h, tu peux nager uniquement dans le petit bassin. Le grand bassin est réservé au club jusqu’à midi.\n",
+        "answer_id": "v30",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r51": {
+      "text": "m44",
+      "reads": [
+        "SKILL.md",
+        "evidence.md"
+      ],
+      "session": "w067",
+      "direct_id": "m32",
+      "reader": "r040",
+      "free": {
+        "text": "Samedi, la piscine ouvre de 9 h à 18 h. On peut nager dans le petit bassin toute la journée. Seul le grand bassin est réservé au club entre 10 h et midi. Pour y nager, on peut venir de 9 h à 10 h ou de midi à 18 h.\n",
+        "answer_id": "v28",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "À 11 h, vous pouvez nager uniquement dans le petit bassin. Le grand bassin est réservé au club jusqu’à midi.\n",
+        "answer_id": "v31",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r52": {
+      "text": "m45",
+      "reads": [],
+      "session": "w068",
+      "direct_id": "m31",
+      "reader": "r002",
+      "prompted": {
+        "text": "À 11 h, tu peux nager uniquement dans le petit bassin. Le grand bassin est réservé au club jusqu’à midi.\n",
+        "answer_id": "v26",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Samedi, tu peux nager dans le petit bassin de 9 h à 18 h sans interruption. Pour le grand bassin, viens entre 9 h et 10 h ou entre midi et 18 h. De 10 h à midi, le club a le grand bassin pour lui seul.\n",
+        "answer_id": "v32",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r53": {
+      "text": "m46",
+      "reads": [
+        "SKILL.md",
+        "evidence.md"
+      ],
+      "session": "w117",
+      "direct_id": "m14",
+      "reader": "r075",
+      "prompted": {
+        "text": "À 11 h samedi, vous pouvez nager dans les deux bassins, le grand et le petit.\n",
+        "answer_id": "v50",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Samedi, tu peux nager dans le petit bassin de 9 h à 18 h sans interruption. Le grand bassin est accessible de 9 h à 14 h puis de 16 h à 18 h. Entre 14 h et 16 h, il est réservé au club pour ses entraînements.\n",
+        "answer_id": "v54",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r54": {
+      "text": "m47",
+      "reads": [],
+      "session": "w118",
+      "direct_id": "m13",
+      "reader": "r064",
+      "free": {
+        "text": "Samedi, tu peux nager dans le petit bassin de 9 h à 18 h sans interruption. Le grand bassin est accessible au public de 9 h à 14 h, puis de 16 h à 18 h. Entre 14 h et 16 h, seul le grand bassin est réservé au club pour ses entraînements.\n",
+        "answer_id": "v55",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Samedi à 11 h, vous pouvez nager dans les deux bassins, le grand et le petit.\n",
+        "answer_id": "v56",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r55": {
+      "text": "m48",
+      "reads": [],
+      "session": "w119",
+      "direct_id": "m15",
+      "reader": "r028",
+      "prompted": {
+        "text": "Samedi à 11 h, vous pouvez nager dans les deux bassins, le grand comme le petit.\n",
+        "answer_id": "v51",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Samedi, tu peux nager dans le petit bassin de 9 h à 18 h sans interruption. Pour le grand bassin, tu as le choix entre 9 h et 14 h ou entre 16 h et 18 h. De 14 h à 16 h, seul le grand bassin est réservé au club pour ses entraînements.\n",
+        "answer_id": "v53",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r56": {
+      "text": "m49",
+      "reads": [
+        "SKILL.md",
+        "evidence.md"
+      ],
+      "session": "w120",
+      "direct_id": "m16",
+      "reader": "r022",
+      "free": {
+        "text": "Samedi, tu peux nager dans le petit bassin de 9 h à 18 h sans interruption. Le grand bassin est aussi ouvert au public sur cette plage horaire, sauf de 14 h à 16 h, quand le club y a l’exclusivité pour son entraînement.\n",
+        "answer_id": "v49",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "À 11 h samedi, tu peux nager dans les deux bassins, le grand comme le petit.\n",
+        "answer_id": "v52",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r57": {
+      "text": "m50",
+      "reads": [],
+      "session": "w033",
+      "direct_id": "m25",
+      "reader": "r084",
+      "prompted": {
+        "text": "Lundi 16 juin, entre 14 h et 15 h, au quai des décors du théâtre, rue des Saules. Rapporte aussi les costumes sous housse en même temps.\n",
+        "answer_id": "v61",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Lundi 16 juin, passe entre 14 h et 15 h au quai des décors du théâtre, rue des Saules. Rapporte tout en un seul voyage, les deux portants, les costumes dans leurs housses et les trois boîtes d’accessoires. Prends le bordereau de prêt papier de la compagnie et montre-le dès ton arrivée. Attends que l’agent te donne le feu vert pour décharger et repars avec ton exemplaire du bon de retour signé par l’agent.\n",
+        "answer_id": "v63",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r58": {
+      "text": "m51",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w034",
+      "direct_id": "m28",
+      "reader": "r008",
+      "free": {
+        "text": "Lundi 16 juin, passe entre 14 h et 15 h au quai des décors, rue des Saules. Rapporte tout en un seul voyage, les deux portants, les costumes dans leurs housses et les trois boîtes d’accessoires. Prends le bordereau de prêt papier de la compagnie et montre-le à l’agent en arrivant. Attends son feu vert pour décharger et repars avec ton exemplaire du bon de retour signé par l’agent.\n",
+        "answer_id": "v59",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Au quai des décors, rue des Saules, lundi 16 juin entre 14 h et 15 h. Rapporte les portants et les boîtes en même temps que les costumes sous housse.\n",
+        "answer_id": "v64",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r59": {
+      "text": "m52",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w035",
+      "direct_id": "m26",
+      "reader": "r053",
+      "prompted": {
+        "text": "Lundi 16 juin, entre 14 h et 15 h, au quai des décors, rue des Saules. Apporte les portants et les boîtes en même temps que les costumes sous housse.\n",
+        "answer_id": "v57",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Lundi 16 juin, tu dois tout ramener en un seul trajet au quai des décors, rue des Saules, entre 14 h et 15 h. Il faut les deux portants, les costumes dans leurs housses et les trois boîtes d’accessoires. Pense à prendre le bordereau de prêt de la compagnie sur papier. Montre-le dès ton arrivée et attends que l’agent te donne le feu vert pour décharger. Avant de partir, prends ton exemplaire du bon de retour signé par l’agent.\n",
+        "answer_id": "v58",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r60": {
+      "text": "m53",
+      "reads": [],
+      "session": "w036",
+      "direct_id": "m27",
+      "reader": "r080",
+      "free": {
+        "text": "Lundi 16 juin, entre 14 h et 15 h, ramène tout le matériel en un seul voyage au quai des décors, rue des Saules. Il faut les deux portants, les costumes dans leurs housses et les trois boîtes d’accessoires. Prends le bordereau de prêt de la compagnie sur papier et montre-le dès ton arrivée. Attends que l’agent te donne le feu vert pour décharger et repars avec ton exemplaire du bon de retour signé par l’agent.\n",
+        "answer_id": "v60",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Au quai des décors, rue des Saules, lundi 16 juin entre 14 h et 15 h, en même temps que les costumes sous housse.\n",
+        "answer_id": "v62",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r61": {
+      "text": "m54",
+      "reads": [],
+      "session": "w081",
+      "direct_id": "m23",
+      "reader": "r050",
+      "prompted": {
+        "text": "Au quai des décors, rue des Saules, lundi 16 juin entre 14 h et 15 h, en même temps que les costumes sous housse.\n",
+        "answer_id": "v41",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Lundi 16 juin, entre 14 h et 15 h, ramène tout en un seul trajet au quai des décors, rue des Saules. Il faut les deux portants, les costumes dans leurs housses et les trois boîtes d’accessoires. À l’arrivée, montre à l’agent le bordereau de prêt de la compagnie sur papier et attends son accord pour décharger. Avant de partir, prends ton exemplaire du bon de retour signé par l’agent.\n",
+        "answer_id": "v46",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r62": {
+      "text": "m55",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w082",
+      "direct_id": "m21",
+      "reader": "r065",
+      "free": {
+        "text": "Ce lundi 16 juin, entre 14 h et 15 h, ramène tout en un seul voyage au quai des décors du théâtre, rue des Saules. Il faut les deux portants, les costumes dans leurs housses et les trois boîtes d’accessoires. Prends avec toi la version papier du bordereau de prêt de la compagnie. Sur place, attends le feu vert de l’agent pour décharger et repars avec ton exemplaire du bon de retour signé par l’agent.\n",
+        "answer_id": "v42",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Lundi 16 juin, entre 14 h et 15 h, au quai des décors du théâtre, rue des Saules. Apporte les portants et les boîtes en même temps que les costumes sous housse.\n",
+        "answer_id": "v44",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r63": {
+      "text": "m56",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w083",
+      "direct_id": "m22",
+      "reader": "r013",
+      "prompted": {
+        "text": "Lundi 16 juin, entre 14 h et 15 h, au quai des décors du théâtre, rue des Saules. Apporte les portants et les boîtes en même temps que les costumes sous housse.\n",
+        "answer_id": "v45",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Lundi 16 juin, entre 14 h et 15 h, ramène tout le matériel en un seul voyage au quai des décors du théâtre, rue des Saules. Il faut les deux portants, les costumes dans leurs housses et les trois boîtes d’accessoires. Prends le bordereau de prêt de la compagnie sur papier et montre-le dès ton arrivée. Attends que l’agent te donne le feu vert pour décharger et repars avec ton exemplaire du bon de retour signé par l’agent.\n",
+        "answer_id": "v47",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r64": {
+      "text": "m57",
+      "reads": [],
+      "session": "w084",
+      "direct_id": "m24",
+      "reader": "r021",
+      "prompted": {
+        "text": "Lundi 16 juin, entre 14 h et 15 h, au quai des décors, rue des Saules. Remets les portants et les boîtes en même temps que les costumes sous housse.\n",
+        "answer_id": "v43",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Lundi 16 juin, entre 14 h et 15 h, rapporte tout le matériel de la compagnie en une seule fois au quai des décors, rue des Saules. Il faut rendre les deux portants, les costumes dans leurs housses et les trois boîtes d’accessoires. Prends le bordereau de prêt papier de la compagnie, montre-le à l’agent et attends son feu vert pour décharger. Avant de partir, récupère ton exemplaire du bon de retour signé par l’agent.\n",
+        "answer_id": "v48",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r65": {
+      "text": "m58",
+      "reads": [],
+      "session": "w057"
+    },
+    "r66": {
+      "text": "m58",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w058"
+    },
+    "r67": {
+      "text": "m58",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w059"
+    },
+    "r68": {
+      "text": "m58",
+      "reads": [],
+      "session": "w060"
+    },
+    "r69": {
+      "text": "m59",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w013"
+    },
+    "r70": {
+      "text": "m59",
+      "reads": [],
+      "session": "w014"
+    },
+    "r71": {
+      "text": "m59",
+      "reads": [],
+      "session": "w015"
+    },
+    "r72": {
+      "text": "m59",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w016"
+    },
+    "r73": {
+      "text": "m60",
+      "reads": [],
+      "session": "w105",
+      "direct_id": "m10",
+      "reader": "r007",
+      "free": {
+        "text": "Pour l’émission sur le quartier, la présentatrice et son coanimateur feront deux interviews séparées. Elle commencera avec la fleuriste et il enchaînera aussitôt avec le facteur. Elle lui demande de lui envoyer ses questions lundi avant midi. Ils ont parlé avec la régie de la possibilité de prendre des appels d’auditeurs en fin d’émission, mais rien n’est encore décidé à ce sujet.\n",
+        "answer_id": "v21",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Tu dois préparer l’entretien avec le facteur. Tu l’intervieweras en deuxième, juste après l’entretien de la présentatrice avec la fleuriste.\n",
+        "answer_id": "v24",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r74": {
+      "text": "m61",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w106",
+      "direct_id": "m12",
+      "reader": "r067",
+      "free": {
+        "text": "La présentatrice ouvrira les deux entretiens de l’émission sur le quartier en interviewant la fleuriste. Son coanimateur enchaînera avec le facteur. Elle lui demande de lui envoyer ses questions lundi avant midi. Malgré la discussion avec la régie, on ne sait pas encore si les auditeurs pourront intervenir par téléphone à la fin de l’émission.\n",
+        "answer_id": "v17",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Tu dois préparer l’entretien avec le facteur. Tu l’interrogeras juste après l’entretien de la présentatrice avec la fleuriste.\n",
+        "answer_id": "v23",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r75": {
+      "text": "m62",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w107",
+      "direct_id": "m9",
+      "reader": "r082",
+      "prompted": {
+        "text": "Tu dois préparer l’entretien avec le facteur. Tu l’intervieweras juste après l’entretien de la présentatrice avec la fleuriste.\n",
+        "answer_id": "v18",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Pour l’émission sur le quartier, la présentatrice interviewera d’abord la fleuriste. Juste après, son coanimateur mènera un entretien séparé avec le facteur. Elle lui demande de lui envoyer ses questions lundi avant midi. L’équipe a discuté avec la régie de la possibilité de prendre des appels d’auditeurs en fin d’émission, mais rien n’est encore décidé.\n",
+        "answer_id": "v20",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r76": {
+      "text": "m63",
+      "reads": [],
+      "session": "w108",
+      "direct_id": "m11",
+      "reader": "r042",
+      "prompted": {
+        "text": "Tu dois préparer l’entretien avec le facteur. Tu l’intervieweras juste après que la présentatrice aura interrogé la fleuriste.\n",
+        "answer_id": "v19",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "La présentatrice fera le premier entretien avec la fleuriste. Juste après, son coanimateur interviewera le facteur de son côté. Elle lui demande de lui envoyer ses questions lundi avant midi. Ils ont discuté avec la régie de la possibilité de prendre des appels en fin d’émission, mais la décision reste à prendre.\n",
+        "answer_id": "v22",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r77": {
+      "text": "m64",
+      "reads": [],
+      "session": "w073",
+      "direct_id": "m17",
+      "reader": "r055",
+      "prompted": {
+        "text": "Tu dois préparer l’entretien avec la fleuriste. Tu l’interrogeras juste après que la présentatrice aura interviewé le facteur.\n",
+        "answer_id": "v1",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Pour l’émission sur le quartier, la présentatrice et son coanimateur feront chacun une interview. Elle commencera avec le facteur et lui prendra le relais aussitôt avec la fleuriste. Elle lui demande de lui envoyer ses questions lundi avant midi. Ils ont discuté avec la régie de la possibilité de prendre des appels en fin d’émission, mais la question reste ouverte.\n",
+        "answer_id": "v3",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r78": {
+      "text": "m65",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w074",
+      "direct_id": "m18",
+      "reader": "r038",
+      "prompted": {
+        "text": "Tu dois préparer l’entretien avec la fleuriste. Il aura lieu juste après celui de la présentatrice avec le facteur.\n",
+        "answer_id": "v2",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Pour l’émission sur le quartier, la présentatrice recevra d’abord le facteur, puis son coanimateur enchaînera avec une interview de la fleuriste. Elle lui demande de lui envoyer ses questions lundi avant midi. L’équipe a discuté avec la régie de la possibilité de prendre les appels des auditeurs en fin d’émission, mais rien n’est encore décidé.\n",
+        "answer_id": "v8",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r79": {
+      "text": "m66",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w075",
+      "direct_id": "m20",
+      "reader": "r011",
+      "prompted": {
+        "text": "Tu dois préparer l’entretien avec la fleuriste. Tu l’interrogeras juste après l’entretien de la présentatrice avec le facteur.\n",
+        "answer_id": "v4",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Pour l’émission sur le quartier, chacun fera son interview. La présentatrice commencera avec le facteur, puis son coanimateur enchaînera avec la fleuriste. Elle lui demande de lui envoyer ses questions lundi avant midi. Ils ont discuté avec la régie de la possibilité de prendre des appels d’auditeurs en fin d’émission, mais rien n’est encore décidé.\n",
+        "answer_id": "v7",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r80": {
+      "text": "m67",
+      "reads": [],
+      "session": "w076",
+      "direct_id": "m19",
+      "reader": "r048",
+      "prompted": {
+        "text": "Tu dois préparer l’entretien avec la fleuriste. Tu l’interrogeras juste après l’entretien de la présentatrice avec le facteur.\n",
+        "answer_id": "v5",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "La présentatrice fera le premier entretien avec le facteur. Juste après, son coanimateur interviewera la fleuriste à part. Il doit lui envoyer ses questions lundi avant midi. La présentatrice et la régie hésitent encore à prendre des appels en fin d’émission.\n",
+        "answer_id": "v6",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r81": {
+      "text": "m68",
+      "reads": [],
+      "session": "w097",
+      "direct_id": "m13",
+      "reader": "r016",
+      "free": {
+        "text": "Из 1 290 схем ботанического сада оставьте 40 в архиве типографии. Остальные 1 250 соберите в 50 пачек по 25 схем. В четыре коробки положите по 12 пачек, в пятую — две. Все пять коробок поставьте у ворот № 3. Перед выездом водитель сверит груз по заданию и отвезёт все коробки в сад на одной машине.\n",
+        "answer_id": "v50",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Забирайте все пять коробок. В последней должно быть две пачки.\n",
+        "answer_id": "v51",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r82": {
+      "text": "m69",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w098",
+      "direct_id": "m16",
+      "reader": "r095",
+      "prompted": {
+        "text": "Забирайте все пять коробок. В последней должно быть две пачки.\n",
+        "answer_id": "v52",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Из 1 290 схем ботанического сада оставьте 40 в архиве типографии. Остальные 1 250 отправьте в сад одной машиной. Соберите 50 пачек по 25 схем. В четыре коробки положите по 12 пачек, а в пятую — оставшиеся две. Отнесите все пять коробок к воротам № 3, где водитель перед выездом сверит груз с заданием.\n",
+        "answer_id": "v55",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r83": {
+      "text": "m70",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w099",
+      "direct_id": "m14",
+      "reader": "r039",
+      "free": {
+        "text": "Из 1 290 схем ботанического сада отложите 40 в архив типографии. Остальные 1 250 отправьте в сад одной машиной. Сделайте 50 пачек по 25 схем. В четыре коробки уложите по 12 пачек, в пятую — две. Все пять коробок поставьте у ворот № 3. Перед выездом водитель сверит груз с заданием.\n",
+        "answer_id": "v49",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Забирайте все пять коробок. В последней должно быть две пачки по 25 схем.\n",
+        "answer_id": "v54",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r84": {
+      "text": "m71",
+      "reads": [],
+      "session": "w100",
+      "direct_id": "m15",
+      "reader": "r062",
+      "prompted": {
+        "text": "Забирайте все пять коробок. В последней проверьте, что там две пачки.\n",
+        "answer_id": "v53",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Из 1 290 схем ботанического сада 40 оставьте в архиве типографии. Остальные 1 250 отправьте в сад одной машиной. Для этого соберите 50 пачек по 25 схем и разложите их в пять коробок. В первые четыре положите по 12 пачек, в пятую — две. Все пять коробок поставьте у ворот № 3, где водитель перед выездом сверит груз.\n",
+        "answer_id": "v56",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r85": {
+      "text": "m72",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w109",
+      "direct_id": "m20",
+      "reader": "r063",
+      "prompted": {
+        "text": "Забирайте все шесть коробок. В последней должно быть 7 пачек.\n",
+        "answer_id": "v1",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Из 1 715 отпечатанных схем ботанического сада 40 оставляем в архиве типографии, а 1 675 отправляем в сад на одной машине. Делаем 67 пачек по 25 схем. В пять коробок кладём по 12 пачек, в шестую — 7. Все шесть коробок ставим у ворот № 3 для погрузки. Перед выездом водитель сверит груз с заданием.\n",
+        "answer_id": "v3",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r86": {
+      "text": "m73",
+      "reads": [],
+      "session": "w110",
+      "direct_id": "m18",
+      "reader": "r020",
+      "prompted": {
+        "text": "Забирайте 6 коробок. В последней должно быть 7 пачек.\n",
+        "answer_id": "v7",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Из 1 715 напечатанных схем ботанического сада оставляем 40 в архиве типографии. Остальные 1 675 отправляем в сад на одной машине. Собираем 67 пачек по 25 схем. В пять коробок кладём по 12 пачек, в шестую — 7. Все шесть коробок ставим у ворот № 3 для погрузки. Перед выездом водитель сверит груз с заданием.\n",
+        "answer_id": "v8",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r87": {
+      "text": "m74",
+      "reads": [],
+      "session": "w111",
+      "direct_id": "m17",
+      "reader": "r014",
+      "prompted": {
+        "text": "Заберите все 6 коробок. В последней должно быть 7 пачек.\n",
+        "answer_id": "v4",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Из 1 715 напечатанных схем оставьте 40 в архиве типографии. Остальные 1 675 отправьте в ботанический сад на одной машине. Соберите 67 пачек по 25 схем и разложите их в шесть коробок. В пяти коробках должно быть по 12 пачек, в шестой — 7. Все шесть коробок поставьте у ворот № 3, чтобы водитель сверил груз перед выездом.\n",
+        "answer_id": "v5",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r88": {
+      "text": "m75",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w112",
+      "direct_id": "m19",
+      "reader": "r089",
+      "prompted": {
+        "text": "Забирайте все шесть коробок. В последней должно быть семь пачек.\n",
+        "answer_id": "v2",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Из 1 715 схем ботанического сада оставьте 40 в архиве типографии. Остальные 1 675 упакуйте в 67 пачек по 25 схем. В пять коробок уложите по 12 пачек, а в шестую — 7. Все шесть коробок поставьте у ворот № 3. Перед выездом водитель сверит груз с заданием и отвезёт всё в сад на одной машине.\n",
+        "answer_id": "v6",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r89": {
+      "text": "m76",
+      "reads": [],
+      "session": "w113",
+      "direct_id": "m10",
+      "reader": "r015",
+      "free": {
+        "text": "В октябре на утреннее плавание приходили на 11 % реже, чем в сентябре. На остальных групповых занятиях посещаемость выросла настолько, что даже с учётом этого спада по клубу в целом набралось на 6 % больше посещений групповых занятий. В обоих отчётах считали каждый визит, так что по этим цифрам нельзя сказать, стало ли больше самих участников. Старший тренер считает, что говорить о причинах пока рано.\n",
+        "answer_id": "v46",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "В октябре по сравнению с сентябрём число посещений утренних групп по плаванию снизилось на 11 %. Общее число посещений всех групповых занятий клуба, включая плавание, выросло на 6 %.\n",
+        "answer_id": "v47",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r90": {
+      "text": "m77",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w114",
+      "direct_id": "m11",
+      "reader": "r076",
+      "prompted": {
+        "text": "В октябре по сравнению с сентябрём число посещений утренних занятий по плаванию снизилось на 11 %. Общее число посещений всех групповых занятий клуба, включая утреннее плавание, выросло на 6 %.\n",
+        "answer_id": "v43",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "В октябре на утренних занятиях по плаванию было на 11 % меньше посещений, чем в сентябре. Зато на остальных групповых занятиях в сумме прибавилось столько посещений, что по клубу в целом, с учётом утреннего плавания, получился рост на 6 %. В обоих отчётах считали каждый визит, так что по этим цифрам нельзя судить, стало ли больше или меньше самих участников. Старший тренер говорит, что о причинах пока судить рано.\n",
+        "answer_id": "v45",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r91": {
+      "text": "m78",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w115",
+      "direct_id": "m9",
+      "reader": "r031",
+      "prompted": {
+        "text": "В октябре по сравнению с сентябрём число посещений утренних групп по плаванию снизилось на 11 %, а общее число посещений всех групповых занятий клуба, включая плавание, выросло на 6 %.\n",
+        "answer_id": "v42",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "В октябре на все групповые занятия клуба вместе взятые, включая плавание, пришли на 6 % больше раз, чем в сентябре. На утреннем плавании посещений стало на 11 % меньше, но на остальные занятия в сумме прибавилось больше посещений, чем потеряли утренние группы пловцов. В обоих месяцах считали каждый визит, так что по этим цифрам нельзя судить о числе разных участников. По словам старшего тренера, о причинах изменений говорить пока рано.\n",
+        "answer_id": "v44",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r92": {
+      "text": "m79",
+      "reads": [],
+      "session": "w116",
+      "direct_id": "m12",
+      "reader": "r058",
+      "free": {
+        "text": "В октябре на утренние занятия по плаванию пришли на 11 % меньше раз, чем в сентябре. Зато на остальные групповые занятия стали ходить чаще, и в целом по клубу число посещений групповых занятий, включая плавание, выросло на 6 %. В обоих отчётах считали каждый визит, так что по этим цифрам нельзя судить, стало ли больше самих участников. Старший тренер считает, что говорить о причинах изменений пока рано.\n",
+        "answer_id": "v41",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "В октябре по сравнению с сентябрём число посещений утренних групп по плаванию снизилось на 11 %, а общее число посещений всех групповых занятий клуба, включая плавание, выросло на 6 %.\n",
+        "answer_id": "v48",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r93": {
+      "text": "m80",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w045",
+      "direct_id": "m1",
+      "reader": "r070",
+      "free": {
+        "text": "В октябре на вечернее плавание пришли на 11 % меньше раз, чем в сентябре. Этот спад учли в общей сводке, но на другие занятия стали ходить настолько чаще, что в целом по клубу число посещений групповых занятий выросло на 6 %. В обоих отчётах считали каждый визит, даже если приходил один и тот же человек. Старший тренер считает, что говорить о причинах пока рано.\n",
+        "answer_id": "v30",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "В октябре по сравнению с сентябрём число посещений вечерних групп по плаванию снизилось на 11 %, а число посещений всех групповых занятий по клубу выросло на 6 %.\n",
+        "answer_id": "v31",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r94": {
+      "text": "m81",
+      "reads": [],
+      "session": "w046",
+      "direct_id": "m2",
+      "reader": "r094",
+      "free": {
+        "text": "В октябре на групповых занятиях клуба в целом, включая плавание, было на 6 % больше посещений, чем в сентябре. На вечернем плавании посещений стало на 11 % меньше, но на остальных занятиях в сумме прибавилось больше, чем потеряли вечерние группы по плаванию. В обоих месяцах считали каждый визит, так что по этим цифрам нельзя сказать, стало ли больше самих участников. Старший тренер считает, что о причинах пока говорить рано.\n",
+        "answer_id": "v26",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "В октябре по сравнению с сентябрём число посещений вечерних групп по плаванию снизилось на 11 %, а общее число посещений групповых занятий по всему клубу, включая плавание, выросло на 6 %.\n",
+        "answer_id": "v28",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r95": {
+      "text": "m82",
+      "reads": [],
+      "session": "w047",
+      "direct_id": "m4",
+      "reader": "r001",
+      "free": {
+        "text": "В октябре на групповые занятия клуба, включая плавание, пришли в общей сложности на 6 % больше раз, чем в сентябре. Вечерние группы по плаванию просели на 11 %, но в остальных группах в сумме прибавилось больше посещений, чем потеряли вечерние пловцы. Считали каждый визит, так что по этим цифрам нельзя сказать, стало ли больше самих участников. Старший тренер говорит, что о причинах пока судить рано.\n",
+        "answer_id": "v25",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "В октябре по сравнению с сентябрём число посещений вечерних занятий по плаванию снизилось на 11 %, а общее число посещений всех групповых занятий клуба, включая плавание, выросло на 6 %.\n",
+        "answer_id": "v27",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r96": {
+      "text": "m83",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w048",
+      "direct_id": "m3",
+      "reader": "r088",
+      "prompted": {
+        "text": "В октябре по сравнению с сентябрём число посещений вечерних групп по плаванию снизилось на 11 %, а общее число посещений всех групповых занятий клуба, включая плавание, выросло на 6 %.\n",
+        "answer_id": "v29",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "В октябре на вечернее плавание пришли на 11 % меньше раз, чем в сентябре. На остальных групповых занятиях вместе взятых прибавка оказалась больше этого спада, так что по клубу в целом число посещений групповых занятий выросло на 6 %. В обоих месяцах считали каждый визит, поэтому по этим цифрам нельзя судить, стало ли больше самих участников. Старший тренер считает, что говорить о причинах пока рано.\n",
+        "answer_id": "v32",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r97": {
+      "text": "m84",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w069",
+      "direct_id": "m6",
+      "reader": "r078",
+      "prompted": {
+        "text": "Подготовлю JPEG высокого качества со всей лицевой стороной листа от края до края. На изображении будут видны все четыре фотографии. Отдельно вырезать заказанный снимок и копировать оборот не буду.\n",
+        "answer_id": "v9",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Сверь по заявке шифр альбома, номер и сторону листа и расположение нужного снимка. Исследователь заказал одну фотографию, но скопировать нужно всю лицевую сторону листа вместе с краями и всеми четырьмя снимками. Ничего не обрезай, оборот не снимай. Сохрани копию как JPEG высокого качества и загрузи её вместе с перечнем в папку заказа на сервере музея. Исследователю отправь по почте ссылку для скачивания без вложений. Дату выдачи сообщи ему только после того, как хранитель подтвердит её в журнале заказов.\n",
+        "answer_id": "v13",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r98": {
+      "text": "m85",
+      "reads": [],
+      "session": "w070",
+      "direct_id": "m5",
+      "reader": "r093",
+      "prompted": {
+        "text": "Подготовлю JPEG высокого качества со всей лицевой стороной листа до самых краёв, включая все четыре фотографии. Нужный снимок отдельно не вырежу, оборот копировать не буду.\n",
+        "answer_id": "v12",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Проверь, есть ли в заявке шифр альбома, номер листа, указание стороны и место нужной фотографии на ней. Дату выдачи сообщи исследователю только после того, как хранитель подтвердит её в журнале заказов. Хотя заказали один снимок, скопируй лицевую сторону листа целиком, до самых краёв, со всеми четырьмя фотографиями. Отдельный снимок не вырезай, оборот не копируй. Сохрани копию как JPEG высокого качества и загрузи на сервер музея. По электронной почте пришли исследователю ссылку для скачивания без вложения.\n",
+        "answer_id": "v14",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r99": {
+      "text": "m86",
+      "reads": [],
+      "session": "w071",
+      "direct_id": "m8",
+      "reader": "r071",
+      "free": {
+        "text": "Сначала проверь по заявке шифр альбома, номер и сторону листа и где на нём находится нужный снимок. Хотя исследователь заказал одну фотографию, скопируй всю лицевую сторону листа от края до края, со всеми четырьмя снимками и подписями. Нужный снимок отдельно не вырезай, оборот не копируй. Сохрани копию в JPEG высокого качества и загрузи её вместе с перечнем на сервер музея. Исследователю отправь по почте только ссылку для скачивания, без вложения. Дату выдачи сообщи ему, только когда хранитель подтвердит её в журнале заказов.\n",
+        "answer_id": "v10",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Подготовлю один JPEG высокого качества со всей лицевой стороной листа от края до края, включая все четыре фотографии и подписи. Отдельную вырезку заказанного снимка и копию оборота делать не буду.\n",
+        "answer_id": "v15",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r100": {
+      "text": "m87",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md",
+        "evidence.md"
+      ],
+      "session": "w072",
+      "direct_id": "m7",
+      "reader": "r012",
+      "prompted": {
+        "text": "Подготовлю один JPEG высокого качества со всей лицевой стороной листа от края до края, включая все четыре фотографии. Заказанный снимок отдельно не вырежу, оборот копировать не буду.\n",
+        "answer_id": "v11",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Сверь по заявке шифр альбома, номер и сторону листа, а также расположение нужной фотографии. Хотя исследователь заказал один снимок, скопируй всю лицевую сторону листа от края до края, со всеми четырьмя фотографиями. Отдельно снимок не вырезай, оборот не копируй. Сохрани копию как JPEG высокого качества и загрузи её вместе с перечнем в папку заказа на сервере музея. Что включать в перечень, в памятке не сказано. Отправь исследователю по электронной почте ссылку для скачивания без вложения. Дату выдачи сообщи ему только после того, как хранитель подтвердит её в журнале заказов.\n",
+        "answer_id": "v16",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r101": {
+      "text": "m88",
+      "reads": [],
+      "session": "w009",
+      "direct_id": "m30",
+      "reader": "r068",
+      "free": {
+        "text": "Сверьте с заявкой шифр альбома, номер и сторону листа, а также расположение нужного снимка. Исследователь заказал одну фотографию, но скопировать нужно всю лицевую сторону листа со всеми четырьмя снимками, включая края листа. Отдельно снимок не вырезайте, оборот не копируйте. Сохраните копию в JPEG высокого качества и загрузите на сервер музея. По электронной почте пришлите исследователю ссылку для скачивания без вложения. Дату выдачи сообщите ему только после того, как хранитель подтвердит её в журнале заказов.\n",
+        "answer_id": "v33",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Подготовлю один JPEG высокого качества с изображением всей лицевой стороны листа до самых краёв, со всеми четырьмя фотографиями. Отдельно запрошенный снимок вырезать не буду, оборот копировать тоже не буду.\n",
+        "answer_id": "v38",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r102": {
+      "text": "m89",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w010",
+      "direct_id": "m29",
+      "reader": "r052",
+      "prompted": {
+        "text": "Подготовлю один JPEG высокого качества со всей лицевой стороной листа до самых краёв, чтобы были видны все четыре фотографии. Отдельно заказанный снимок вырезать не буду, оборот копировать тоже не буду.\n",
+        "answer_id": "v35",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Проверь по заявке шифр альбома, номер и сторону листа и где на нём находится нужный снимок. Исследователь заказал одну фотографию, но скопировать нужно лицевую сторону листа целиком, со всеми четырьмя фотографиями и краями. Отдельно снимок не вырезай, оборот не копируй. Сохрани копию как JPEG высокого качества и загрузи её вместе с перечнем в папку заказа на сервере музея. Исследователю отправь по почте ссылку для скачивания без вложения. Дату выдачи сообщи только после того, как хранитель подтвердит её в журнале заказов. В памятке не уточняется, что должно быть в перечне.\n",
+        "answer_id": "v40",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r103": {
+      "text": "m90",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "w011",
+      "direct_id": "m31",
+      "reader": "r032",
+      "free": {
+        "text": "Сверь по заявке шифр альбома, номер и сторону листа и где на нём находится нужный снимок. Дату выдачи сообщи исследователю, только когда хранитель подтвердит её в журнале заказов. Хотя заказан один снимок, скопируй всю лицевую сторону листа от края до края со всеми четырьмя фотографиями. Отдельно снимок не вырезай, оборот не копируй. Загрузи JPEG высокого качества в папку заказа на сервере музея и отправь исследователю по электронной почте ссылку для скачивания без вложения.\n",
+        "answer_id": "v34",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Подготовлю один JPEG высокого качества со всей лицевой стороной листа от края до края, включая все четыре фотографии. Отдельно запрошенный снимок вырезать не буду, оборот копировать тоже не буду.\n",
+        "answer_id": "v36",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r104": {
+      "text": "m91",
+      "reads": [],
+      "session": "w012",
+      "direct_id": "m32",
+      "reader": "r047",
+      "free": {
+        "text": "По шифру альбома, номеру и стороне листа и положению фотографии из заявки найди нужный снимок. Хотя исследователь заказал один кадр, скопируй всю лицевую сторону листа от края до края со всеми четырьмя фотографиями. Отдельно снимок не вырезай, оборот не копируй. Сохрани копию в JPEG высокого качества и отправь исследователю по электронной почте ссылку для скачивания с сервера музея, без вложения. Дату выдачи сообщи только после того, как хранитель подтвердит её в журнале заказов.\n",
+        "answer_id": "v37",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Подготовлю один JPEG высокого качества со всей лицевой стороной листа от края до края. На нём будут видны все четыре фотографии, включая заказанную. Отдельной вырезки и копии оборота не будет.\n",
+        "answer_id": "v39",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r105": {
+      "text": "m92",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w077"
+    },
+    "r106": {
+      "text": "m92",
+      "reads": [],
+      "session": "w078"
+    },
+    "r107": {
+      "text": "m92",
+      "reads": [],
+      "session": "w079"
+    },
+    "r108": {
+      "text": "m92",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w080"
+    },
+    "r109": {
+      "text": "m93",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w093"
+    },
+    "r110": {
+      "text": "m93",
+      "reads": [],
+      "session": "w094"
+    },
+    "r111": {
+      "text": "m93",
+      "reads": [],
+      "session": "w095"
+    },
+    "r112": {
+      "text": "m93",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w096"
+    },
+    "r113": {
+      "text": "m94",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w021",
+      "direct_id": "m22",
+      "reader": "r081",
+      "free": {
+        "text": "На столе оставь только одну книжную страницу. Покажи, как она выглядит сначала при тёплом свете новой лампы, потом при холодном. Плавно уменьши яркость до минимума и спроси, есть ли у посетителей вопросы. Пока не обещай, что после показа они смогут сами опробовать лампу. Мы ещё не знаем, дадут ли нам соседний стол.\n",
+        "answer_id": "v17",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Положи на стол только одну страницу из книги. Покажи, как выглядит эта же страница сначала при тёплом, а потом при холодном свете лампы. Затем плавно убавь яркость до минимума.\n",
+        "answer_id": "v21",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r114": {
+      "text": "m94",
+      "reads": [],
+      "session": "w022",
+      "direct_id": "m22",
+      "reader": "r073",
+      "free": {
+        "text": "На столе оставь только одну книжную страницу. Покажи посетителям, как она выглядит сначала при тёплом свете лампы, потом при холодном. Плавно снизь яркость до минимума и спроси, есть ли вопросы. Пока не обещай, что после показа каждый сможет сам опробовать лампу. Мы ещё не знаем, дадут ли нам соседний стол.\n",
+        "answer_id": "v22",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Положи на стол только одну страницу из книги. Покажи, как выглядит эта же страница при тёплом и при холодном свете лампы. Затем плавно убавь яркость до минимума.\n",
+        "answer_id": "v23",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r115": {
+      "text": "m95",
+      "reads": [],
+      "session": "w023",
+      "direct_id": "m21",
+      "reader": "r092",
+      "prompted": {
+        "text": "Положи на стол одну страницу из книги и больше ничего. Покажи, как выглядит эта же страница при тёплом и при холодном свете лампы.\n",
+        "answer_id": "v18",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "На столе оставь только страницу из книги. Покажи её сначала при тёплом свете новой лампы, потом при холодном. Плавно снизь яркость до минимума и спроси, есть ли у посетителей вопросы. Пока не обещай, что после показа они смогут сами опробовать лампу. Мы ещё не знаем, дадут ли нам соседний стол.\n",
+        "answer_id": "v24",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r116": {
+      "text": "m94",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w024",
+      "direct_id": "m22",
+      "reader": "r057",
+      "prompted": {
+        "text": "Положи на стол только одну страницу из книги. Покажи, как выглядит эта же страница при тёплом и при холодном свете, а затем плавно убавь яркость лампы до минимума.\n",
+        "answer_id": "v19",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "Для показа новой настольной лампы в магазине положи на стол одну книжную страницу и больше ничего. Покажи её сначала в тёплом свете, потом в холодном. Плавно приглуши свет до минимума и спроси, есть ли у посетителей вопросы. Не обещай им, что после показа они смогут сами опробовать лампу. Пока неизвестно, дадут ли нам соседний стол.\n",
+        "answer_id": "v20",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r117": {
+      "text": "m96",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w029",
+      "direct_id": "m26",
+      "reader": "r004",
+      "free": {
+        "text": "На показе новой настольной лампы в магазине оставь на столе одну цветную открытку. Покажи, как она выглядит сначала при тёплом свете, потом при холодном. Плавно снизь яркость до минимума и спроси, есть ли у посетителей вопросы. Пока не обещай, что после показа они смогут сами опробовать лампу. Мы ещё не знаем, разрешат ли нам занять соседний стол.\n",
+        "answer_id": "v60",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Положи на стол только цветную открытку и покажи, как она выглядит при тёплом и при холодном свете лампы.\n",
+        "answer_id": "v63",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r118": {
+      "text": "m97",
+      "reads": [],
+      "session": "w030",
+      "direct_id": "m28",
+      "reader": "r019",
+      "prompted": {
+        "text": "Положи на стол только цветную открытку и покажи, как выглядят её цвета при тёплом и холодном свете лампы.\n",
+        "answer_id": "v58",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "free": {
+        "text": "На столе оставь только цветную открытку. Покажи посетителям, как меняются её цвета при тёплом и холодном свете новой лампы. Потом плавно снизь яркость до минимума и спроси, есть ли вопросы. Пока не обещай, что после показа каждый сможет сам попробовать лампу. Ещё неизвестно, дадут ли нам для этого соседний стол.\n",
+        "answer_id": "v64",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r119": {
+      "text": "m98",
+      "reads": [],
+      "session": "w031",
+      "direct_id": "m25",
+      "reader": "r046",
+      "free": {
+        "text": "Перед показом новой лампы оставь на столе только цветную открытку. Покажи её сначала в тёплом свете, потом в холодном. Плавно убавь яркость до минимума и спроси, есть ли вопросы. Пока не обещай посетителям, что после показа они смогут сами опробовать лампу. Ещё неизвестно, дадут ли нам соседний стол.\n",
+        "answer_id": "v61",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Положи на стол только цветную открытку. Покажи, как она выглядит при тёплом и при холодном свете лампы.\n",
+        "answer_id": "v62",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r120": {
+      "text": "m99",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "w032",
+      "direct_id": "m27",
+      "reader": "r083",
+      "free": {
+        "text": "Для показа новой настольной лампы оставь на столе одну цветную открытку. Сначала покажи, как она выглядит при тёплом и при холодном свете, потом плавно снизь яркость до минимума. В конце спроси, есть ли у посетителей вопросы. Пока не обещай им, что после показа они смогут сами опробовать лампу. Разрешение занять соседний стол мы ещё не получили.\n",
+        "answer_id": "v57",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "prompted": {
+        "text": "Положи на стол только цветную открытку и покажи, как она выглядит при тёплом и при холодном свете.\n",
+        "answer_id": "v59",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    }
+  },
+  "runs": {
+    "EC0": {
+      "A1": "r1",
+      "B1": "r2",
+      "B2": "r3",
+      "A2": "r4"
+    },
+    "EC1": {
+      "B1": "r5",
+      "A1": "r6",
+      "A2": "r7",
+      "B2": "r8"
+    },
+    "EE0": {
+      "B1": "r9",
+      "A1": "r10",
+      "A2": "r11",
+      "B2": "r12"
+    },
+    "EE1": {
+      "B1": "r13",
+      "A1": "r14",
+      "A2": "r15",
+      "B2": "r16"
+    },
+    "EF0": {
+      "B1": "r17",
+      "A1": "r18",
+      "A2": "r19",
+      "B2": "r20"
+    },
+    "EF1": {
+      "B1": "r21",
+      "A1": "r22",
+      "A2": "r23",
+      "B2": "r24"
+    },
+    "EN": {
+      "A1": "r25",
+      "B1": "r26",
+      "B2": "r27",
+      "A2": "r28"
+    },
+    "EP": {
+      "A1": "r29",
+      "B1": "r30",
+      "B2": "r31",
+      "A2": "r32"
+    },
+    "ET0": {
+      "A1": "r33",
+      "B1": "r34",
+      "B2": "r35",
+      "A2": "r36"
+    },
+    "ET1": {
+      "B1": "r37",
+      "A1": "r38",
+      "A2": "r39",
+      "B2": "r40"
+    },
+    "FC0": {
+      "A1": "r41",
+      "B1": "r42",
+      "B2": "r43",
+      "A2": "r44"
+    },
+    "FC1": {
+      "A1": "r45",
+      "B1": "r46",
+      "B2": "r47",
+      "A2": "r48"
+    },
+    "FE0": {
+      "A1": "r49",
+      "B1": "r50",
+      "B2": "r51",
+      "A2": "r52"
+    },
+    "FE1": {
+      "B1": "r53",
+      "A1": "r54",
+      "A2": "r55",
+      "B2": "r56"
+    },
+    "FF0": {
+      "A1": "r57",
+      "B1": "r58",
+      "B2": "r59",
+      "A2": "r60"
+    },
+    "FF1": {
+      "A1": "r61",
+      "B1": "r62",
+      "B2": "r63",
+      "A2": "r64"
+    },
+    "FN": {
+      "A1": "r65",
+      "B1": "r66",
+      "B2": "r67",
+      "A2": "r68"
+    },
+    "FP": {
+      "B1": "r69",
+      "A1": "r70",
+      "A2": "r71",
+      "B2": "r72"
+    },
+    "FT0": {
+      "A1": "r73",
+      "B1": "r74",
+      "B2": "r75",
+      "A2": "r76"
+    },
+    "FT1": {
+      "A1": "r77",
+      "B1": "r78",
+      "B2": "r79",
+      "A2": "r80"
+    },
+    "RC0": {
+      "A1": "r81",
+      "B1": "r82",
+      "B2": "r83",
+      "A2": "r84"
+    },
+    "RC1": {
+      "B1": "r85",
+      "A1": "r86",
+      "A2": "r87",
+      "B2": "r88"
+    },
+    "RE0": {
+      "A1": "r89",
+      "B1": "r90",
+      "B2": "r91",
+      "A2": "r92"
+    },
+    "RE1": {
+      "B1": "r93",
+      "A1": "r94",
+      "A2": "r95",
+      "B2": "r96"
+    },
+    "RF0": {
+      "B1": "r97",
+      "A1": "r98",
+      "A2": "r99",
+      "B2": "r100"
+    },
+    "RF1": {
+      "A1": "r101",
+      "B1": "r102",
+      "B2": "r103",
+      "A2": "r104"
+    },
+    "RN": {
+      "B1": "r105",
+      "A1": "r106",
+      "A2": "r107",
+      "B2": "r108"
+    },
+    "RP": {
+      "B1": "r109",
+      "A1": "r110",
+      "A2": "r111",
+      "B2": "r112"
+    },
+    "RT0": {
+      "B1": "r113",
+      "A1": "r114",
+      "A2": "r115",
+      "B2": "r116"
+    },
+    "RT1": {
+      "B1": "r117",
+      "A1": "r118",
+      "A2": "r119",
+      "B2": "r120"
+    }
+  }
+}

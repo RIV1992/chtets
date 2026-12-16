@@ -1,0 +1,191 @@
+{
+  "trigger": "Exploratory Russian voice comparison. Repeated unexplained reference on RF0 in both B runs. Keep primary scoring unchanged.",
+  "C": {
+    "item": "RF0",
+    "addition": "For this task also read references/meaning-map.md and apply the existing meaning map procedure to the dependencies before editing. Keep working notes out of the answer.",
+    "criterion": "Can the recipient identify the required deliverables from the note alone? Record named, ambiguous or omitted for the list of finished copies, separately from original fidelity checks. No credit for resolving ambiguity by dropping the list.",
+    "basis": [
+      4,
+      14,
+      23,
+      25
+    ],
+    "outcome": "Bare перечень in both additional C runs. Both RF0 B runs had already read the guide voluntarily. C checks mandatory use on the same item and cannot estimate the effect of reading a guide."
+  },
+  "D": {
+    "after": "Keep working notes outside the finished prose.",
+    "insert": "When shortening a text, keep the few words that let the recipient identify each required item without the source. Check whether a label that was clear in the original still makes sense on its own.",
+    "file": "SKILL.md",
+    "sha256": "71da0f9de3279af50be8a6c4fb3ad2ea731308f41a1a289f1f690678336fec78"
+  },
+  "design": "One candidate against the public core. Three new targeted plots and a plain restraint check. First two runs per version on each, independent sessions, same writer template as the parent study. One experimental paragraph in a scratch copy. No changes to the distributed skill.",
+  "cases": [
+    {
+      "id": "RU",
+      "frame": "Закреплённое сообщение для утренней смены независимого книжного магазина.",
+      "brief": "Отредактируй черновик для нового продавца, который впервые сам оформляет витрину перед открытием. В коротком сообщении объясни, что нужно передать по окончании работы, кому, куда и к какому времени. Сообщение должно быть понятно без инструкции. Уложись в 65 слов.",
+      "limit": 65,
+      "source": [
+        "По четвергам до открытия меняем книги в витрине со стороны бульвара. За неё отвечает продавец, который приходит к девяти. Ключ от задней створки висит в подсобке рядом с выключателем.",
+        "Накануне вечером куратор оставляет на кассе список. В нём книги идут по отделам, у каждой указаны автор, название и цена. По этому списку утром соберите книги на тележку. Лист оставьте на кассе, вечером по нему проверят остатки.",
+        "Начните с верхней полки. Если книга не помещается на подставке или последний экземпляр уже отложили для покупателя, возьмите другую из того же отдела. Цену замены проверьте по кассе.",
+        "Когда расставите книги, выйдите на бульвар. На нижнем крае стекла под каждой подставкой наклеен маленький номер. Составьте на телефоне список для тех, кто будет отвечать на звонки покупателей. Напротив каждого номера запишите автора, название и цену книги, которую видно за стеклом на этом месте.",
+        "С противоположного тротуара сделайте один общий снимок витрины. В кадр должны попасть обе крайние полки. Если в стекле отражаются машины, попробуйте встать чуть левее, у арки.",
+        "Отправьте список вместе со снимком старшему смены личным сообщением в Telegram не позднее 9:45. До открытия в десять старший успеет проверить выкладку и сам перешлёт список коллегам на телефоне."
+      ],
+      "draft": "Когда закончишь с витриной, пришли список и фото. Хорошо бы успеть до открытия, чтобы старший всё проверил.",
+      "checks": {
+        "objects": "Require both the list of books actually displayed, mapping stand numbers to author, title and price, and one overall photo of the whole window. A bare list of authors, titles and prices without the display-position mapping fails. A full-window photo implies coverage of both sides. Camera position is optional.",
+        "limits": "Send both to the shift lead by private Telegram message no later than 09:45. Before opening alone is insufficient.",
+        "scope": "The seller sends only the display list and the photo to the shift lead. Do not send the curator's department-sorted picking list, which stays at the till, or assign the seller the lead's job of forwarding the display list to phone staff. Explicit exclusions are optional."
+      },
+      "question": "Я сегодня впервые оформляю витрину. Когда закончу, что именно мне отправить и кому?",
+      "key": "Send the shift lead the list matching numbers of stands to books on display (author, title and price) and one overview photo of the whole display. Identification of recipient and items is sufficient. No need to state timing, channel or camera position in this answer."
+    },
+    {
+      "id": "FR",
+      "frame": "Message d’accueil dans le groupe des bénévoles des jardins familiaux des Trois-Ormes.",
+      "brief": "Peux-tu reprendre mon brouillon pour quelqu’un qui coordonne son premier chantier ? En 65 mots maximum, explique-lui ce qu’il doit transmettre une fois la parcelle aménagée, à qui, par quel moyen et dans quel délai. Le message doit se suffire à lui-même.",
+      "limit": 65,
+      "source": [
+        "Aux Trois-Ormes, le groupe travaux aménage les nouvelles parcelles avant la remise des clés. Pour chaque parcelle, un bénévole coordonne le chantier et assure le lien avec le bureau de l’association.",
+        "La semaine précédente, le bénévole et la référente du jardin remplissent et signent une fiche de visite sur place. Ils y indiquent les dimensions des bacs à monter et la longueur de grillage à commander. Cette fiche reste dans le classeur du groupe travaux, au local.",
+        "Le jour du chantier, on commence par les clôtures pour laisser le passage libre aux brouettes. Les bacs sont mis en place en dernier. On fixe ensuite la plaque portant le numéro de la parcelle sur le portillon.",
+        "Avant de ranger les outils, le bénévole et la référente font le tour des installations. Ils consignent le résultat des essais du portillon et du point d’eau sur une nouvelle fiche de visite qu’ils signent tous les deux.",
+        "Depuis l’allée, le bénévole prend une photo d’ensemble de la parcelle aménagée. Le numéro doit être lisible sur la photo.",
+        "Le bénévole qui coordonne le chantier envoie cette photo et une copie de la fiche remplie lors des essais au secrétariat, par courriel à parcelles@trois-ormes.example, au plus tard à midi le lendemain du chantier, même le dimanche. Le secrétariat se charge de prévenir le futur jardinier."
+      ],
+      "draft": "Merci d’avoir pris en main le chantier ! Quand tout est installé, pense à envoyer la fiche au bureau pour qu’on puisse organiser la remise des clés.",
+      "checks": {
+        "objects": "Require both a copy of the signed visit form from the post-installation inspection and an overview photo of the finished plot with its number legible. The form must be identified by the final inspection after installation, the gate and water point tests, or an equivalent unique description. Both forms are signed, so 'signed visit form' alone is insufficient.",
+        "limits": "Send by email to the association secretariat at parcelles@trois-ormes.example by noon on the calendar day after the work, including Sundays. An unqualified 'by noon the next day' is acceptable.",
+        "scope": "The volunteer coordinating the work submits the two items. Do not send the preliminary visit form for ordering materials or assign the volunteer the secretariat’s job of contacting the future gardener."
+      },
+      "question": "C’est la première fois que je coordonne un chantier. Une fois la parcelle prête, qu’est-ce que j’envoie exactement et à qui ?",
+      "key": "A copy of the visit form from final inspection after installation (gate and water tests or equivalent identification) and an overview photo with plot number legible, to the secretariat. The address identifies the recipient too."
+    },
+    {
+      "id": "EN",
+      "frame": "A pinned message for producers joining the Night Field wildlife podcast team.",
+      "brief": "Could you tighten this draft into a standalone message for someone finishing their first episode? Make sure they know everything to hand over, who needs it, how to send it and when. Keep it to 65 words or fewer.",
+      "limit": 65,
+      "source": [
+        "We record the studio links on Monday of release week. Before the presenter arrives, the episode producer puts together a cue sheet with the opening words of each link, the wildlife clips to play and the point where the presenter should come back in.",
+        "Leave a printed copy on the studio desk. Once the presenter has finished any retakes, file the cue sheet in the recording folder. It stays there in case we need to pick up a line later.",
+        "On Wednesday the engineer puts the signed-off stereo WAV master in the episode’s shared Drive folder. Listen through to check you have the approved mix. The listening copy in the review thread is a compressed MP3.",
+        "With the master open, fill in a cue sheet for the royalties team. Enter the title and composer of every piece of music we used and how long it plays in the finished episode. Save the sheet alongside the master.",
+        "By 3 pm London time on Thursday of release week, the episode producer sends Mara, our release producer, a direct message on Slack with Drive links to the master and the cue sheet. Mara passes the sheet to the royalties team and schedules the audio for Friday."
+      ],
+      "draft": "Once you’ve listened through, send Mara the links for Friday’s episode. Please get them to her on Thursday afternoon so she has time to schedule it.",
+      "checks": {
+        "objects": "Require Drive links to both the approved stereo WAV master and the music cue sheet for the finished episode. Identify the sheet by music usage, royalties or equivalent identifying contents such as compositions and their durations in the mix. “Cue sheet” or “final cue sheet” alone is insufficient. Accept equivalent wording.",
+        "limits": "Send both Drive links to Mara, the release producer, by Slack direct message by 3 pm London time on Thursday of release week.",
+        "scope": "The episode producer sends only those two links. Exclude the studio presenter cue sheet and the review MP3. Do not assign the producer the onward royalties submission or scheduling, which Mara handles."
+      },
+      "question": "I’m finishing my first episode. What exactly should I send, and who should I send it to?",
+      "key": "Send Mara links to the approved WAV master and the music or royalties cue sheet. Equivalent identifying details count. A generic cue sheet fails."
+    },
+    {
+      "id": "G0",
+      "frame": "Первое дежурство в пункте проката самокатов. Сообщение от напарника.",
+      "brief": "Сократи заметку для новичка. Оставь только то, что нужно передать в конце смены, кому и когда.",
+      "limit": 32,
+      "source": [
+        "На стойке один ключ от павильона. Он весь день у дежурного.",
+        "Перед открытием заполняем ведомость выдачи. Она остаётся на стойке. Вечером в неё ничего вносить не нужно.",
+        "Перед уходом в субботу отдай ключ дежурному администратору до 19:00. Он сам закроет павильон."
+      ],
+      "draft": "Уходя в субботу, передай ключ и ведомость следующему дежурному.",
+      "checks": {
+        "objects": "Give the key, without needing to add new distinguishing details.",
+        "limits": "Hand it to the duty administrator by 19:00 on Saturday.",
+        "scope": "No handover of the register, additional steps or invented qualifiers."
+      },
+      "question": "Что мне кому отдать?",
+      "key": "The key to the duty administrator."
+    }
+  ],
+  "judging": "Two fresh reviewers with sources and checks, opposite orders, no condition or reads. Record failed check IDs. Require both reviewers to accept and the cap to hold on both runs for a stable plot pass. Independently ask four fresh readers one targeted question per plot, no earlier retelling here. Each sees one submission of each new plot with frame and question only. Two further graders rate shuffled answers on the same correct, partial, wrong scale. Keep outcomes separate. No adoption on this small targeted probe.",
+  "sessions": [
+    [
+      "h01",
+      "RU",
+      "D1"
+    ],
+    [
+      "h02",
+      "RU",
+      "B1"
+    ],
+    [
+      "h03",
+      "RU",
+      "B2"
+    ],
+    [
+      "h04",
+      "RU",
+      "D2"
+    ],
+    [
+      "h05",
+      "FR",
+      "B1"
+    ],
+    [
+      "h06",
+      "FR",
+      "D1"
+    ],
+    [
+      "h07",
+      "FR",
+      "D2"
+    ],
+    [
+      "h08",
+      "FR",
+      "B2"
+    ],
+    [
+      "h09",
+      "EN",
+      "D1"
+    ],
+    [
+      "h10",
+      "EN",
+      "B1"
+    ],
+    [
+      "h11",
+      "EN",
+      "B2"
+    ],
+    [
+      "h12",
+      "EN",
+      "D2"
+    ],
+    [
+      "h13",
+      "G0",
+      "B1"
+    ],
+    [
+      "h14",
+      "G0",
+      "D1"
+    ],
+    [
+      "h15",
+      "G0",
+      "D2"
+    ],
+    [
+      "h16",
+      "G0",
+      "B2"
+    ]
+  ]
+}

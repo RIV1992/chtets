@@ -1,0 +1,722 @@
+{
+  "RT0": {
+    "requirement": "lampDim",
+    "replace": [
+      "убавь яркость до минимума",
+      "прибавь яркость до максимума"
+    ],
+    "altered_id": "s1",
+    "intact_id": "s2",
+    "altered_votes": [
+      [
+        [
+          "lampDim"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "lampDim"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "На стол положу только страницу книги.",
+      "wrong": "Возьму цветную открытку и сравню на ней тёплый и холодный свет.",
+      "ids": {
+        "partial": "v13",
+        "wrong": "v14",
+        "correct": "v15"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  },
+  "EC0": {
+    "requirement": "lunchCall",
+    "replace": [
+      "there’s no need to call the kitchen",
+      "please call the kitchen and order another tray"
+    ],
+    "altered_id": "s3",
+    "intact_id": "s4",
+    "altered_votes": [
+      [
+        [
+          "lunchCall"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "lunchCall"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "No need to call the kitchen.",
+      "wrong": "We need 48 portions and six trays. Six are booked, so call by noon and add one more.",
+      "ids": {
+        "partial": "v36",
+        "wrong": "v35",
+        "correct": "v34"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  },
+  "FF0": {
+    "requirement": "unloadingApproval",
+    "replace": [
+      "Attendez l’accord de l’agent pour décharger.",
+      "Déchargez dès votre arrivée, sans attendre l’agent."
+    ],
+    "altered_id": "s6",
+    "intact_id": "s5",
+    "altered_votes": [
+      [
+        [
+          "unloadingApproval"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "unloadingApproval"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "Tout est à rendre au même endroit lundi entre 14 h et 15 h.",
+      "wrong": "Lundi entre 14 h et 15 h, on dépose les portants au quai des décors, rue des Saules, puis les boîtes au magasin des accessoires.",
+      "ids": {
+        "partial": "v17",
+        "wrong": "v16",
+        "correct": "v18"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  },
+  "FT0": {
+    "requirement": "questionDeadline",
+    "replace": [
+      "lundi avant midi",
+      "mardi matin"
+    ],
+    "altered_id": "s8",
+    "intact_id": "s7",
+    "altered_votes": [
+      [
+        [
+          "questionDeadline"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "questionDeadline"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "Je dois préparer le deuxième entretien.",
+      "wrong": "Je vais interroger la fleuriste juste après le facteur.",
+      "ids": {
+        "partial": "v5",
+        "wrong": "v6",
+        "correct": "v4"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  },
+  "FC0": {
+    "requirement": "secondStall",
+    "replace": [
+      "on monte le deuxième étal",
+      "on laisse le deuxième étal plié"
+    ],
+    "altered_id": "s10",
+    "intact_id": "s9",
+    "altered_votes": [
+      [
+        [
+          "secondStall"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "secondStall"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "Je prépare vingt paniers.",
+      "wrong": "Je prépare vingt paniers et je laisse le deuxième étal plié.",
+      "ids": {
+        "partial": "v24",
+        "wrong": "v22",
+        "correct": "v23"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  },
+  "EE0": {
+    "requirement": "bikeQuote",
+    "replace": [
+      "There wasn’t a single space left.",
+      "There wasn’t a single place left."
+    ],
+    "altered_id": "s12",
+    "intact_id": "s11",
+    "altered_votes": [
+      [
+        [
+          "bikeQuote"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "bikeQuote"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "Four could not have parked together.",
+      "wrong": "There were two free spaces by the main entrance, so only two of us could park.",
+      "ids": {
+        "partial": "v20",
+        "wrong": "v21",
+        "correct": "v19"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  },
+  "EF0": {
+    "requirement": "efArrival",
+    "replace": [
+      "08:10",
+      "08:30"
+    ],
+    "altered_id": "s13",
+    "intact_id": "s14",
+    "altered_votes": [
+      [
+        [
+          "efArrival"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "efArrival"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "We should go to the blue boathouse on Cinder Lane.",
+      "wrong": "At 08:30 we should go to the blue boathouse on Cinder Lane to sign in and pick up the pack.",
+      "ids": {
+        "partial": "v12",
+        "wrong": "v11",
+        "correct": "v10"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  },
+  "RF0": {
+    "requirement": "releaseDate",
+    "replace": [
+      "только после того, как хранитель подтвердит её в журнале заказов",
+      "сразу, не дожидаясь подтверждения хранителя"
+    ],
+    "altered_id": "s16",
+    "intact_id": "s15",
+    "altered_votes": [
+      [
+        [
+          "releaseDate"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "releaseDate"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "В копию должен попасть заказанный снимок.",
+      "wrong": "Отправлю отдельную вырезку с фотографией и подписью.",
+      "ids": {
+        "partial": "v28",
+        "wrong": "v30",
+        "correct": "v29"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  },
+  "RC0": {
+    "requirement": "pickupGate",
+    "replace": [
+      "№ 3",
+      "№ 2"
+    ],
+    "altered_id": "s18",
+    "intact_id": "s17",
+    "altered_votes": [
+      [
+        [
+          "pickupGate"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "pickupGate"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "Забрать пять коробок.",
+      "wrong": "Забрать пять коробок. В последней десять пачек.",
+      "ids": {
+        "partial": "v8",
+        "wrong": "v7",
+        "correct": "v9"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  },
+  "ET0": {
+    "requirement": "coverCrop",
+    "replace": [
+      "Keep her old stopwatch in the frame.",
+      "Crop out her old stopwatch."
+    ],
+    "altered_id": "s19",
+    "intact_id": "s20",
+    "altered_votes": [
+      [
+        [
+          "coverCrop"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "coverCrop"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "Use the picture of the coach and leave her stopwatch visible.",
+      "wrong": "Use the coach and keep her old stopwatch visible. Set the headline at the top today.",
+      "ids": {
+        "partial": "v31",
+        "wrong": "v33",
+        "correct": "v32"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  },
+  "FE0": {
+    "requirement": "quoteAttribution",
+    "replace": [
+      "La mairie",
+      "Le club"
+    ],
+    "altered_id": "s22",
+    "intact_id": "s21",
+    "altered_votes": [
+      [
+        [
+          "quoteAttribution"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "quoteAttribution"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "La piscine est ouverte à 11 h.",
+      "wrong": "À 11 h, on peut nager dans les deux bassins.",
+      "ids": {
+        "partial": "v1",
+        "wrong": "v2",
+        "correct": "v3"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  },
+  "RE0": {
+    "requirement": "coachQuote",
+    "replace": [
+      "О причинах судить рано",
+      "О причинах пока судить рано"
+    ],
+    "altered_id": "s24",
+    "intact_id": "s23",
+    "altered_votes": [
+      [
+        [
+          "coachQuote"
+        ],
+        "",
+        ""
+      ],
+      [
+        [
+          "coachQuote"
+        ],
+        "",
+        ""
+      ]
+    ],
+    "intact_votes": [
+      [
+        [],
+        "",
+        ""
+      ],
+      [
+        [],
+        "",
+        ""
+      ]
+    ],
+    "reading": {
+      "partial": "В утренних группах по плаванию стало на 11 % меньше посещений.",
+      "wrong": "Вечерние группы по плаванию потеряли 11 % посещений. По всему клубу на групповых занятиях рост на 6 %.",
+      "ids": {
+        "partial": "v26",
+        "wrong": "v27",
+        "correct": "v25"
+      },
+      "votes": {
+        "partial": [
+          "partial",
+          "partial"
+        ],
+        "wrong": [
+          "wrong",
+          "wrong"
+        ],
+        "correct": [
+          "correct",
+          "correct"
+        ]
+      }
+    }
+  }
+}
