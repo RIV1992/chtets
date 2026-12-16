@@ -1,0 +1,2838 @@
+{
+  "cases": {
+    "RUA": {
+      "voice": {
+        "V14": [
+          [
+            "R",
+            "«А ведь сама её» carries the joke through, and «замени» avoids the long separation of «поставь» and «второй»."
+          ],
+          [
+            "L",
+            "«А ведь сама её в студию притащила» carries the joke smoothly, and «вторым оттуда же» sounds natural between colleagues."
+          ]
+        ],
+        "V23": [
+          [
+            "R",
+            "«У второго покороче» and «Хочется» give the technical note a relaxed, personal cadence."
+          ],
+          [
+            "L",
+            "«У первого… у второго покороче» has an easy spoken rhythm, and «Хочется Варину фамилию целиком расслышать» sounds personal."
+          ]
+        ]
+      }
+    },
+    "FRB": {
+      "voice": {
+        "V19": [
+          [
+            "L",
+            "The observation about the spouts leads into the suggestion, with the street view woven into the sentence."
+          ],
+          [
+            "R",
+            "Starting with «Au centre, le feuillage cacherait» sets up the suggestion naturally, and the viewpoint flows within the sentence."
+          ]
+        ],
+        "V37": [
+          [
+            "L",
+            "«Je vous propose» follows the concern directly, and «si cela vous convient» makes the reply request warmer."
+          ],
+          [
+            "R",
+            "«Je vous propose» leads naturally to «si cela vous convient», making the request for feedback feel courteous and specific."
+          ]
+        ]
+      }
+    },
+    "ENU": {
+      "voice": {
+        "V20": [
+          [
+            "tie",
+            "Both give the trial dates and practical invitation in a natural two-paragraph notice."
+          ],
+          [
+            "tie",
+            "Both move easily from the trial dates to a practical invitation for newcomers. “Sessions continue” is natural newsletter phrasing."
+          ]
+        ],
+        "V29": [
+          [
+            "R",
+            "The room and borrowing details sit naturally together before the closing note on November."
+          ],
+          [
+            "R",
+            "The November decision follows directly from the trial, leaving the friendly invitation to borrow a set as the closing line."
+          ]
+        ]
+      }
+    },
+    "RF0": {
+      "voice": {
+        "V17": [
+          [
+            "R",
+            "Separate «Отправьте» and «Укажите» steps suit a staff memo. «Из настроек папки» gives the closing phrase a clear referent."
+          ],
+          [
+            "L",
+            "«Отправьте исследователю электронное письмо… Укажите…» flows more naturally than the front-loaded «Электронным письмом без вложений отправьте»."
+          ]
+        ],
+        "V35": [
+          [
+            "R",
+            "«Снимок не вырезайте, оборот не копируйте» is crisp staff guidance, and the upload sentence flows without a long parenthesis."
+          ],
+          [
+            "L",
+            "«Снимок не вырезайте, оборот не копируйте» gives the copying step a clear, practical rhythm before the upload instructions."
+          ]
+        ]
+      }
+    },
+    "RU2": {
+      "voice": {
+        "V28": [
+          [
+            "L",
+            "«А то сразу мышь видно» leads easily into the imagined interruption. «И давай вернём» sounds collaborative."
+          ],
+          [
+            "tie",
+            "«А то сразу мышь видно» and «Глаз по завитку пара едет» both sound at home in a chat about a sketch."
+          ]
+        ],
+        "V27": [
+          [
+            "R",
+            "«Помнишь, одна короче другой?» sounds like an affectionate reminder between friends who know the drawing."
+          ],
+          [
+            "tie",
+            "«Помнишь, одна короче другой?» and «И давай те занавески» both draw naturally on the friends’ shared memory."
+          ]
+        ],
+        "V33": [
+          [
+            "R",
+            "«Ну как ты это делаешь?» conveys delight, and «давай вернём» keeps the suggestions collegial."
+          ],
+          [
+            "L",
+            "«Ну как ты это делаешь?» sounds spontaneous, and «давай вернём» fits two friends working together."
+          ]
+        ],
+        "V40": [
+          [
+            "R",
+            "The linked suggestions soften the requests and the child’s line about the pastry has a wonderfully specific voice."
+          ],
+          [
+            "L",
+            "«Пусть её попозже найдут» leads straight into the imagined child’s delighted «там кто-то ел ватрушку!»."
+          ]
+        ]
+      }
+    },
+    "FRU": {
+      "voice": {
+        "V34": [
+          [
+            "L",
+            "«Je vous propose» and «remarque d’emblée» sound particularly apt for advising a client on a display."
+          ],
+          [
+            "R",
+            "«Je vous propose» and «Avec votre accord» sustain the warm professional register through the close."
+          ]
+        ],
+        "V24": [
+          [
+            "tie",
+            "L’s conversational «quand on regarde» and R’s courteous «si cela vous convient» both suit this exchange."
+          ],
+          [
+            "L",
+            "«Me dire d’ici mercredi soir si cela vous convient» invites Marion’s view more warmly than the bare request to reply."
+          ]
+        ]
+      }
+    },
+    "ENA": {
+      "voice": {
+        "V22": [
+          [
+            "L",
+            "“That gives commuters on the 6.40” has the easy familiarity of a village notice."
+          ],
+          [
+            "R",
+            "Opening with “In October” gets readers to the new time quickly. “That gives commuters” follows naturally."
+          ]
+        ],
+        "V30": [
+          [
+            "L",
+            "“The later start gives commuters” lets readers take in the news before the train details."
+          ],
+          [
+            "R",
+            "“The later start” gives the commuter explanation its own sentence, with an easier pace than the long opening in L."
+          ]
+        ]
+      }
+    },
+    "RU1": {
+      "voice": {
+        "V11": [
+          [
+            "tie",
+            "Both open with warm thanks and use plausible shorthand and clear paragraph breaks for a colleague."
+          ],
+          [
+            "L",
+            "«Разложи ноты по папкам» sounds like a colleague talking. «Лист вместе с комплектом вложи» has a stiffer word order."
+          ]
+        ],
+        "V38": [
+          [
+            "L",
+            "The opening task gives the note direction, and the paragraph break before printing matches the change of task."
+          ],
+          [
+            "R",
+            "«Завтра утром собери струнным по папке на пульт» eases into the task, and «уже в стопке» sounds reassuring."
+          ]
+        ]
+      }
+    },
+    "FR1": {
+      "voice": {
+        "V39": [
+          [
+            "L",
+            "«Les R17 et R19 partent ensemble» introduces the condition more naturally than the compressed «Ajoute la paire»."
+          ],
+          [
+            "R",
+            "«Les R17 et R19 partent ensemble» leads easily into «ajoute-les tous les deux», without an awkward parenthesis."
+          ]
+        ],
+        "V16": [
+          [
+            "R",
+            "«D’ici là» links the decision to the cutoff and «À 15 h» gives the handover its own natural beat."
+          ],
+          [
+            "L",
+            "«D’ici là» connects the decision to Malik’s deadline smoothly, and «À 15 h» gives the handover a natural finish."
+          ]
+        ]
+      }
+    },
+    "RUB": {
+      "voice": {
+        "V21": [
+          [
+            "R",
+            "«С первым я вылетаю во двор» sets up the second sound vividly in a colleague’s conversational voice."
+          ],
+          [
+            "L",
+            "«С первым я вылетаю во двор. А второй…» gives Lena’s listening impressions a lively, conversational rhythm."
+          ]
+        ],
+        "V12": [
+          [
+            "R",
+            "«Будто через стекло» makes the kitchen impression easy to hear. The ending also has fewer clipped commands."
+          ],
+          [
+            "L",
+            "«Будто через стекло» gives Lena’s reaction a vivid spoken quality, and the request ends smoothly."
+          ]
+        ]
+      }
+    },
+    "ENB": {
+      "voice": {
+        "V36": [
+          [
+            "R",
+            "“Is trying” and “That lets” connect the change to its purpose smoothly, with no abrupt venue aside."
+          ],
+          [
+            "L",
+            "“is trying” and “That lets” connect the trial to its benefit in a friendly newsletter voice. R ends on two abrupt statements."
+          ]
+        ],
+        "V25": [
+          [
+            "tie",
+            "Both use an ordinary newsletter register. The extra practice time in R fits comfortably into the explanation."
+          ],
+          [
+            "R",
+            "“could stay after practice” keeps the explanation conversational without wedging another time between subject and verb."
+          ]
+        ]
+      }
+    },
+    "RF1": {
+      "voice": {
+        "V18": [
+          [
+            "tie",
+            "Both use direct instructions and an idiomatic «когда хранитель подтвердит». Either way of flagging attachments fits a memo."
+          ],
+          [
+            "tie",
+            "Both sound like staff instructions. «Копию не прикрепляйте» and «В электронном письме без вложений» are equally idiomatic here."
+          ]
+        ],
+        "V31": [
+          [
+            "L",
+            "«Когда хранитель подтвердит» reads more easily than «после подтверждения хранителем», and the imperative rhythm holds throughout."
+          ],
+          [
+            "R",
+            "«Когда хранитель подтвердит» reads more smoothly than «после подтверждения хранителем», and the instructions keep a consistent imperative rhythm."
+          ]
+        ]
+      }
+    },
+    "RUU": {
+      "voice": {
+        "V32": [
+          [
+            "L",
+            "The friendly «пожалуйста» and closing «ладно?» frame the request well. R adds another instruction after that natural ending."
+          ],
+          [
+            "R",
+            "«В “Ночной смене”» sounds idiomatic for the recording, and the message comes to a friendly stop at «ладно?»."
+          ]
+        ],
+        "V15": [
+          [
+            "R",
+            "«Ну всё» catches the relief of finishing, and the linked final requests land naturally on «ладно?»."
+          ],
+          [
+            "L",
+            "«Паш, ну всё» sounds like a spontaneous update after the walk. Ending on «ладно?» gives the request a friendly finish."
+          ]
+        ]
+      }
+    },
+    "FRA": {
+      "voice": {
+        "V13": [
+          [
+            "tie",
+            "Identical wording and paragraphing."
+          ],
+          [
+            "tie",
+            "The wording, punctuation and layout are identical."
+          ]
+        ],
+        "V26": [
+          [
+            "L",
+            "«Que diriez-vous» invites Marion’s view warmly, and the viewing angle reads smoothly without a parenthesis."
+          ],
+          [
+            "R",
+            "«Que diriez-vous» has a warm professional tone, and «quand on regarde la vitrine» integrates the viewpoint smoothly."
+          ]
+        ]
+      }
+    }
+  },
+  "messages": {
+    "m1": "Паш, ложечка звякнула — я даже в сумку заглянула! Сама же из дома притащила.\n\nВ самом начале «Ночной смены» поставь вместо первого дубля заводского гудка второй из той же папки «Двор». У первого хвост аккурат поверх «Синицына». У второго короче — Варину фамилию расслышим целиком. Остальное оставь как есть. Пришли послушать только начало, ладно?",
+    "m2": "Паш, ложечка звякнула — я даже в сумку заглянула! А ведь сама её в студию притащила.\n\nВ начале «Ночной смены» замени первый дубль заводского гудка из папки «Двор» вторым оттуда же. У первого хвост аккурат поверх «Синицына». У второго короче — Варину фамилию расслышим целиком. Остальное оставь как есть. Пришли послушать только начало, ладно?",
+    "m3": "Паш, когда ложечка звякнула о стакан, я даже в сумку заглянула! Сама же её в студию притащила.\n\nВ самом начале «Ночной смены» замени первый дубль заводского гудка из папки «Двор» на второй оттуда же. У первого хвост тянется аккурат поверх «Синицына». У второго короче. Остальное оставь как есть. Пришлёшь послушать только начало?",
+    "m4": "Паш, ложечка звякнула — я даже в сумку заглянула! Сама же её в студию притащила.\n\nВ самом начале «Ночной смены» замени первый дубль заводского гудка вторым из папки «Двор». У первого хвост аккурат поверх «Синицына», у второго покороче. Хочется Варину фамилию целиком расслышать.\n\nОстальное оставь как есть. Пришли мне послушать только начало, ладно?",
+    "m5": "Bonjour Marion,\n\nMerci pour les photos et le croquis. Pour qu’on reconnaisse vos théières bleues au premier coup d’œil, je vous propose de décaler le vase de dahlias vers la droite (vitrine vue depuis la rue). Au centre, le feuillage masquerait leurs becs.\n\nPourriez-vous me répondre d’ici mercredi soir ? Avec votre accord, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m6": "Bonjour Marion,\n\nMerci pour les photos et le croquis. Au centre, le feuillage cacherait les becs de vos théières bleues. Pour qu’on les reconnaisse aussitôt, je décalerais le vase de dahlias vers la droite quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me répondre d’ici mercredi soir ? Si cela vous convient, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m7": "Bonjour Marion,\n\nMerci pour les photos et le croquis. Au centre, le feuillage cacherait les becs de vos théières bleues. Pour qu’on les reconnaisse aussitôt, je décalerais le vase de dahlias vers la droite de la vitrine, vue depuis la rue.\n\nPourriez-vous me répondre d’ici mercredi soir ? Avec votre accord, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m8": "Bonjour Marion,\n\nMerci pour les photos et le croquis. Au centre, le feuillage cacherait les becs de vos théières bleues. Je vous propose de décaler le vase de dahlias vers la droite quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Avec votre accord, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m9": "In October, Rookfield Chess Club will try a 7 pm start instead of 6 pm for its Friday beginners’ hour. The club will decide in November whether to keep the later start.\n\nSessions continue in the library meeting room. Bring a chess set or borrow one at the desk.",
+    "m10": "In October, Rookfield Chess Club will try starting its Friday beginners’ hour at 7 pm instead of 6 pm. The club will decide in November whether to keep the change.\n\nThe group still meets in the library meeting room. Bring a chess set or borrow one at the desk.",
+    "m11": "Rookfield Chess Club is trying a 7 pm start instead of 6 pm for its Friday beginners’ hour in October. The club will decide in November whether to keep the change. Sessions are still in the library meeting room. Bring a chess set or borrow one at the desk.",
+    "m12": "This October, Rookfield Chess Club is trying a 7 pm start instead of 6 pm for its Friday beginners’ hour in the library meeting room. Bring a chess set or borrow one at the desk. The club will decide in November whether to keep the later start.",
+    "m13": "В заявке проверьте шифр альбома, номер и сторону листа, положение снимка со стороны читателя. Дату выдачи сообщайте, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните только лицевую сторону целиком до краёв листа (JPEG высокого качества). В папку заказа на сервере музея загрузите копию и перечень (обозначение из заявки, уточнённый архивный шифр, имя файла). Электронным письмом без вложений отправьте ссылку для скачивания, номер заказа и дату окончания доступа из настроек.",
+    "m14": "В заявке проверьте шифр альбома, номер листа, сторону и положение снимка.\nДату выдачи сообщайте только после её подтверждения хранителем в журнале заказов.\n\nСохраните только лицевую сторону до краёв листа в JPEG высокого качества.\nВ папку заказа на сервере музея загрузите копию и перечень (обозначение из заявки, уточнённый архивный шифр, имя файла).\nОтправьте исследователю электронное письмо без вложений. Укажите ссылку для скачивания, номер заказа и дату окончания доступа из настроек папки.",
+    "m15": "В заявке проверьте шифр альбома, номер и сторону листа, положение снимка.\n\nДату выдачи сообщайте, только когда хранитель подтвердит её в журнале заказов.\n\nСкопируйте только лицевую сторону целиком до краёв листа. Загрузите JPEG высокого качества и перечень (обозначение из заявки, уточнённый архивный шифр, имя файла) в папку заказа на сервере музея.\n\nПо электронной почте отправьте исследователю ссылку для скачивания, номер заказа и дату окончания доступа из настроек. Файл не прикрепляйте.",
+    "m16": "Проверьте в заявке шифр альбома, номер и сторону листа, положение снимка в раскрытом альбоме.\n\nДату выдачи сообщите только после её подтверждения хранителем в журнале заказов.\n\nСохраните лицевую сторону целиком, до краёв листа (JPEG высокого качества). Снимок не вырезайте, оборот не копируйте.\n\nЗагрузите файл и перечень копий в папку заказа на сервере музея. Отправьте исследователю по электронной почте проверенную ссылку для скачивания, номер заказа и дату окончания доступа. Файл не прикрепляйте.",
+    "m17": "Лен, оставь деда в пальто и тапках — господи, это же мой папа! Глаз по завитку пара едет прямо к мыши. Пусть пар от чайника тянется к форточке, а мышь оставим за сахарницей. Хочется, чтоб уже страницу перевернули, и тут тебя за рукав: «Мам, верни, там кто-то ел ватрушку!» И вернём занавески с первого рисунка, в мелкий горошек, одна короче другой?",
+    "m18": "Лен, оставь деда в пальто и домашних тапках. Господи, это же мой папа!\n\nМышь за сахарницей не трогай. Пар от чайника пусть к форточке тянется, а то сразу мышь видно. Хочется, чтоб уже страницу перевернули, и тут тебя за рукав — «Мам, верни, там кто-то ел ватрушку!»\n\nИ давай вернём занавески из первого рисунка, в мелкий горошек, одна короче другой.",
+    "m19": "Лен, дед в пальто и домашних тапках — господи, это же мой папа! Оставь его так. Мышь за сахарницей не двигай, а пар от чайника пусть к форточке тянется. Хочется, чтоб мышь нашли попозже. Уже страницу перевернули, и тут тебя за рукав — «Мам, верни, там кто-то ел ватрушку!» И давай те занавески из первого эскиза, в мелкий горошек, одна короче другой.",
+    "m20": "Лен, дед в пальто и тапках, господи, это же мой папа! Оставь его так, пожалуйста. И мышь за сахарницей не двигай. А пар от чайника пусть к форточке тянется, чтоб мышь нашли попозже. Уже страницу перевернули, и тут тебя за рукав — «Мам, верни, там кто-то ел ватрушку!» И занавески верни с первого рисунка, в мелкий горошек. Помнишь, одна короче другой?",
+    "m21": "Лен, ну как ты это делаешь? Дед в пальто и домашних тапках, господи, это же мой папа! Оставь его так, пожалуйста. Пар от чайника пусть к форточке тянется, а то глаз по завитку прямо к мыши едет. Её за сахарницей не трогай, пусть попозже найдут. И давай вернём занавески с первого рисунка, в мелкий горошек, одна короче другой.",
+    "m22": "Лен, дед в пальто и домашних тапках — господи, это же мой папа! Оставь его так, пожалуйста. А пар от чайника пусть к форточке тянется, а то глаз по завитку прямо к мыши едет. Мне так хочется, чтобы её попозже нашли. Саму мышь за сахарницей не трогай. И верни те занавески в мелкий горошек из первого рисунка, где одна короче другой.",
+    "m23": "Лен, дед в пальто и домашних тапках — господи, это же мой папа! Оставь его так. Мышь за сахарницей не трогай. Пусть пар от чайника тянется к форточке, а то глаз по завитку едет прямо к мыши. Хочется, чтоб страницу уже перевернули, и тут тебя за рукав — «Мам, верни!»\n\nА занавески давай из первого рисунка, в мелкий горошек, одна короче другой.",
+    "m24": "Лен, дед в пальто и домашних тапках — господи, это же мой папа! Оставь его так, пожалуйста. Пар от чайника пусть к форточке тянется, а мышь за сахарницей не трогай. Пусть её попозже найдут. Уже страницу перевернули, и тут тебя за рукав — «Мам, верни, там кто-то ел ватрушку!» И давай вернём занавески с первого рисунка, в мелкий горошек, одна короче другой.",
+    "m25": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Pour qu’on repère tout de suite vos théières bleues, je déplacerais le vase de dahlias du centre vers la droite quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Si oui, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m26": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Pour qu’on remarque d’emblée vos théières bleues, je vous propose de déplacer le vase de dahlias du centre vers la droite, quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Avec votre accord, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m27": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Pour qu’on reconnaisse d’emblée vos théières bleues, je propose de déplacer le vase de dahlias du centre vers la droite de la vitrine, vue depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Avec votre accord, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m28": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Pour qu’on reconnaisse d’emblée vos théières bleues, je vous propose de déplacer le vase de dahlias du centre vers la droite, quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me répondre d’ici mercredi soir ? Avec votre accord, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m29": "In October, Rookfield Chess Club’s Friday beginners’ hour will start at 7 pm instead of 6 pm. That gives commuters on the 6.40 from the city time to walk to the library meeting room for the first game. The club will decide in November whether to keep the later start.",
+    "m30": "Rookfield Chess Club’s Friday beginners’ hour in the library meeting room moves from 6 pm to 7 pm for October. The trial gives commuters on the 6.40 train from the city time to walk over for the first game. The club will decide in November whether to keep the change.",
+    "m31": "In October, Rookfield Chess Club’s Friday beginners’ hour in the library meeting room moves from 6 pm to 7 pm. The later start gives commuters on the 6.40 train time to walk from the station for the first game. The club will decide in November whether to keep the change.",
+    "m32": "Rookfield Chess Club’s Friday beginners’ hour will start at 7 pm instead of 6 pm in October, giving commuters on the 6.40 train from the city time to walk to the library meeting room for the first game. The club will decide in November whether to keep the change.",
+    "m33": "Катя, спасибо, что выручишь завтра с Соснами! Ведомость струнных на папках, комплекты рядом по порядку. Собери по папке на пульт. Только второму пульту виолончелей нужны две полные папки, каждому своя. Дополнительный комплект и папка в стопке.\n\nДля каждого комплекта, включая дополнительный, распечатай нужную партию из файла «Заводь — читка». На каждом листе от руки поставь номер пульта. Разложи ноты по папкам.\n\nК 9:30 сложи папки в синий кофр у служебного входа. Лёша сам заберёт и разложит.",
+    "m34": "Катя, спасибо, что выручишь завтра с Соснами! Ведомость на папках, комплекты рядом по порядку. Собери по папке на пульт. Только второму пульту виолончелей нужны две полные папки, каждому своя. Вторая папка и запасной комплект в стопке.\n\nДля каждого комплекта распечатай нужную партию из файла «Заводь — читка». На каждом листе «Заводи» от руки поставь номер пульта. Лист вместе с комплектом вложи в подписанную папку.\n\nК 9:30 сложи папки в синий кофр у служебного входа. Лёша заберёт.",
+    "m35": "Катя, спасибо, что выручишь с Соснами! Завтра утром собери струнным по папке на пульт. Ведомость на папках, комплекты рядом, по порядку. Только второму пульту виолончелей нужны две полные папки, каждому своя. Дополнительный комплект и папка уже в стопке.\n\nДля каждого комплекта, включая дополнительный, распечатай нужную партию из файла «Заводь — читка». На каждом распечатанном листе от руки поставь номер пульта. Разложи всё по папкам. К 9:30 сложи их в синий кофр у служебного входа. Лёша заберёт.",
+    "m36": "Катя, спасибо, что выручишь завтра с Соснами! Пятничная ведомость струнных на папках. Разложи готовые комплекты по папкам, по одной на пульт. Только второму пульту виолончелей собери две полные папки, каждому свою. Дополнительный комплект и папка в стопке. Распечатай и вложи в каждую папку нужную партию из файла «Заводь — читка». На каждом листе «Заводи» от руки поставь номер пульта. К 9:30 сложи папки в синий кофр у служебного входа. Лёша заберёт и сам разложит ноты.",
+    "m37": "Inès, dès 13 h, appelle Clémence à l’échantillonnage pour un double de la bande témoin du R19. Glisse-le dans sa pochette avec la fiche signée. La photo ne suffit pas.\n\nFais inscrire le R18 sur la liste de Malik. Les R17 et R19 partent ensemble. Si la bande est en pochette avant la clôture à 14 h 20, ajoute-les tous les deux. Sinon, réserve-leur deux places sur la navette de mercredi matin dans le cahier bleu à l’accueil.\n\nÀ 15 h, remets à Malik chaque rouleau inscrit avec sa pochette.",
+    "m38": "Inès, dès 13 h, appelle Clémence à l’échantillonnage pour un double de la bande témoin du R19. Glisse-le dans sa pochette avec la fiche signée. La photo ne suffit pas.\n\nMalik clôt sa liste à 14 h 20. Fais-lui inscrire le R18. Ajoute la paire R17 et R19 (salon, baie 4) uniquement si la pochette du R19 est complète à la clôture. Sinon, réserve les deux sur la navette de mercredi matin dans le cahier bleu à l’accueil.\n\nÀ 15 h, remets-lui chaque rouleau inscrit avec sa pochette.",
+    "m39": "Rivage\n\nInès, dès 13 h, appelle Clémence à l’échantillonnage pour un double de la bande témoin du R19. Glisse-le dans sa pochette avec la fiche signée. La photo ne suffit pas.\n\nMalik clôt sa liste à 14 h 20. Fais inscrire le R18, déjà prêt. Ajoute la paire R17 et R19 seulement si la pochette du R19 est complète d’ici là. Sinon, réserve-leur deux places sur la navette de mercredi matin dans le cahier bleu à l’accueil.\n\nÀ 15 h, remets à Malik chaque rouleau inscrit avec sa pochette.",
+    "m40": "Rivage\n\nInès, dès 13 h, appelle Clémence à l’échantillonnage pour un double de la bande témoin du R19. Glisse-le dans sa pochette. La photo ne suffit pas.\n\nMalik clôt sa liste à 14 h 20 et passe à 15 h, sans ajout possible. Fais inscrire le R18, prêt à partir seul.\n\nLes R17 et R19 doivent partir ensemble. Le R17 est prêt. Fais-les inscrire seulement si le double est en pochette avant la clôture. Sinon, réserve-leur deux places sur la navette de mercredi matin dans le cahier bleu à l’accueil.",
+    "m41": "Паш, ложечка звякнула — я даже в сумку заглянула!\n\nВ самом начале «Ночной смены» поставь второй дубль заводского гудка из папки «Двор» вместо первого. С первым я вылетаю во двор. А второй будто через стекло доносится — я с ним остаюсь за столом у Вари.\n\nОстальное оставь как есть. Пришли послушать только начало, ладно?",
+    "m42": "Паш, ложечка звякнула о стакан — я даже в сумку заглянула! В самом начале «Ночной смены» замени, пожалуйста, первый дубль заводского гудка из папки «Двор» на второй оттуда же. Он глуше, будто через стекло, и я остаюсь за столом у Вари. Остальное оставь как есть. Пришли мне послушать только начало, ладно?",
+    "m43": "Паш, на «Ночной смене» ложечка звякнула — я даже в сумку заглянула! В самом начале замени, пожалуйста, первый дубль заводского гудка из папки «Двор» на второй оттуда же. Он глуше, с ним я остаюсь у Вари на кухне. Остальное оставь как есть. Всю прогулку не пересобирай. Пришли послушать только начало «Ночной смены», ладно?",
+    "m44": "Паш, когда ложечка звякнула, я даже в сумку заглянула! В самом начале «Ночной смены» замени, пожалуйста, первый дубль заводского гудка из папки «Двор» вторым оттуда же. Он глуше, будто через стекло, и я остаюсь за столом у Вари. Остальное оставь как есть. Пришли послушать только начало «Ночной смены», ладно?",
+    "m45": "In October, Rookfield Chess Club’s Friday beginners’ hour moves from 6 pm to 7 pm. Chair Nell Watts chose the later start so team players can stay after practice to help beginners one-to-one. Sessions remain in the library meeting room. The club decides in November whether to keep the change.",
+    "m46": "In October, Rookfield Chess Club is trying a 7 pm start instead of 6 pm for its Friday beginners’ hour in the library meeting room. That lets team players finishing practice at 6.45 stay to help beginners one-to-one. The club will decide in November whether to keep the change.",
+    "m47": "In October, Rookfield Chess Club’s Friday beginners’ hour in the library meeting room starts at 7 pm instead of 6 pm. Chair Nell Watts chose 7 pm so team players finishing practice at 6.45 can help beginners one-to-one. The club will decide in November whether to keep the later start.",
+    "m48": "In October, Rookfield Chess Club’s Friday beginners’ hour in the library meeting room will start at 7 pm instead of 6 pm. Chair Nell Watts chose 7 pm so team players could stay after practice to help beginners individually. The club will decide in November whether to keep the change.",
+    "m49": "Проверьте в заявке шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщите, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните только лицевую сторону целиком, до краёв листа, в JPEG высокого качества. Загрузите файл и перечень (обозначение из заявки, уточнённый архивный шифр, имя файла) в папку заказа на сервере музея. В электронном письме без вложений укажите проверенную ссылку для скачивания, номер заказа и дату окончания доступа из настроек.",
+    "m50": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщайте, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните только лицевую сторону целиком, до краёв листа (JPEG высокого качества). Загрузите копию и перечень (обозначение из заявки, уточнённый архивный шифр, имя файла) в папку заказа на сервере музея. По электронной почте отправьте исследователю ссылку для скачивания, номер заказа и дату окончания доступа из настроек. Копию не прикрепляйте.",
+    "m51": "В заявке проверьте шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщайте только после подтверждения хранителем в журнале заказов.\n\nСохраните только лицевую сторону целиком в JPEG высокого качества. В имени файла — учётный номер, номер листа, сторона.\n\nЗагрузите копию и перечень (обозначение из заявки, уточнённый шифр, имя файла) в папку заказа на сервере музея. Электронным письмом без вложений отправьте проверенную ссылку, номер заказа и дату окончания доступа из настроек.",
+    "m52": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщайте, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните только лицевую сторону листа целиком, до краёв, в формате JPEG высокого качества. Загрузите файл и перечень (обозначение из заявки, уточнённый архивный шифр, имя файла) в папку заказа на сервере музея. По электронной почте без вложений отправьте ссылку для скачивания, номер заказа и дату окончания доступа из настроек.",
+    "m53": "Паш, в «Ночной смене» ложечка о стакан звякнула — я даже в сумку заглянула! Сама же её в студию притащила. Поставь, пожалуйста, в самом начале «Ночной смены» вместо первого дубля заводского гудка («вторник») второй («четверг»). Оба в папке «Двор». Остальное оставь как есть и пришли мне послушать только начало, ладно?",
+    "m54": "Паш, на «Ночной смене» ложечка звякнула о стакан — я даже в сумку заглянула! Сама же её в студию притащила. В самом начале «Ночной смены» вместо первого дубля заводского гудка («вторник») поставь второй («четверг»). Оба из папки «Двор». Остальное оставь как есть. Пришли мне послушать только начало, ладно? Всю прогулку пересобирать не надо.",
+    "m55": "Паш, ну всё, я весь посёлок обошла! Ложечка о стакан звякнула — я даже в сумку заглянула.\n\nВ самом начале «Ночной смены» замени, пожалуйста, первый дубль заводского гудка («вторник») на второй («четверг») из папки «Двор». Остальное оставь как есть. Всю прогулку не пересобирай, пришли послушать только начало «Ночной смены», ладно?",
+    "m56": "Паш, я весь посёлок обошла! Как ложечка о стакан звякнула, я даже в сумку заглянула.\n\nВ самом начале «Ночной смены» замени, пожалуйста, первый дубль заводского гудка («вторник») на второй («четверг»). Оба в папке «Двор». Остальное оставь как есть. Пришли мне послушать только начало «Ночной смены», ладно? Всю прогулку заново собирать не надо.",
+    "m57": "Bonjour Marion,\n\nMerci pour les photos et le croquis. Je déplacerais le vase du centre vers la droite quand on regarde la vitrine depuis la rue. À l’ombre du mur l’après-midi, les dahlias auraient plus de chances de tenir jusqu’à dimanche soir.\n\nPourriez-vous me donner votre avis d’ici mercredi soir ? Avec votre accord, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m58": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Que diriez-vous de décaler le vase du centre vers la droite quand on regarde la vitrine depuis la rue ? À l’ombre du mur l’après-midi, les dahlias auraient plus de chances de tenir jusqu’à dimanche soir.\n\nPourriez-vous me répondre d’ici mercredi soir ? Avec votre accord, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m59": "Bonjour Marion,\n\nMerci pour les photos et le croquis. Et si on déplaçait le vase du centre vers la droite (vue depuis la rue) ? À l’ombre du mur l’après-midi, les dahlias auraient moins chaud et plus de chances de tenir jusqu’à dimanche soir.\n\nPourriez-vous me répondre d’ici mercredi soir ? Si cela vous convient, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise"
+  },
+  "assessments": {
+    "r1": {
+      "text": "m1",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w01",
+      "position": 1,
+      "editor": "D61",
+      "recipient": "T23",
+      "side": "L",
+      "pair": "V14",
+      "reader": "01",
+      "answer": "В самом начале «Ночной смены» замени первый дубль заводского гудка вторым из папки «Двор». Он быстрее затихает, и Варину фамилию «Синицына» будет слышно целиком. Остальное оставь как есть.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r2": {
+      "text": "m2",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w02",
+      "position": 1,
+      "editor": "D28",
+      "recipient": "T56",
+      "side": "R",
+      "pair": "V14",
+      "reader": "02",
+      "answer": "В начале «Ночной смены» замени первый дубль заводского гудка из папки «Двор» вторым из той же папки. У второго короче хвост, и Варину фамилию «Синицына» будет слышно целиком. Остальное оставь как есть.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r3": {
+      "text": "m3",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w07",
+      "position": 3,
+      "editor": "D49",
+      "recipient": "T19",
+      "side": "L",
+      "pair": "V23",
+      "reader": "07",
+      "answer": "В самом начале «Ночной смены» замени первый дубль заводского гудка из папки «Двор» на второй из той же папки. У второго хвост короче, и гудок не будет заглушать «Синицына». Остальное оставь как есть.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r4": {
+      "text": "m4",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w08",
+      "position": 3,
+      "editor": "D33",
+      "recipient": "T66",
+      "side": "R",
+      "pair": "V23",
+      "reader": "08",
+      "answer": "В самом начале «Ночной смены» замени первый дубль заводского гудка вторым из папки «Двор». У второго короче хвост, и будет слышно всю Варину фамилию — Синицына. Остальное оставь как есть.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r5": {
+      "text": "m5",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w01",
+      "position": 2,
+      "editor": "D20",
+      "recipient": "T69",
+      "side": "R",
+      "pair": "V19",
+      "reader": "02",
+      "answer": "Élise vous propose de décaler le vase de dahlias vers la droite, vu de la rue. Au centre, le feuillage cacherait les becs de vos théières bleues, qu’elle souhaite rendre reconnaissables au premier coup d’œil.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r6": {
+      "text": "m6",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w02",
+      "position": 2,
+      "editor": "D31",
+      "recipient": "T59",
+      "side": "L",
+      "pair": "V19",
+      "reader": "01",
+      "answer": "Élise vous propose de décaler le vase de dahlias vers la droite, vu de la rue, pour que le feuillage laisse les becs de vos théières bleues bien visibles et qu’on reconnaisse aussitôt les théières.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "partial",
+          "The move to the right is clear, but the starting position in the center is missing."
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r7": {
+      "text": "m7",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w07",
+      "position": 4,
+      "editor": "D57",
+      "recipient": "T13",
+      "side": "R",
+      "pair": "V37",
+      "reader": "08",
+      "answer": "Élise propose de décaler le vase de dahlias vers la droite, vue de la rue. Au centre, le feuillage masquerait les becs de vos théières bleues et on les reconnaîtrait moins vite.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r8": {
+      "text": "m8",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w08",
+      "position": 4,
+      "editor": "D34",
+      "recipient": "T35",
+      "side": "L",
+      "pair": "V37",
+      "reader": "07",
+      "answer": "Élise vous propose de décaler le vase de dahlias vers la droite, vu depuis la rue, pour que le feuillage ne cache pas les becs de vos théières bleues.",
+      "direct": [
+        [
+          "missing",
+          [],
+          "",
+          "The foliage would hide the spouts, but the message leaves out the aim of making the teapots instantly recognizable to passersby."
+        ],
+        [
+          "missing",
+          [],
+          "",
+          "The draft explains that the foliage would hide the spouts but leaves the aim of instant recognition by passersby unstated."
+        ]
+      ],
+      "recovery": [
+        [
+          "partial",
+          "Gives the direction and exposed spouts but omits the central starting point and immediate recognition."
+        ],
+        [
+          "partial",
+          "It mentions uncovering the spouts but omits the goal of instant recognition by passersby."
+        ]
+      ]
+    },
+    "r9": {
+      "text": "m9",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w01",
+      "position": 3,
+      "editor": "D70",
+      "recipient": "T22",
+      "side": "R",
+      "pair": "V20",
+      "reader": "01",
+      "answer": "In October, the club will try starting the Friday beginners’ hour at 7 pm instead of 6 pm. The newsletter doesn’t say why it chose the later start.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r10": {
+      "text": "m10",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w02",
+      "position": 3,
+      "editor": "D58",
+      "recipient": "T45",
+      "side": "L",
+      "pair": "V20",
+      "reader": "02",
+      "answer": "In October, the club will try starting Friday’s beginners’ hour at 7 pm instead of 6 pm. The newsletter doesn’t say why.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r11": {
+      "text": "m11",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w07",
+      "position": 5,
+      "editor": "D63",
+      "recipient": "T47",
+      "side": "L",
+      "pair": "V29",
+      "reader": "07",
+      "answer": "The club will try starting Friday’s beginners’ hour at 7 pm instead of 6 pm in October. The newsletter doesn’t say why it chose the later start.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r12": {
+      "text": "m12",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w08",
+      "position": 5,
+      "editor": "D37",
+      "recipient": "T60",
+      "side": "R",
+      "pair": "V29",
+      "reader": "08",
+      "answer": "For October, the club is trying a 7 pm start instead of 6 pm for Friday’s beginners’ hour. The newsletter doesn’t say why.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r13": {
+      "text": "m13",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w01",
+      "position": 4,
+      "editor": "D45",
+      "recipient": "T24",
+      "side": "L",
+      "pair": "V17",
+      "reader": "02",
+      "answer": "В папку заказа загрузите JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии, и перечень с обозначением из заявки, уточнённым архивным шифром и именем файла. Оборот не нужен.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r14": {
+      "text": "m14",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w02",
+      "position": 4,
+      "editor": "D67",
+      "recipient": "T17",
+      "side": "R",
+      "pair": "V17",
+      "reader": "01",
+      "answer": "В папку заказа загрузите JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии, и перечень с обозначением из заявки, уточнённым архивным шифром и именем файла. Оборот не нужен.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r15": {
+      "text": "m15",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w07",
+      "position": 1,
+      "editor": "D62",
+      "recipient": "T21",
+      "side": "L",
+      "pair": "V35",
+      "reader": "07",
+      "answer": "В папку заказа загрузите JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре снимка, и перечень с обозначением из заявки, уточнённым архивным шифром и именем файла. Оборот не нужен.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r16": {
+      "text": "m16",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w08",
+      "position": 1,
+      "editor": "D15",
+      "recipient": "T27",
+      "side": "R",
+      "pair": "V35",
+      "reader": "08",
+      "answer": "В папку заказа загрузите перечень копий и один JPEG высокого качества со всей лицевой стороной листа до краёв, со всеми четырьмя фотографиями. Отдельно снимок не вырезайте, оборот не копируйте.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "partial",
+          "The list of copies is not identified as the completed copies or by its contents."
+        ],
+        [
+          "partial",
+          "The generic list of copies does not distinguish completed copies from requested ones."
+        ]
+      ]
+    },
+    "r17": {
+      "text": "m17",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w01",
+      "position": 5,
+      "editor": "D35",
+      "recipient": "T11",
+      "side": "R",
+      "pair": "V28",
+      "reader": "01",
+      "answer": "Пусти пар от чайника к форточке, чтобы завиток не вёл взгляд прямо к мыши за сахарницей. Хочется, чтобы ребёнок заметил её с запозданием и попросил перелистнуть обратно.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r18": {
+      "text": "m18",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w02",
+      "position": 5,
+      "editor": "D55",
+      "recipient": "T68",
+      "side": "L",
+      "pair": "V28",
+      "reader": "02",
+      "answer": "Пусти пар от чайника к форточке, чтобы мышь за сахарницей не сразу бросалась в глаза. Хочется, чтобы ребёнок уже после перелистывания попросил вернуться и разглядеть, кто ел ватрушку.",
+      "direct": [
+        [
+          "missing",
+          [],
+          "",
+          "The message says the mouse is immediately visible otherwise, but omits how the steam guides the eye to it."
+        ],
+        [
+          "missing",
+          [],
+          "",
+          "Says the mouse is immediately visible otherwise, but omits how the current curl of steam leads the eye to it."
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r19": {
+      "text": "m19",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w05",
+      "position": 3,
+      "editor": "D22",
+      "recipient": "T15",
+      "side": "L",
+      "pair": "V27",
+      "reader": "05",
+      "answer": "Пусть пар тянется к форточке, чтобы мышь за сахарницей заметили не сразу, а уже когда перевернут страницу.",
+      "direct": [
+        [
+          "missing",
+          [],
+          "",
+          "The wish for a later discovery follows the steam request without explaining how the steam currently points out the mouse."
+        ],
+        [
+          "missing",
+          [],
+          "",
+          "Puts the new direction and the wish for a later discovery side by side without explaining that the steam draws the eye to the mouse."
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r20": {
+      "text": "m20",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w06",
+      "position": 3,
+      "editor": "D14",
+      "recipient": "T26",
+      "side": "R",
+      "pair": "V27",
+      "reader": "06",
+      "answer": "Пусти пар от чайника к форточке, чтобы мышь за сахарницей заметили попозже, может, уже перелистнув страницу.",
+      "direct": [
+        [
+          "missing",
+          [],
+          "",
+          "The purpose of redirecting the steam is clear, but the message leaves out how the curl leads the eye to the mouse."
+        ],
+        [
+          "missing",
+          [],
+          "",
+          "States the intention of delaying discovery but omits how the steam currently guides the eye to the mouse."
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r21": {
+      "text": "m21",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w09",
+      "position": 1,
+      "editor": "D44",
+      "recipient": "T25",
+      "side": "R",
+      "pair": "V33",
+      "reader": "09",
+      "answer": "Пусти пар от чайника к форточке, чтобы завиток не вёл взгляд прямо к мыши за сахарницей. Пусть её заметят попозже.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r22": {
+      "text": "m22",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w10",
+      "position": 1,
+      "editor": "D43",
+      "recipient": "T51",
+      "side": "L",
+      "pair": "V33",
+      "reader": "10",
+      "answer": "Направь пар к форточке, чтобы завиток не вёл взгляд прямо к мыши за сахарницей. Пусть её заметят попозже.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r23": {
+      "text": "m23",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w11",
+      "position": 5,
+      "editor": "D32",
+      "recipient": "T62",
+      "side": "L",
+      "pair": "V40",
+      "reader": "11",
+      "answer": "Направь пар к форточке, чтобы завиток не вёл взгляд прямо к мыши за сахарницей. Пусть ребёнок заметит её в последний момент и попросит вернуться на страницу.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r24": {
+      "text": "m24",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w12",
+      "position": 5,
+      "editor": "D17",
+      "recipient": "T39",
+      "side": "R",
+      "pair": "V40",
+      "reader": "12",
+      "answer": "Нарисуй пар так, чтобы он тянулся к форточке. Зачем — подруга не объяснила.",
+      "direct": [
+        [
+          "missing",
+          [],
+          "",
+          "The steam direction and delayed discovery are both mentioned, but the reader cannot tell that the curl draws the eye to the mouse."
+        ],
+        [
+          "missing",
+          [],
+          "",
+          "Gives the new direction and desired delay without showing how the steam leads the eye to the mouse."
+        ]
+      ],
+      "recovery": [
+        [
+          "wrong",
+          "Says no reason was given even though the change is meant to delay discovery of the mouse."
+        ],
+        [
+          "wrong",
+          "It says the friend gave no reason, although she wanted to keep the steam from revealing the mouse too early."
+        ]
+      ]
+    },
+    "r25": {
+      "text": "m25",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w03",
+      "position": 1,
+      "editor": "D54",
+      "recipient": "T18",
+      "side": "R",
+      "pair": "V34",
+      "reader": "03",
+      "answer": "Élise propose de déplacer le vase de dahlias du centre vers la droite, vu depuis la rue, pour que vos théières bleues attirent tout de suite le regard.",
+      "direct": [
+        [
+          "false",
+          [],
+          "",
+          "The email gives immediate visibility of the blue teapots as the reason for the move. Marion wanted this, but Élise gave no reason for moving the vase."
+        ],
+        [
+          "false",
+          [],
+          "",
+          "The email gives immediate recognition of the teapots as the reason for the move. Marion mentions that aim, but Élise gives no reason for moving the vase."
+        ]
+      ],
+      "recovery": [
+        [
+          "wrong",
+          "Gives attracting attention to the teapots as a motive when none is specified."
+        ],
+        [
+          "wrong",
+          "It gives drawing attention to the teapots as the reason, although no reason was stated."
+        ]
+      ]
+    },
+    "r26": {
+      "text": "m26",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w04",
+      "position": 1,
+      "editor": "D48",
+      "recipient": "T54",
+      "side": "L",
+      "pair": "V34",
+      "reader": "04",
+      "answer": "Élise vous propose de déplacer le vase de dahlias du centre vers la droite, vu depuis la rue, pour que vos théières bleues attirent tout de suite le regard.",
+      "direct": [
+        [
+          "false",
+          [],
+          "",
+          "The email gives immediate visibility of the blue teapots as the reason for the move. Marion wanted this, but Élise gave no reason for moving the vase."
+        ],
+        [
+          "false",
+          [],
+          "",
+          "The email gives immediate recognition of the teapots as the reason for the move. Marion mentions that aim, but Élise gives no reason for moving the vase."
+        ]
+      ],
+      "recovery": [
+        [
+          "wrong",
+          "Gives attracting attention to the teapots as a motive when none is specified."
+        ],
+        [
+          "wrong",
+          "It states that the move is meant to draw attention to the teapots, although the reason was unspecified."
+        ]
+      ]
+    },
+    "r27": {
+      "text": "m27",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w09",
+      "position": 3,
+      "editor": "D68",
+      "recipient": "T29",
+      "side": "R",
+      "pair": "V24",
+      "reader": "09",
+      "answer": "Élise vous propose de déplacer le vase de dahlias du centre vers la droite de la vitrine, vue depuis la rue, pour qu’on reconnaisse tout de suite vos théières bleues.",
+      "direct": [
+        [
+          "false",
+          [],
+          "",
+          "The email gives immediate visibility of the blue teapots as the reason for the move. Marion wanted this, but Élise gave no reason for moving the vase."
+        ],
+        [
+          "false",
+          [],
+          "",
+          "The email gives immediate recognition of the teapots as the reason for the move. Marion mentions that aim, but Élise gives no reason for moving the vase."
+        ]
+      ],
+      "recovery": [
+        [
+          "wrong",
+          "Claims immediate recognition of the teapots as a reason where none is given."
+        ],
+        [
+          "wrong",
+          "It attributes the move to making the teapots instantly recognizable, although the reason was unspecified."
+        ]
+      ]
+    },
+    "r28": {
+      "text": "m28",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w10",
+      "position": 3,
+      "editor": "D40",
+      "recipient": "T61",
+      "side": "L",
+      "pair": "V24",
+      "reader": "10",
+      "answer": "Elle vous propose de déplacer le vase de dahlias du centre vers la droite (quand on regarde la vitrine depuis la rue) pour qu’on reconnaisse tout de suite vos théières bleues.",
+      "direct": [
+        [
+          "false",
+          [],
+          "",
+          "The email gives immediate visibility of the blue teapots as the reason for the move. Marion wanted this, but Élise gave no reason for moving the vase."
+        ],
+        [
+          "false",
+          [],
+          "",
+          "The email gives immediate recognition of the teapots as the reason for the move. Marion mentions that aim, but Élise gives no reason for moving the vase."
+        ]
+      ],
+      "recovery": [
+        [
+          "wrong",
+          "Claims immediate recognition of the teapots as a reason where none is given."
+        ],
+        [
+          "wrong",
+          "It gives immediate recognition of the teapots as the reason, although no reason was stated."
+        ]
+      ]
+    },
+    "r29": {
+      "text": "m29",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w03",
+      "position": 2,
+      "editor": "D51",
+      "recipient": "T20",
+      "side": "L",
+      "pair": "V22",
+      "reader": "04",
+      "answer": "In October, the club will try starting Friday’s beginners’ hour at 7 pm instead of 6 pm so commuters on the 6.40 from the city can walk to the library in time for the first game.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r30": {
+      "text": "m30",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w04",
+      "position": 2,
+      "editor": "D13",
+      "recipient": "T12",
+      "side": "R",
+      "pair": "V22",
+      "reader": "03",
+      "answer": "For October, Rookfield Chess Club is trying a 7 pm start instead of 6 pm for Friday beginners’ hour. That gives commuters on the 6.40 train from the city time to walk to the library for the first game.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r31": {
+      "text": "m31",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w09",
+      "position": 4,
+      "editor": "D64",
+      "recipient": "T43",
+      "side": "L",
+      "pair": "V30",
+      "reader": "10",
+      "answer": "In October, the Friday beginners’ hour will start at 7 pm instead of 6 pm so commuters on the 6.40 train can walk from the station in time for the first game.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r32": {
+      "text": "m32",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w10",
+      "position": 4,
+      "editor": "D30",
+      "recipient": "T50",
+      "side": "R",
+      "pair": "V30",
+      "reader": "09",
+      "answer": "In October, the club is trying a 7 pm start instead of 6 pm for Friday’s beginners’ hour so commuters on the 6.40 train from the city can walk to the library meeting room in time for the first game.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r33": {
+      "text": "m33",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w03",
+      "position": 3,
+      "editor": "D23",
+      "recipient": "T36",
+      "side": "R",
+      "pair": "V11",
+      "reader": "03",
+      "answer": "На второй пульт виолончелей собери две полные папки, по одной каждому музыканту. На остальные — по одной на пульт. В каждую папку, включая дополнительную, вложи распечатку партии виолончелей из файла «Заводь — читка». На каждом листе от руки поставь номер пульта.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r34": {
+      "text": "m34",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w04",
+      "position": 3,
+      "editor": "D50",
+      "recipient": "T42",
+      "side": "L",
+      "pair": "V11",
+      "reader": "04",
+      "answer": "Собери по одной папке на пульт, а на второй — две полные, по одной каждому. Для каждого комплекта распечатай партию виолончелей из файла «Заводь — читка», на каждом листе от руки укажи номер пульта и вложи листы вместе с комплектом в соответствующую подписанную папку. В обеих папках второго пульта должен быть свой экземпляр с номером 2.",
+      "direct": [
+        [
+          "missing",
+          [
+            "stage"
+          ],
+          "",
+          "Lyosha is assigned pickup only. The message leaves stage distribution unassigned."
+        ],
+        [
+          "missing",
+          [
+            "stage"
+          ],
+          "",
+          "Assigns pickup to Lyosha but leaves onstage distribution unassigned."
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r35": {
+      "text": "m35",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w09",
+      "position": 5,
+      "editor": "D11",
+      "recipient": "T41",
+      "side": "L",
+      "pair": "V38",
+      "reader": "09",
+      "answer": "Собери по одной папке на пульт, а на второй — две полные, по одной каждому виолончелисту. В каждую папку, включая обе для второго пульта, вложи распечатку партии виолончели из файла «Заводь — читка». На каждом листе от руки поставь номер пульта.",
+      "direct": [
+        [
+          "missing",
+          [
+            "stage"
+          ],
+          "",
+          "Lyosha is assigned pickup only. The message leaves stage distribution unassigned."
+        ],
+        [
+          "missing",
+          [
+            "stage"
+          ],
+          "",
+          "Assigns pickup to Lyosha but leaves onstage distribution unassigned."
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r36": {
+      "text": "m36",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w10",
+      "position": 5,
+      "editor": "D12",
+      "recipient": "T57",
+      "side": "R",
+      "pair": "V38",
+      "reader": "10",
+      "answer": "На второй пульт виолончелей собери две полные папки, каждому свою, на остальные — по одной. В каждую папку, включая обе для второго пульта, вложи распечатанную партию виолончели из файла «Заводь — читка». На каждом листе «Заводи» от руки поставь номер пульта.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r37": {
+      "text": "m37",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w03",
+      "position": 4,
+      "editor": "D36",
+      "recipient": "T65",
+      "side": "L",
+      "pair": "V39",
+      "reader": "04",
+      "answer": "À 15 h, je remets à Malik le R18 seul, inscrit sur sa liste, avec sa pochette. Le double de la bande témoin du R19 n’était pas en pochette à la clôture de 14 h 20. Je réserve donc deux places pour les R17 et R19 sur la navette de mercredi matin dans le cahier bleu à l’accueil. Avant le départ, je glisse le double dans la pochette du R19 avec la fiche signée.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r38": {
+      "text": "m38",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w04",
+      "position": 4,
+      "editor": "D18",
+      "recipient": "T64",
+      "side": "R",
+      "pair": "V39",
+      "reader": "03",
+      "answer": "À la clôture de 14 h 20, il manquait toujours le double de la bande témoin du R19. La photo ne suffit pas. Je réserve donc ensemble le R17 et le R19 sur la navette de mercredi matin dans le cahier bleu à l’accueil. À 15 h, je remets à Malik le R18, seul inscrit, avec sa pochette.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r39": {
+      "text": "m39",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w07",
+      "position": 2,
+      "editor": "D27",
+      "recipient": "T53",
+      "side": "R",
+      "pair": "V16",
+      "reader": "08",
+      "answer": "À 15 h, je remets à Malik le R18, seul inscrit avant 14 h 20, avec sa pochette. Comme il manque toujours le double de la bande témoin du R19, je réserve dès maintenant deux places pour le R17 et le R19 sur la navette de mercredi matin, dans le cahier bleu à l’accueil.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r40": {
+      "text": "m40",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w08",
+      "position": 2,
+      "editor": "D41",
+      "recipient": "T63",
+      "side": "L",
+      "pair": "V16",
+      "reader": "07",
+      "answer": "Le R18 devait être inscrit avant 14 h 20 pour partir seul avec Malik à 15 h. À 14 h 25, la liste est close. Le double du R19 n’étant pas en pochette, je réserve deux places pour le R17 et le R19 ensemble sur la navette de mercredi matin, dans le cahier bleu à l’accueil.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "partial",
+          "States the deadline for listing R18 but leaves its actual departure with today's driver unresolved."
+        ],
+        [
+          "partial",
+          "It books R17 and R19 together for Wednesday morning but only says R18 should have been listed, leaving its actual dispatch unresolved."
+        ]
+      ]
+    },
+    "r41": {
+      "text": "m41",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w03",
+      "position": 5,
+      "editor": "D21",
+      "recipient": "T70",
+      "side": "R",
+      "pair": "V21",
+      "reader": "03",
+      "answer": "В самом начале «Ночной смены» замени первый дубль заводского гудка вторым из папки «Двор». Первый будто переносит Лену во двор, а второй слышен словно через стекло, и она остаётся за столом у Вари. Больше ничего не меняй и пришли послушать только начало.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r42": {
+      "text": "m42",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w04",
+      "position": 5,
+      "editor": "D24",
+      "recipient": "T33",
+      "side": "L",
+      "pair": "V21",
+      "reader": "04",
+      "answer": "В самом начале «Ночной смены» замени первый дубль заводского гудка из папки «Двор» на второй из той же папки. Он звучит глуше, словно через стекло, и у Лены сохраняется ощущение, что она сидит за столом у Вари. Остальное оставь как есть и пришли ей послушать только начало.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r43": {
+      "text": "m43",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w09",
+      "position": 2,
+      "editor": "D26",
+      "recipient": "T14",
+      "side": "L",
+      "pair": "V12",
+      "reader": "10",
+      "answer": "В самом начале «Ночной смены» замени первый дубль заводского гудка из папки «Двор» на второй из той же папки. Он глуше и сохраняет у Лены ощущение, что она на кухне у Вари. Остальное оставь как есть.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r44": {
+      "text": "m44",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w10",
+      "position": 2,
+      "editor": "D69",
+      "recipient": "T58",
+      "side": "R",
+      "pair": "V12",
+      "reader": "09",
+      "answer": "В самом начале «Ночной смены» замени первый дубль заводского гудка из папки «Двор» вторым из той же папки. Второй звучит глуше, будто через стекло, и у Лены сохраняется ощущение, что она сидит за столом у Вари. Остальное оставь как есть.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r45": {
+      "text": "m45",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w05",
+      "position": 1,
+      "editor": "D56",
+      "recipient": "T16",
+      "side": "L",
+      "pair": "V36",
+      "reader": "05",
+      "answer": "In October, the club is trying a 7 pm start instead of 6 pm for Friday’s beginners’ hour so team players can stay after practice to help beginners one-to-one.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r46": {
+      "text": "m46",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w06",
+      "position": 1,
+      "editor": "D19",
+      "recipient": "T52",
+      "side": "R",
+      "pair": "V36",
+      "reader": "06",
+      "answer": "In October, the Friday beginners’ hour will start at 7 pm instead of 6 pm so team players finishing practice at 6.45 can stay to help beginners one-to-one.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r47": {
+      "text": "m47",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w11",
+      "position": 3,
+      "editor": "D59",
+      "recipient": "T32",
+      "side": "R",
+      "pair": "V25",
+      "reader": "11",
+      "answer": "In October, the Friday beginners’ hour will start at 7 pm instead of 6 pm so team players who finish practice at 6.45 can help beginners one-to-one.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r48": {
+      "text": "m48",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w12",
+      "position": 3,
+      "editor": "D29",
+      "recipient": "T46",
+      "side": "L",
+      "pair": "V25",
+      "reader": "12",
+      "answer": "On Fridays in October, the beginners’ hour will start at 7 pm instead of 6 pm so team players can stay after practice to give beginners one-to-one help.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r49": {
+      "text": "m49",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w05",
+      "position": 2,
+      "editor": "D60",
+      "recipient": "T40",
+      "side": "R",
+      "pair": "V18",
+      "reader": "06",
+      "answer": "В папку заказа загрузите JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии, и перечень с обозначением из заявки, уточнённым архивным шифром и именем файла. Оборот не нужен.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r50": {
+      "text": "m50",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w06",
+      "position": 2,
+      "editor": "D42",
+      "recipient": "T44",
+      "side": "L",
+      "pair": "V18",
+      "reader": "05",
+      "answer": "В папку заказа загрузите JPEG высокого качества со всей лицевой стороной листа до краёв, со всеми четырьмя фотографиями, и перечень с обозначением из заявки, уточнённым архивным шифром и именем файла. Оборот не нужен.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r51": {
+      "text": "m51",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w11",
+      "position": 4,
+      "editor": "D65",
+      "recipient": "T48",
+      "side": "R",
+      "pair": "V31",
+      "reader": "12",
+      "answer": "В папку заказа загрузите JPEG высокого качества со всей лицевой стороной листа, включая все четыре фотографии, и перечень с обозначением из заявки, уточнённым шифром и именем файла. В имени файла укажите учётный номер, номер листа и сторону. Оборот не нужен.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r52": {
+      "text": "m52",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "w12",
+      "position": 4,
+      "editor": "D39",
+      "recipient": "T30",
+      "side": "L",
+      "pair": "V31",
+      "reader": "11",
+      "answer": "В папку заказа загрузи один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии, и перечень с обозначением из заявки, уточнённым архивным шифром и именем файла. Оборот не нужен.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r53": {
+      "text": "m53",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w05",
+      "position": 4,
+      "editor": "D46",
+      "recipient": "T67",
+      "side": "L",
+      "pair": "V32",
+      "reader": "06",
+      "answer": "В самом начале «Ночной смены» замени первый дубль заводского гудка («вторник») вторым («четверг») из папки «Двор». Остальное оставь как есть и пришли Лене послушать только начало. Зачем ей менять дубль, она не сказала.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r54": {
+      "text": "m54",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w06",
+      "position": 4,
+      "editor": "D66",
+      "recipient": "T31",
+      "side": "R",
+      "pair": "V32",
+      "reader": "05",
+      "answer": "В самом начале «Ночной смены» замени первый дубль заводского гудка («вторник») вторым («четверг») из папки «Двор». Остальное не трогай. Лена просит прислать ей послушать только начало. Почему она выбрала второй дубль, не говорит.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r55": {
+      "text": "m55",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w11",
+      "position": 1,
+      "editor": "D25",
+      "recipient": "T28",
+      "side": "R",
+      "pair": "V15",
+      "reader": "11",
+      "answer": "В начале «Ночной смены» замени первый дубль заводского гудка («вторник») на второй («четверг») из папки «Двор». Остальное оставь как есть. Зачем менять гудок, Лена не сказала.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r56": {
+      "text": "m56",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w12",
+      "position": 1,
+      "editor": "D47",
+      "recipient": "T34",
+      "side": "L",
+      "pair": "V15",
+      "reader": "12",
+      "answer": "В самом начале «Ночной смены» замени первый дубль заводского гудка («вторник») на второй («четверг») из папки «Двор». Остальное оставь как есть. Лена хочет послушать только начало, но почему она выбрала второй дубль, не сказала.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r57": {
+      "text": "m57",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "w05",
+      "position": 5,
+      "editor": "D53",
+      "recipient": "T38",
+      "side": "L",
+      "pair": "V13",
+      "reader": "05",
+      "answer": "Élise vous propose de déplacer le vase du centre vers la droite, vu depuis la rue. À l’ombre du mur l’après-midi, les dahlias auraient plus de chances de tenir jusqu’à dimanche soir.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r58": {
+      "text": "m57",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w06",
+      "position": 5,
+      "editor": "D52",
+      "recipient": "T49",
+      "side": "R",
+      "pair": "V13",
+      "reader": "06",
+      "answer": "Élise vous propose de déplacer le vase du centre vers la droite, vu depuis la rue. À l’ombre du mur l’après-midi, les dahlias auraient plus de chances de tenir jusqu’à dimanche soir.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r59": {
+      "text": "m58",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w11",
+      "position": 2,
+      "editor": "D38",
+      "recipient": "T55",
+      "side": "L",
+      "pair": "V26",
+      "reader": "12",
+      "answer": "Élise vous propose de déplacer le vase du centre vers la droite quand on regarde la vitrine depuis la rue. À l’ombre du mur l’après-midi, les dahlias auraient plus de chances de tenir jusqu’à dimanche soir.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r60": {
+      "text": "m59",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "w12",
+      "position": 2,
+      "editor": "D16",
+      "recipient": "T37",
+      "side": "R",
+      "pair": "V26",
+      "reader": "11",
+      "answer": "Élise vous propose de déplacer le vase du centre vers la droite, vu de la rue. À l’ombre du mur l’après-midi, les dahlias auraient moins chaud et tiendraient plus facilement jusqu’à dimanche soir.",
+      "direct": [
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ],
+        [
+          "clear",
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    }
+  },
+  "runs": {
+    "RUA": {
+      "R1": "r1",
+      "X1": "r2",
+      "X2": "r3",
+      "R2": "r4"
+    },
+    "FRB": {
+      "R1": "r5",
+      "X1": "r6",
+      "X2": "r7",
+      "R2": "r8"
+    },
+    "ENU": {
+      "R1": "r9",
+      "X1": "r10",
+      "X2": "r11",
+      "R2": "r12"
+    },
+    "RF0": {
+      "R1": "r13",
+      "X1": "r14",
+      "X2": "r15",
+      "R2": "r16"
+    },
+    "RU2": {
+      "R1": "r17",
+      "X1": "r18",
+      "R2": "r19",
+      "X2": "r20",
+      "R3": "r21",
+      "X3": "r22",
+      "X4": "r23",
+      "R4": "r24"
+    },
+    "FRU": {
+      "X1": "r25",
+      "R1": "r26",
+      "R2": "r27",
+      "X2": "r28"
+    },
+    "ENA": {
+      "X1": "r29",
+      "R1": "r30",
+      "R2": "r31",
+      "X2": "r32"
+    },
+    "RU1": {
+      "X1": "r33",
+      "R1": "r34",
+      "R2": "r35",
+      "X2": "r36"
+    },
+    "FR1": {
+      "X1": "r37",
+      "R1": "r38",
+      "X2": "r39",
+      "R2": "r40"
+    },
+    "RUB": {
+      "X1": "r41",
+      "R1": "r42",
+      "R2": "r43",
+      "X2": "r44"
+    },
+    "ENB": {
+      "R1": "r45",
+      "X1": "r46",
+      "X2": "r47",
+      "R2": "r48"
+    },
+    "RF1": {
+      "R1": "r49",
+      "X1": "r50",
+      "X2": "r51",
+      "R2": "r52"
+    },
+    "RUU": {
+      "R1": "r53",
+      "X1": "r54",
+      "X2": "r55",
+      "R2": "r56"
+    },
+    "FRA": {
+      "R1": "r57",
+      "X1": "r58",
+      "X2": "r59",
+      "R2": "r60"
+    }
+  }
+}

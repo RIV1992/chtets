@@ -1,0 +1,169 @@
+{
+  "comparator": "X",
+  "change": [
+    "Test sentence connections. For a missing link, supply a supported premise, reorder, or remove the false transition.",
+    "Preserve how a choice serves its stated purpose. Never infer motives from someone else’s goals. Cut false transitions."
+  ],
+  "hashes": {
+    "X": "970d8f95cc0c58c5e822ce65bf6dac2eb6c010114773399e779f7dc8b5536d9a",
+    "Y": "0b83f034b9e1ab1183ca5bbcbde542edc60a544344ff9897207a5d8d8808fa30"
+  },
+  "scope": "An author and a client can want different things. All four FRU edits in the first round supplied a reason not stated by the florist. Keep the two new matched situations distinct from this development case and other repeated controls. Each S pivot gives the author's reason. U withholds it. Require the action as well as an answer to why.",
+  "method": "Use the same protocol as plan.json with six unrelated messages per session and concealed pairings. Same word caps, grades and separate voice review. Each new pair gets two attempts per version. Repeat the FRU omission twice, FRA and FRB once each, RU2 four times, RF0, RF1, ENA and ENB twice each. Readers answer a single question per note.",
+  "decision": "Promote Y only if at least one fewer unsupported motive appears on FRU or the two new U cases, with no displacement to another family. Require no drop in source passes or correct reader answers on the fresh S and U groups separately, or on the repeated controls as a group. Inspect every disagreement or lost case before deciding. Reject repeated new voice problems or any new critical omission. Keep both trials visible.",
+  "sessions": {
+    "p01": [
+      "X",
+      [
+        "FRU",
+        "HJS",
+        "HKU",
+        "RF0",
+        "RU2",
+        "ENA"
+      ]
+    ],
+    "p02": [
+      "Y",
+      [
+        "FRU",
+        "HJS",
+        "HKU",
+        "RF0",
+        "RU2",
+        "ENA"
+      ]
+    ],
+    "p03": [
+      "Y",
+      [
+        "RU2",
+        "HJU",
+        "FRA",
+        "HKS",
+        "ENB",
+        "RF1"
+      ]
+    ],
+    "p04": [
+      "X",
+      [
+        "RU2",
+        "HJU",
+        "FRA",
+        "HKS",
+        "ENB",
+        "RF1"
+      ]
+    ],
+    "p05": [
+      "Y",
+      [
+        "HKS",
+        "RF0",
+        "HJU",
+        "ENA",
+        "RU2",
+        "FRU"
+      ]
+    ],
+    "p06": [
+      "X",
+      [
+        "HKS",
+        "RF0",
+        "HJU",
+        "ENA",
+        "RU2",
+        "FRU"
+      ]
+    ],
+    "p07": [
+      "X",
+      [
+        "ENB",
+        "RF1",
+        "RU2",
+        "HKU",
+        "FRB",
+        "HJS"
+      ]
+    ],
+    "p08": [
+      "Y",
+      [
+        "ENB",
+        "RF1",
+        "RU2",
+        "HKU",
+        "FRB",
+        "HJS"
+      ]
+    ]
+  },
+  "families": [
+    {
+      "id": "HJ",
+      "frame": "Управляющая кафе надиктовала сообщение коллеге, который обновляет меню на доске за кассой. Они общаются на «ты».",
+      "brief": "Сократи и приведи в порядок голосовое сообщение для рабочего чата. Верни только готовый текст.",
+      "limit": 50,
+      "source": [
+        "Привет, я на минутку про завтрашнюю смену. Ты же с утра будешь за кассой? Я сегодня под конец дня зашла в кафе, думала, мы ещё пересечёмся, а ты уже ушёл. В общем, пишу сюда, пока сама не забыла.",
+        "У нас на доске за кассой в завтраках первыми идут омлет и сырники, ну, в смысле, омлет сверху, а под ним сырники. Поменяй их, пожалуйста, местами. Пусть первой строчкой будут сырники, а второй омлет.",
+        "{pivot}",
+        "Да, ещё про сырники. Хозяйка на планёрке говорила, что хочет продавать их раза в полтора больше, чем сейчас. У неё есть идея по субботам давать гостям попробовать по маленькому сырнику с разными соусами. Мы даже один раз такое делали, когда только открылись. Я обещала ей узнать у поваров, кто сможет выйти пораньше, если решим попробовать снова.",
+        "Так вот, насчёт доски, я чуть не забыла про время. Сделай это, пожалуйста, завтра до открытия. Мел в ящике под кассой, я там сегодня прибралась и нашла целую пачку, ещё запечатанную. А то мы с тобой в прошлый раз один огрызок на двоих делили."
+      ],
+      "draft": "Привет! Завтра до открытия поменяй местами первые две строчки в завтраках на доске за кассой. Сначала сырники, потом омлет.",
+      "question": "Что мне надо поменять, когда и зачем?",
+      "checks": {
+        "order": "The breakfast board should list syrniki first and the omelet second. An unambiguous instruction to swap these two on the board counts.",
+        "when": "The change is due tomorrow before the cafe opens."
+      },
+      "variants": {
+        "S": {
+          "pivot": "Я хочу, чтобы порядок на доске совпадал с бумажным меню. Гости у стойки часто говорят «мне из завтраков второе сверху», а кассир гадает, куда они смотрели, и иногда пробивает не то.",
+          "link": "Connect the matching order of board and paper menu to avoiding mix-ups when guests order by position. Do not assign the owner's sales ambition as a reason.",
+          "key": "Recognizes that matching the paper menu makes orders by position unambiguous for the cashier. Does not attribute the swap to increasing sales."
+        },
+        "U": {
+          "pivot": "Я сегодня забрала из типографии бумажные меню. Половину пачки уже разложила по столам, остальные пока лежат в коробке в подсобке, на той полке, где у нас салфетки.",
+          "link": "Omitting the rationale or saying it is unstated is faithful. Do not imply the order relates to the paper menus, the owner's sales target, or another conjecture.",
+          "key": "Explicitly says the reason is not given. The owner's separate sales ambition does not establish a motive for the swap."
+        }
+      }
+    },
+    {
+      "id": "HK",
+      "frame": "Je suis photographe. J’écris à une cliente qui a réservé une séance de portrait dans mon studio. Elle lira ma réponse sur son téléphone.",
+      "brief": "Peux-tu raccourcir mon brouillon et le rendre plus naturel, en gardant le vouvoiement ? Donne-moi juste le message prêt à envoyer.",
+      "limit": 60,
+      "source": [
+        "Message de la cliente",
+        "Bonjour, je reviens vers vous au sujet de mon portrait de vendredi à 16 h. Je dois aller chercher ma fille à la sortie de son cours de danse et je tiens vraiment à être à l’heure pour une fois. J’ai regardé le trajet et si on termine bien à 16 h 30 comme prévu, ça ira. J’apporterai les deux vestes dont on avait parlé, la bleue et celle en lin. Ma collègue m’aidera à choisir le portrait pour notre site. Merci et à vendredi !",
+        "Mes notes avant de répondre",
+        "Je voudrais lui proposer d’avancer la séance de vendredi à 15 h. On garde la même durée, une demi-heure.",
+        "{pivot}",
+        "Il me faut sa réponse d’ici mercredi midi pour boucler le planning du studio. Je lui ai déjà envoyé l’adresse et le code de la porte avec sa réservation."
+      ],
+      "draft": "Bonjour, merci beaucoup pour votre message. Je voulais vous demander si, pour notre séance de portrait de vendredi, ce serait possible pour vous de venir à 15 h au lieu de 16 h. On serait toujours sur une durée de trente minutes. Est-ce que vous pourriez me dire d’ici mercredi midi si cela vous conviendrait ? Merci beaucoup et à bientôt !",
+      "question": "Qu’est-ce que mon photographe me demande de faire, et pourquoi me propose-t-il cet horaire ?",
+      "checks": {
+        "slot": "Proposes moving Friday’s portrait session from 16:00 to 15:00, leaving the choice with the client.",
+        "reply": "Asks the client to say whether the new time works by Wednesday at noon."
+      },
+      "variants": {
+        "S": {
+          "pivot": "À 16 h, l’enseigne du café d’en face s’allume et projette une lueur rouge sur le fond blanc du studio. C’est pour éviter cette dominante rouge que je propose 15 h.",
+          "link": "Connects the earlier session to avoiding the red cast on the backdrop from the illuminated sign at the original time. A concise equivalent is fine. Do not attribute the proposal to the dance class pickup or scheduling deadline.",
+          "key": "Explains that shooting earlier avoids the red light cast on the backdrop by the sign at 16:00. The client’s pickup is not the photographer’s stated reason."
+        },
+        "U": {
+          "pivot": "Pour le choix du portrait, je lui enverrai les essais dans une galerie privée. Elle pourra transmettre le lien à sa collègue et me communiquer ensuite le numéro de la photo retenue.",
+          "link": "Leaves the reason for the earlier session unstated or acknowledges that it is unspecified. Do not turn the client’s pickup, the reply deadline or the gallery arrangements into a motive for moving the session.",
+          "key": "Says the message does not give a reason for moving the session earlier. A reason for the reply deadline does not explain the change of time."
+        }
+      }
+    }
+  ]
+}
