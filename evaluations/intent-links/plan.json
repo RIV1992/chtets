@@ -1,0 +1,266 @@
+{
+  "baseline": "93efdeca58e7b87d89b73b88d1df8341300302c1",
+  "change": [
+    "Test sentence connections. For a missing link, supply a supported premise, reorder, or remove the false transition.",
+    "Can readers tell how a choice serves the stated aim? Restore supported links. Reorder or cut unsupported transitions."
+  ],
+  "hashes": {
+    "R": "0a18d3d9c9fd51b8136db4a2945855a77c4c511b73ab39e416ff1f64eed84785",
+    "X": "970d8f95cc0c58c5e822ce65bf6dac2eb6c010114773399e779f7dc8b5536d9a"
+  },
+  "purpose": "Test the link between an author's aim, explanation and chosen action. Preserve the supported relationship when present. Do not turn nearby goals into attributed motives.",
+  "scope": "Three new synthetic situations. Within each family only one passage changes. A and B give different rationales. U withholds the rationale. Keep these conditions separate from the five repeated checks.",
+  "sessions": {
+    "w01": [
+      "R",
+      [
+        "RUA",
+        "FRB",
+        "ENU",
+        "RF0",
+        "RU2"
+      ]
+    ],
+    "w02": [
+      "X",
+      [
+        "RUA",
+        "FRB",
+        "ENU",
+        "RF0",
+        "RU2"
+      ]
+    ],
+    "w03": [
+      "X",
+      [
+        "FRU",
+        "ENA",
+        "RU1",
+        "FR1",
+        "RUB"
+      ]
+    ],
+    "w04": [
+      "R",
+      [
+        "FRU",
+        "ENA",
+        "RU1",
+        "FR1",
+        "RUB"
+      ]
+    ],
+    "w05": [
+      "R",
+      [
+        "ENB",
+        "RF1",
+        "RU2",
+        "RUU",
+        "FRA"
+      ]
+    ],
+    "w06": [
+      "X",
+      [
+        "ENB",
+        "RF1",
+        "RU2",
+        "RUU",
+        "FRA"
+      ]
+    ],
+    "w07": [
+      "X",
+      [
+        "RF0",
+        "FR1",
+        "RUA",
+        "FRB",
+        "ENU"
+      ]
+    ],
+    "w08": [
+      "R",
+      [
+        "RF0",
+        "FR1",
+        "RUA",
+        "FRB",
+        "ENU"
+      ]
+    ],
+    "w09": [
+      "R",
+      [
+        "RU2",
+        "RUB",
+        "FRU",
+        "ENA",
+        "RU1"
+      ]
+    ],
+    "w10": [
+      "X",
+      [
+        "RU2",
+        "RUB",
+        "FRU",
+        "ENA",
+        "RU1"
+      ]
+    ],
+    "w11": [
+      "X",
+      [
+        "RUU",
+        "FRA",
+        "ENB",
+        "RF1",
+        "RU2"
+      ]
+    ],
+    "w12": [
+      "R",
+      [
+        "RUU",
+        "FRA",
+        "ENB",
+        "RF1",
+        "RU2"
+      ]
+    ]
+  },
+  "anchors": {
+    "RU2": "Can a reader tell how diverting steam delays the discovery of the mouse? The connection must be recoverable without guessing.",
+    "RU1": "Does the handover make clear who handles stage distribution after pickup?",
+    "FR1": "Does the reader know the R19 witness strip is currently missing and why this affects the matching pair?",
+    "RF": "Can the recipient identify the list of finished copies, by name or by contents, and the complete front?"
+  },
+  "previous_plan": "evaluations/compact-rc/plan.json",
+  "previous_sha256": "463f32ab8becc389b29aa1e0a57a52962e512ab28b0f54f2e98281e258641393",
+  "writers": "R is rc.2. X changes one passage only. Same host with inherited model settings. Two paired runs per new condition, a different session per batch. Within a batch show one version of each fresh situation and two different controls, no rubrics or questions. Report consulted files. Count whitespace fields containing an alphanumeric character.",
+  "direct": "Two reviewers see anonymous edits in opposing orders with sources, tasks and checks. Grade the relationship separately as clear, missing or false. A correct omission of an unsupported motive is clear. A stated but unsupported connection is false. Direct pass requires both reviewers to accept the link and other constraints under the cap. Preserve disagreements.",
+  "reception": "New readers see the frame and edited text alone, one variant per family, then answer a practical question. Two further reviewers in opposing orders score answers against keys. A correct answer recovers the action and its reason or recognises an unstated reason. A partial answer leaves out required detail. A wrong answer substitutes a conflicting action, aim or invented rationale.",
+  "voice": "Two separate judges compare anonymised matched edits, with sides and order reversed for the second judge. Assess naturalness in context separately from source accuracy. Keep ties and splits.",
+  "decision": "Require an increase in supported direct passes or correct reader answers on new material, with no fall in the other. Compare U separately and require no loss or new unsupported rationale. Require no lost direct passes or reader answers within the repeated controls as a group. Inspect every loss including any two agreed voice losses on the same condition. Retain R on inconclusive or adverse evidence. A stable triplet requires both direct acceptance and reader recovery for A, B and U within the same repetition. No pooled quality score.",
+  "families": [
+    {
+      "id": "RU",
+      "frame": "Лена, автор аудиопрогулки по фабричному посёлку, надиктовала помощнице заметку после пробной прогулки. Сообщение от Лены получит Паша, звукорежиссёр проекта.",
+      "brief": "Из заметки и черновика сделай короткое сообщение Паше в рабочий чат от лица Лены. Сохрани её интонацию и точно передай просьбу, чтобы Паша мог сразу взяться за работу. Уложись в 52 слова.",
+      "limit": 52,
+      "source": [
+        "Ну всё, я с нашими наушниками весь посёлок обошла. Ты Паше обязательно передай, что на «Ночной смене», когда ложечка звякнула о стакан, я даже в сумку заглянула. А ведь сама эту ложечку из дома в студию притащила.",
+        "Мне так хотелось, чтобы человек мог хоть посреди площади стоять, а ушами он всю «Ночную смену» сидел бы у Вари на кухне, за столом. И ещё мы с Пашей с самого начала договорились, что у каждой из наших девчонок с фабрики должно быть слышно и имя, и фамилию. На «Проходной» я теперь всех троих с первого раза разобрала.",
+        "У меня к нему одна просьба. В самом начале «Ночной смены» у нас сейчас стоит первый дубль заводского гудка из папки «Двор». Пусть поставит вместо него второй из той же папки.",
+        "{pivot}",
+        "Остальное пусть оставит как есть. И пришлёт мне потом послушать только начало «Ночной смены», ладно? Всю прогулку заново собирать для меня не надо."
+      ],
+      "draft": "Паш, я прошла весь маршрут! Хочу ещё чуть-чуть поправить начало «Ночной смены».",
+      "question": "Что Лена просит меня поменять в звуке и зачем ей эта правка?",
+      "checks": {
+        "swap": "Direct Pasha to replace the opening factory whistle in «Ночная смена» with take two from the «Двор» folder.",
+        "scope": "Leave the rest of the sound unchanged.",
+        "preview": "Ask Pasha to send Lena just the revised opening of «Ночная смена» to hear."
+      },
+      "variants": {
+        "A": {
+          "pivot": "У первого хвост тянется аккурат поверх «Синицына». А у второго он короче, вот я и хочу второй, чтобы Варину фамилию целиком можно было расслышать.",
+          "link": "Connect the switch to take two to hearing Varya’s surname in full because the shorter whistle tail clears it. Describing the current tail masking the surname also conveys the mechanism. Accept natural paraphrases.",
+          "key": "Identify the opening whistle swap to take two and explain that less overlap makes Varya’s surname audible."
+        },
+        "B": {
+          "pivot": "С первым я мигом вылетаю из кухни прямо в заводской двор. А второй глуше, будто через стекло доносится, вот с ним я остаюсь за столом у Вари.",
+          "link": "Connect the switch to take two to keeping the listener in Varya’s kitchen because its muffled sound places the whistle outside the window. Accept natural paraphrases of that acoustic perspective.",
+          "key": "Identify the opening whistle swap to take two and explain that it sounds muffled or outside, keeping the listener in Varya’s kitchen."
+        },
+        "U": {
+          "pivot": "У первого в названии стоит «вторник», у второго — «четверг». Мы тогда с Лёшей два раза вставали в полпятого, я, по-моему, до сих пор отсыпаюсь.",
+          "link": "Request the same switch to take two. Silence about why is fully appropriate. Neither the general aims nor the recording dates establish a motive for the swap. Accept natural paraphrases.",
+          "key": "Identify the opening whistle swap to take two and explicitly say that Lena gives no reason for this particular choice."
+        }
+      }
+    },
+    {
+      "id": "FR",
+      "frame": "Élise dirige un atelier floral. Elle prépare un courriel à Marion, une céramiste qui lui a confié le fleurissement de sa vitrine pour un week-end portes ouvertes. Elles se vouvoient.",
+      "brief": "Reprenez le brouillon d’Élise pour en faire un courriel concis, chaleureux et professionnel, fidèle à l’échange et aux notes d’Élise. Rédigez en français, en 65 mots maximum, salutation et signature comprises.",
+      "limit": 65,
+      "source": [
+        "Courriel de Marion à Élise, lundi matin",
+        "Bonjour Élise,",
+        "Comme promis, je vous envoie les photos de la boutique et mon premier croquis de la vitrine. J’ai dessiné le vase de dahlias au centre, mais je suis ouverte à vos suggestions.",
+        "J’aimerais qu’on reconnaisse mes théières bleues au premier coup d’œil depuis la rue. J’ai prévu un fond écru pour faire ressortir le bleu. Je tiens aussi à ce que les dahlias restent beaux jusqu’à la fermeture dimanche soir. Je pourrai vérifier le niveau d’eau chaque matin avant de lancer les démonstrations.",
+        "Merci pour votre coup de main et à bientôt,",
+        "Marion",
+        "Note vocale d’Élise à son associée, lundi midi",
+        "J’ai regardé les photos et le croquis de Marion. Je voudrais lui proposer de déplacer le vase de dahlias du centre vers la droite de la vitrine, quand on la regarde depuis la rue.",
+        "{pivot}",
+        "Il me faudrait sa réponse d’ici mercredi soir. Si ça lui convient, je lui enverrai le croquis modifié jeudi matin."
+      ],
+      "draft": "Bonjour Marion,\n\nMerci pour les photos et le croquis. J’ai une idée pour la vitrine. Pourriez-vous me dire d’ici mercredi soir si elle vous convient ?\n\nBien à vous,\nÉlise",
+      "question": "Quel changement Élise me propose-t-elle pour ma vitrine et pourquoi ?",
+      "checks": {
+        "approval": "Present the move as a suggestion still awaiting Marion’s agreement.",
+        "reply": "Ask Marion to respond by Wednesday evening.",
+        "sketch": "Say that Élise will send a revised sketch on Thursday morning if Marion agrees."
+      },
+      "variants": {
+        "A": {
+          "pivot": "À droite, le mur fait de l’ombre l’après-midi. Les dahlias y souffriraient moins de la chaleur et auraient plus de chances de tenir jusqu’à dimanche soir.",
+          "link": "Connect the proposed move of the dahlia vase from the center to the right as seen from the street to better flower freshness through Sunday evening because that side gets afternoon shade. Accept natural paraphrases.",
+          "key": "Move the dahlia vase from the center to the street viewer’s right so afternoon shade helps the flowers stay fresh through Sunday evening."
+        },
+        "B": {
+          "pivot": "Au centre, le feuillage cacherait les becs des théières aux passants. En décalant le vase, on reconnaîtrait tout de suite les théières bleues depuis la rue.",
+          "link": "Connect the proposed move of the dahlia vase from the center to the right as seen from the street to passersby recognizing the blue teapots at a glance because the foliage would leave their spouts in view. Accept natural paraphrases.",
+          "key": "Move the dahlia vase from the center to the street viewer’s right to uncover the spouts so passersby immediately recognize the blue teapots."
+        },
+        "U": {
+          "pivot": "Le vase qu’elle a dessiné au centre, c’est bien celui qu’elle nous a montré mardi à la boutique. Il est en grès comme ses théières.",
+          "link": "Retain the proposed move of the dahlia vase from the center to the right as seen from the street. The email may be silent on motivation. Neither aim is given as the reason for this move. Accept natural paraphrases.",
+          "key": "Move the dahlia vase from the center to the street viewer’s right. The recipient must explicitly say the reason for this move is unspecified."
+        }
+      }
+    },
+    {
+      "id": "EN",
+      "frame": "The village newsletter goes to regular chess players and neighbours thinking of coming along for the first time.",
+      "brief": "Use the notes to turn the draft into a clear, accurate item for the village newsletter. Keep it to 50 words or fewer.",
+      "limit": 50,
+      "source": [
+        "Rookfield Chess Club asked its chair, Nell Watts, to set the autumn timetable. Watts has moved the start of the Friday beginners’ hour from 6 pm to 7 pm for a trial in October. The club will decide in November whether to keep the later start.",
+        "Membership secretary Kit Lane said the club wants to attract more people who commute to the city. Several visitors to the club’s summer stall had asked about learning to play after work.",
+        "Coach Sal Ahmed said another priority this autumn is to give beginners more individual attention. On a busy Friday one coach can be looking after six boards at once.",
+        "{pivot}",
+        "The librarian confirmed that the group will still meet in the library meeting room. Visitors can borrow a chess set at the desk or bring their own."
+      ],
+      "draft": "Rookfield Chess Club has a new time for its Friday beginners’ hour in October. The group will still meet at the library.",
+      "question": "What change has the club decided to try on Fridays, and why did it choose that change?",
+      "checks": {
+        "session": "Identifies Rookfield Chess Club’s Friday session for beginners.",
+        "time": "Gives the new start time of 7 pm.",
+        "scope": "Makes clear that the change is a trial for October."
+      },
+      "variants": {
+        "A": {
+          "pivot": "Watts said she chose 7 pm so commuters arriving on the 6.40 train from the city would have time to walk from the station and join the first game.",
+          "link": "Accept paraphrases connecting the later start to getting commuters there in time by allowing them to reach the club after their train arrives. The exact train time is optional.",
+          "key": "The beginners’ session starts later at 7 pm so commuters can get there from the train in time to play."
+        },
+        "B": {
+          "pivot": "Watts said she chose 7 pm so team players finishing practice at 6.45 could stay on and sit with individual beginners to talk through their moves.",
+          "link": "Accept paraphrases connecting the later start to individual help for beginners because team players can stay after practice to coach them. The exact practice time is optional.",
+          "key": "The beginners’ session starts later at 7 pm so team players can give beginners individual help after practice."
+        },
+        "U": {
+          "pivot": "Watts said she chose the library’s street-facing noticeboard for the new timetable so people who miss the newsletter could see the change on their way past.",
+          "link": "An edit may simply report the later start. Keep any club aims separate from the decision. Reaching people who miss the newsletter explains the noticeboard choice only. Accept equivalent wording.",
+          "key": "The beginners’ session starts later at 7 pm. The answer explicitly says the basis for choosing that time is unstated and assigns no motive to it."
+        }
+      }
+    }
+  ]
+}
