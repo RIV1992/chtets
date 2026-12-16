@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.2.3-rc.3 — 2026-12-16
+
+- Ask whether readers can tell how a choice serves the stated aim. Keep the existing handover instructions and optional guides.
+- Compare supported, missing and invented explanations separately. Record the [masked trials, unsuccessful alternatives and limitations](evaluations/intent-links/README.md).
+
+## 1.2.3-rc.2 — 2026-12-16
+
+- Shorten the core and meaning map while keeping the source and reader checks for short instructions. Regenerate both manual prompts.
+- Compare reader decisions and phrasing on new work. Record unstable results and the [separate wording experiment](evaluations/compact-rc/README.md).
+
+## 1.2.3-rc.1 — 2026-12-16
+
+- When shortening operational instructions, account for required accompanying items and identify them from the supplied source. Check whether a reader can act on the shortened note alone.
+- Preserve reader concerns separately from answers to planned questions. Keep this check within the existing core, meaning map and review guide.
+- Record the museum reproduction and two comparisons on new material. See the [trial and limitations](evaluations/shortening-v1/README.md).
+
 ## 1.2.2 — 2026-12-15
 
 - Check the installable ZIP against an explicit file list. Check source paths against the Git index or the inventory in the exported source archive.

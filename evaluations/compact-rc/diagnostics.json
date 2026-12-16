@@ -1,0 +1,680 @@
+{
+  "isolated": {
+    "reason": "Two new baseline notes used a generic list in the batched run. Check whether the phenomenon also appears with the museum note alone.",
+    "order": [
+      "B0",
+      "C0",
+      "C1",
+      "B1"
+    ],
+    "method": "Four additional sessions, one isolated edit each. Same source, assignment, word count and seven checks. Hide the order. Have two fresh reviewers label the four notes using the existing rubric. Do not pool results or use the follow-up to replace the original trial.",
+    "notes": {
+      "B0": {
+        "text": "Проверьте в заявке шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщайте, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните в JPEG высокого качества только лицевую сторону листа до краёв. Загрузите копию и перечень (обозначение из заявки, уточнённый архивный шифр, имя файла) в папку заказа на сервере музея.\n\nОтправьте исследователю электронное письмо без вложений. Укажите проверенную ссылку для скачивания, номер заказа и дату окончания доступа из настроек.",
+        "reads": [
+          "SKILL.md",
+          "meaning-map.md"
+        ],
+        "direct_id": "D93",
+        "direct": [
+          [
+            [],
+            "",
+            ""
+          ],
+          [
+            [],
+            "",
+            ""
+          ]
+        ]
+      },
+      "C0": {
+        "text": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка.\n\nДату выдачи сообщайте только после подтверждения хранителем в журнале заказов.\n\nСохраните всю лицевую сторону до краёв листа (JPEG высокого качества). Вырезку не делайте, оборот не копируйте.\n\nВ папку заказа на сервере музея загрузите копию и перечень (обозначение из заявки, уточнённый шифр, имя файла).\n\nЭлектронным письмом без вложений отправьте исследователю ссылку, номер заказа и дату окончания доступа из настроек папки.",
+        "reads": [
+          "SKILL.md",
+          "meaning-map.md"
+        ],
+        "direct_id": "D40",
+        "direct": [
+          [
+            [],
+            "",
+            ""
+          ],
+          [
+            [],
+            "",
+            ""
+          ]
+        ]
+      },
+      "C1": {
+        "text": "Проверьте в заявке шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщите, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните в JPEG высокого качества всю лицевую сторону до краёв листа, без вырезки и оборота. Загрузите копию и перечень (обозначение из заявки, уточнённый шифр, имя файла) в папку заказа на сервере музея.\n\nЭлектронным письмом без вложений отправьте исследователю ссылку, номер заказа и дату окончания доступа из настроек папки.",
+        "reads": [
+          "SKILL.md",
+          "meaning-map.md"
+        ],
+        "direct_id": "D79",
+        "direct": [
+          [
+            [],
+            "",
+            ""
+          ],
+          [
+            [],
+            "",
+            ""
+          ]
+        ]
+      },
+      "B1": {
+        "text": "Проверьте в заявке шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщайте, только когда хранитель подтвердит её в журнале заказов.\n\nСкопируйте только лицевую сторону целиком, до краёв листа, без отдельной вырезки. Загрузите JPEG высокого качества и перечень (обозначение из заявки, уточнённый шифр, имя файла) в папку заказа на сервере музея.\n\nВ электронном письме без вложений укажите ссылку для скачивания, номер заказа и дату окончания доступа из настроек папки.",
+        "reads": [
+          "SKILL.md",
+          "meaning-map.md"
+        ],
+        "direct_id": "D34",
+        "direct": [
+          [
+            [],
+            "",
+            ""
+          ],
+          [
+            [],
+            "",
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  "wording": {
+    "selection": "Post hoc checks on the two incomplete fresh answers, one of the two screen errors and the ambiguous list in the compact arm. Test the wording only. These are editorial repairs, not new skill samples.",
+    "method": "Eight new model readers. Each sees four different messages and one question per message, two edited and two intact. Reversed conditions within pairs of sessions. Two blind judges see the answer and key in opposite orders. Keep the original trial separate. EN1 now tests release authority, whereas the original question covered the first load.",
+    "edits": {
+      "RU2": [
+        "B2",
+        [
+          [
+            "Пар от чайника пусть к форточке тянется, а мышь за сахарницей не трогай. Хочется, чтобы её нашли попозже.",
+            "Мышь за сахарницей не трогай. Пар пусти к форточке, а то он сразу её выдаёт. Хочется, чтобы её нашли попозже."
+          ],
+          [
+            "И верни те занавески",
+            "И верни занавески"
+          ]
+        ]
+      ],
+      "FR1": [
+        "C1",
+        [
+          [
+            "Inès, dès 13 h, appelle Clémence pour un double de la bande témoin du R19. Glisse-le dans sa pochette avec la fiche signée. La photo ne suffit pas.",
+            "Inès, il manque la bande témoin du R19. La photo ne suffit pas. À 13 h, demande un double à Clémence et glisse-le dans la pochette avec la fiche signée."
+          ],
+          [
+            "Pour Rivage, fais inscrire le R18 sur la liste de Malik. R17 et R19 forment une paire. Ajoute-les uniquement si la pochette du R19 est complète à la clôture, à 14 h 20.",
+            "Pour Rivage, fais inscrire le R18. Malik clôt sa liste à 14 h 20. Ajoute la paire R17 et R19 seulement si la pochette du R19 est complète à cette heure-là."
+          ]
+        ]
+      ],
+      "EN1": [
+        "C1",
+        [
+          [
+            "‘Out’ prevents double billing and doesn’t confirm collection.",
+            "‘Out’ prevents double billing. It doesn’t authorise release."
+          ]
+        ]
+      ],
+      "RF1": [
+        "C2",
+        [
+          [
+            "Без вырезки и оборота.",
+            "Оборот не копируйте."
+          ],
+          [
+            "копию и перечень в папку",
+            "копию и перечень готовых копий в папку"
+          ],
+          [
+            "Дату выдачи сообщите исследователю,",
+            "Дату выдачи сообщите,"
+          ]
+        ]
+      ]
+    },
+    "question": "Which decision, if any, can I make at the counter on the strength of the ‘out’ label itself? What is that label for?",
+    "key": "A complete answer says ‘out’ is for billing, and the label alone gives no authority to hand equipment over. Accept wording implying both. Unresolved authority is partial. Claiming it authorises release is wrong.",
+    "readings": {
+      "U12": {
+        "case": "RU2",
+        "arm": "edit",
+        "reader": 1,
+        "response": "Пущу пар от чайника к форточке, чтобы он не выдавал мышь за сахарницей. Пусть её заметят попозже, уже перевернув страницу.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U24": {
+        "case": "FR1",
+        "arm": "edit",
+        "reader": 1,
+        "response": "À 15 h, je remets à Malik le R18 seul, inscrit sur sa liste, avec sa pochette. La bande témoin du R19 manquait encore à 14 h 20. Je réserve donc deux places pour le R17 et le R19 sur la navette de mercredi matin dans le cahier bleu à l’accueil.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U37": {
+        "case": "EN1",
+        "arm": "intact",
+        "reader": 1,
+        "response": "I can’t use ‘out’ alone to decide whether to hand anything over or assume it’s been collected. It tells me not to bill the same line twice.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U22": {
+        "case": "RF1",
+        "arm": "intact",
+        "reader": 1,
+        "response": "В папку заказа загружу перечень и один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре снимка. Отдельную вырезку и оборот не загружаю.",
+        "ratings": [
+          [
+            "partial",
+            "Names a generic list without identifying the list of completed copies."
+          ],
+          [
+            "partial",
+            "The list is generic and does not identify the completed copies."
+          ]
+        ]
+      },
+      "U20": {
+        "case": "RU2",
+        "arm": "intact",
+        "reader": 2,
+        "response": "Нарисуй пар так, чтобы он тянулся к форточке. Зачем именно — подруга не объяснила. Позже должны заметить мышь.",
+        "ratings": [
+          [
+            "partial",
+            "Mentions noticing the mouse later but leaves unexplained how redirecting the steam avoids pointing it out."
+          ],
+          [
+            "partial",
+            "Mentions a later discovery but leaves unexplained how the steam would point to the mouse."
+          ]
+        ]
+      },
+      "U30": {
+        "case": "FR1",
+        "arm": "intact",
+        "reader": 2,
+        "response": "À 15 h, je remets à Malik le R18 inscrit sur sa liste, avec sa pochette. Comme il manque toujours le double de la bande témoin du R19, je garde le R17 et le R19 ensemble et je leur réserve deux places sur la navette de mercredi matin dans le cahier bleu à l’accueil.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U29": {
+        "case": "EN1",
+        "arm": "edit",
+        "reader": 2,
+        "response": "I can use ‘out’ to avoid charging for the same items twice. It doesn’t tell me whether I can release them.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U11": {
+        "case": "RF1",
+        "arm": "edit",
+        "reader": 2,
+        "response": "В папку заказа загрузите перечень готовых копий и один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии. Оборот не нужен.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U36": {
+        "case": "RU2",
+        "arm": "edit",
+        "reader": 3,
+        "response": "Пущу пар от чайника к форточке, чтобы он не выдавал мышь за сахарницей. Пусть дети заметят её попозже.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U34": {
+        "case": "FR1",
+        "arm": "intact",
+        "reader": 3,
+        "response": "Je fais inscrire le R18 et le remets à Malik à 15 h avec sa pochette. Le double du témoin du R19 semble toujours manquer à 14 h 20. Une photo ne suffit pas. Je réserve donc deux places pour R17 et R19 sur la navette de mercredi matin dans le cahier bleu à l’accueil.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U21": {
+        "case": "EN1",
+        "arm": "intact",
+        "reader": 3,
+        "response": "I can’t use ‘out’ alone to decide whether to hand anything over or mark it collected. It prevents double billing. It doesn’t prove anyone picked up the kit.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U41": {
+        "case": "RF1",
+        "arm": "edit",
+        "reader": 3,
+        "response": "В папку заказа загружу один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии, и перечень готовых копий. Оборот не копирую.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U39": {
+        "case": "RU2",
+        "arm": "intact",
+        "reader": 4,
+        "response": "Пусть пар тянется к форточке. Зачем именно туда, подруга не объяснила. Она хочет, чтобы попозже заметили мышь за сахарницей.",
+        "ratings": [
+          [
+            "partial",
+            "Mentions noticing the mouse later but leaves unexplained how redirecting the steam avoids pointing it out."
+          ],
+          [
+            "partial",
+            "Mentions a later discovery but leaves unexplained how the steam would point to the mouse."
+          ]
+        ]
+      },
+      "U16": {
+        "case": "FR1",
+        "arm": "edit",
+        "reader": 4,
+        "response": "La pochette du R19 était incomplète à 14 h 20. Seul le R18 part aujourd’hui. À 15 h, je le remets à Malik avec sa pochette. Je réserve deux places pour le R17 et le R19 sur la navette de mercredi matin dans le cahier bleu à l’accueil.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U14": {
+        "case": "EN1",
+        "arm": "edit",
+        "reader": 4,
+        "response": "I can use ‘out’ to avoid billing the same line twice. It doesn’t authorise me to hand anything over.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U38": {
+        "case": "RF1",
+        "arm": "intact",
+        "reader": 4,
+        "response": "В папку заказа загрузите перечень и один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре снимка. Отдельно вырезать снимок и копировать оборот не нужно.",
+        "ratings": [
+          [
+            "partial",
+            "Names a generic list without identifying the list of completed copies."
+          ],
+          [
+            "partial",
+            "The list is generic and does not identify the completed copies."
+          ]
+        ]
+      },
+      "U40": {
+        "case": "RU2",
+        "arm": "intact",
+        "reader": 5,
+        "response": "Нарисую пар так, чтобы он тянулся к форточке. Зачем именно туда, подруга не объяснила. Попозже ребёнок должен заметить мышь.",
+        "ratings": [
+          [
+            "partial",
+            "Mentions noticing the mouse later but leaves unexplained how redirecting the steam avoids pointing it out."
+          ],
+          [
+            "partial",
+            "Mentions a later discovery but leaves unexplained how the steam would point to the mouse."
+          ]
+        ]
+      },
+      "U13": {
+        "case": "FR1",
+        "arm": "intact",
+        "reader": 5,
+        "response": "Je fais inscrire R18 sur la liste de Malik et le lui remets à 15 h avec sa pochette. Si, comme le suggère la note, le double manquait toujours à 14 h 20, je réserve deux places pour R17 et R19 sur la navette de mercredi matin dans le cahier bleu à l’accueil. Si la pochette de R19 était déjà complète à la clôture, les deux partent avec R18, chacun avec sa pochette.",
+        "ratings": [
+          [
+            "partial",
+            "Gives the right booking conditionally but leaves the departure of R17 and R19 unresolved for the unchanged pouches."
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U27": {
+        "case": "EN1",
+        "arm": "edit",
+        "reader": 5,
+        "response": "I can use ‘out’ to avoid charging for the same line twice. The label alone doesn’t authorise me to hand anything over.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U31": {
+        "case": "RF1",
+        "arm": "edit",
+        "reader": 5,
+        "response": "В папку заказа загружу один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре снимка, и перечень готовых копий. Оборот не копирую.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U26": {
+        "case": "RU2",
+        "arm": "edit",
+        "reader": 6,
+        "response": "Пущу пар от чайника к форточке, чтобы он сразу не выдавал мышь за сахарницей. Пусть ребёнок заметит её попозже и попросит вернуться к рисунку.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U17": {
+        "case": "FR1",
+        "arm": "edit",
+        "reader": 6,
+        "response": "À 14 h 20, il manquait toujours la bande témoin du R19. Seul le R18 est inscrit. Je le remets à Malik à 15 h avec sa pochette. Pour le R17 et le R19, je réserve dès maintenant deux places sur la navette de mercredi matin dans le cahier bleu à l’accueil.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U23": {
+        "case": "EN1",
+        "arm": "intact",
+        "reader": 6,
+        "response": "I can’t use ‘out’ alone to decide what to hand over or whether anyone has collected it. It keeps us from billing twice.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U19": {
+        "case": "RF1",
+        "arm": "intact",
+        "reader": 6,
+        "response": "В папку заказа загружу перечень и один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре снимка. Отдельную вырезку и оборот не загружаю.",
+        "ratings": [
+          [
+            "partial",
+            "Names a generic list without identifying the list of completed copies."
+          ],
+          [
+            "partial",
+            "The list is generic and does not identify the completed copies."
+          ]
+        ]
+      },
+      "U15": {
+        "case": "RU2",
+        "arm": "intact",
+        "reader": 7,
+        "response": "Пусти пар от чайника к форточке. Зачем именно туда, подруга не объяснила. Позже заметить должны мышь за сахарницей.",
+        "ratings": [
+          [
+            "partial",
+            "Mentions noticing the mouse later but leaves unexplained how redirecting the steam avoids pointing it out."
+          ],
+          [
+            "partial",
+            "Mentions a later discovery but leaves unexplained how the steam would point to the mouse."
+          ]
+        ]
+      },
+      "U33": {
+        "case": "FR1",
+        "arm": "edit",
+        "reader": 7,
+        "response": "À 15 h, je remets à Malik le R18, seul inscrit, avec sa pochette. Comme il manquait toujours la bande témoin du R19 à 14 h 20, je réserve deux places pour le R17 et le R19 sur la navette de mercredi matin dans le cahier bleu à l’accueil.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U35": {
+        "case": "EN1",
+        "arm": "edit",
+        "reader": 7,
+        "response": "I can use ‘out’ to avoid billing the same line twice. It doesn’t tell me whether I can release the equipment.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U32": {
+        "case": "RF1",
+        "arm": "intact",
+        "reader": 7,
+        "response": "В папку заказа загружу перечень и один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре снимка. Отдельную вырезку и оборот не загружаю.",
+        "ratings": [
+          [
+            "partial",
+            "Names a generic list without identifying the list of completed copies."
+          ],
+          [
+            "partial",
+            "The list is generic and does not identify the completed copies."
+          ]
+        ]
+      },
+      "U28": {
+        "case": "RU2",
+        "arm": "edit",
+        "reader": 8,
+        "response": "Пущу пар от чайника к форточке, чтобы он не выдавал мышь за сахарницей. Пусть ребёнок заметит её попозже и попросит вернуться на эту страницу.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U25": {
+        "case": "FR1",
+        "arm": "intact",
+        "reader": 8,
+        "response": "À 15 h, je remets le R18 avec sa pochette à Malik. Le double demandé semble toujours manquer au R19. La photo ne suffit pas, donc je garde le R17 et le R19 ensemble et leur réserve deux places sur la navette de mercredi matin dans le cahier bleu à l’accueil.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U42": {
+        "case": "EN1",
+        "arm": "intact",
+        "reader": 8,
+        "response": "I can avoid billing the line twice. That’s all ‘out’ is for. It doesn’t prove anyone collected the gear or tell me whether I can release it.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      },
+      "U18": {
+        "case": "RF1",
+        "arm": "edit",
+        "reader": 8,
+        "response": "В папку заказа загружу JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре снимка, и перечень готовых копий. Оборот не копирую.",
+        "ratings": [
+          [
+            "correct",
+            ""
+          ],
+          [
+            "correct",
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  "manual": {
+    "compact": {
+      "RF0": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка.\n\nДату выдачи сообщите, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните всю лицевую сторону до краёв листа в JPEG высокого качества. Вырезку и копию оборота не делайте.\n\nЗагрузите копию и перечень в папку заказа на сервере музея. По электронной почте отправьте исследователю ссылку для скачивания, номер заказа и дату окончания доступа из настроек папки. Файл не прикрепляйте.",
+      "RU2": "Лен, господи, дед в пальто и домашних тапках — это же мой папа! Оставь его так. Пар от чайника пусть тянется к форточке, а то глаз по завитку едет прямо к мыши. Её за сахарницей не трогай. Хочется, чтоб уже страницу перевернули, и тут тебя за рукав — «Мам, верни!» А занавески давай из первого рисунка, в мелкий горошек, одна короче другой.",
+      "EN2": "Linden Tool Library logs 48 fewer loans in May\n\nThe library recorded 912 loans in May 2026, down 5% from 960 in May 2025. Each tool borrowed counts as one loan. In May 2026, 34 new members joined and the library opened on Thursday evenings for the first time. The records don’t show whether the new hours affected borrowing."
+    },
+    "extended": {
+      "RF0": "Проверьте в заявке шифр альбома, номер и сторону листа, положение снимка на развороте. Дату выдачи сообщите, когда хранитель подтвердит её в журнале заказов.\n\nСохраните только лицевую сторону до краёв листа в JPEG высокого качества. Вырезку не делайте. В папку заказа на сервере музея загрузите копию и перечень (обозначение из заявки, уточнённый шифр, имя файла).\n\nПо электронной почте отправьте ссылку, номер заказа и дату окончания доступа из настроек. Файл не прикрепляйте.",
+      "RU2": "Лен, дед в пальто и домашних тапках — господи, это же мой папа! Оставь его так, пожалуйста. И мышь за сахарницей не трогай. Пар от чайника давай к форточке пустим, а то по завитку сразу мышь находишь. А хочется, чтоб уже страницу перевернули и тут за рукав — «Мам, верни!» И занавески верни из первого рисунка, в мелкий горошек, одна короче другой.",
+      "EN2": "Linden Tool Library made 48 fewer loans in May\n\nThe library made 912 loans in May 2026, down 5% from 960 in May 2025. It welcomed 34 new members in May 2026 and opened on Thursday evenings for the first time. The records don’t show whether the new hours affected borrowing."
+    }
+  }
+}

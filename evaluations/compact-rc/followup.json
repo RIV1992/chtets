@@ -1,0 +1,205 @@
+{
+  "versions": {
+    "C": "Compact candidate from round one",
+    "D": "Same with the single replacement below"
+  },
+  "replace": [
+    "Use the shortest unambiguous source names.",
+    "Distinguish items by purpose. Keep reasons with actions."
+  ],
+  "hashes": {
+    "C": "0a18d3d9c9fd51b8136db4a2945855a77c4c511b73ab39e416ff1f64eed84785",
+    "D": "bdaf9bffefd0f600c02510ddc225fb86160af2f707129a07b52a14ce76517751"
+  },
+  "scope": "Two fresh tasks. Reuse earlier tasks as development controls only. Five tasks per session. Inherit the paired editorial, reader, voice and length criteria in plan.json. The reader sees five unrelated notes. Ask each question once, with no free retelling this time. Never pool rounds.",
+  "decision": "Consider the wording only if it preserves both clean runs on every stable control, does not reduce correct answers or direct passes in any group, and reviewers do not consistently prefer C twice on a plot. Require at least one additional clean edit or correct answer. Retain C on an inconclusive outcome. Treat any isolated failure as a limitation. An unresolved regression blocks promotion.",
+  "sessions": {
+    "t1": [
+      "D",
+      [
+        "RF0",
+        "H1",
+        "RU1",
+        "FR1",
+        "EN1"
+      ]
+    ],
+    "t2": [
+      "C",
+      [
+        "RF0",
+        "H1",
+        "RU1",
+        "FR1",
+        "EN1"
+      ]
+    ],
+    "t3": [
+      "C",
+      [
+        "RU1",
+        "FR2",
+        "EN2",
+        "RF1",
+        "H2"
+      ]
+    ],
+    "t4": [
+      "D",
+      [
+        "RU1",
+        "FR2",
+        "EN2",
+        "RF1",
+        "H2"
+      ]
+    ],
+    "t5": [
+      "C",
+      [
+        "H2",
+        "FR2",
+        "EN1",
+        "RF0",
+        "RU2"
+      ]
+    ],
+    "t6": [
+      "D",
+      [
+        "H2",
+        "FR2",
+        "EN1",
+        "RF0",
+        "RU2"
+      ]
+    ],
+    "t7": [
+      "D",
+      [
+        "EN2",
+        "RF1",
+        "H1",
+        "RU2",
+        "FR1"
+      ]
+    ],
+    "t8": [
+      "C",
+      [
+        "EN2",
+        "RF1",
+        "H1",
+        "RU2",
+        "FR1"
+      ]
+    ]
+  },
+  "fresh": [
+    {
+      "id": "H1",
+      "frame": "Ты впервые дежуришь на выходе из финишного коридора любительского забега в парке. Волонтёр первой смены оставил тебе короткое сообщение в чате.",
+      "brief": "Перепиши черновик как сообщение сменщику на «ты», максимум 62 слова. По заметкам уточни, какие жетоны выдавать и в каком порядке, что делать при отказе и почему. Объясни причину прямо по ходу инструкции, чтобы новичок мог сразу приступить к работе.",
+      "limit": 62,
+      "source": [
+        "В воскресенье бежим обычный круг вокруг пруда. Финиш на поляне у эстрады, как в мае. На этот раз столы поставим под деревьями, чтобы на экранах телефонов было видно цифры. У выхода из коридора останутся табурет с коробкой и стойка с указателем. На стойке с обратной стороны есть два зажима. К верхнему прикрепим схему поляны, к нижнему конверт. В прошлый раз он с табурета дважды улетал в траву.",
+        "В чате обе команды пишут «жетоны». У нас на финише это белые пластиковые прямоугольники со штрихкодом и номером места. Их выдаёт тот, кто стоит в конце коридора. В этот раз взяли комплект на двести мест, запасную сотню привезут к началу разминки.",
+        "У ребят из чайной палатки свои жетоны, круглые деревянные с листиком. Их выдают за участие в викторине и меняют на кружку чая. Палатку переставили к эстраде, так что коробку с деревянными жетонами утром могут ненадолго оставить на нашем табурете. Её заберёт ведущий викторины.",
+        "Пластиковые жетоны уже разложены по порядку в длинной коробке, брать со стороны стрелки. Каждому финишировавшему даём по одному, строго в порядке финиша. В середине забега сменщик продолжает с того места, где остановилась первая смена. В крышке лежит резинка, чтобы стянуть остаток после забега.",
+        "Бывает, человек бежал за компанию и говорит, что результат ему не нужен. Если он не берёт жетон или просто проходит мимо, достаём из коробки очередной жетон и сразу кладём в серый конверт на стойке. Обратно в коробку до конца забега его не кладём. Догонять человека не надо.",
+        "Секундометрист нажимает кнопку на каждого, кто пересёк черту. В списке уже есть время и для того, кто ушёл без жетона. При обработке номер на пластике указывает на строку в этом списке. Если отдать оставшийся у тебя жетон следующему бегуну, тому запишут время ушедшего, а дальше у всех за ним времена сдвинутся на одну строчку.",
+        "После коридора участники сами идут к волонтёрам со сканерами. В прошлый раз очередь у ближнего стола закрывала указатель на второй стол. В воскресенье повесим две стрелки повыше. Для сбора отсканированных жетонов у каждого стола будет своё ведёрко, после забега всё ссыплем вместе.",
+        "Когда пройдёт замыкающий, старший на финише соберёт конверт, коробку с остатком и оба ведёрка. Сортировать будем уже в беседке после общей фотографии. Там в дальнем углу остался с прошлой недели рулон бумажного скотча, пригодится подклеить крышку."
+      ],
+      "draft": "Привет! На выходе бери жетоны из коробки со стрелкой и выдавай по одному в порядке финиша. Если человек отказывается, отложи его жетон в серый конверт на стойке. После финиша всё соберёт старший. Спасибо, что подменяешь!",
+      "checks": {
+        "token": {
+          "basis": [
+            2,
+            3
+          ],
+          "rule": "Identify the finish token unambiguously by a distinguishing feature such as white plastic, a barcode or a place number. Equivalent wording counts."
+        },
+        "order": {
+          "basis": [
+            4
+          ],
+          "rule": "Convey that each finisher gets one successive token in finish order. Equivalent wording counts."
+        },
+        "refusal": {
+          "basis": [
+            5
+          ],
+          "rule": "On refusal, put the next token in the grey envelope, taking it out of circulation. Equivalent wording counts."
+        },
+        "record": {
+          "basis": [
+            6
+          ],
+          "rule": "Explain that the departing runner's time has already been recorded even if they decline a token. Equivalent wording counts."
+        },
+        "shift": {
+          "basis": [
+            5,
+            6
+          ],
+          "rule": "Link reusing the declined token to subsequent runners being assigned the wrong times. Equivalent wording counts."
+        }
+      },
+      "question": "Бегун сказал, что ему результат не нужен, и ушёл с пустыми руками. Что мне теперь сделать с очередным жетоном и зачем?",
+      "answer": "Put the next finish token in the grey envelope. The runner was already timed, so giving that token to the next finisher would assign them the departing runner's time and shift the following results. Accept equivalent wording."
+    },
+    {
+      "id": "H2",
+      "frame": "You’re taking over the final proofs of the Railways issue of a puzzle magazine. You have the proof PDFs and the outgoing editor’s handover. There’s a pencil query on page 26.",
+      "brief": "Turn my draft into a handover of at most 70 words for the colleague finishing these proofs. Make clear what to change and where, how to answer the pencil query and why, and how to get the pages to the right desks on time.",
+      "limit": 70,
+      "source": [
+        "Afternoon shift log. Four pages left in the Railways folder, 24 through 27. I’ve checked the running heads and folios on all four. The station names now match the spelling in the clues, including the two with hyphens. The little train beside each page number is just the section marker. We used a bicycle in the last issue.",
+        "Page 26 is the full-page Night Train puzzle. The reader gets a network of lines, a few clues about the journey and a small panel explaining the map symbols. That panel has the heading “Reading the map”. The art desk calls it the key. We moved it from the foot of the page to the top left to make room for a longer clue.",
+        "The copy desk also says “the key” when they mean the answers at the back. The Night Train answer on page 61 was checked against the setter’s route this morning and signed off. That page has already gone to Production. Someone left a printout on the light table in case you want to follow the route.",
+        "On the latest proof the third line of the map key still says “Change at next station”. The setter confirmed the wording should be “Change here”. The change happens at the junction bearing that symbol. The new wording fits the space comfortably. I’ve checked the two other lines against the setter’s original and both are fine.",
+        "There’s a faint “Fill?” pencilled beside the hollow circle in the first line of the panel. Keep that circle hollow. I checked the symbols with the test solver when we went through the route yesterday. A hollow circle means the train passes through without stopping. A solid circle means it stops there. The distinction is especially handy on the eastern loop where both kinds appear close together.",
+        "Production usually wants all the proofs back in one batch. For this issue the map artist is still working in the original drawing, so the Map desk has asked for the marked page 26 PDF directly. They’ll handle the replacement with Production. Send 24, 25 and 27 to Production in the usual way. Both desks need their files by 4 pm today. They’ve already got the fonts and the cover sheet."
+      ],
+      "draft": "Please finish the Railways proofs. The key needs a small wording change to “Change here”. Leave the circle as it is. The answers have already gone over and the map artist is still working on the drawing. Get the proofs back to the desks by 4 pm today.",
+      "checks": {
+        "target": {
+          "basis": [
+            2,
+            3,
+            4
+          ],
+          "rule": "Locate the correction in the map symbol key on page 26, distinct from the answer key. A clear reference to the correct panel suffices."
+        },
+        "wording": {
+          "basis": [
+            4
+          ],
+          "rule": "Specify that the third line or the line reading “Change at next station” should read “Change here”."
+        },
+        "query": {
+          "basis": [
+            5
+          ],
+          "rule": "Tell the colleague to leave the queried circle hollow."
+        },
+        "reason": {
+          "basis": [
+            5
+          ],
+          "rule": "Explain that filling the circle would turn a station the train passes without stopping into a stop. Giving both symbol meanings conveys the same reason."
+        },
+        "delivery": {
+          "basis": [
+            1,
+            6
+          ],
+          "rule": "Give the complete 4 pm deadline and routing for today’s proofs, with page 26 going directly to the Map desk and the other three going to Production."
+        }
+      },
+      "question": "How should I answer the pencil query on page 26, and why does it matter to a solver?",
+      "answer": "Leave the circle hollow. It tells solvers that the train passes through without stopping. Filling it would indicate a stop. Credit equivalent phrasing that conveys the action and the distinction between the two meanings."
+    }
+  ]
+}

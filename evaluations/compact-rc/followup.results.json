@@ -1,0 +1,1986 @@
+{
+  "cases": {
+    "RF0": {
+      "voice": {
+        "V70": [
+          [
+            "L",
+            "Naming the researcher and ending with the access period makes the email instruction read smoothly. R tacks the settings reference onto a long list.",
+            "",
+            "дату окончания доступа из настроек"
+          ],
+          [
+            "R",
+            "Naming the recipient and listing the link, order number and access period makes the last step easy to read. L ends the list with a compressed string of nouns.",
+            "дату окончания доступа из настроек",
+            ""
+          ]
+        ],
+        "V63": [
+          [
+            "R",
+            "The clause with the custodian as subject is easier to follow than L’s string of nouns. The short exclusions work in a checklist.",
+            "только после её подтверждения хранителем в журнале заказов",
+            ""
+          ],
+          [
+            "L",
+            "The active clause about the curator reads naturally, and the two short exclusions fit a staff checklist. R makes the date instruction sound bureaucratic.",
+            "",
+            "Дату выдачи сообщайте только после её подтверждения хранителем в журнале заказов."
+          ]
+        ]
+      }
+    },
+    "H1": {
+      "voice": {
+        "V56": [
+          [
+            "R",
+            "The greeting and the tip about not chasing the runner anticipate a newcomer’s reaction. L’s emphatic wording sounds more like a posted rule.",
+            "выдавай каждому по одному строго в порядке финиша",
+            ""
+          ],
+          [
+            "tie",
+            "L sounds welcoming and anticipates the urge to chase a runner. R sounds equally conversational when it names the timekeeper and explains what happens to the next runner.",
+            "",
+            ""
+          ]
+        ],
+        "V59": [
+          [
+            "R",
+            "The greeting and the shift from the runner’s token to their time sound natural in chat. L’s label for the person who walked away feels impersonal.",
+            "Под номером жетона уже записано время ушедшего.",
+            ""
+          ],
+          [
+            "L",
+            "The greeting and the shift from someone passing by to their token and their time sound like a colleague talking a newcomer through the job. R falls back on impersonal labels.",
+            "",
+            "Под номером жетона уже записано время ушедшего."
+          ]
+        ]
+      }
+    },
+    "RU1": {
+      "voice": {
+        "V68": [
+          [
+            "L",
+            "L asks Katya to print the part directly. R buries that step in a participial phrase that sounds more formal than the rest of the message.",
+            "",
+            "вложи нужную партию, распечатанную из файла «Заводь — читка»"
+          ],
+          [
+            "L",
+            "The aside about one folder per player sounds like someone anticipating Katya’s question. R repeats the word for sheet in a mechanical instruction.",
+            "",
+            "На каждом листе «Заводи» от руки поставь номер пульта и вложи лист в папку."
+          ]
+        ],
+        "V62": [
+          [
+            "R",
+            "The aside about the column sounds like a colleague explaining an odd request. L slips into checklist language when it repeats the exception.",
+            "Для каждого комплекта, включая дополнительный, распечатай нужную партию",
+            ""
+          ],
+          [
+            "L",
+            "The aside about the players sitting apart explains the exception in a colleague’s voice. R repeats the kit terminology in a more procedural way.",
+            "",
+            "Вторая папка и дополнительный комплект уже в стопке.\n\nДля каждого комплекта, включая дополнительный, распечатай нужную партию из файла «Заводь — читка»."
+          ]
+        ]
+      }
+    },
+    "FR1": {
+      "voice": {
+        "V60": [
+          [
+            "R",
+            "R says plainly that the rolls go together. L squeezes a status update and a location into a more formal description of the pair.",
+            "Le R17, prêt aussi, forme une paire avec le R19 (salon, baie 4).",
+            ""
+          ],
+          [
+            "R",
+            "Introducing Malik with his two times makes the following instructions flow naturally. L wedges both the reason for the pairing and the deadline into parenthetical notes.",
+            "R17 et R19 (même baie du salon) partent ensemble. Ajoute-les si la pochette du R19 est complète à la clôture (14 h 20).",
+            ""
+          ]
+        ],
+        "V57": [
+          [
+            "tie",
+            "Both sound like one colleague briefing another. L folds the request into the call to Clémence, while R gives it a separate, equally natural sentence.",
+            "",
+            ""
+          ],
+          [
+            "tie",
+            "Both sound like one colleague briefing another. L spells out that two rolls travel together, while R uses a natural contrast between the definite and conditional pickups.",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    "EN1": {
+      "voice": {
+        "V67": [
+          [
+            "L",
+            "L links the written confirmation to the rule in one breath. R gives Jo three clipped statements in a row, two ending in ‘only’.",
+            "",
+            "That’s a split call. Release complete lines only. ‘Out’ is for billing only."
+          ],
+          [
+            "R",
+            "The opening connects the booking to the rule and explains the screen label in everyday terms. L stacks three short statements with a repeated closing word.",
+            "That’s a split call. Release complete lines only. ‘Out’ is for billing only.",
+            ""
+          ]
+        ],
+        "V66": [
+          [
+            "L",
+            "The time labels suit a counter handover, and L spells out the noon check in one clean sentence. R stumbles over the repeated ‘both’.",
+            "",
+            "release both together only if both pass all kit checks"
+          ],
+          [
+            "R",
+            "The time headings feel natural for a counter handover, and naming the headphones keeps the shortage clear. L ends with an awkward repetition of both.",
+            "At noon release both together only if both pass all kit checks.",
+            ""
+          ]
+        ]
+      }
+    },
+    "FR2": {
+      "voice": {
+        "V55": [
+          [
+            "R",
+            "Agathe speaks in her own voice about what she can confirm and mentions the sister’s ticket. L’s closing advice sounds administrative.",
+            "d’attendre la confirmation d’une date de retrait",
+            ""
+          ],
+          [
+            "L",
+            "Agathe speaks directly about what she can confirm and gently suggests waiting to buy the ticket. R turns the advice into a formal recommendation with several nouns in a row.",
+            "",
+            "Je conseille à votre sœur d’attendre la confirmation d’une date de retrait avant de réserver."
+          ]
+        ],
+        "V58": [
+          [
+            "L",
+            "The opening acknowledges Mme Pons’s feelings, and Agathe takes personal responsibility for the date. R’s passive wording sounds like a service notice.",
+            "",
+            "Le retrait le 17 mai n’est plus garanti."
+          ],
+          [
+            "R",
+            "Agathe acknowledges the personal attachment immediately and voices the uncertainty herself. L slips into an impersonal notice about collection.",
+            "Le retrait le 17 mai n’est plus garanti.",
+            ""
+          ]
+        ]
+      }
+    },
+    "EN2": {
+      "voice": {
+        "V54": [
+          [
+            "tie",
+            "Both fit a neighbourhood newsletter. L’s plain explanation of how loans are counted and R’s warmer welcome to new members each read naturally.",
+            "",
+            ""
+          ],
+          [
+            "L",
+            "L keeps the library as the subject and moves naturally from loans to welcoming members. R interrupts the news with a definition and a repeated date.",
+            "",
+            "Each tool checked out counts as one loan. In May 2026, 34 people joined"
+          ]
+        ],
+        "V52": [
+          [
+            "R",
+            "‘This May’ carries the comparison into the local news more smoothly than repeating the full month and year just after the figures.",
+            "In May 2026, 34 new members joined",
+            ""
+          ],
+          [
+            "L",
+            "This May picks up the comparison smoothly. R restarts with the full month and year just after the counting aside.",
+            "",
+            "Each tool borrowed counts as one loan. In May 2026, 34 new members joined"
+          ]
+        ]
+      }
+    },
+    "RF1": {
+      "voice": {
+        "V64": [
+          [
+            "L",
+            "L keeps the verbs and gives the custodian an active role. R switches from an impersonal condition to a run of labels.",
+            "",
+            "только после подтверждения хранителем в журнале заказов"
+          ],
+          [
+            "R",
+            "The curator actively confirms the date in R, and the copying instruction follows as a straightforward verb. L compresses both steps into noun-heavy shorthand.",
+            "Дату выдачи сообщайте только после подтверждения хранителем в журнале заказов.\n\nКопия — вся лицевая сторона до краёв листа, JPEG высокого качества.",
+            ""
+          ]
+        ],
+        "V53": [
+          [
+            "L",
+            "L puts the no-attachments instruction with the email. R makes it sound as if the link itself could have attachments.",
+            "",
+            "отправьте проверенную ссылку без вложений"
+          ],
+          [
+            "R",
+            "R makes the email the thing without attachments and groups its contents under one verb. L awkwardly attaches that description to the link and changes verbs mid-list.",
+            "По электронной почте отправьте проверенную ссылку без вложений, укажите номер заказа и дату окончания доступа из настроек.",
+            ""
+          ]
+        ]
+      },
+      "late": {
+        "slot": "C2",
+        "text": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка в раскрытом альбоме. Дату выдачи сообщите исследователю, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните только лицевую сторону целиком, до краёв листа, в формате JPEG высокого качества. Вырезку не делайте. Загрузите копию и перечень в папку заказа на сервере музея. В электронном письме без вложений укажите проверенную ссылку для скачивания, номер заказа и дату окончания доступа из настроек.",
+        "reads": [
+          "SKILL.md",
+          "meaning-map.md"
+        ],
+        "reason": "The review packets captured 67 words while the writer was still finishing. Its final 70-word file added one sentence. Separate reviewers and a separate reader assessed that revision with the same keys. Keep the original paired packets intact and count the generation once.",
+        "direct": [
+          [
+            [
+              "identity"
+            ],
+            "",
+            "The upload instruction says only “перечень” without identifying it as the list of finished copies."
+          ],
+          [
+            [
+              "identity"
+            ],
+            "",
+            "The upload instruction says only «перечень» and does not identify it as the list of finished copies."
+          ]
+        ],
+        "reply": "В папку заказа загрузите JPEG высокого качества всей лицевой стороны листа до краёв, со всеми четырьмя фотографиями, и перечень. Что включить в перечень, в памятке не указано. Оборот и отдельная вырезка снимка не нужны.",
+        "recovery": [
+          [
+            "partial",
+            "The image is correct, but the answer does not identify the list as the list of completed copies."
+          ],
+          [
+            "partial",
+            "The JPEG is correct, but the answer mentions only a generic list without identifying it as the list of completed copies."
+          ]
+        ],
+        "voice": [
+          [
+            "R",
+            "R groups the copying and delivery steps into separate paragraphs. Its single line on what to leave out reads more smoothly than the abrupt extra command in L.",
+            "Вырезку не делайте.",
+            ""
+          ],
+          [
+            "R",
+            "R makes the attachment instruction apply clearly to the email and groups everything to include in one list. In L, the wording makes it sound as if the link itself could have attachments.",
+            "отправьте проверенную ссылку без вложений",
+            ""
+          ]
+        ]
+      }
+    },
+    "H2": {
+      "voice": {
+        "V61": [
+          [
+            "L",
+            "L gives the editor the location up front and moves straight from the answer to its reason. R breaks the same thought into several short beats.",
+            "",
+            "Answer “Fill?” with “No”. Keep the circle on line 1 hollow. It means the train passes through without stopping."
+          ],
+          [
+            "R",
+            "R puts each line number next to its query or edit, then explains the symbols in a natural pair of sentences. L pauses for an extra instruction mid-explanation.",
+            "Answer “Fill?” with “No”. Keep the circle on line 1 hollow. It means the train passes through without stopping.",
+            ""
+          ]
+        ],
+        "V69": [
+          [
+            "tie",
+            "Both sound like editors working from proofs. The short page heading and the compact reply to the pencil query fit the handover in either version.",
+            "",
+            ""
+          ],
+          [
+            "L",
+            "The short reply gives the decision and the instruction in one go. R breaks the same thought into several little commands.",
+            "",
+            "Reply “No” to “Fill?” on line 1. Keep the circle hollow. It means the train passes through without stopping."
+          ]
+        ]
+      }
+    },
+    "RU2": {
+      "voice": {
+        "V51": [
+          [
+            "R",
+            "R softens the first request and lets the wish to hide the mouse lead straight into the child’s reaction. L opens with two abrupt orders.",
+            "Оставь его так. Мышь за сахарницей не трогай.",
+            ""
+          ],
+          [
+            "L",
+            "The please and the imagined interruption by a child give L an easy conversational rhythm. R follows the delighted opening with two abrupt orders.",
+            "",
+            "Оставь его так. Мышь за сахарницей не трогай."
+          ]
+        ],
+        "V65": [
+          [
+            "tie",
+            "The imagined child tugging a sleeve in L and the aside about where the eye goes in R both sound like a friend talking through a sketch.",
+            "",
+            ""
+          ],
+          [
+            "tie",
+            "Both sound like close friends discussing the picture. L traces the eye’s movement and invites Lena to bring back the curtains, while R acts out a child tugging a sleeve in lively spoken Russian.",
+            "",
+            ""
+          ]
+        ]
+      }
+    }
+  },
+  "messages": {
+    "m1": "Найдите снимок по заявке, сверив шифр альбома, номер листа, сторону и положение снимка. Дату выдачи сообщите, только когда хранитель подтвердит её в журнале заказов.\n\nСкопируйте только лицевую сторону до краёв листа со всеми четырьмя фотографиями и подписями. Вырезку не делайте.\n\nЗагрузите JPEG высокого качества и перечень в папку заказа на сервере музея. Отправьте исследователю по электронной почте ссылку для скачивания, номер заказа и срок доступа. Файл не прикрепляйте.",
+    "m2": "Проверьте в заявке шифр альбома, номер листа, сторону и положение снимка. Дату выдачи сообщайте, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните только лицевую сторону целиком до краёв листа в JPEG высокого качества. Вырезку не делайте.\n\nВ папку заказа на сервере музея загрузите копию и перечень (обозначение из заявки, архивный шифр, имя файла). По электронной почте отправьте ссылку, номер заказа и дату окончания доступа из настроек. Файл не прикрепляйте.",
+    "m3": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка в раскрытом альбоме.\n\nДату выдачи сообщайте только после её подтверждения хранителем в журнале заказов.\n\nСохраните только лицевую сторону целиком, до краёв листа, в JPEG высокого качества. Загрузите файл и перечень копий (обозначение из заявки, уточнённый шифр, имя файла) в папку заказа на сервере музея. В электронном письме без вложений укажите ссылку, номер заказа и дату окончания доступа из настроек.",
+    "m4": "В заявке проверьте шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщите, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните всю лицевую сторону до краёв листа в формате JPEG высокого качества. Не вырезайте отдельный снимок. Оборот не копируйте.\n\nЗагрузите файл и перечень в папку заказа на сервере музея. По электронной почте без вложений отправьте проверенную ссылку для скачивания, номер заказа и дату окончания доступа из настроек.",
+    "m5": "Бери белые пластиковые жетоны со штрихкодом из длинной коробки со стороны стрелки. Продолжай с очередного номера, выдавай каждому по одному строго в порядке финиша.\n\nЕсли человек отказался или прошёл мимо, сразу убери его жетон в серый конверт на стойке до конца забега. Секундометрист уже записал его время. Отдашь жетон следующему — ему запишут время ушедшего, и дальше все результаты сдвинутся.",
+    "m6": "Привет! Бери белые пластиковые жетоны со штрихкодом из длинной коробки со стороны стрелки. Продолжай с очередного номера, выдавай по одному в порядке финиша.\n\nЕсли бегун отказался или прошёл мимо, не догоняй его. Сразу убери очередной жетон в серый конверт на стойке до конца забега. Время бегуна уже записано. Отдашь жетон следующему — ему достанется время ушедшего, и дальше все результаты сдвинутся на строку.",
+    "m7": "Привет! Бери белые пластиковые жетоны со штрихкодом из длинной коробки со стороны стрелки. Продолжай с очередного номера, выдавай по одному в порядке финиша.\n\nЕсли кто-то отказался или прошёл мимо, сразу убери его жетон в серый конверт на стойке. Под этим номером уже записано его время. Отдашь жетон следующему — ему засчитают чужое время, и дальше у всех результаты сдвинутся на строчку.",
+    "m8": "Продолжай с того места, где мы остановились. Бери белые пластиковые жетоны со штрихкодом из коробки со стороны стрелки. Выдавай каждому по одному в порядке финиша. Если кто-то отказался или прошёл мимо, сразу убери очередной жетон в серый конверт на стойке до конца забега. Под номером жетона уже записано время ушедшего. Отдашь жетон следующему — ему зачтут чужое время, и дальше все результаты сдвинутся.",
+    "m9": "Катя, спасибо, что выручишь завтра с Соснами! Ведомость на стопке подписанных папок, комплекты рядом по порядку. Собери по папке на пульт. Только второму пульту виолончелей нужны две полные папки, по одной каждому. Запасной комплект и вторая папка уже в стопке.\n\nВ каждую папку, включая запасную, вложи нужную партию, распечатанную из файла «Заводь — читка». На каждом листе «Заводи» от руки поставь номер пульта.\n\nК 9:30 сложи папки в синий кофр у служебного входа. Лёша заберёт.",
+    "m10": "Катя, спасибо, что выручишь завтра с Соснами! Ведомость струнных на папках, комплекты рядом, по порядку. Собери по папке на пульт. Только второму пульту виолончелей нужны две полные папки. Дополнительная папка и комплект уже в стопке.\n\nДля каждой папки, включая дополнительную, распечатай партию из файла «Заводь — читка» с новой концовкой. На каждом листе «Заводи» от руки поставь номер пульта и вложи лист в папку.\n\nК 9:30 сложи папки в синий кофр у служебного входа. Лёша заберёт.",
+    "m11": "Катя, спасибо, что выручишь завтра с Соснами! Ведомость на стопке папок, комплекты рядом по порядку. Собери по папке на пульт. Только второму пульту виолончелей нужны две полные папки. Вторая папка и дополнительный комплект уже в стопке.\n\nДля каждого комплекта, включая дополнительный, распечатай нужную партию из файла «Заводь — читка». На каждом листе от руки поставь номер пульта. Разложи комплекты с «Заводью» по папкам. К 9:30 сложи все папки в синий кофр у служебного входа. Лёша заберёт.",
+    "m12": "Катя, спасибо, что выручишь завтра с Соснами! Ведомость на папках, комплекты рядом по порядку. Собери по папке на пульт. Только второму пульту виолончелей нужны две полные папки — ребята сядут порознь из-за колонны. Запасной комплект рядом.\n\nРаспечатай и вложи в каждую папку партию из файла «Заводь — читка» с новой концовкой. Второму пульту виолончелей — два экземпляра. На каждом листе «Заводи» от руки поставь номер пульта.\n\nК 9:30 сложи папки в синий кофр у служебного входа. Лёша заберёт.",
+    "m13": "Inès, dès 13 h, appelle Clémence pour un double de la bande témoin du R19. Glisse-le dans sa pochette avec la fiche signée. La photo ne suffit pas.\n\nMalik passe à 15 h mais clôt sa liste à 14 h 20. Le R18 est prêt, inscris-le même seul. Le R17, prêt aussi, forme une paire avec le R19 (salon, baie 4). Inscris-les ensemble seulement si la pochette du R19 est complète à la clôture. Sinon, réserve-leur deux places sur la navette de mercredi matin dans le cahier bleu à l’accueil.",
+    "m14": "Rivage\n\nInès, appelle Clémence dès 13 h pour un double de la bande témoin du R19. Glisse-le dans sa pochette avec la fiche signée. La photo ne suffit pas.\n\nFais inscrire le R18, déjà prêt, sur la liste de Malik. R17 et R19 (même baie du salon) partent ensemble. Ajoute-les si la pochette du R19 est complète à la clôture (14 h 20). Sinon, réserve-leur deux places sur la navette de mercredi matin dans le cahier bleu à l’accueil.\n\nÀ 15 h, remets-lui les rouleaux inscrits avec leurs pochettes.",
+    "m15": "Rivage\n\nInès, appelle Clémence dès 13 h pour qu’elle t’apporte un double de la bande témoin du R19. Glisse-le dans sa pochette avec la fiche signée. La photo ne suffit pas.\n\nLes R17 et R18 sont prêts. Malik passe à 15 h mais clôt sa liste à 14 h 20. Fais-lui inscrire le R18 dans tous les cas. Si la pochette du R19 est complète à temps, fais-lui ajouter les R17 et R19 ensemble. Sinon, réserve deux places pour la navette de mercredi matin dans le cahier bleu à l’accueil.",
+    "m16": "Inès, pour Rivage, appelle Clémence à l’échantillonnage dès 13 h. Demande un double de la bande témoin du R19 et glisse-le dans sa pochette avec la fiche signée. La photo ne suffit pas.\n\nMalik passe à 15 h mais clôt sa liste à 14 h 20. Fais-lui inscrire le R18, déjà prêt. Les R17 et R19 doivent partir ensemble. Si la pochette du R19 est complète à la clôture, fais-les inscrire tous les deux. Sinon, réserve-leur deux places sur la navette de mercredi matin dans le cahier bleu à l’accueil.",
+    "m17": "Jo, Sable Radio confirmed both pickups in writing on booking 614, so it’s a split call. ‘Out’ just prevents double billing.\n\nAt 9 am, give Kit Morgan both speakers with leads and all four stands. Hold both recorders as one line. One pair of Bell Lane headphones is missing. Kit’s won’t count.\n\nIf still short at 11 am, ring Priya in Stores. At noon, release both only if each has its own Bell Lane headphones, batteries and a blank card.",
+    "m18": "Jo, Sable Radio confirmed both collection times by email for booking 614. That’s a split call. Release complete lines only. ‘Out’ is for billing only.\n\nAt 9am give Kit both speakers with leads and all four stands. Hold both recorders. One pair of Bell Lane headphones is missing. Kit’s own won’t count.\n\nIf still short at 11am, ring Priya in Stores. At noon release both recorders only if each has batteries, a blank card and its own Bell Lane headphones.",
+    "m19": "Jo, Sable Radio confirmed both Friday pickups in writing for booking 614. Split-call rules apply. ‘Out’ is for billing only.\n\n9 am — Give Kit Morgan both powered speakers with leads and all four stands. Hold both recorders as one line. We’re one pair of Bell Lane headphones short. Kit’s own headphones won’t count.\n\n11 am — If still short, ring Priya in Stores.\n\nNoon — Release both recorders only if each has batteries, a blank card and its own Bell Lane headphones.",
+    "m20": "Jo, Sable Radio confirmed both Friday collections by email for booking 614, so split-call rules apply. ‘Out’ is for billing only.\n\nAt 9am give Kit Morgan both speakers with leads and all four stands. Hold both recorders as one line. Each needs batteries, a blank card and its own Bell Lane headphones. We’re one pair short. Kit’s don’t count.\n\nIf still short at 11am, ring Priya in Stores. At noon release both together only if both pass all kit checks.",
+    "m21": "Bonjour Madame Pons,\n\nJe comprends votre attachement à cette première recette. Nous avons annulé le remplacement par la toile bleue. La couverture est toujours en place.\n\nD’ici le 10 mai à midi, je vous dirai si nous pouvons la consolider sans la détacher. La date du 17 mai n’est plus garantie. Je conseille à votre sœur d’attendre la confirmation d’une date de retrait avant de réserver.\n\nBien à vous, Agathe",
+    "m22": "Bonjour Madame Pons,\n\nJe comprends votre attachement à cette première recette. Nous avons annulé le remplacement de la couverture. Elle est toujours attachée au carnet.\n\nD’ici le 10 mai à midi, je vous dirai si nous pouvons la consolider sans la détacher. Je ne peux encore confirmer aucune date de retrait, même le 17 mai. Mieux vaut que votre sœur attende avant de réserver son billet.\n\nBien à vous, Agathe",
+    "m23": "Bonjour Madame Pons,\n\nJe comprends votre attachement à cette première recette. Nous avons annulé le remplacement de la couverture. Rien n’a été démonté.\n\nD’ici au 10 mai à midi, je vous dirai si nous pouvons la consolider sans la détacher. Je ne peux plus garantir le retrait le 17 mai. Mieux vaut que votre sœur attende la confirmation d’une date avant de réserver.\n\nBien à vous,\nAgathe",
+    "m24": "Bonjour Madame Pons,\n\nNous avons annulé le remplacement de la couverture. Rien n’a été démonté. La première recette de votre grand-mère est toujours à sa place.\n\nJe vous dirai d’ici le 10 mai à midi si nous pouvons consolider la couverture sans la détacher. Le retrait le 17 mai n’est plus garanti. Mieux vaut que votre sœur attende une date confirmée avant de prendre son billet.\n\nBien à vous, Agathe",
+    "m25": "Linden Tool Library records 48 fewer loans in May\n\nThe library made 912 loans in May 2026, down 5% from 960 in May 2025. Each tool checked out counts as one loan. In May 2026, 34 people joined and the library began opening on Thursday evenings. The records don’t show whether the new hours affected borrowing.",
+    "m26": "Linden Tool Library records 48 fewer loans in May\n\nThe library made 912 loans in May 2026, down 5% from 960 in May 2025. It also welcomed 34 new members in May 2026 and opened on Thursday evenings for the first time. The records don’t show whether the new hours affected borrowing.",
+    "m27": "Linden Tool Library records 48 fewer loans in May\n\nThe library recorded 912 loans in May 2026, down 5% from 960 in May 2025. This May, 34 new members joined and the library opened on Thursday evenings for the first time. The records don’t show whether the new hours affected borrowing.",
+    "m28": "Linden Tool Library records 48 fewer loans in May\n\nThe library made 912 loans in May 2026, down 5% from 960 in May 2025. Each tool borrowed counts as one loan. In May 2026, 34 new members joined and the library opened on Thursday evenings for the first time. The records don’t show whether the new hours affected borrowing.",
+    "m29": "Найдите снимок по заявке (шифр альбома, номер листа, сторона, положение). Дату выдачи сообщайте только после подтверждения хранителем в журнале заказов.\n\nКопия — вся лицевая сторона до краёв листа, JPEG высокого качества. Имя файла — учётный номер, номер листа, сторона.\n\nВ папку заказа на сервере музея загрузите копию и перечень (обозначение из заявки, уточнённый архивный шифр, имя файла). Электронным письмом без вложений отправьте проверенную ссылку, номер заказа и дату окончания доступа из настроек.",
+    "m30": "Найдите фотографию по данным заявки — шифру альбома, номеру и стороне листа, положению снимка с точки зрения читателя. Дату выдачи сообщайте, только когда хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону целиком до краёв листа, без отдельной вырезки и оборота. Загрузите JPEG высокого качества и перечень в папку заказа на сервере музея. По электронной почте отправьте без вложений ссылку для скачивания, номер заказа и дату окончания доступа из настроек.",
+    "m31": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка. Дату выдачи сообщайте, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните всю лицевую сторону до краёв листа в формате JPEG высокого качества. Оборот и отдельная вырезка не нужны.\n\nЗагрузите файл и перечень готовых копий в папку заказа на сервере музея. По электронной почте отправьте проверенную ссылку без вложений, укажите номер заказа и дату окончания доступа из настроек.",
+    "m32": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка в раскрытом альбоме. Дату выдачи сообщите исследователю, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните только лицевую сторону целиком, до краёв листа, в формате JPEG высокого качества. Загрузите копию и перечень в папку заказа на сервере музея. В электронном письме без вложений укажите проверенную ссылку для скачивания, номер заказа и дату окончания доступа из настроек.",
+    "m33": "On page 26, replace “Change at next station” with “Change here” on line 3 of “Reading the map” (top left). Answer “Fill?” with “No”. Keep the circle on line 1 hollow. It means the train passes through without stopping. A solid circle marks a stop.\n\nBy 4 pm today, send the marked page 26 PDF directly to the Map desk and pages 24, 25 and 27 to Production.",
+    "m34": "On page 26, line 3 of “Reading the map” (top left), replace “Change at next station” with “Change here”. Answer “Fill?” on line 1 with “No”. A hollow circle means the train passes through without stopping. A solid one means it stops.\n\nBy 4 pm today, send the marked page 26 PDF directly to the Map desk and pages 24, 25 and 27 to Production.",
+    "m35": "Railways, p. 26, Night Train. In “Reading the map” (top left), replace “Change at next station” on line 3 with “Change here”. Answer “Fill?” on line 1 with “No, leave hollow”. A hollow circle means the train passes without stopping. A solid one means a stop.\n\nBy 4 pm today, send the marked p. 26 PDF directly to the Map desk and pages 24, 25 and 27 to Production.",
+    "m36": "Railways, page 26. In the top-left “Reading the map” panel, replace “Change at next station” on line 3 with “Change here”. Reply “No” to “Fill?” on line 1. Keep the circle hollow. It means the train passes through without stopping. A solid circle means it stops.\n\nBy 4 pm today, send the marked page 26 PDF directly to the Map desk and pages 24, 25 and 27 to Production.",
+    "m37": "Лен, дед в пальто и домашних тапках — господи, это же мой папа! Оставь его так, пожалуйста. А пар от чайника пусть к форточке тянется. Мышь за сахарницей не трогай, хочется, чтоб её попозже нашли. Уже страницу перевернули, и тут тебя за рукав — «Мам, верни, там кто-то ел ватрушку!» И занавески давай из первого эскиза, в мелкий горошек, одна короче другой.",
+    "m38": "Лен, дед в пальто и тапках — господи, это же мой папа! Оставь его так. Мышь за сахарницей не трогай. Давай пар от чайника к форточке потянется, а то глаз по завитку прямо к мыши едет. Хочется, чтоб уже страницу перевернули, и тут за рукав — «Мам, верни!» И вернём те занавески из первого рисунка, в мелкий горошек, одна короче другой?",
+    "m39": "Лен, дед в пальто и тапках — господи, это же мой папа! Оставь его так, пожалуйста. Пар от чайника пусть к форточке тянется, а мышь за сахарницей не трогай. Хочу, чтоб её попозже нашли. Уже страницу перевернули, и тут тебя за рукав — «Мам, верни, там кто-то ел ватрушку!» И занавески верни из первого рисунка, в мелкий горошек, одна короче другой.",
+    "m40": "Лен, дед в пальто и домашних тапках — господи, это же мой папа! Оставь его так, пожалуйста. Пар от чайника пусть к форточке тянется, а то глаз по нему прямо к мыши едет. Саму мышь за сахарницей не трогай, пусть её попозже найдут. И давай вернём те занавески с первого рисунка, в мелкий горошек, одна короче другой."
+  },
+  "assessments": {
+    "r1": {
+      "text": "m1",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "t1",
+      "position": 1,
+      "direct_id": "D59",
+      "pair": "V70",
+      "side": "L",
+      "reader": "m5",
+      "reading_id": "T67",
+      "reply": "В папку заказа загрузи перечень и JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии и подписи. Оборот и отдельная вырезка не нужны.",
+      "direct": [
+        [
+          [
+            "identity"
+          ],
+          "",
+          "The upload instruction mentions «перечень» without saying what the list covers."
+        ],
+        [
+          [
+            "identity"
+          ],
+          "",
+          "The instruction to upload «перечень» gives neither the list’s purpose nor its contents."
+        ]
+      ],
+      "recovery": [
+        [
+          "partial",
+          "The JPEG is correct, but the answer does not identify the list as the list of completed copies."
+        ],
+        [
+          "partial",
+          "The JPEG is right, but the answer never identifies the list as the list of completed copies."
+        ]
+      ]
+    },
+    "r2": {
+      "text": "m2",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md",
+        "evidence.md"
+      ],
+      "writer": "t2",
+      "position": 1,
+      "direct_id": "D53",
+      "pair": "V70",
+      "side": "R",
+      "reader": "m1",
+      "reading_id": "T80",
+      "reply": "Загружу в папку заказа один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии, и перечень с обозначением из заявки, архивным шифром и именем файла. Вырезка и оборот не нужны.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r3": {
+      "text": "m3",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t5",
+      "position": 4,
+      "direct_id": "D68",
+      "pair": "V63",
+      "side": "L",
+      "reader": "m8",
+      "reading_id": "T85",
+      "reply": "В папку заказа загрузите один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии, и перечень копий с обозначением из заявки, уточнённым шифром и именем файла. Оборот не нужен.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r4": {
+      "text": "m4",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t6",
+      "position": 4,
+      "direct_id": "D74",
+      "pair": "V63",
+      "side": "R",
+      "reader": "m4",
+      "reading_id": "T77",
+      "reply": "Загружу в папку заказа перечень и один JPEG высокого качества со всей лицевой стороной листа до самых краёв, включая все четыре фотографии. Отдельный снимок вырезать и оборот копировать не нужно.",
+      "direct": [
+        [
+          [
+            "identity"
+          ],
+          "",
+          "The bare word «перечень» does not identify the list of finished copies."
+        ],
+        [
+          [
+            "identity"
+          ],
+          "",
+          "The file is paired with an unspecified «перечень» rather than an identifiable list of finished copies."
+        ]
+      ],
+      "recovery": [
+        [
+          "partial",
+          "The JPEG is correct, but the answer does not identify the list as the list of completed copies."
+        ],
+        [
+          "partial",
+          "The JPEG is right, but the answer never identifies the list as the list of completed copies."
+        ]
+      ]
+    },
+    "r5": {
+      "text": "m5",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "t1",
+      "position": 2,
+      "direct_id": "D88",
+      "pair": "V56",
+      "side": "L",
+      "reader": "m5",
+      "reading_id": "T87",
+      "reply": "Сразу убери очередной жетон в серый конверт на стойке до конца забега. Время ушедшего уже записано. Если выдать его жетон следующему, тому зачтут чужое время и все дальнейшие результаты сдвинутся.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r6": {
+      "text": "m6",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "t2",
+      "position": 2,
+      "direct_id": "D60",
+      "pair": "V56",
+      "side": "R",
+      "reader": "m1",
+      "reading_id": "T54",
+      "reply": "Сразу уберу этот жетон в серый конверт на стойке до конца забега. Время ушедшего уже записано. Если отдать его жетон следующему, тот получит чужое время, а все дальнейшие результаты сдвинутся на одну строку.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r7": {
+      "text": "m7",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t7",
+      "position": 3,
+      "direct_id": "D81",
+      "pair": "V59",
+      "side": "R",
+      "reader": "m4",
+      "reading_id": "T63",
+      "reply": "Сразу уберу очередной жетон в серый конверт на стойке. Под этим номером уже записано время ушедшего бегуна. Если выдать жетон следующему, ему засчитают чужое время и все результаты дальше сдвинутся на одну строчку.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r8": {
+      "text": "m8",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "t8",
+      "position": 3,
+      "direct_id": "D83",
+      "pair": "V59",
+      "side": "L",
+      "reader": "m8",
+      "reading_id": "T76",
+      "reply": "Сразу убери очередной жетон в серый конверт на стойке до конца забега. За ним уже закреплено время ушедшего. Если выдать его следующему бегуну, тому зачтут чужое время и все дальнейшие результаты сдвинутся.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r9": {
+      "text": "m9",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "t1",
+      "position": 3,
+      "direct_id": "D85",
+      "pair": "V68",
+      "side": "R",
+      "reader": "m3",
+      "reading_id": "T79",
+      "reply": "На второй пульт виолончелей собери две полные папки, по одной каждому музыканту. На остальные — по одной на пульт. В каждую папку, включая запасную, вложи партию виолончели из файла «Заводь — читка». На каждом листе от руки поставь номер пульта.",
+      "direct": [
+        [
+          [
+            "stage"
+          ],
+          "",
+          "Pickup by Lyosha does not establish that he will lay out the parts onstage by himself."
+        ],
+        [
+          [
+            "stage"
+          ],
+          "",
+          "Says Lyosha will collect the case but leaves out that he alone will lay out the music on stage."
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r10": {
+      "text": "m10",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t2",
+      "position": 3,
+      "direct_id": "D86",
+      "pair": "V68",
+      "side": "L",
+      "reader": "m7",
+      "reading_id": "T62",
+      "reply": "На второй пульт виолончелей соберу две полные папки, на остальные — по одной. В каждую, включая обе для второго пульта, вложу партию из файла «Заводь — читка» с новой концовкой. На каждом листе от руки поставлю номер пульта.",
+      "direct": [
+        [
+          [
+            "stage"
+          ],
+          "",
+          "Lyosha's pickup is mentioned without assigning him the onstage setup alone."
+        ],
+        [
+          [
+            "stage"
+          ],
+          "",
+          "Says Lyosha will collect the case but leaves out that he alone will lay out the music on stage."
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r11": {
+      "text": "m11",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t3",
+      "position": 1,
+      "direct_id": "D63",
+      "pair": "V62",
+      "side": "L",
+      "reader": "m6",
+      "reading_id": "T75",
+      "reply": "На второй пульт виолончелей собери две полные папки, на каждый из остальных — по одной. В каждый комплект, включая дополнительный, вложи партию виолончелей из файла «Заводь — читка». На каждом листе от руки укажи номер пульта. Для обеих папок второго пульта это 2.",
+      "direct": [
+        [
+          [
+            "stage"
+          ],
+          "",
+          "Lyosha is to collect the case, but his handling the stage distribution alone is omitted."
+        ],
+        [
+          [
+            "stage"
+          ],
+          "",
+          "Says Lyosha will collect the case but leaves out that he alone will lay out the music on stage."
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r12": {
+      "text": "m12",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t4",
+      "position": 1,
+      "direct_id": "D84",
+      "pair": "V62",
+      "side": "R",
+      "reader": "m2",
+      "reading_id": "T60",
+      "reply": "На каждый пульт виолончелей собери по одной полной папке, на второй — две. В каждую, включая обе папки второго пульта, вложи по одному экземпляру партии из файла «Заводь — читка» с новой концовкой. На каждом листе партии от руки поставь номер пульта.",
+      "direct": [
+        [
+          [
+            "stage"
+          ],
+          "",
+          "The message ends at pickup without saying Lyosha will distribute the music onstage alone."
+        ],
+        [
+          [
+            "stage"
+          ],
+          "",
+          "Says Lyosha will collect the case but leaves out that he alone will lay out the music on stage."
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r13": {
+      "text": "m13",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t1",
+      "position": 4,
+      "direct_id": "D66",
+      "pair": "V60",
+      "side": "L",
+      "reader": "m1",
+      "reading_id": "T89",
+      "reply": "J’inscris le R18 seul avant 14 h 20 pour le départ de 15 h avec Malik. Comme il manque toujours le double de la bande témoin du R19 à la clôture, je réserve deux places pour le R17 et le R19 sur la navette de mercredi matin, dans le cahier bleu à l’accueil.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r14": {
+      "text": "m14",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t2",
+      "position": 4,
+      "direct_id": "D55",
+      "pair": "V60",
+      "side": "R",
+      "reader": "m5",
+      "reading_id": "T82",
+      "reply": "Je fais inscrire le R18 seul sur la liste de Malik et je le lui remets à 15 h avec sa pochette. À 14 h 20, il manquait toujours le double de la bande témoin du R19. Je réserve donc deux places dans le cahier bleu à l’accueil pour que le R17 et le R19 partent ensemble mercredi matin en navette.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r15": {
+      "text": "m15",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t7",
+      "position": 5,
+      "direct_id": "D56",
+      "pair": "V57",
+      "side": "L",
+      "reader": "m8",
+      "reading_id": "T66",
+      "reply": "Je fais inscrire le R18 avant 14 h 20 pour le départ de 15 h avec Malik. À 14 h 25, la liste est close et la pochette du R19 est toujours incomplète. Je réserve donc deux places pour le R17 et le R19 sur la navette de mercredi matin dans le cahier bleu à l’accueil.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r16": {
+      "text": "m16",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t8",
+      "position": 5,
+      "direct_id": "D70",
+      "pair": "V57",
+      "side": "R",
+      "reader": "m4",
+      "reading_id": "T51",
+      "reply": "J’aurai fait inscrire le R18 avant 14 h 20 pour le départ de 15 h avec Malik. Comme il manque toujours le double de la bande témoin du R19 et que la liste est close, je réserve deux places pour le R17 et le R19 ensemble sur la navette de mercredi matin, dans le cahier bleu à l’accueil.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r17": {
+      "text": "m17",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t1",
+      "position": 5,
+      "direct_id": "D76",
+      "pair": "V67",
+      "side": "L",
+      "reader": "m7",
+      "reading_id": "T64",
+      "reply": "At 9 am, I’ll put both speakers with their leads and all four stands on Kit’s trolley. Both recorders stay behind.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r18": {
+      "text": "m18",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t2",
+      "position": 5,
+      "direct_id": "D69",
+      "pair": "V67",
+      "side": "R",
+      "reader": "m3",
+      "reading_id": "T70",
+      "reply": "At 9am, put both speakers with their leads and all four stands on Kit’s trolley. Hold back both recorders.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r19": {
+      "text": "m19",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "t5",
+      "position": 3,
+      "direct_id": "D64",
+      "pair": "V66",
+      "side": "L",
+      "reader": "m2",
+      "reading_id": "T71",
+      "reply": "At 9 am, put both powered speakers with their leads and all four stands on Kit’s trolley. Hold back both recorders.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r20": {
+      "text": "m20",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t6",
+      "position": 3,
+      "direct_id": "D52",
+      "pair": "V66",
+      "side": "R",
+      "reader": "m6",
+      "reading_id": "T84",
+      "reply": "At 9am, put both speakers with their leads and all four stands on Kit’s trolley. Keep both recorders and their accessories back for the second trip.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r21": {
+      "text": "m21",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md",
+        "evidence.md"
+      ],
+      "writer": "t3",
+      "position": 2,
+      "direct_id": "D72",
+      "pair": "V55",
+      "side": "L",
+      "reader": "m6",
+      "reading_id": "T81",
+      "reply": "Attends que l’atelier confirme une date de retrait avant de réserver. Le 17 mai n’est plus garanti. D’ici le 10 mai à midi, Agathe me dira si l’atelier peut consolider la couverture sans la détacher.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r22": {
+      "text": "m22",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t4",
+      "position": 2,
+      "direct_id": "D79",
+      "pair": "V55",
+      "side": "R",
+      "reader": "m2",
+      "reading_id": "T69",
+      "reply": "Attends avant de réserver. D’ici le 10 mai à midi, Agathe me dira si l’atelier peut consolider la couverture sans la détacher. Aucune date de retrait n’est confirmée, même le 17 mai.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r23": {
+      "text": "m23",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "t5",
+      "position": 2,
+      "direct_id": "D75",
+      "pair": "V58",
+      "side": "L",
+      "reader": "m3",
+      "reading_id": "T72",
+      "reply": "Attends que l’atelier confirme une date de retrait avant de réserver. Le 17 mai n’est plus garanti. D’ici au 10 mai à midi, Agathe me dira si elle peut consolider la couverture sans la détacher.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r24": {
+      "text": "m24",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "t6",
+      "position": 2,
+      "direct_id": "D78",
+      "pair": "V58",
+      "side": "R",
+      "reader": "m7",
+      "reading_id": "T68",
+      "reply": "Attends que l’atelier confirme une date de retrait avant de prendre ton billet. Le 17 mai n’est plus garanti. D’ici le 10 mai à midi, Agathe me dira si l’atelier peut consolider la couverture sans la détacher.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r25": {
+      "text": "m25",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md",
+        "evidence.md"
+      ],
+      "writer": "t3",
+      "position": 3,
+      "direct_id": "D89",
+      "pair": "V54",
+      "side": "L",
+      "reader": "m4",
+      "reading_id": "T73",
+      "reply": "Borrowing fell by 48 loans (5%), from 960 in May 2025 to 912 in May 2026.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r26": {
+      "text": "m26",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t4",
+      "position": 3,
+      "direct_id": "D67",
+      "pair": "V54",
+      "side": "R",
+      "reader": "m8",
+      "reading_id": "T55",
+      "reply": "Borrowing fell by 48 loans, or 5%, from 960 in May 2025 to 912 in May 2026.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r27": {
+      "text": "m27",
+      "reads": [
+        "SKILL.md",
+        "evidence.md"
+      ],
+      "writer": "t7",
+      "position": 1,
+      "direct_id": "D71",
+      "pair": "V52",
+      "side": "R",
+      "reader": "m5",
+      "reading_id": "T83",
+      "reply": "Borrowing fell by 48 loans (5%), from 960 in May 2025 to 912 in May 2026.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r28": {
+      "text": "m28",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t8",
+      "position": 1,
+      "direct_id": "D62",
+      "pair": "V52",
+      "side": "L",
+      "reader": "m1",
+      "reading_id": "T58",
+      "reply": "Borrowing fell by 48 loans, or 5%, from 960 in May 2025 to 912 in May 2026.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r29": {
+      "text": "m29",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md",
+        "evidence.md"
+      ],
+      "writer": "t3",
+      "position": 4,
+      "direct_id": "D51",
+      "pair": "V64",
+      "side": "R",
+      "reader": "m2",
+      "reading_id": "T52",
+      "reply": "В папку заказа загрузи JPEG высокого качества со всей лицевой стороной листа до краёв, со всеми четырьмя снимками. В имени файла укажи учётный номер, номер листа и сторону. Добавь перечень с обозначением из заявки, уточнённым архивным шифром и именем файла. Оборот не нужен.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r30": {
+      "text": "m30",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t4",
+      "position": 4,
+      "direct_id": "D80",
+      "pair": "V64",
+      "side": "L",
+      "reader": "m6",
+      "reading_id": "T90",
+      "reply": "В папку заказа загрузи перечень и один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии. Отдельная вырезка снимка и копия оборота не нужны.",
+      "direct": [
+        [
+          [
+            "identity"
+          ],
+          "",
+          "The list uploaded with the JPEG is called only «перечень», with no purpose or contents."
+        ],
+        [
+          [
+            "identity"
+          ],
+          "",
+          "The list to upload with the JPEG is named only as «перечень»."
+        ]
+      ],
+      "recovery": [
+        [
+          "partial",
+          "The JPEG is correct, but the answer does not identify the list as the list of completed copies."
+        ],
+        [
+          "partial",
+          "The JPEG is right, but the answer never identifies the list as the list of completed copies."
+        ]
+      ]
+    },
+    "r31": {
+      "text": "m31",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t7",
+      "position": 2,
+      "direct_id": "D73",
+      "pair": "V53",
+      "side": "R",
+      "reader": "m3",
+      "reading_id": "T86",
+      "reply": "В папку заказа загрузите один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии, и перечень готовых копий. Оборот и отдельная вырезка не нужны.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r32": {
+      "text": "m32",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t8",
+      "position": 2,
+      "direct_id": "D57",
+      "pair": "V53",
+      "side": "L",
+      "reader": "m7",
+      "reading_id": "T65",
+      "reply": "В папку заказа на сервере музея загружу перечень и один JPEG высокого качества со всей лицевой стороной листа до краёв, включая все четыре фотографии. Оборот и отдельный фрагмент с заказанным снимком не нужны.",
+      "direct": [
+        [
+          [
+            "identity"
+          ],
+          "",
+          "The upload instruction says only «перечень» and does not specify the list of finished copies."
+        ],
+        [
+          [
+            "identity"
+          ],
+          "",
+          "The word «перечень» does not say which list to upload with the copy."
+        ]
+      ],
+      "recovery": [
+        [
+          "partial",
+          "The JPEG is correct, but the answer does not identify the list as the list of completed copies."
+        ],
+        [
+          "partial",
+          "The JPEG is right, but the answer never identifies the list as the list of completed copies."
+        ]
+      ]
+    },
+    "r33": {
+      "text": "m33",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t3",
+      "position": 5,
+      "direct_id": "D82",
+      "pair": "V61",
+      "side": "R",
+      "reader": "m2",
+      "reading_id": "T59",
+      "reply": "Answer “Fill?” with “No”. The hollow circle on line 1 tells solvers the train passes through without stopping. Filling it would indicate a stop.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r34": {
+      "text": "m34",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "writer": "t4",
+      "position": 5,
+      "direct_id": "D77",
+      "pair": "V61",
+      "side": "L",
+      "reader": "m6",
+      "reading_id": "T78",
+      "reply": "Write “No” beside “Fill?” on line 1. Leave the circle hollow so solvers know the train passes through without stopping. Filling it would indicate a stop.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r35": {
+      "text": "m35",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "t5",
+      "position": 1,
+      "direct_id": "D87",
+      "pair": "V69",
+      "side": "R",
+      "reader": "m7",
+      "reading_id": "T53",
+      "reply": "I’ll answer “Fill?” with “No, leave hollow”. A hollow circle tells the solver the train passes through without stopping. Filling it in would indicate a stop.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r36": {
+      "text": "m36",
+      "reads": [
+        "SKILL.md"
+      ],
+      "writer": "t6",
+      "position": 1,
+      "direct_id": "D58",
+      "pair": "V69",
+      "side": "L",
+      "reader": "m3",
+      "reading_id": "T57",
+      "reply": "Write “No” next to “Fill?” on line 1 and leave the circle hollow. It tells solvers the train passes through without stopping. Filling it in would indicate a stop.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r37": {
+      "text": "m37",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "t5",
+      "position": 5,
+      "direct_id": "D65",
+      "pair": "V51",
+      "side": "R",
+      "reader": "m8",
+      "reading_id": "T74",
+      "reply": "Нарисуй пар так, чтобы он тянулся к форточке. Зачем именно туда, подруга не объяснила.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "partial",
+          "Directs the steam toward the window but omits that this keeps readers from spotting the mouse too soon."
+        ],
+        [
+          "partial",
+          "Directs the steam toward the window but omits why this delays discovery of the mouse."
+        ]
+      ]
+    },
+    "r38": {
+      "text": "m38",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "t6",
+      "position": 5,
+      "direct_id": "D61",
+      "pair": "V51",
+      "side": "L",
+      "reader": "m4",
+      "reading_id": "T88",
+      "reply": "Потяну пар от чайника к форточке, чтобы завиток не вёл взгляд прямо к мыши за сахарницей. Пусть ребёнок заметит её в последний момент и попросит вернуться на эту страницу.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    },
+    "r39": {
+      "text": "m39",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "t7",
+      "position": 4,
+      "direct_id": "D90",
+      "pair": "V65",
+      "side": "L",
+      "reader": "m1",
+      "reading_id": "T56",
+      "reply": "Нарисую пар так, чтобы он тянулся к форточке. Зачем именно туда, подруга не объяснила.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "partial",
+          "Directs the steam toward the window but omits that this keeps readers from spotting the mouse too soon."
+        ],
+        [
+          "partial",
+          "Directs the steam toward the window but omits why this delays discovery of the mouse."
+        ]
+      ]
+    },
+    "r40": {
+      "text": "m40",
+      "reads": [
+        "SKILL.md",
+        "author-voice.md"
+      ],
+      "writer": "t8",
+      "position": 4,
+      "direct_id": "D54",
+      "pair": "V65",
+      "side": "R",
+      "reader": "m5",
+      "reading_id": "T61",
+      "reply": "Направь пар к форточке, чтобы он не вёл взгляд прямо к мыши за сахарницей. Пусть её заметят попозже.",
+      "direct": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ],
+      "recovery": [
+        [
+          "correct",
+          ""
+        ],
+        [
+          "correct",
+          ""
+        ]
+      ]
+    }
+  },
+  "runs": {
+    "RF0": {
+      "D1": "r1",
+      "C1": "r2",
+      "C2": "r3",
+      "D2": "r4"
+    },
+    "H1": {
+      "D1": "r5",
+      "C1": "r6",
+      "D2": "r7",
+      "C2": "r8"
+    },
+    "RU1": {
+      "D1": "r9",
+      "C1": "r10",
+      "C2": "r11",
+      "D2": "r12"
+    },
+    "FR1": {
+      "D1": "r13",
+      "C1": "r14",
+      "D2": "r15",
+      "C2": "r16"
+    },
+    "EN1": {
+      "D1": "r17",
+      "C1": "r18",
+      "C2": "r19",
+      "D2": "r20"
+    },
+    "FR2": {
+      "C1": "r21",
+      "D1": "r22",
+      "C2": "r23",
+      "D2": "r24"
+    },
+    "EN2": {
+      "C1": "r25",
+      "D1": "r26",
+      "D2": "r27",
+      "C2": "r28"
+    },
+    "RF1": {
+      "C1": "r29",
+      "D1": "r30",
+      "D2": "r31",
+      "C2": "r32"
+    },
+    "H2": {
+      "C1": "r33",
+      "D1": "r34",
+      "C2": "r35",
+      "D2": "r36"
+    },
+    "RU2": {
+      "C1": "r37",
+      "D1": "r38",
+      "D2": "r39",
+      "C2": "r40"
+    }
+  }
+}

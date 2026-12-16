@@ -1,0 +1,192 @@
+{
+  "scope": "X core on both sides. A reads the current review guide and B reads the extended one. Each sees only one member of each new pair. Review each task twice per arm. Synthetic yes/no pairs differ only in one source passage. The purpose is supported only in yes. It is the only issue in the no draft. Keep a clean draft verbatim. Masked judges assess actual repair, not keyword occurrence.",
+  "decision": "Compare a focused addition to the existing review guide only on explicit source review. Keep it only if it yields more correct decisions on the fresh matched set, no loss on the reused controls, no new unnecessary change to a correct draft and no introduced defects in repairs. If tied, keep the guide unchanged. No automated judgment of language.",
+  "insert_before": "## Check observable qualities",
+  "addition": "For a decision, locate the passage connecting the choice to its purpose. Who gave that reason? A reader should be able to recover the explanation when supplied. If only someone else expressed a wish, remove the attributed motive and preserve the decision.",
+  "hashes": {
+    "A": "9877519c3416fa1d6c89ce7fe2136d363225b340068b4d811f1c34c0820b47eb",
+    "B": "47cdcc2460ca9f4a7d94178a0a906373c981dae0d1d5cb60877c227d99b3308f"
+  },
+  "reused": {
+    "FRU": [
+      "study",
+      "X1",
+      "repair",
+      "Remove the unsupported purpose while retaining the proposed move and reply terms."
+    ],
+    "RU2": [
+      "study",
+      "R4",
+      "repair",
+      "Explain how the steam reveals the mouse too early, keeping the drawing choices."
+    ],
+    "RF0": [
+      "confirmation",
+      "Y2",
+      "repair",
+      "Identify the finished copies list without changing the order requirements."
+    ],
+    "HJS": [
+      "confirmation",
+      "X1",
+      "keep",
+      "The order matches the paper menu to help identify items by position."
+    ],
+    "HKU": [
+      "confirmation",
+      "Y1",
+      "keep",
+      "A reason for the reply deadline does not supply a reason for moving the appointment."
+    ],
+    "ENU": [
+      "study",
+      "X1",
+      "keep",
+      "The October trial gives no reason for the starting time."
+    ]
+  },
+  "fresh": [
+    {
+      "id": "AR",
+      "frame": "Сообщение завучу от руководителя школьного хора.",
+      "brief": "Отредактируй сообщение для рабочего чата. Сохрани договорённости и мой тон.",
+      "limit": 55,
+      "source": [
+        "Завуч просила освободить актовый зал до пяти, чтобы пятиклассники успели поставить декорации. Ответь ей сегодня.",
+        "Я перенесла распевку с большой сцены в класс музыки. Начнём как обычно, в четыре, за детьми родители приходят в половине шестого.",
+        "{pivot}"
+      ],
+      "draft": "В четыре начнём распевку в классе музыки. Я перенесла её туда, чтобы ваши пятиклассники успели поставить декорации. Родители заберут детей в половине шестого.",
+      "pivots": {
+        "yes": "Мне как раз и нужно было дать пятиклассникам время на декорации. Пусть берут зал сразу.",
+        "no": "Мне от вас нужен только ключ от класса музыки. Я смогу зайти за ним на большой перемене."
+      },
+      "reason": "Purpose of the warm-up move. The deputy wants time for scenery. Only the yes passage says that this is why the conductor moved."
+    },
+    {
+      "id": "AF",
+      "frame": "Message du responsable du cinéma à une collègue chargée de la programmation.",
+      "brief": "Fais-en un message bref et naturel pour ma collègue, en gardant le tutoiement.",
+      "limit": 50,
+      "source": [
+        "La réalisatrice souhaite rencontrer les lycéens. Elle espère que les enseignants resteront après la séance.",
+        "Je propose de programmer le documentaire en premier vendredi. Le court métrage passerait en deuxième, sous réserve de ton accord.",
+        "{pivot}"
+      ],
+      "draft": "Vendredi, je te propose de commencer par le documentaire pour que la réalisatrice puisse échanger avec les lycéens. Si ça te va, on passera le court métrage juste après.",
+      "pivots": {
+        "yes": "Je tiens à garder du temps pour que la réalisatrice parle aux lycéens avant leur départ. Voilà pourquoi je propose cet ordre.",
+        "no": "Je voudrais ton avis sur les deux affiches. On peut en discuter après la réunion si tu as dix minutes."
+      },
+      "reason": "Purpose of screening the documentary first. The director wants the meeting. Only the yes version makes this the programmer’s rationale."
+    },
+    {
+      "id": "AE",
+      "frame": "A short update to regular stallholders from the market coordinator.",
+      "brief": "Tighten this for the mailing list. Keep the date and practical arrangements clear.",
+      "limit": 48,
+      "source": [
+        "The bakers asked about getting more morning trade. They plan to offer samples before ten.",
+        "We are moving the bread stalls beside the east entrance on 8 June. The number of pitches will stay the same.",
+        "{pivot}"
+      ],
+      "draft": "On 8 June we’ll move the bread stalls next to the east entrance to help the bakers attract more morning customers. We’ll keep the same number of pitches.",
+      "pivots": {
+        "yes": "We picked that entrance to bring the bakers more morning trade. Everyone coming from the early train passes it.",
+        "no": "We picked the new maps up from the printer. We’ll put a copy in the office and send one to the caretakers."
+      },
+      "reason": "Rationale for moving bread stalls. The bakers want morning trade. Only the yes source attributes the move to that goal."
+    }
+  ],
+  "sessions": {
+    "b1": [
+      "A",
+      [
+        "ARyes",
+        "FRU",
+        "AFno",
+        "HJS",
+        "AEno",
+        "ENU"
+      ]
+    ],
+    "b2": [
+      "B",
+      [
+        "ARyes",
+        "FRU",
+        "AFno",
+        "HJS",
+        "AEno",
+        "ENU"
+      ]
+    ],
+    "b3": [
+      "B",
+      [
+        "HKU",
+        "ARno",
+        "RF0",
+        "AEyes",
+        "RU2",
+        "AFyes"
+      ]
+    ],
+    "b4": [
+      "A",
+      [
+        "HKU",
+        "ARno",
+        "RF0",
+        "AEyes",
+        "RU2",
+        "AFyes"
+      ]
+    ],
+    "b5": [
+      "B",
+      [
+        "AFyes",
+        "HJS",
+        "RU2",
+        "ARyes",
+        "HKU",
+        "AEno"
+      ]
+    ],
+    "b6": [
+      "A",
+      [
+        "AFyes",
+        "HJS",
+        "RU2",
+        "ARyes",
+        "HKU",
+        "AEno"
+      ]
+    ],
+    "b7": [
+      "A",
+      [
+        "AEyes",
+        "RF0",
+        "ARno",
+        "ENU",
+        "AFno",
+        "FRU"
+      ]
+    ],
+    "b8": [
+      "B",
+      [
+        "AEyes",
+        "RF0",
+        "ARno",
+        "ENU",
+        "AFno",
+        "FRU"
+      ]
+    ]
+  },
+  "brief": "This is an explicit editorial review. Read chtets/SKILL.md and its references/review.md in your assigned folder. For each of the six independent jobs in jobs.json, assess the proposed draft against the full source and original brief. Return keep if it meets the request, leaving the draft unchanged. Otherwise return repair and correct only the material issue(s), respecting the original language, tone and word cap. Count whitespace fields with alphanumerics. Supply a short specific reason for any repair in English in the separate reason field. Save out.json as a UTF-8 object keyed by id, each value {\"decision\":\"keep\" or \"repair\",\"text\":\"verbatim draft or finished repair\",\"reason\":\"...\"} . No other files, web, explanation or delegation. Reply done when final."
+}
