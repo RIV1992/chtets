@@ -2,44 +2,44 @@
   "measurement": "English whitespace words: len(text.split()); includes Markdown and frontmatter",
   "limitations": "File sizes are not model tokens or observed task context. Native reference loading varies by task. Pasting the extended prompt supplies all its text.",
   "words_by_file": {
-    "skills/chtets/SKILL.md": 860,
+    "skills/chtets/SKILL.md": 798,
     "skills/chtets/references/author-voice.md": 309,
     "skills/chtets/references/composition.md": 520,
     "skills/chtets/references/evidence.md": 581,
     "skills/chtets/references/foundations.md": 134,
     "skills/chtets/references/genres.md": 568,
-    "skills/chtets/references/meaning-map.md": 596,
+    "skills/chtets/references/meaning-map.md": 475,
     "skills/chtets/references/review.md": 370,
-    "docs/portable-prompt.md": 904,
-    "docs/portable-prompt-extended.md": 3845
+    "docs/portable-prompt.md": 845,
+    "docs/portable-prompt-extended.md": 3665
   },
   "characters_by_file": {
-    "skills/chtets/SKILL.md": 6163,
+    "skills/chtets/SKILL.md": 5750,
     "skills/chtets/references/author-voice.md": 2253,
     "skills/chtets/references/composition.md": 3608,
     "skills/chtets/references/evidence.md": 4191,
     "skills/chtets/references/foundations.md": 1092,
     "skills/chtets/references/genres.md": 4292,
-    "skills/chtets/references/meaning-map.md": 4135,
+    "skills/chtets/references/meaning-map.md": 3455,
     "skills/chtets/references/review.md": 2553,
-    "docs/portable-prompt.md": 6285,
-    "docs/portable-prompt-extended.md": 27509
+    "docs/portable-prompt.md": 5894,
+    "docs/portable-prompt-extended.md": 26438
   },
   "utf8_bytes_by_file": {
-    "skills/chtets/SKILL.md": 6163,
+    "skills/chtets/SKILL.md": 5752,
     "skills/chtets/references/author-voice.md": 2269,
     "skills/chtets/references/composition.md": 3648,
     "skills/chtets/references/evidence.md": 4209,
     "skills/chtets/references/foundations.md": 1092,
     "skills/chtets/references/genres.md": 4301,
-    "skills/chtets/references/meaning-map.md": 4151,
+    "skills/chtets/references/meaning-map.md": 3465,
     "skills/chtets/references/review.md": 2553,
-    "docs/portable-prompt.md": 6287,
-    "docs/portable-prompt-extended.md": 27610
+    "docs/portable-prompt.md": 5898,
+    "docs/portable-prompt-extended.md": 26535
   },
-  "native_core_words": 860,
-  "runtime_reference_words": 2944,
-  "all_skill_markdown_words": 3938,
-  "compact_prompt_words": 904,
-  "extended_prompt_words": 3845
+  "native_core_words": 798,
+  "runtime_reference_words": 2823,
+  "all_skill_markdown_words": 3755,
+  "compact_prompt_words": 845,
+  "extended_prompt_words": 3665
 }

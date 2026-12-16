@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3-rc.2 — 2026-12-16
+
+- Shorten the core and meaning map while keeping the source and reader checks for short instructions. Regenerate both manual prompts.
+- Compare reader decisions and phrasing on new work. Record unstable results and the [separate wording experiment](evaluations/compact-rc/README.md).
+
 ## 1.2.3-rc.1 — 2026-12-16
 
 - When shortening operational instructions, account for required accompanying items and identify them from the supplied source. Check whether a reader can act on the shortened note alone.
