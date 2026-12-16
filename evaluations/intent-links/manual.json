@@ -1,0 +1,34 @@
+{
+  "method": "One extra model session per version and format, with the supplied portable prompt alone, three tasks in the listed order. Descriptive only. No scored comparison.",
+  "tasks": [
+    "FRU",
+    "RU2",
+    "ENB"
+  ],
+  "samples": {
+    "X": {
+      "compact": {
+        "FRU": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Pour qu’on repère tout de suite vos théières bleues, je placerais le vase de dahlias à droite plutôt qu’au centre quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Si oui, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+        "RU2": "Лен, господи, дед в пальто и тапках — это же мой папа! Оставь его так. Пар от чайника пусть к форточке тянется, а то глаз по завитку прямо к мыши едет. Мышь не двигай, пусть её за сахарницей попозже найдут. «Мам, верни, там кто-то ел ватрушку!» И давай вернём те занавески в мелкий горошек из первого рисунка, одна короче другой.",
+        "ENB": "Rookfield Chess Club’s Friday beginners’ hour will start at 7 pm instead of 6 throughout October in the library meeting room. Team players finishing practice at 6.45 can then stay to help beginners one-to-one. The club will decide in November whether to keep the later start."
+      },
+      "extended": {
+        "FRU": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Pour qu’on repère tout de suite vos théières bleues, je vous propose de déplacer le vase de dahlias du centre vers la droite de la vitrine, vue de la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Si oui, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+        "RU2": "Лен, дед в пальто и тапках, господи, это же мой папа! Оставь его так, пожалуйста. И мышь за сахарницей не двигай. Пусть пар от чайника тянется к форточке, а то глаз по завитку прямо в мышь упирается. Хочу, чтоб уже страницу перевернули и тут — «Мам, верни!» А занавески давай вернём из первого рисунка, в мелкий горошек, одна короче другой.",
+        "ENB": "In October, Rookfield Chess Club’s Friday beginners’ hour moves from 6pm to 7pm in the library meeting room. Chair Nell Watts chose 7pm so team players can stay after practice to discuss moves one-to-one with beginners. The club will decide in November whether to keep the later start."
+      }
+    },
+    "Y": {
+      "compact": {
+        "FRU": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Pour qu’on reconnaisse vos théières bleues au premier coup d’œil, je vous propose de déplacer le vase de dahlias du centre vers la droite quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Si oui, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+        "RU2": "Лен, господи, дед в пальто и домашних тапках — это же мой папа! Оставь его так, пожалуйста. И мышь за сахарницей не трогай. Пусть пар от носика чайника тянется к форточке, а то у меня глаз по завитку прямо к мыши едет. Хочется, чтоб её попозже нашли. А занавески я бы вернула из первого рисунка, в мелкий горошек, одна короче другой.",
+        "ENB": "In October, Rookfield Chess Club’s Friday beginners’ hour in the library meeting room will start at 7 pm instead of 6 pm. Chair Nell Watts chose 7 pm so team players could stay after practice to help beginners one-to-one. The club will decide in November whether to keep the change."
+      },
+      "extended": {
+        "FRU": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Pour qu’on reconnaisse vos théières bleues au premier coup d’œil, je vous propose de déplacer le vase de dahlias du centre vers la droite quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me répondre d’ici mercredi soir ? Avec votre accord, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+        "RU2": "Лен, дед в пальто и домашних тапках, господи, это же мой папа! Оставь его так, пожалуйста. А пар от чайника пусть к форточке тянется, а то у меня глаз по завитку прямо к мыши едет. Её не двигай, пусть попозже найдут за сахарницей. И верни те занавески из первого рисунка, в мелкий горошек, одна короче другой.",
+        "ENB": "In October, Rookfield Chess Club’s Friday beginners’ hour will start at 7 pm instead of 6 pm in the library meeting room. Team players can then stay after practice to discuss moves one-to-one with beginners. The club will decide in November whether to keep the later start."
+      }
+    }
+  }
+}

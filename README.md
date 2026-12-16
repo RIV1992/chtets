@@ -4,7 +4,7 @@ Chtets is a portable writing and editing skill for AI agents. It guides the agen
 
 Use it for everyday correspondence, articles, technical reports, translation, and creative prose. The instructions are written in English and include guidance for English, French, and Russian.
 
-Draft source · **Current version: [1.2.3-rc.2](https://github.com/RIV1992/chtets/releases/tag/v1.2.3-rc.2)** · [Install](docs/installation.md) · [Use in a chat](docs/portable-prompt.md) · [Examples](examples/tasks.md)
+Draft source · **Current version: [1.2.3-rc.3](https://github.com/RIV1992/chtets/releases/tag/v1.2.3-rc.3)** · [Install](docs/installation.md) · [Use in a chat](docs/portable-prompt.md) · [Examples](examples/tasks.md)
 
 ## Start with your text
 
@@ -24,7 +24,7 @@ Make the reasoning easy to follow. Return the finished text first.
 [Draft and supporting material]
 ```
 
-You can also [copy the skill folder](docs/installation.md#option-2-copy-the-skill-folder). For a published version, use the [latest release](https://github.com/RIV1992/chtets/releases/latest). After publication, the [1.2.3-rc.2 archive](https://github.com/RIV1992/chtets/releases/download/v1.2.3-rc.2/chtets-v1.2.3-rc.2.zip) includes all references. Keep the folder intact.
+You can also [copy the skill folder](docs/installation.md#option-2-copy-the-skill-folder). For a published version, use the [latest release](https://github.com/RIV1992/chtets/releases/latest). After publication, the [1.2.3-rc.3 archive](https://github.com/RIV1992/chtets/releases/download/v1.2.3-rc.3/chtets-v1.2.3-rc.3.zip) includes all references. Keep the folder intact.
 
 **Chtets is Markdown guidance. Using it requires no Python, server, or executable code from this repository.** Its host agent supplies the model and any tools needed for your task.
 
@@ -62,11 +62,13 @@ The package follows the `SKILL.md` folder structure. The [installation guide](do
 
 For a chat without native skill support, attach the self-contained [compact prompt](docs/portable-prompt.md). The [extended prompt](docs/portable-prompt-extended.md) includes all six operational guides. These are manual prompts; attaching one does not install a persistent skill.
 
-The core contains **798 whitespace words**, and the compact prompt **845**. Optional references are read for specific difficulties. The extended prompt contains **3,665 words**, all supplied when pasted. These are file word counts, not model tokens or measured per-task context. [Size report](docs/context-size.json).
+The core contains **799 whitespace words**, and the compact prompt **846**. Optional references are read for specific difficulties. The extended prompt contains **3,666 words**, all supplied when pasted. These are file word counts, not model tokens or measured per-task context. [Size report](docs/context-size.json).
 
 To personalize it, provide a style guide or writing samples. Keep completed profiles private and apply preferences within their scope. [Author-profile example](examples/author-profile.example.md) · [Customization](docs/customization.md).
 
 ## Evidence and limits
+
+The [intent comparison](evaluations/intent-links/README.md) tests edits where the action stays the same and only the reason changes. The 1.2.3-rc.3 draft adds a reader check. It still sometimes attributes a client's goal to the writer.
 
 The [compact trial](evaluations/compact-rc/README.md) compares 1.2.3-rc.2 with the previous candidate. Both passed 11 of 12 new edits. One reader in each group missed a different connection. The museum results varied across runs.
 

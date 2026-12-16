@@ -35,7 +35,7 @@ For interdependent texts, trace material claims to their grounds, conditions, an
 
 Let genre guide progression. A business request can lead, while a scene may unfold gradually. Give each paragraph a purpose. Cut decorative repetition.
 
-Test sentence connections. For a missing link, supply a supported premise, reorder, or remove the false transition. Distinguish sequence from cause, intention from result, and examples from patterns.
+Can readers tell how a choice serves the stated aim? Restore supported links. Reorder or cut unsupported transitions. Distinguish sequence from cause, intention from result, and examples from patterns.
 
 Use familiar nouns and precise verbs. Explain necessary terms. Let meaning guide rhythm. Passive voice, metaphor, contrast, and long sentences are choices. Ground empty claims in supplied details or cut them. Match headlines to content.
 

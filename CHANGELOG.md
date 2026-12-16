@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3-rc.3 — 2026-12-16
+
+- Ask whether readers can tell how a choice serves the stated aim. Keep the existing handover instructions and optional guides.
+- Compare supported, missing and invented explanations separately. Record the [masked trials, unsuccessful alternatives and limitations](evaluations/intent-links/README.md).
+
 ## 1.2.3-rc.2 — 2026-12-16
 
 - Shorten the core and meaning map while keeping the source and reader checks for short instructions. Regenerate both manual prompts.

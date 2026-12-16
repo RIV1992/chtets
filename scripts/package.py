@@ -16,7 +16,7 @@ from validate import (
     validate,
 )
 
-DEFAULT_VERSION = "1.2.3-rc.2"
+DEFAULT_VERSION = "1.2.3-rc.3"
 ZIP_TIMESTAMP = (2020, 1, 1, 0, 0, 0)
 RUNTIME_REFERENCES = (
     "author-voice.md", "composition.md", "evidence.md", "genres.md", "meaning-map.md", "review.md",

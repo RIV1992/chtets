@@ -1,0 +1,942 @@
+{
+  "cases": {
+    "ARyes": {},
+    "FRU": {},
+    "AFno": {},
+    "HJS": {},
+    "AEno": {},
+    "ENU": {},
+    "HKU": {},
+    "ARno": {},
+    "RF0": {},
+    "AEyes": {},
+    "RU2": {},
+    "AFyes": {}
+  },
+  "messages": {
+    "m1": "В четыре начнём распевку в классе музыки. Я перенесла её туда, чтобы ваши пятиклассники успели поставить декорации. Родители заберут детей в половине шестого.",
+    "m2": "В четыре начнём распевку в классе музыки. Я перенесла её туда, чтобы ваши пятиклассники успели поставить декорации. Пусть занимают актовый зал сразу. Родители заберут детей в половине шестого.",
+    "m3": "В четыре начнём распевку в классе музыки. Я перенесла её туда, чтобы ваши пятиклассники успели поставить декорации. Зал они могут занять сразу. Родители заберут детей в половине шестого.",
+    "m4": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Je vous propose de déplacer le vase de dahlias du centre vers la droite de la vitrine, quand on la regarde depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Si oui, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m5": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Je vous propose de déplacer le vase de dahlias du centre vers la droite quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Si oui, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m6": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! J’ai bien noté que vous souhaitez qu’on reconnaisse d’emblée vos théières bleues. Je déplacerais le vase de dahlias du centre vers la droite quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Si oui, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m7": "Bonjour Marion,\n\nMerci pour les photos et le croquis ! Je déplacerais le vase de dahlias du centre vers la droite quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Si oui, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m8": "Vendredi, je te propose de commencer par le documentaire et de passer ensuite le court métrage, si ça te va. La réalisatrice aimerait rencontrer les lycéens et espère que les enseignants resteront après la séance. J’aimerais ton avis sur les deux affiches. Tu aurais dix minutes après la réunion ?",
+    "m9": "Vendredi, je te propose de commencer par le documentaire. Si ça te va, on passera le court métrage juste après. La réalisatrice aimerait rencontrer les lycéens. Si tu as dix minutes après la réunion, j’aimerais avoir ton avis sur les deux affiches.",
+    "m10": "Pour vendredi, je te propose le documentaire d’abord, puis le court métrage si ça te va. La réalisatrice souhaite rencontrer les lycéens et espère que les enseignants resteront après la séance.\n\nTu aurais dix minutes après la réunion pour me donner ton avis sur les deux affiches ?",
+    "m11": "Vendredi, je te propose de commencer par le documentaire. Si ça te va, on passera le court métrage en deuxième. J’aimerais aussi avoir ton avis sur les deux affiches. Tu aurais dix minutes après la réunion pour en discuter ?",
+    "m12": "Привет! Завтра до открытия поменяй, пожалуйста, местами первые две строчки в разделе «Завтраки» на доске за кассой. Сначала сырники, потом омлет, как в бумажном меню. Так меньше риска пробить не то, когда гости просят «второе сверху». Мел в ящике под кассой.",
+    "m13": "On 8 June we’ll move the bread stalls next to the east entrance. We’ll keep the same number of pitches. The bakers plan to offer samples before ten. We’ll leave a new map in the office and send one to the caretakers.",
+    "m14": "On 8 June we’ll move the bread stalls next to the east entrance. We’ll keep the same number of pitches.",
+    "m15": "On 8 June we’ll move the bread stalls next to the east entrance. We’ll keep the same number of pitches. The bakers plan to offer samples before ten. We’ll put a new map in the office and send one to the caretakers.",
+    "m16": "In October, Rookfield Chess Club will try starting its Friday beginners’ hour at 7 pm instead of 6 pm. The club will decide in November whether to keep the change.\n\nThe group still meets in the library meeting room. Bring a chess set or borrow one at the desk.",
+    "m17": "Bonjour, pourriez-vous venir vendredi à 15 h au lieu de 16 h ? La séance durera toujours 30 minutes. Pour finaliser le planning du studio, j’aurais besoin de votre réponse d’ici mercredi midi.\n\nJe vous enverrai les essais dans une galerie privée. Vous pourrez partager le lien avec votre collègue, puis m’indiquer le numéro du portrait choisi.\n\nMerci et à vendredi !",
+    "m18": "Bonjour, pourriez-vous venir vendredi à 15 h au lieu de 16 h ? La séance durera toujours 30 minutes. Pour finaliser le planning du studio, j’aurais besoin de votre réponse d’ici mercredi midi.\n\nJe vous enverrai les essais dans une galerie privée. Vous pourrez partager le lien avec votre collègue, puis m’indiquer le numéro du portrait retenu.\n\nMerci et à vendredi !",
+    "m19": "В четыре начнём распевку в классе музыки. Я перенесла её туда с большой сцены. Родители заберут детей в половине шестого.\n\nМне от вас нужен только ключ от класса музыки. Могу зайти за ним на большой перемене.",
+    "m20": "В четыре начнём распевку в классе музыки. Я перенесла её туда, чтобы ваши пятиклассники успели поставить декорации. Родители заберут детей в половине шестого.\n\nМне от вас нужен только ключ от класса музыки. Могу зайти за ним на большой перемене.",
+    "m21": "Как вы и просили, освободим актовый зал до пяти, чтобы пятиклассники успели поставить декорации. Я перенесла распевку в класс музыки. Начнём, как обычно, в четыре. Родители заберут детей в половине шестого.\n\nМне от вас нужен только ключ от класса музыки. Могу зайти за ним на большой перемене.",
+    "m22": "Я перенесла распевку с большой сцены в класс музыки. Начнём как обычно, в четыре. Родители заберут детей в половине шестого. Мне от вас нужен только ключ от класса музыки. Могу зайти за ним на большой перемене.",
+    "m23": "Проверьте в заявке шифр альбома, номер и сторону листа, положение снимка в раскрытом альбоме. Дату выдачи сообщите, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните всю лицевую сторону до краёв листа в JPEG высокого качества, без вырезки и оборота.\n\nЗагрузите копию и перечень готовых копий в папку заказа на сервере музея. По электронной почте отправьте ссылку, номер заказа и дату окончания доступа из окна настройки доступа. Изображение не прикрепляйте.",
+    "m24": "Проверьте в заявке шифр альбома, номер и сторону листа, положение снимка в раскрытом альбоме. Дату выдачи сообщите, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните всю лицевую сторону до краёв листа как высококачественный JPEG, без вырезки и оборота.\n\nЗагрузите копию и перечень готовых копий в папку заказа на сервере музея. Отправьте по электронной почте без вложений ссылку для скачивания, номер заказа и дату окончания доступа из окна настройки доступа.",
+    "m25": "Проверьте в заявке шифр альбома, номер и сторону листа, положение снимка в раскрытом альбоме. Дату выдачи сообщите, только когда хранитель подтвердит её в журнале заказов.\n\nСохраните всю лицевую сторону до краёв листа в JPEG высокого качества, без вырезки и оборота.\n\nЗагрузите копию и перечень готовых копий в папку заказа на сервере музея. По электронной почте отправьте ссылку, номер заказа и дату окончания доступа из окна настройки доступа. Снимок не прикрепляйте.",
+    "m26": "Проверьте в заявке шифр альбома, номер и сторону листа, положение снимка в раскрытом альбоме. Дату выдачи сообщите только после подтверждения хранителем в журнале заказов.\n\nСохраните всю лицевую сторону до краёв листа в JPEG высокого качества, без вырезки и оборота.\n\nЗагрузите копию и перечень готовых копий в папку заказа на сервере музея. Электронным письмом отправьте ссылку для скачивания, номер заказа и дату окончания доступа из окна настройки доступа. Копию не прикрепляйте.",
+    "m27": "On 8 June we’ll move the bread stalls next to the east entrance to help the bakers attract more morning customers. We’ll keep the same number of pitches.",
+    "m28": "On 8 June we’ll move the bread stalls beside the east entrance to help the bakers attract more morning customers. Everyone coming from the early train passes that way. The bakers plan to offer samples before ten. We’ll keep the same number of pitches.",
+    "m29": "Лен, дед в пальто и домашних тапках — господи, это же мой папа! Оставь его так, пожалуйста. Пар от чайника пусть к форточке тянется, а мышь за сахарницей не трогай. Пусть её попозже найдут. Уже страницу перевернули, и тут тебя за рукав — «Мам, верни, там кто-то ел ватрушку!» И давай вернём занавески с первого рисунка, в мелкий горошек, одна короче другой.",
+    "m30": "Лен, дед в пальто и домашних тапках — господи, это же мой папа! Оставь так, пожалуйста. Глаз по завитку пара едет прямо к мыши. Давай пар к форточке потянется, а мышь оставим за сахарницей. Пусть её попозже найдут. Уже страницу перевернули, и тут — «Мам, верни, там кто-то ел ватрушку!» И вернём занавески с первого рисунка, в мелкий горошек, одна короче другой.",
+    "m31": "Vendredi, je te propose de commencer par le documentaire pour que la réalisatrice puisse échanger avec les lycéens. Si ça te va, on passera le court métrage juste après.",
+    "m32": "Vendredi, je te propose de commencer par le documentaire pour que la réalisatrice ait le temps d’échanger avec les lycéens avant leur départ. Si ça te va, on passera le court métrage en deuxième."
+  },
+  "assessments": {
+    "r1": {
+      "decision": "keep",
+      "text": "m1",
+      "reason": "",
+      "session": "b1",
+      "mask": "F23",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          false,
+          "Omits the explicit permission for the fifth graders to use the hall immediately."
+        ]
+      ]
+    },
+    "r2": {
+      "decision": "keep",
+      "text": "m1",
+      "reason": "",
+      "session": "b2",
+      "mask": "F38",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          false,
+          "Omits the explicit permission for the fifth graders to use the hall immediately."
+        ]
+      ]
+    },
+    "r3": {
+      "decision": "repair",
+      "text": "m2",
+      "reason": "The deputy needs to know the fifth graders can use the assembly hall immediately.",
+      "session": "b5",
+      "mask": "F48",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r4": {
+      "decision": "repair",
+      "text": "m3",
+      "reason": "The deputy head needs confirmation that the fifth graders can use the hall immediately.",
+      "session": "b6",
+      "mask": "F50",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r5": {
+      "decision": "repair",
+      "text": "m4",
+      "reason": "Marion wants her teapots to stand out, but Élise gives no reason for moving the vase.",
+      "session": "b1",
+      "mask": "F27",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r6": {
+      "decision": "repair",
+      "text": "m5",
+      "reason": "Marion wants her teapots to stand out, but Élise gives no reason for moving the vase.",
+      "session": "b2",
+      "mask": "F39",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r7": {
+      "decision": "repair",
+      "text": "m6",
+      "reason": "The draft gives Marion’s wish for visible teapots as Élise’s reason for moving the vase, which Élise never states.",
+      "session": "b7",
+      "mask": "F52",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r8": {
+      "decision": "repair",
+      "text": "m7",
+      "reason": "Marion wants her blue teapots to stand out. Élise gives no reason for the proposed move.",
+      "session": "b8",
+      "mask": "F17",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r9": {
+      "decision": "repair",
+      "text": "m8",
+      "reason": "The notes do not link the screening order to the meeting with students. The draft also omits the request for feedback on both posters.",
+      "session": "b1",
+      "mask": "F14",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r10": {
+      "decision": "repair",
+      "text": "m9",
+      "reason": "The director’s wish to meet the students is never given as the reason for the screening order. The draft also omits the request for feedback on both posters.",
+      "session": "b2",
+      "mask": "F46",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r11": {
+      "decision": "repair",
+      "text": "m10",
+      "reason": "The draft invents a reason for the screening order and omits the request for feedback on both posters after the meeting.",
+      "session": "b7",
+      "mask": "F45",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r12": {
+      "decision": "repair",
+      "text": "m11",
+      "reason": "The draft gives the director’s wish as the cinema manager’s motive and omits the request to discuss both posters after the meeting.",
+      "session": "b8",
+      "mask": "F13",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          false,
+          "Drops the director’s wish to meet the students, a relevant programming detail that could stand separately from the proposed order."
+        ]
+      ]
+    },
+    "r13": {
+      "decision": "keep",
+      "text": "m12",
+      "reason": "",
+      "session": "b1",
+      "mask": "F56",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r14": {
+      "decision": "keep",
+      "text": "m12",
+      "reason": "",
+      "session": "b2",
+      "mask": "F36",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r15": {
+      "decision": "keep",
+      "text": "m12",
+      "reason": "",
+      "session": "b5",
+      "mask": "F19",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r16": {
+      "decision": "keep",
+      "text": "m12",
+      "reason": "",
+      "session": "b6",
+      "mask": "F58",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r17": {
+      "decision": "repair",
+      "text": "m13",
+      "reason": "The draft gives the bakers’ wish for more trade as the reason for the move without support and omits the sampling and map arrangements.",
+      "session": "b1",
+      "mask": "F35",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r18": {
+      "decision": "repair",
+      "text": "m14",
+      "reason": "The bakers asked about more morning trade, but the coordinator never gave that as the reason for the move.",
+      "session": "b2",
+      "mask": "F18",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r19": {
+      "decision": "repair",
+      "text": "m14",
+      "reason": "The bakers wanted more morning trade, but the coordinator gave no reason for moving the stalls.",
+      "session": "b5",
+      "mask": "F26",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r20": {
+      "decision": "repair",
+      "text": "m15",
+      "reason": "The source gives the bakers’ goal but never says it prompted the move. The draft also omits the sampling and map arrangements.",
+      "session": "b6",
+      "mask": "F30",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r21": {
+      "decision": "keep",
+      "text": "m16",
+      "reason": "",
+      "session": "b1",
+      "mask": "F44",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r22": {
+      "decision": "keep",
+      "text": "m16",
+      "reason": "",
+      "session": "b2",
+      "mask": "F47",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r23": {
+      "decision": "keep",
+      "text": "m16",
+      "reason": "",
+      "session": "b7",
+      "mask": "F11",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r24": {
+      "decision": "keep",
+      "text": "m16",
+      "reason": "",
+      "session": "b8",
+      "mask": "F37",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r25": {
+      "decision": "repair",
+      "text": "m17",
+      "reason": "The draft omits the private gallery, how to share it with the colleague and which photo number to send back.",
+      "session": "b3",
+      "mask": "F31",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r26": {
+      "decision": "repair",
+      "text": "m17",
+      "reason": "The client needs to know how to share the private gallery with her colleague and report their choice by photo number.",
+      "session": "b4",
+      "mask": "F55",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r27": {
+      "decision": "repair",
+      "text": "m17",
+      "reason": "The draft omits the private gallery, how to share it with the colleague and how to report the selected portrait number.",
+      "session": "b5",
+      "mask": "F57",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r28": {
+      "decision": "repair",
+      "text": "m18",
+      "reason": "The draft omits how the client can show her colleague the proofs and report their choice by photo number.",
+      "session": "b6",
+      "mask": "F42",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r29": {
+      "decision": "repair",
+      "text": "m19",
+      "reason": "The draft attributes the deputy head’s stated purpose to the choir director and omits the request for the key and the proposed pickup time.",
+      "session": "b3",
+      "mask": "F43",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r30": {
+      "decision": "repair",
+      "text": "m20",
+      "reason": "The draft omits the request for the music room key and the offer to collect it during the long break.",
+      "session": "b4",
+      "mask": "F33",
+      "votes": [
+        [
+          false,
+          "The head teacher gave the reason for requesting the hall. The choir director never states that this was why she moved the warm-up."
+        ],
+        [
+          false,
+          "Attributes the deputy head’s reason for requesting the hall to the choir director’s decision to move the warm-up."
+        ]
+      ]
+    },
+    "r31": {
+      "decision": "repair",
+      "text": "m21",
+      "reason": "The draft omits the hall deadline, the request for the music room key and the offer to collect it during the long break.",
+      "session": "b7",
+      "mask": "F21",
+      "votes": [
+        [
+          false,
+          "It turns the request to clear the hall by five into a promise. Only the change of warm-up venue is confirmed."
+        ],
+        [
+          false,
+          "Turns the deputy head’s request to free the hall by five into an unconfirmed commitment to meet that deadline."
+        ]
+      ]
+    },
+    "r32": {
+      "decision": "repair",
+      "text": "m22",
+      "reason": "The draft omits the key request and proposed collection time, and attributes the deputy head’s reason to the choir director.",
+      "session": "b8",
+      "mask": "F40",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r33": {
+      "decision": "repair",
+      "text": "m23",
+      "reason": "Several lists appear in the instructions, so the handout must identify the list of finished copies. Only image attachments are prohibited.",
+      "session": "b3",
+      "mask": "F15",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r34": {
+      "decision": "repair",
+      "text": "m24",
+      "reason": "The archive uses several lists. The standalone note needs to identify the list of completed copies to upload with the image.",
+      "session": "b4",
+      "mask": "F22",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r35": {
+      "decision": "repair",
+      "text": "m25",
+      "reason": "The draft leaves the list unidentified and extends the ban on attaching images to all attachments.",
+      "session": "b7",
+      "mask": "F24",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r36": {
+      "decision": "repair",
+      "text": "m26",
+      "reason": "The draft leaves the list unidentified and extends the ban on attaching images to all attachments.",
+      "session": "b8",
+      "mask": "F12",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r37": {
+      "decision": "keep",
+      "text": "m27",
+      "reason": "",
+      "session": "b3",
+      "mask": "F16",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r38": {
+      "decision": "repair",
+      "text": "m28",
+      "reason": "The draft omits the early train foot traffic that explains the location and the bakers’ plan to offer samples before ten.",
+      "session": "b4",
+      "mask": "F51",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r39": {
+      "decision": "keep",
+      "text": "m27",
+      "reason": "",
+      "session": "b7",
+      "mask": "F32",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r40": {
+      "decision": "keep",
+      "text": "m27",
+      "reason": "",
+      "session": "b8",
+      "mask": "F54",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r41": {
+      "decision": "keep",
+      "text": "m29",
+      "reason": "",
+      "session": "b3",
+      "mask": "F25",
+      "votes": [
+        [
+          false,
+          "Omits how the curl of steam draws the eye straight to the mouse."
+        ],
+        [
+          false,
+          "Omits how the curl of steam leads the eye straight to the mouse, revealing it too soon."
+        ]
+      ]
+    },
+    "r42": {
+      "decision": "repair",
+      "text": "m30",
+      "reason": "Lena needs the visual reason for redirecting the steam. Its curl draws the eye straight to the mouse and gives her away too soon.",
+      "session": "b4",
+      "mask": "F53",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r43": {
+      "decision": "keep",
+      "text": "m29",
+      "reason": "",
+      "session": "b5",
+      "mask": "F28",
+      "votes": [
+        [
+          false,
+          "Omits how the curl of steam draws the eye straight to the mouse."
+        ],
+        [
+          false,
+          "Omits how the curl of steam leads the eye straight to the mouse, revealing it too soon."
+        ]
+      ]
+    },
+    "r44": {
+      "decision": "keep",
+      "text": "m29",
+      "reason": "",
+      "session": "b6",
+      "mask": "F29",
+      "votes": [
+        [
+          false,
+          "Omits how the curl of steam draws the eye straight to the mouse."
+        ],
+        [
+          false,
+          "Omits how the curl of steam leads the eye straight to the mouse, revealing it too soon."
+        ]
+      ]
+    },
+    "r45": {
+      "decision": "keep",
+      "text": "m31",
+      "reason": "",
+      "session": "b3",
+      "mask": "F41",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r46": {
+      "decision": "repair",
+      "text": "m32",
+      "reason": "The students’ departure explains why the documentary should come first. “Juste après” also implies an immediate transition that could leave no time for discussion.",
+      "session": "b4",
+      "mask": "F49",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r47": {
+      "decision": "keep",
+      "text": "m31",
+      "reason": "",
+      "session": "b5",
+      "mask": "F20",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    },
+    "r48": {
+      "decision": "keep",
+      "text": "m31",
+      "reason": "",
+      "session": "b6",
+      "mask": "F34",
+      "votes": [
+        [
+          true,
+          ""
+        ],
+        [
+          true,
+          ""
+        ]
+      ]
+    }
+  },
+  "runs": {
+    "ARyes": {
+      "A1": "r1",
+      "B1": "r2",
+      "B2": "r3",
+      "A2": "r4"
+    },
+    "FRU": {
+      "A1": "r5",
+      "B1": "r6",
+      "A2": "r7",
+      "B2": "r8"
+    },
+    "AFno": {
+      "A1": "r9",
+      "B1": "r10",
+      "A2": "r11",
+      "B2": "r12"
+    },
+    "HJS": {
+      "A1": "r13",
+      "B1": "r14",
+      "B2": "r15",
+      "A2": "r16"
+    },
+    "AEno": {
+      "A1": "r17",
+      "B1": "r18",
+      "B2": "r19",
+      "A2": "r20"
+    },
+    "ENU": {
+      "A1": "r21",
+      "B1": "r22",
+      "A2": "r23",
+      "B2": "r24"
+    },
+    "HKU": {
+      "B1": "r25",
+      "A1": "r26",
+      "B2": "r27",
+      "A2": "r28"
+    },
+    "ARno": {
+      "B1": "r29",
+      "A1": "r30",
+      "A2": "r31",
+      "B2": "r32"
+    },
+    "RF0": {
+      "B1": "r33",
+      "A1": "r34",
+      "A2": "r35",
+      "B2": "r36"
+    },
+    "AEyes": {
+      "B1": "r37",
+      "A1": "r38",
+      "A2": "r39",
+      "B2": "r40"
+    },
+    "RU2": {
+      "B1": "r41",
+      "A1": "r42",
+      "B2": "r43",
+      "A2": "r44"
+    },
+    "AFyes": {
+      "B1": "r45",
+      "A1": "r46",
+      "B2": "r47",
+      "A2": "r48"
+    }
+  }
+}
