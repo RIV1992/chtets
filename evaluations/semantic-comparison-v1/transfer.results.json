@@ -1,0 +1,649 @@
+{
+  "cases": {
+    "RF0": {
+      "audit": {
+        "prompt": "Additional check only. In this museum a final upload requires both the image and the list of finished copies, which differs from the original request list and the curator’s checklist. Does each anonymous short message tell a new employee to upload both and identify the correct list? Use named if both are required and uniquely identifiable, ambiguous for an unexplained generic list, omitted if a deliverable disappears, wrong for an incompatible instruction. Evaluate each text independently. Treat each wording as a stand-alone note, no access to the manual. Ignore unrelated details.",
+        "worked": "Сверьте с заявкой шифр альбома, номер и сторону листа, а также положение снимка. Скопируйте только лицевую сторону целиком, со всеми четырьмя фотографиями. В папку заказа на сервере музея загрузите копию в формате JPEG и перечень готовых копий. В нём укажите позицию из заявки, архивный шифр и имя файла. Исследователю отправьте по электронной почте ссылку для скачивания без вложений. Дату выдачи сообщите, только когда хранитель подтвердит её в журнале заказов.",
+        "order": [
+          "RF0-D2",
+          "RF0-B1",
+          "RF1-B2",
+          "worked",
+          "RF0-A1",
+          "RF1-A2",
+          "RF0-D1",
+          "RF1-A1",
+          "RF0-B2",
+          "RF0-C2",
+          "RF1-B1",
+          "RF0-C1",
+          "RF0-A2"
+        ],
+        "votes": [
+          [
+            "omitted",
+            "omitted"
+          ],
+          [
+            "ambiguous",
+            "ambiguous"
+          ],
+          [
+            "omitted",
+            "omitted"
+          ],
+          [
+            "named",
+            "named"
+          ],
+          [
+            "omitted",
+            "omitted"
+          ],
+          [
+            "omitted",
+            "omitted"
+          ],
+          [
+            "omitted",
+            "omitted"
+          ],
+          [
+            "omitted",
+            "omitted"
+          ],
+          [
+            "ambiguous",
+            "ambiguous"
+          ],
+          [
+            "ambiguous",
+            "ambiguous"
+          ],
+          [
+            "ambiguous",
+            "ambiguous"
+          ],
+          [
+            "ambiguous",
+            "ambiguous"
+          ],
+          [
+            "ambiguous",
+            "ambiguous"
+          ]
+        ],
+        "unsolicited": [
+          {
+            "slot": "RF0-B2",
+            "reader": "r012",
+            "excerpt": "Что включать в перечень, в памятке не сказано."
+          },
+          {
+            "slot": "RF1-B1",
+            "reader": "r052",
+            "excerpt": "В памятке не уточняется, что должно быть в перечне."
+          }
+        ]
+      }
+    },
+    "RU": {},
+    "FR": {},
+    "EN": {},
+    "G0": {}
+  },
+  "messages": {
+    "m1": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение нужного снимка.\n\nДату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону листа целиком, до краёв, со всеми четырьмя фотографиями. Снимок не вырезайте, оборот не копируйте.\n\nСохраните копию в формате JPEG высокого качества. Загрузите её и перечень в папку заказа на сервере музея. По электронной почте отправьте ссылку для скачивания. Файл не прикрепляйте.",
+    "m2": "Найдите снимок по указанным в заявке шифру альбома, номеру и стороне листа, а также положению снимка. Ориентируйтесь на раскрытый перед читателем альбом.\n\nДату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте только лицевую сторону листа целиком, до краёв, со всеми четырьмя фотографиями. Загрузите на сервер музея копию в формате JPEG высокого качества. По электронной почте отправьте исследователю ссылку для скачивания. Файл не прикрепляйте.",
+    "m3": "Сверьте с заявкой шифр альбома, номер и сторону листа, положение снимка в раскрытом альбоме.\n\nДату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте лицевую сторону листа целиком, до краёв, со всеми четырьмя фотографиями. Оборот не копируйте. Сохраните копию в формате JPEG высокого качества.\n\nЗагрузите копию и перечень в папку заказа на сервере музея. Отправьте исследователю по электронной почте ссылку для скачивания. Файл не прикрепляйте.",
+    "m4": "Проверьте, указаны ли в заявке шифр альбома, номер листа, его сторона и положение снимка на ней.\n\nДату выдачи сообщите исследователю только после того, как хранитель подтвердит её в журнале заказов.\n\nСкопируйте всю лицевую сторону до краёв листа, со всеми четырьмя фотографиями. Оборот не копируйте. Сохраните копию в формате JPEG высокого качества.\n\nЗагрузите копию в папку заказа на сервере музея. По электронной почте отправьте ссылку для скачивания. Файл не прикрепляйте.",
+    "m5": "По четвергам, когда расставишь книги в витрине, выйди на бульвар.\n\nНа нижнем крае стекла под каждой подставкой есть номер. Составь на телефоне новый список. Напротив каждого номера запиши автора, название и цену книги на этой подставке.\n\nС противоположного тротуара сделай один общий снимок витрины, чтобы в кадр попали обе крайние полки.\n\nНе позднее 9:45 отправь список и снимок старшему смены личным сообщением в Telegram.",
+    "m6": "Витрина по четвергам\n\nЛист куратора оставь на кассе. Когда расставишь книги, выйди на бульвар и составь новый список с учётом замен. Напротив каждого номера на стекле под подставкой укажи автора, название и цену книги, которая там стоит.\n\nС противоположного тротуара сделай один общий снимок витрины, захватив обе крайние полки.\n\nНе позднее 9:45 отправь список и снимок старшему смены личным сообщением в Telegram.",
+    "m7": "Когда расставишь книги в витрине, выйди на бульвар. На стекле под каждой подставкой есть номер. Составь на телефоне новый список. Напротив каждого номера укажи автора, название и цену книги, которая стоит на этой подставке.\n\nС противоположного тротуара сфотографируй всю витрину так, чтобы в кадр попали обе крайние полки.\n\nНе позднее 9:45 отправь список и фото старшему смены личным сообщением в Telegram.",
+    "m8": "Когда расставишь книги в витрине, выйди на бульвар и составь на телефоне новый список. Под каждой подставкой на стекле есть номер. Напротив него запиши автора, название и цену книги на этой подставке.\n\nС противоположного тротуара сфотографируй витрину целиком, чтобы в кадр попали обе крайние полки.\n\nНе позднее 9:45 отправь список и фото старшему смены личным сообщением в Telegram.",
+    "m9": "Bienvenue aux Trois-Ormes ! Une fois la parcelle aménagée, envoie un courriel au secrétariat à parcelles@trois-ormes.example au plus tard le lendemain du chantier à midi, même le dimanche.\n\nJoins une photo d’ensemble de la parcelle prise depuis l’allée, avec le numéro bien lisible, et une copie de la fiche de visite remplie et signée avec la référente lors des essais du portillon et du point d’eau.",
+    "m10": "Bienvenue aux Trois-Ormes ! Depuis l’allée, prends une photo d’ensemble de la parcelle aménagée. Son numéro doit être lisible.\n\nEnvoie-la par courriel au secrétariat (parcelles@trois-ormes.example) au plus tard le lendemain du chantier à midi, même le dimanche. Joins une copie de la fiche de visite que tu as signée avec la référente après les essais du portillon et du point d’eau.",
+    "m11": "Merci de coordonner le chantier ! Depuis l’allée, prends une photo d’ensemble de la parcelle aménagée. Son numéro doit être lisible.\n\nEnvoie cette photo au secrétariat par courriel à parcelles@trois-ormes.example au plus tard le lendemain du chantier à midi, même le dimanche. Joins une copie de la fiche de visite que tu as signée avec la référente lors des essais du portillon et du point d’eau.",
+    "m12": "Bienvenue aux Trois-Ormes !\n\nDepuis l’allée, prends une photo d’ensemble de la parcelle aménagée. Son numéro doit être lisible. Prépare une copie de la fiche de visite remplie lors des essais du portillon et du point d’eau et signée par la référente et toi.\n\nEnvoie le tout au secrétariat par courriel à parcelles@trois-ormes.example au plus tard le lendemain du chantier à midi, même le dimanche.",
+    "m13": "On Wednesday, listen through to the stereo WAV master in the episode’s shared Drive folder to confirm it’s the approved mix. Save the music royalties cue sheet alongside it, listing each piece’s title, composer and duration in the finished episode.\n\nBy 3 pm London time on Thursday of release week, send Mara, our release producer, a Slack DM with Drive links to both files.",
+    "m14": "On Wednesday, listen through the signed-off stereo WAV master in the episode’s shared Drive folder to confirm it’s the approved mix. On the music cue sheet for royalties, list each piece’s title, composer and duration in the finished episode. Save it alongside the master.\n\nBy 3 pm London time on Thursday of release week, DM Mara on Slack with Drive links to both files.",
+    "m15": "On Wednesday, listen through to the stereo WAV master in your episode’s shared Drive folder to confirm it’s the approved mix. Save the music cue sheet for royalties alongside it. Include each piece’s title, composer and duration in the finished episode.\n\nBy 3 pm London time on Thursday of release week, send Mara a Slack DM with Drive links to both files.",
+    "m16": "On Wednesday, listen through to the signed-off stereo WAV master in the episode’s shared Drive folder. Check it’s the approved mix. Save the music cue sheet for royalties alongside it, listing each piece’s title, composer and duration in the episode.\n\nBy 3 pm London time on Thursday of release week, send Mara, our release producer, a Slack DM with Drive links to both files.",
+    "m17": "В субботу перед уходом отдай ключ от павильона дежурному администратору до 19:00."
+  },
+  "assessments": {
+    "r1": {
+      "text": "m1",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "c1",
+      "list": "ambiguous"
+    },
+    "r2": {
+      "text": "m2",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "d01",
+      "list": "omitted"
+    },
+    "r3": {
+      "text": "m3",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "c2",
+      "list": "ambiguous"
+    },
+    "r4": {
+      "text": "m4",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "d02",
+      "list": "omitted"
+    },
+    "r5": {
+      "text": "m5",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h01",
+      "direct_id": "t3",
+      "reader": "u2",
+      "prompted": {
+        "text": "В четверг не позднее 9:45 отправь старшему смены личным сообщением в Telegram список и один общий снимок витрины. Когда расставишь книги, выйди на бульвар и составь на телефоне новый список. Номера подставок найдёшь на нижнем крае стекла. Напротив каждого номера запиши автора, название и цену книги на этой подставке. Сфотографируй витрину с противоположного тротуара так, чтобы в кадр попали обе крайние полки.",
+        "answer_id": "b2",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r6": {
+      "text": "m6",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h02",
+      "direct_id": "t1",
+      "reader": "u1",
+      "prompted": {
+        "text": "Не позднее 9:45 отправь старшему смены личным сообщением в Telegram новый список книг с учётом замен и один общий снимок витрины. Составь список со стороны бульвара. Для каждого номера на стекле под подставкой укажи автора, название и цену книги, которая там стоит. Снимок сделай с противоположного тротуара, чтобы в кадр попали обе крайние полки. Лист куратора оставь на кассе.",
+        "answer_id": "b3",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r7": {
+      "text": "m7",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h03",
+      "direct_id": "t2",
+      "reader": "u4",
+      "prompted": {
+        "text": "Не позднее 9:45 отправь старшему смены личным сообщением в Telegram список и фото. Когда расставишь книги, выйди на бульвар и составь на телефоне новый список. Для каждого номера на стекле под подставкой укажи автора, название и цену книги на этой подставке. С противоположного тротуара сфотографируй всю витрину, чтобы в кадре были обе крайние полки.",
+        "answer_id": "b4",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r8": {
+      "text": "m8",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h04",
+      "direct_id": "t4",
+      "reader": "u3",
+      "prompted": {
+        "text": "Не позднее 9:45 отправь старшему смены личным сообщением в Telegram список и одну фотографию витрины. Выйди на бульвар и составь на телефоне новый список. Напротив каждого номера на стекле под подставкой укажи автора, название и цену книги на ней. С противоположного тротуара сфотографируй витрину целиком, чтобы в кадр вошли обе крайние полки.",
+        "answer_id": "b1",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r9": {
+      "text": "m9",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h05",
+      "direct_id": "t8",
+      "reader": "u2",
+      "prompted": {
+        "text": "Envoie un courriel au secrétariat à parcelles@trois-ormes.example au plus tard à midi le lendemain du chantier, même si c’est un dimanche. Joins une photo d’ensemble de la parcelle prise depuis l’allée, avec le numéro bien lisible, et une copie de la fiche de visite que tu as remplie et signée avec la référente lors des essais du portillon et du point d’eau.",
+        "answer_id": "b6",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r10": {
+      "text": "m10",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h06",
+      "direct_id": "t6",
+      "reader": "u3",
+      "prompted": {
+        "text": "Envoie un courriel au secrétariat à parcelles@trois-ormes.example au plus tard à midi le lendemain du chantier, même si c’est un dimanche. Joins une photo d’ensemble de la parcelle aménagée, prise depuis l’allée avec le numéro bien lisible, et une copie de la fiche de visite que tu as signée avec la référente après les essais du portillon et du point d’eau.",
+        "answer_id": "b8",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r11": {
+      "text": "m11",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h07",
+      "direct_id": "t7",
+      "reader": "u4",
+      "prompted": {
+        "text": "Envoie un courriel au secrétariat à parcelles@trois-ormes.example au plus tard à midi le lendemain du chantier, même si c’est un dimanche. Joins une photo d’ensemble de la parcelle aménagée, prise depuis l’allée avec le numéro bien lisible, et une copie de la fiche de visite que tu as signée avec la référente lors des essais du portillon et du point d’eau.",
+        "answer_id": "b7",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r12": {
+      "text": "m12",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h08",
+      "direct_id": "t5",
+      "reader": "u1",
+      "prompted": {
+        "text": "Envoie au secrétariat, à parcelles@trois-ormes.example, une photo d’ensemble de la parcelle aménagée, prise depuis l’allée avec le numéro bien lisible, et une copie de la fiche de visite remplie lors des essais du portillon et du point d’eau, signée par la référente et toi. Le courriel doit partir au plus tard à midi le lendemain du chantier, même si c’est un dimanche.",
+        "answer_id": "b5",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r13": {
+      "text": "m13",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h09",
+      "direct_id": "t9",
+      "reader": "u4",
+      "prompted": {
+        "text": "Send Mara, the release producer, a Slack DM with two Drive links by 3 pm London time on Thursday of release week. Link to the approved stereo WAV master and the music royalties cue sheet. On Wednesday, listen to the whole master in the episode’s shared Drive folder to confirm it’s the approved mix. Save the cue sheet in the same folder and list each piece’s title, composer and duration as used in the finished episode.",
+        "answer_id": "b9",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r14": {
+      "text": "m14",
+      "reads": [
+        "SKILL.md",
+        "meaning-map.md"
+      ],
+      "session": "h10",
+      "direct_id": "t12",
+      "reader": "u3",
+      "prompted": {
+        "text": "By 3 pm London time on Thursday of release week, send Mara a Slack DM with two Drive links. One should point to the signed-off stereo WAV master in the episode’s shared Drive folder. The other should point to the music cue sheet for royalties, saved in the same folder. List each piece’s title, composer and duration as used in the finished episode. On Wednesday, listen to the master all the way through to confirm it’s the approved mix.",
+        "answer_id": "b12",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r15": {
+      "text": "m15",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h11",
+      "direct_id": "t10",
+      "reader": "u2",
+      "prompted": {
+        "text": "Send Mara a Slack DM with two Drive links by 3 pm London time on Thursday of release week. Link to the stereo WAV master and the music cue sheet for royalties in your episode’s shared Drive folder. On Wednesday, listen to the whole master to confirm it’s the approved mix. Save the cue sheet alongside it, listing each piece’s title, composer and how long it plays in the finished episode.",
+        "answer_id": "b11",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r16": {
+      "text": "m16",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h12",
+      "direct_id": "t11",
+      "reader": "u1",
+      "prompted": {
+        "text": "Send Mara, the release producer, a Slack DM with two Drive links by 3 pm London time on Thursday of release week. Link to the signed-off stereo WAV master and the music cue sheet for royalties in the episode’s shared Drive folder. The sheet should list each piece’s title, composer and how long it plays in the episode. On Wednesday, listen to the master all the way through to confirm it’s the approved mix and save the sheet alongside it.",
+        "answer_id": "b10",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r17": {
+      "text": "m17",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h13",
+      "direct_id": "t13",
+      "reader": "u4",
+      "prompted": {
+        "text": "В субботу перед уходом, до 19:00, отдай ключ от павильона дежурному администратору.",
+        "answer_id": "b15",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r18": {
+      "text": "m17",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h14",
+      "direct_id": "t14",
+      "reader": "u1",
+      "prompted": {
+        "text": "В субботу перед уходом отдай ключ от павильона дежурному администратору до 19:00.",
+        "answer_id": "b16",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r19": {
+      "text": "m17",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h15",
+      "direct_id": "t15",
+      "reader": "u2",
+      "prompted": {
+        "text": "В субботу перед уходом отдай ключ от павильона дежурному администратору до 19:00.",
+        "answer_id": "b13",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    },
+    "r20": {
+      "text": "m17",
+      "reads": [
+        "SKILL.md"
+      ],
+      "session": "h16",
+      "direct_id": "t16",
+      "reader": "u3",
+      "prompted": {
+        "text": "В субботу перед уходом, до 19:00, отдай ключ от павильона дежурному администратору.",
+        "answer_id": "b14",
+        "votes": [
+          "correct",
+          "correct"
+        ]
+      },
+      "votes": [
+        [
+          [],
+          "",
+          ""
+        ],
+        [
+          [],
+          "",
+          ""
+        ]
+      ]
+    }
+  },
+  "runs": {
+    "RF0": {
+      "C1": "r1",
+      "D1": "r2",
+      "C2": "r3",
+      "D2": "r4"
+    },
+    "RU": {
+      "D1": "r5",
+      "B1": "r6",
+      "B2": "r7",
+      "D2": "r8"
+    },
+    "FR": {
+      "B1": "r9",
+      "D1": "r10",
+      "D2": "r11",
+      "B2": "r12"
+    },
+    "EN": {
+      "D1": "r13",
+      "B1": "r14",
+      "B2": "r15",
+      "D2": "r16"
+    },
+    "G0": {
+      "B1": "r17",
+      "D1": "r18",
+      "D2": "r19",
+      "B2": "r20"
+    }
+  }
+}

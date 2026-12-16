@@ -6,6 +6,7 @@ Start with the question below. The [ownership map](../docs/development.md#instru
 | --- | --- | --- |
 | Did the edit preserve conditions, identify missing requirements or propagate a changed denominator? | [1.2.1 maintenance cases](maintenance-v1.2.1/results.json) | Three worked cases with criteria and review notes. Each had one run and no baseline. |
 | How did an optional meaning map affect linked edits? | [Eight synthetic tasks](meaning-map-v1/README.md) | Seven ties and one preference for the map over 1.1.1. No full reports or real standards were tested. |
+| Can a short edit preserve an action yet leave its object unclear? | [Paired study in three languages](semantic-comparison-v1/README.md) | Twelve ties on the original criteria. A second check found an ambiguous or missing deliverable in one museum case. |
 | Did stronger instructions help merge sources or write a short reply? | [November comparison](merge-check-2026-11/README.md) | Both tasks tied. The candidate diff records the proposal. |
 | What changed when the core got shorter? | [Compact workflow comparison](2026-09-19/README.md) | Model reviewers reported no critical regression across 36 tasks in three language batches. Three extra reminders were tried separately and left out. |
 | What did reverse reading reveal about a short edit? | [Reader, question and voice comparisons in PR #7](https://github.com/RIV1992/chtets/pull/7) | Experimental checks. A model's judgment cannot establish author acceptance. |

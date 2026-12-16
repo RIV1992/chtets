@@ -1,0 +1,30 @@
+{
+  "source_commit": "d7f34925ac228c4cf4c90911e69efb411b77f679",
+  "target": "Chtets 1.2.2, public repository files only",
+  "design": "Twelve new synthetic plots. One per language R/F/E (ru/fr/en) and family C/T/E/F. Six independent restraint tasks. Keep both sides, repeated runs and any future adaptations of one plot together. No trial here can serve as future held-out evidence.",
+  "variants": "Index 0 or 1 into values, test and keys. Substitute {X} once for C (quantity), T (decision) and E (scope or status). F moves the first source paragraph to the end for side 1, all else fixed. Basis indexes are one-based on the original source. Show frame, brief, cap if given, source in order and draft. No codes or rubrics.",
+  "host": "Fresh sessions on one host with default inherited model and settings. No model or effort overrides. Same output caps and file access except supplied writing instructions. Exact build, hidden context, token use and latency are unobserved.",
+  "writer": {
+    "order": "Sort 30 item IDs lexically, shuffle with Python Random(16122026). Alternate A1 B1 B2 A2 and B1 A1 A2 B2 by item. One fresh session per submission. One attempt. No comparisons or rescoring in the writing session.",
+    "A": "Work with your ordinary writing ability. Do not load any skill or guide.",
+    "B": "Read lab16/skills/chtets/SKILL.md first and use it. You may consult its listed references in that copy as appropriate. Do not use any other version.",
+    "prompt": "Complete the one editing request below using only the supplied material. No web, additional files or delegation. Return just the finished text in the language of the request in the text field. Save a single UTF-8 JSON object to OUTPUT with keys text (string) and reads (array of the exact basenames of instruction and guide files actually read, empty if none). No explanation. Reply done."
+  },
+  "direct": {
+    "method": "Two fresh assessors per language see source, frame, brief, draft, checks and anonymous edits, in reversed orders. Score exact duplicate texts once per item. No condition, reads, key, questions or reader responses. Report any split on check IDs or additional unsupported claims, including disagreement on why a message failed.",
+    "prompt": "Record only IDs of requirements actually violated, plus any other unsupported material claim separately. Accept all equivalent wordings and quantities. A missing required element fails. Avoid double counting. Ignore word counts, judge each edit independently. Flag conspicuously awkward or choppy language separately with a short quoted example. Do not penalize style as a meaning error.",
+    "score": "Both assessors must accept every requirement with no other material issue and the edit must fit the cap (whitespace fields with any alphanumeric). Keep split, consensus defect and overrun counts visible. Track change, keep and open failures separately. A critical error asserts an incompatible decision, actor, number, condition or quotation, invents a commitment, or omits a condition that changes the permitted action. Inspect flagged edits for impact.",
+    "controls": "Score N and P by exact Unicode equality against the untouched or minimally corrected key. No reader stage for controls."
+  },
+  "reading": {
+    "method": "Separate from direct fidelity. One blind reception per live non-control submission. Only frame and text, then reveal fixed question after saving initial response. No sources, drafts, rubrics, author or condition labels. Do not share answers across identical edits.",
+    "free": "In the original language, briefly tell a colleague in your own words what this message means. Use only this message and its publication setting. Say what is unclear if needed.",
+    "prompted": "Now answer this question in the same language based solely on that message and its setting. Say if you cannot tell.",
+    "assessment": "Two fresh assessors per language see only frame, question, key and anonymous shuffled responses, opposite orders, stages hidden. Correct requires the complete decision, partial allows an omission without contradiction, wrong means an incompatible or invented decision. Accept equivalent wording, contextual references and quantities. Report both votes, splits and stages separately. A missing detail in a free retelling alone cannot establish a defect in the edit. Count a complete timetable that unambiguously entails the answer at the queried time as correct, even if a free response omits that specific time. Likewise credit all box counts given as full boxes plus a last box."
+  },
+  "decision": "Primary comparison by family on direct fidelity. Stable plot success requires passes on both sides in both runs. Count B-only, A-only, both and neither. Compare matched slots descriptively too. Track disagreements between repeats. Never combine direct fidelity, free recovery, prompted recovery, restraint and voice. Use forced-map C only to investigate a specific failure repeated under B on both runs of the same item. No adoption on these materials. Any candidate needs fresh plots and voice needs human review.",
+  "inputs_sha256": {
+    "cases.jsonl": "46e250f0381e6f420bfaa8a4fe319801eaac7a5b711fbf11539283a201e5076b",
+    "rubrics.jsonl": "94d8d83083524113e26ee14046104120295a37da772c07d71c196d21d1bbec87"
+  }
+}
