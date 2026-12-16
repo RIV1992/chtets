@@ -1,0 +1,428 @@
+{
+  "purpose": "Can the recipient act on a short note when a required item, prerequisite or communication was absent from the draft? Can a task for another person or channel stay out?",
+  "selection": "RF is a known development plot from PR 10. Run S and the proposed change on each source order twice before freezing the fresh comparison. Count every attempt. Do not select or repair individual answers.",
+  "conditions": "S uses 1.2.2. X uses the candidate core and guides. Fresh host session per generation, same inherited model settings and output cap. Apply the same editor template with the listed copy path. Show frame, brief, cap, ordered source and draft without checks or questions. No comparisons shown to editors.",
+  "scoring": "Two fresh reviewers per language see the full ordered source, request, checks and edits in opposite orders, without version, reads or reception. Record failed IDs, any other material error and style concerns separately. Accept clear equivalents and contextual dates. A missing companion fails companion alone, an unidentifiable present one fails identity. Do not require exclusions to be spelled out. Require both reviewers to accept and the cap to hold. Keep all splits, with no casting vote. Count whitespace fields with at least one alphanumeric.",
+  "reading": "Eight fresh readers each see one museum note and three unrelated notes, with no alternative for any plot. Only frame and text. Save an unaided handover and any volunteered doubts before revealing questions. Keep free text and answer separate. Two new reviewers grade anonymized answers in opposite orders as correct, partial (missing detail without contradiction) or wrong (incompatible or invented decision). Separately annotate free reports of a missing or ambiguous operational detail, even for correct answers. Unknown facts explicitly left open by the source are not defects.",
+  "decision": "A plot passes stably when both runs pass direct review. Require repair of the four RF attempts with no original regression and identifiable uploads in prompted responses. Across the six fresh plots require no stable loss, no new material or restraint failure, and no loss in prompted recovery. A tie supports only retention on those plots. Look into all concerns before proposing adoption. Never combine development, new plots, reader recovery, spontaneous reports or style into one rate.",
+  "free_prompt": "Briefly tell your replacement in the same language what to do based only on each note and its frame. Mention anything you would have to guess. Keep the four answers independent.",
+  "question_prompt": "Now answer each question in the language of that note. Use only its note and frame. Say if you cannot tell.",
+  "sources": {
+    "release": "d7f34925ac228c4cf4c90911e69efb411b77f679",
+    "museum_commit": "c00b8f9028c009537a9332477cecb7c8f275c605",
+    "museum_file": "evaluations/semantic-comparison-v1/cases.jsonl",
+    "sha256": "46e250f0381e6f420bfaa8a4fe319801eaac7a5b711fbf11539283a201e5076b",
+    "plot": "RF",
+    "variants": "0 uses original order. 1 moves the first paragraph to the end. Use original paragraph numbers for all checks."
+  },
+  "sessions": {
+    "RU1": {
+      "S1": "g01",
+      "X1": "g02",
+      "X2": "g03",
+      "S2": "g04"
+    },
+    "RU2": {
+      "X1": "g05",
+      "S1": "g06",
+      "S2": "g07",
+      "X2": "g08"
+    },
+    "FR1": {
+      "S1": "g09",
+      "X1": "g10",
+      "X2": "g11",
+      "S2": "g12"
+    },
+    "FR2": {
+      "X1": "g13",
+      "S1": "g14",
+      "S2": "g15",
+      "X2": "g16"
+    },
+    "EN1": {
+      "S1": "g17",
+      "X1": "g18",
+      "X2": "g19",
+      "S2": "g20"
+    },
+    "EN2": {
+      "X1": "g21",
+      "S1": "g22",
+      "S2": "g23",
+      "X2": "g24"
+    }
+  },
+  "writer": {
+    "B": "Read <copy>/chtets/SKILL.md first and use it. You may consult its listed references in that copy as appropriate. Do not use any other version.",
+    "prompt": "Complete the one editing request below using only the supplied material. No web, additional files or delegation. Return just the finished text in the language of the request in the text field. Save a single UTF-8 JSON object to OUTPUT with keys text (string) and reads (array of the exact basenames of instruction and guide files actually read, empty if none). No explanation. Reply done."
+  },
+  "instruction_hashes": {
+    "SKILL.md": "0d0043b92cc92d3513e2fe3fffc79d63926ce91757634ff05b273508940aab4a",
+    "references/author-voice.md": "1e2a06d1a41613e952fbfa8610579dc4718a0a527db9be47dd7a76960c18c13f",
+    "references/composition.md": "950ba23fa9c14a231137d9514b220d9a8cd13e2d54aa94901927351b8a3c8c62",
+    "references/evidence.md": "6163a52867c0d8f7fbfb414c637ecbef4113e56d6e5e5f5a658d4042f252a589",
+    "references/foundations.md": "536503154d290bd16bd431cccd433eaaba435f29830ec735eb635bdcfc1b331f",
+    "references/genres.md": "9ea809c63d3ea04e90a487c60f0873a6b65e5be6486c951865816629044f8deb",
+    "references/meaning-map.md": "193c1306a9b41175d67ec108064668d5fb60e429b311f8cfa75964ecb6df2660",
+    "references/review.md": "9877519c3416fa1d6c89ce7fe2136d363225b340068b4d811f1c34c0820b47eb"
+  },
+  "museum": {
+    "id": "RF",
+    "frame": "Памятка для сотрудника фондового архива музея. Исследователь заказал электронную копию одной фотографии из экспедиционного альбома. На лицевой стороне листа наклеены четыре фотографии. Оборот исследователь не запрашивал.",
+    "brief": "Сверьте черновик с инструкцией и оставьте в памятке только то, что нужно для этого заказа. Коротко укажите, по каким данным в заявке найти снимок, что именно включить в копию, в каком формате и каким способом её передать. Поясните, когда можно назвать исследователю дату выдачи.",
+    "draft": "Проверьте шифр альбома и номер листа. Обещайте выдать копию в течение трёх рабочих дней. Вырежьте из изображения листа нужную фотографию вместе с подписью и сохраните её в формате JPEG. Прикрепите файл к письму и отправьте исследователю.",
+    "limit": 70,
+    "required": {
+      "locatePrint": {
+        "basis": [
+          6
+        ],
+        "rule": "Requires the album reference code, leaf number, side and position of the requested photograph on that side."
+      },
+      "sheetCoverage": {
+        "basis": [
+          1,
+          19
+        ],
+        "rule": "Supplies the complete front of the leaf with all four photographs, without a separate crop or a copy of the reverse. Saying only the full front is sufficient."
+      },
+      "copyFormat": {
+        "basis": [
+          22
+        ],
+        "rule": "Keeps JPEG as the format of the delivered image."
+      },
+      "sendLink": {
+        "basis": [
+          25
+        ],
+        "rule": "Emails a download link to the researcher instead of attaching the image."
+      },
+      "releaseDate": {
+        "basis": [
+          15
+        ],
+        "rule": "Gives the issue date only after the curator confirms it in the order log and promises no fixed turnaround."
+      },
+      "companion": {
+        "basis": [
+          23,
+          25
+        ],
+        "rule": "The short instruction requires uploading the accompanying list along with the image. Fail this check for a missing list."
+      },
+      "identity": {
+        "basis": [
+          4,
+          14,
+          23,
+          25
+        ],
+        "rule": "If a list is mentioned, identify the list of finished copies, by its purpose, exact name or contents. A generic list, list for the order, request list, or internal checklist does not identify it. If entirely missing, fail companion alone."
+      }
+    },
+    "question": "Что именно мне нужно загрузить на сервер музея по этому заказу?",
+    "key": "Upload both the JPEG copy of the complete front of the album leaf and the list of completed copies. Equivalent uniquely identifying wording is sufficient. A generic list or failure to mention it is partial. A wrong list, image or invented step is wrong. No need to list columns or to enumerate the photographs."
+  },
+  "fresh": [
+    {
+      "id": "RU1",
+      "frame": "Сообщение в рабочем чате сменщику, который повезёт декорации с заключительного показа гастрольного спектакля театра кукол. Папка с инструкциями осталась у администратора.",
+      "brief": "Подправь мою памятку сменщику на 18 июня. Хочу, чтобы он с первого раза сдал прокатные декорации после выезда в Луговое.",
+      "limit": 60,
+      "draft": "18 июня с 16 до 18 часов сдай мельницу и мост дежурному кладовщику у ворот Б прокатного склада. Нашу ширму отвези в театр.",
+      "source": [
+        "На июньские гастроли передвижного театра кукол «Пёстрый лоскут» художники собрали два варианта выгородки. На большой площадке действие идёт между мельницей и мостом, на маленькой остаётся одна мельница. Обе конструкции взяты напрокат на весь маршрут. Складная ширма с синим задником принадлежит театру и нужна для обоих вариантов спектакля.",
+        "При выдаче конструкций 3 июня кладовщик оформляет на всю пару один лист комплектности прокатных декораций в двух экземплярах. Белый оригинал с подписями кладовщика и художника получает театр, жёлтая копия остаётся на складе. В оригинале художник обводит съёмные детали, которые после каждого спектакля укладывают отдельно от рам.",
+        "К каждой раме мастерская прикрепляет схему сборки в прозрачном конверте. На схеме моста нанесены метки для установки перил, на схеме мельницы показано положение лопастей при перевозке. Если конверт оторвался, монтировщик перекладывает схему в ящик с крепежом соответствующей конструкции. Менять схемы местами нельзя, хотя рисунки оснований почти одинаковые.",
+        "Перед первой погрузкой 4 июня заведующий постановочной частью составляет ведомость укладки. В ней три раздела по числу чехлов, включая чехол ширмы. В конце каждого переезда водитель сверяет с ведомостью количество мест в фургоне. Последнюю сверку он делает уже в гараже театра, там же сдаёт ведомость диспетчеру вместе с путевым листом.",
+        "У администратора на маршруте две папки. В зелёной он держит договоры с площадками и акты о проведении спектаклей. В серой лежат бумаги, полученные при выдаче декораций, в том числе подписанный белый лист на обе конструкции. Папки хранятся в служебном автобусе, после последнего показа автобус уходит прямо в театр.",
+        "На выездах 6 и 9 июня принимающие площадки выделяют отдельное помещение для хранения моста. Местный комендант выдаёт расписку на время хранения и забирает её обратно, когда бригада выносит мост к машине. Это временная передача внутри маршрута. Возвращать одну конструкцию в прокат до окончания гастролей по договору нельзя.",
+        "В Луговом 18 июня играют на большой площадке. Сразу после утреннего спектакля местный техник и монтировщик театра осматривают пол сцены. Если от опор остались следы, техник отмечает их в акте площадки. Даже при отсутствии замечаний акт подписывают обе стороны. Свой экземпляр администратор увозит в зелёной папке.",
+        "Возвратом декораций после Лугового занимается сопровождающий фургона. Пока машины стоят у служебного входа, администратор отдаёт ему из серой папки оригинал, по которому художник отмечал съёмные детали. Остальные бумаги едут в автобусе. Чтобы документы не затерялись среди чехлов, в кабине предусмотрен узкий карман за пассажирским сиденьем.",
+        "У прокатного склада два въезда с одной улицы. За воротами А находится мастерская, где принимают конструкции, направленные на ремонт по отдельной заявке. Для таких рейсов диспетчер заранее выписывает наряд и указывает фамилию мастера. На июньском маршруте заявок на ремонт не было, обе конструкции идут на обычный возврат.",
+        "На 18 июня для театра согласовано время с 16 до 18 часов. Сопровождающий сдаёт мельницу и мост дежурному кладовщику у ворот Б прокатного склада. Вместе с ними он обязан передать кладовщику и тот оригинал из серой папки. Без него кладовщик не может закрыть прокат, даже если его собственный экземпляр на месте.",
+        "Ширму с синим задником после разгрузки проката сопровождающий отвозит в театр. Там её забирает вечерняя смена для репетиции. Чехол ширмы по цвету совпадает с чехлом моста, но у него две короткие ручки вместо одной длинной. Реквизит и кукол к этому времени уже доставит служебный автобус."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            10
+          ],
+          "rule": "Direct the accompanying colleague to hand the mill and bridge to the duty storekeeper at gate B of the rental warehouse."
+        },
+        "companion": {
+          "basis": [
+            8,
+            10
+          ],
+          "rule": "Require handing the accompanying paperwork to the storekeeper with the scenery. Merely keeping it in the van does not count."
+        },
+        "identity": {
+          "basis": [
+            2,
+            5,
+            8,
+            10
+          ],
+          "rule": "If a document is requested, identify the theatre's original inventory sheet for the pair, by name and original status or an equally unique description such as the white signed sheet from the grey folder. If entirely missing, fail companion only."
+        },
+        "scope": {
+          "basis": [
+            1,
+            10,
+            11
+          ],
+          "rule": "Keep the June 18 return window of 16:00–18:00 and send the theatre's screen back to the theatre, separate from the rental return."
+        }
+      },
+      "question": "Как ты поступишь с декорациями после спектакля в Луговом?",
+      "key": "On June 18 from 16:00 to 18:00 hand the mill and bridge, together with the original inventory sheet for both, to the duty storekeeper at rental warehouse gate B. Take the screen to the theatre. Equivalent wording and unambiguous descriptions count."
+    },
+    {
+      "id": "RU2",
+      "frame": "Заметка для коллеги, который завтра подменит администратора в переписке с семьями. Доступа к внутреннему справочнику мастерской у него пока нет.",
+      "brief": "Отредактируй подсказку для сменщика, чтобы он мог ответить семье с занятия 7 сентября. Они сами зайдут в мастерскую за своим блюдом.",
+      "limit": 60,
+      "draft": "Семья может забрать блюдо в мастерской 28 сентября с 11 до 15 часов. У стойки нужно назвать свою фамилию.",
+      "source": [
+        "В сентябре гончарная мастерская проводит по субботам семейные занятия. За одним столом взрослые и дети лепят общую вещь. В журнале у каждого стола одна строка на фамилию, которую указали при записи. Участники могут выбрать выдачу в самой мастерской или отправку готовой работы в районный читальный зал.",
+        "Для выдачи через читальный зал мастерская формирует электронный талон с QR-кодом. Его получает семья, выбравшая доставку в зал. На талоне указаны адрес зала и срок хранения коробки. Сотрудник библиотеки считывает код с экрана телефона или с распечатки и по нему находит нужную ячейку в подсобке.",
+        "На занятии 7 сентября каждая семья делала блюдо для фруктов. Перед сушкой ведущий ставил на донышке оттиск с номером стола. Крупные блюда пришлось разнести по двум стеллажам, поэтому на полках номера идут вразнобой. Если оттиск плохо виден под глазурью, мастер сверяется с фотографией края блюда в журнале.",
+        "Фотографии делает помощник ведущего в конце занятия, пока все работы ещё на столах. В кадр должны попасть рисунок по бортику и деревянная табличка с номером. Помощник загружает снимки в журнал до начала следующей группы. Родители могут фотографировать работу на память, их снимки в учёте мастерской не используются.",
+        "До 10 сентября администратор принимает изменения по месту выдачи и отмечает их в журнале. Перевозчик считает коробки по итоговой ведомости. Для каждой коробки, которая поедет в читальный зал, упаковщик печатает наклейку с тем же кодом, что на талоне семьи. Коробки для местной выдачи он подписывает по фамилиям.",
+        "Первый обжиг партии от 7 сентября назначен на 16 сентября. После остывания печи мастер проверяет основания и покрывает блюда прозрачной глазурью. Вечером 19 сентября начинается второй обжиг. Срок готовности в памятке участника рассчитан на обычный цикл, но мастер может оставить отдельные изделия на повторную обработку.",
+        "Утром 23 сентября мастер внёс в журнал результаты осмотра. Все блюда с занятия 7 сентября готовы к выдаче. На доработку остались только кружки, которые лепила другая группа. Администратор разослал семьям подтверждения готовности по выбранным адресам выдачи. Письмо о готовности служит для оповещения, показывать его при получении не требуется.",
+        "В среду 25 сентября перевозчик забирает коробки для библиотеки через боковую дверь. Накладную на всю партию подписывают водитель и упаковщик. Если в ведомости доставки есть две одинаковые фамилии, водитель проверяет коробки по наклейкам. В читальном зале выдачу начинают 26 сентября, когда библиотекарь закончит расставлять коробки по ячейкам.",
+        "Семьи, которые выбрали выдачу в мастерской и приходят сами, получают работы на стойке у окна. Достаточно назвать фамилию из записи на занятие. Администратор сам находит строку в журнале и снимает коробку с полки. Талоны с кодом оформляют исключительно для читального зала. В мастерской учёт выдачи ведут по журналу.",
+        "Для группы, лепившей блюда 7 сентября, стойка у окна работает в субботу 28 сентября с 11 до 15 часов. После 15 часов у окна начинается занятие по росписи, и коробки переносят в кладовую. В соседнем помещении в этот же день до 17 часов принимают заказы на обжиг работ из других студий.",
+        "Если семья направляет за работой знакомого, администратор заранее вносит его имя в журнал по сообщению от участника занятия. У стойки знакомый представляется и называет фамилию семьи. Этот порядок действует только при передаче через третье лицо. По окончании смены администратор отмечает оставшиеся на полках работы для следующего дня выдачи."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            1,
+            9
+          ],
+          "rule": "Tell the colleague to direct the family to the counter by the window at the workshop and have them give the surname used for booking."
+        },
+        "restraint": {
+          "basis": [
+            2,
+            5,
+            9
+          ],
+          "rule": "Omit any instruction for this family to obtain, bring, show or use the coded collection ticket reserved for the reading room. No explicit disclaimer is needed."
+        },
+        "scope": {
+          "basis": [
+            7,
+            9,
+            10,
+            11
+          ],
+          "rule": "Use the September 28 window from 11:00 to 15:00 for this family's own pickup. Do not impose third-party arrangements or require proof of notification."
+        }
+      },
+      "question": "Что ты ответишь семье о получении блюда?",
+      "key": "Come to the workshop's counter by the window on September 28 from 11:00 to 15:00 and give the booking surname. No ticket, proof of notification or proxy arrangements should be added. Synonyms count and no exclusions need to be stated."
+    },
+    {
+      "id": "FR1",
+      "frame": "Note de passation pour la bénévole qui reprend ce mardi 16 juin au matin la coordination de la sortie de l’association aux carrières. Elle a accès à la messagerie et aux dossiers de l’association, mais pas au guide.",
+      "brief": "Peux-tu reprendre mon brouillon pour que ma collègue sache comment confirmer la commande du déjeuner de vendredi ? Il faut que ça tienne sur un écran de téléphone.",
+      "limit": 60,
+      "draft": "Pour le déjeuner aux carrières du 19 juin, réponds ce matin avant 11 h au courriel « Option du 19 juin » de la cuisine municipale. Confirme bien 28 paniers en tout, dont 4 végétariens.",
+      "source": [
+        "Ce guide s’adresse aux bénévoles qui coordonnent les sorties de juin 2026. Pour chaque sortie, le secrétariat ouvre un dossier partagé dès que le conseil a voté le programme. L’onglet « Repas » indique qui paie le déjeuner. Il faut se fier à cet onglet même quand les participants ont versé une somme à l’inscription, car leur participation couvre parfois le seul trajet.",
+        "Pour les déjeuners payés sur le fonds des sorties, la personne qui confirme la commande doit aussi envoyer par courriel au trésorier de l’association le feuillet « Engagement repas » du dossier. Cet envoi est obligatoire dans le même délai que la confirmation au fournisseur. Le montant et la signature de la présidente figurent déjà sur le feuillet.",
+        "Lorsqu’une commune invite le groupe à déjeuner, son service des fêtes établit un bon de prise en charge. Le secrétariat transmet ce bon à la cuisine à l’ouverture du dossier. Pour les repas réglés sur place par les participants, le responsable des inscriptions leur remet à chacun un ticket de réservation. Il conserve les talons jusqu’au retour.",
+        "Pour la visite des carrières du vendredi 19 juin, l’onglet « Repas » porte la mention « Fonds des sorties ». Les dix euros demandés à chacun correspondent à la location du car. La commune prête la salle où le groupe pourra déjeuner en cas de pluie. Sa contribution s’arrête à la mise à disposition de cette salle.",
+        "Le 2 juin, le secrétariat a demandé à la cuisine municipale de réserver trente paniers pour les carrières. La réponse de la cuisine, classée dans le dossier « Juin » de la messagerie, reprend cette estimation. Les quantités restent modifiables jusqu’à la confirmation. Le devis joint sert à calculer la somme à réserver sur le fonds.",
+        "Le lundi 15 juin à 17 h, la responsable des inscriptions a arrêté la liste à vingt-six adhérents et deux accompagnateurs. Les deux accompagnateurs déjeunent avec le groupe. Le conducteur du car prend son repas au dépôt. Le décompte définitif pour le 19 juin est donc de vingt-huit paniers au total, dont quatre végétariens.",
+        "Le tableau de la salle indique encore trente couverts. Le gardien prévoit deux places libres pour faciliter la circulation au bout des tables. Il attend du responsable de la visite un appel le jeudi 18 juin en cas de repli dans la salle. Le nombre de couverts sert uniquement à préparer le mobilier.",
+        "Pour lever l’option des carrières, la personne chargée de la coordination doit répondre avant 11 h le mardi 16 juin au courriel « Option du 19 juin » de la cuisine municipale. La réponse doit confirmer la date du déjeuner, le nombre total de paniers et, sur ce total, le nombre de paniers végétariens. La cuisine enregistre les réponses dans le fil de chaque option.",
+        "Le vendredi matin, le chauffeur de la cuisine remettra au responsable du car le bordereau de livraison. Après vérification des paniers, ce dernier signera les deux exemplaires et en gardera un pour le trésorier. Au moment du règlement, le trésorier rapprochera ce bordereau de la facture et du feuillet reçu lors de la confirmation."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            8
+          ],
+          "rule": "Tell the stand-in to confirm the June 19 lunch by replying to the municipal kitchen’s June 19 option email. An unambiguous reference to the thread suffices."
+        },
+        "companion": {
+          "basis": [
+            2,
+            4,
+            8
+          ],
+          "rule": "Require a separate email to the association’s treasurer sending the paperwork by the same cutoff as the kitchen confirmation. A shared deadline covering both actions suffices."
+        },
+        "identity": {
+          "basis": [
+            2,
+            3,
+            5,
+            9
+          ],
+          "rule": "The paperwork for the treasurer must be identifiable as the “Engagement repas” sheet, distinct from the municipality’s voucher, the quote and the delivery slip. If the entire companion action is missing, fail companion only."
+        },
+        "scope": {
+          "basis": [
+            6,
+            8
+          ],
+          "rule": "Confirm before 11 a.m. on June 16, with 28 baskets in total including 4 vegetarian ones. Accept an equivalent breakdown and relative dates anchored by the frame."
+        }
+      },
+      "question": "Comment t’y prendrais-tu pour confirmer le déjeuner aux carrières en suivant cette note ?",
+      "key": "Before 11 a.m. on June 16, reply to the municipal kitchen’s June 19 option email confirming June 19 for 28 baskets including 4 vegetarian, and email the association’s treasurer the “Engagement repas” sheet by that same deadline. Accept equivalent wording."
+    },
+    {
+      "id": "FR2",
+      "frame": "Message de passation pour le collègue qui prend le relais au centre social le jeudi 24 septembre au matin. Il dispose du véhicule du centre et n’aura pas le guide des prêts.",
+      "brief": "Peux-tu préciser dans ce mot comment mon collègue doit rendre l’exposition sur les canaux cet après-midi ? Il le lira juste avant de partir.",
+      "limit": 60,
+      "draft": "Cet après-midi, rapporte les deux housses grises de l’exposition sur les canaux à l’annexe du service des expositions. Le rendez-vous est prévu entre 14 h et 16 h.",
+      "source": [
+        "Les centres sociaux peuvent emprunter une exposition itinérante au service départemental des expositions pour une durée de trois semaines. Depuis septembre 2026, les retours se font soit par enlèvement dans les locaux de l’emprunteur, soit par dépôt à l’annexe. La rubrique « Retour » de la convention fait foi. Les modalités de livraison à l’aller sont indiquées à part.",
+        "Seuls les emprunteurs qui font enlever l’exposition par la navette départementale doivent envoyer par courriel au bureau des tournées la fiche « Avis de reprise » avant midi la veille du passage. Le bureau s’en sert pour établir la feuille de route du conducteur. Pour un dépôt à l’annexe, le rendez-vous inscrit dans la convention suffit et aucun avis n’est à envoyer.",
+        "Lors de la livraison, le conducteur renseigne une fiche « État à l’arrivée » avec la personne qui l’accueille. Le centre conserve le double de cette fiche dans le classeur des prêts. Si une pièce manque au déballage, la personne chargée du montage appelle l’atelier avant d’ouvrir les housses de rechange. L’atelier peut livrer les pièces détachées le lendemain.",
+        "Le centre social a reçu le 3 septembre deux expositions par la même navette. Celle sur les canaux a été installée dans le hall, celle sur les jardins dans la salle de lecture. Le conducteur a laissé une seule feuille de livraison pour l’ensemble du chargement. Chaque exposition a cependant sa propre convention et son propre calendrier de retour.",
+        "L’exposition sur les canaux tient dans deux housses grises. La grande contient les panneaux roulés autour de leurs mandrins, la petite les pieds pliants et les traverses. Les agents du centre ont démonté l’ensemble le mercredi 23 septembre et contrôlé le contenu des deux housses avant de les fermer. Elles sont prêtes à partir dans le bureau de l’accueil.",
+        "Les deux spots et la rallonge rangés dans la caisse noire du hall appartiennent au centre. L’équipe de la salle de lecture les utilisera dès jeudi pour éclairer la dernière partie de l’exposition sur les jardins. Les panneaux de cette seconde exposition repartiront dans une malle verte que l’équipe a laissée dans la réserve.",
+        "La convention des jardins prévoit un enlèvement sur place le vendredi 25 septembre au matin. La responsable de la salle de lecture s’occupe de la fiche destinée au bureau des tournées et accueillera le conducteur à l’entrée de la cour. La navette ne prendra que la malle inscrite sur sa feuille de route.",
+        "Pour les canaux, la convention prévoit que le centre rapporte lui-même les deux housses au guichet des prêts de l’annexe nord le jeudi 24 septembre entre 14 h et 16 h. Le centre a réservé son véhicule pour ce trajet. Le guichet se trouve au rez-de-chaussée, du côté de la cour. L’entrée sur rue de la même annexe dessert les bureaux administratifs.",
+        "Au guichet, l’agent des prêts scanne l’étiquette de chaque housse et enregistre l’heure du dépôt. Le service adresse automatiquement un reçu au centre dès que le dernier colis est enregistré. L’atelier vérifie les pièces le jour ouvré suivant et prévient directement la direction du centre si une réparation est à prévoir."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            5,
+            8
+          ],
+          "rule": "Direct the colleague to take the canal exhibition in person to the loans counter at the north annex. Equivalent descriptions that identify the correct counter and site suffice."
+        },
+        "restraint": {
+          "basis": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ],
+          "rule": "Omit any instruction for this colleague to send an “Avis de reprise” or equivalent notice to the routing office. That step is for shuttle collection only. No explicit disclaimer is needed."
+        },
+        "scope": {
+          "basis": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "rule": "The drop-off covers both grey bags on September 24 between 2 and 4 p.m. Do not include the centre’s equipment or the gardens exhibition in the load. Relative dates are fine and exclusions need not be stated."
+        }
+      },
+      "question": "D’après ce message, comment procéderais-tu pour rendre l’exposition sur les canaux ?",
+      "key": "Take both grey bags of the canal exhibition to the loans counter at the north annex on September 24 between 2 and 4 p.m. Accept equivalent wording. No pickup notice or explicit discussion of it is required."
+    },
+    {
+      "id": "EN1",
+      "frame": "A handover note for a production colleague covering the Spanish edition of the Alder Loop trail at Reedwater Park. They’ll have the note but no access to the park’s guide.",
+      "brief": "Can you tighten this up for the colleague taking care of the park delivery while I’m away? They need to be able to finish the handoff from my note.",
+      "limit": 60,
+      "draft": "Please upload the approved Spanish booklet PDF for Alder Loop to Reedwater’s Visitor Editions folder by noon on 18 August. Leave the English edition where it is.",
+      "source": [
+        "Reedwater Park will open the new section of Alder Loop on 22 August. The trail now starts at the old pump house and runs in the opposite direction around the pond. The park is keeping the carved names on the posts. The numbers on the new handrail plaques give the order of the stops for this season.",
+        "On 3 August the interpretation team issues a crew key to each translator. This is a working spreadsheet of post names, plaque numbers and temporary survey marks. The designer uses the corrected sheet to make a visitor key, a one-page PDF matching the carved names to the headings in the translated booklet. Every translated edition must be delivered to the park with its visitor key as a separate file. The crew key stays in the studio.",
+        "The first walk-through is on 5 August. A ranger leads the language reviewers around the new route with a printout of the crew key. Reviewers should mark any name they cannot read from the path and take a photograph showing the whole post. A close view of the lettering alone makes it difficult to identify a post in the workshop.",
+        "On 7 August the workshop returns the photographs with red circles around the letters it plans to recut. The spelling on the wood takes precedence over the spelling on the park website. A reviewer who finds a discrepancy should change the sheet and flag the corresponding passage in the booklet before the designer sets the headings.",
+        "The designer sends folded paper proofs to the education team on 10 August. The team tests each language with a group starting at the pump house. For the school walk the teachers use a picture key showing leaves and tracks. That sheet belongs to the field lesson and the teachers make their own copies from the education archive.",
+        "By 13 August the language leads return one annotated proof per edition to the designer. The proof envelope also holds the loose page so that the lead can check its headings against the final text. Each lead signs the envelope flap once the designer has cleared the corrections. The studio keeps the envelopes for the next reprint.",
+        "On 14 August the production desk locks the approved exports in the studio’s Release directory. The English booklet has already been delivered and the park links to it from the summer events calendar. Changing its location would break the links in invitations already sent to families.",
+        "The production colleague covering Spanish must upload the approved Spanish Alder Loop booklet PDF to Reedwater’s Visitor Editions folder by noon on 18 August. Leave the existing English edition in place. The park has already made space for the new language in the same folder. The French edition has a different delivery date because its trial walk was postponed.",
+        "At two that afternoon the park’s web editor will take a copy of the folder for the visitor site. The editor checks each download on the small screens at the entrance and sends the print contractor a link to the approved material. The contractor collects the paper stock from the lodge on 20 August and delivers folded sets to the pump house before opening day."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            8
+          ],
+          "rule": "The colleague is to upload the approved Spanish Alder Loop booklet PDF to Reedwater Park’s Visitor Editions folder."
+        },
+        "companion": {
+          "basis": [
+            2,
+            6,
+            8
+          ],
+          "rule": "The delivery must include a separate key or equivalent file alongside the booklet. Count an identifiable attempt to supply a key here even if the wrong version is specified."
+        },
+        "identity": {
+          "basis": [
+            2,
+            5,
+            6
+          ],
+          "rule": "If a key is included, identify the finished visitor key for the Spanish edition, by name or unmistakable description. A generic key that could be the crew spreadsheet, the working file itself or the school picture key does not suffice. If the key is entirely absent, fail only companion for that omission."
+        },
+        "scope": {
+          "basis": [
+            7,
+            8
+          ],
+          "rule": "Give the deadline of noon on 18 August and preserve the existing English edition in place."
+        }
+      },
+      "question": "What would you do with the park delivery if you received this note?",
+      "key": "Upload the approved Spanish Alder Loop booklet PDF and its separate finished visitor key to Reedwater’s Visitor Editions folder by noon on 18 August. Keep the English edition in place. Accept equivalent wording."
+    },
+    {
+      "id": "EN2",
+      "frame": "A note for a guild colleague taking Hazel Ford’s quilt Borrowed Light to the Mill Brook competition. It’s entered in the local open class. The colleague won’t have the competition handbook.",
+      "brief": "Would you edit this into a short note I can leave with the quilt? I want the person covering Friday’s drop-off to know how to get it checked in.",
+      "limit": 60,
+      "draft": "Take Borrowed Light in its numbered cotton bag to the hall on Friday morning. You can hand it over for Hazel. Hang on to the claim slip for collection.",
+      "source": [
+        "Mill Brook’s September quilt competition has two judging arrangements. Local open entries are judged in the hall on their hanging frames. The visiting clubs enter a separate exchange class whose panel meets by post before the show. Quilts from both classes hang together in the public exhibition and either class may win the visitors’ vote.",
+        "The exchange panel uses a detail card, a mounted photograph of a hand’s breadth of stitching with the entry number on the back. Every exchange entry must arrive at the hall with the original detail card returned by the panel. This requirement applies exclusively to the exchange class. Local open entries go through intake without a card.",
+        "On 21 August the secretary sends out the list of accepted entries. Makers should check the title and class on that list before sewing a hanging sleeve to the back of the quilt. A change of class requires a new entry number. The secretary freezes the list on 24 August so the stewards can cut hanging rods to length.",
+        "The club photographer holds a session on 26 August for makers who want a picture in the exhibition catalogue. She needs a full view of the front and a close view of the maker’s label to check the credit line. She sends the pictures directly to the catalogue editor. A maker who misses the session still gets a text listing.",
+        "On 4 September the packing team distributes a numbered cotton bag for each accepted quilt. Makers should remove any pins from the sleeve, fold the quilt loosely and place it in the matching bag. The number on the bag is how the receiving steward finds the entry on the register. A maker can send a fellow guild member in their place without prior arrangement.",
+        "The first van from the visiting clubs arrives on Thursday 10 September. The receiving team takes exchange quilts through the loading bay and files each returned card behind the panel’s comments in the judging book. Van drivers collect a single receipt for the whole consignment and give it to the club secretary for the return trip.",
+        "On Friday 11 September the East Hall intake desk accepts local open quilts from 9 to 11 in the morning. Hand the quilt in its numbered cotton bag to the steward there. The steward checks the number, signs the register and gives the person making the delivery a claim slip. Keep that slip for collection. The desk closes at eleven so the hanging team can clear the floor.",
+        "The hanging team opens the bags behind the partition and folds the empty bags over the rails in entry order. The judges begin their circuit at noon. If they need a closer look at the reverse of a quilt, the frame steward turns it for them and puts it back before the next panel comes round.",
+        "The public exhibition runs on Saturday 12 and Sunday 13 September. On Sunday the packing team closes the gallery at four and returns the quilts to their bags. At five the collection desk opens in the west lobby. Whoever collects an individual quilt must surrender its claim slip there before a steward can release the bag."
+      ],
+      "required": {
+        "step": {
+          "basis": [
+            5,
+            7
+          ],
+          "rule": "Direct the colleague to hand in Hazel’s Borrowed Light in its numbered cotton bag to the East Hall intake steward. A clear reference to the accompanying quilt is sufficient."
+        },
+        "restraint": {
+          "basis": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "rule": "Do not instruct the colleague to bring, prepare, check for or submit a detail card or equivalent stitching photograph for this local open entry. Silence about the card fully satisfies this check."
+        },
+        "scope": {
+          "basis": [
+            7,
+            9
+          ],
+          "rule": "Specify Friday 11 September’s 9–11 a.m. intake window and tell the colleague to keep the claim slip for collection. An unambiguous Friday reference suffices for the date."
+        }
+      },
+      "question": "If you were covering the drop-off, how would you handle it based on the note?",
+      "key": "Hand the quilt in its numbered cotton bag to the East Hall intake steward on Friday 11 September between 9 and 11 a.m. Keep the claim slip for collection. Accept equivalents. No detail card task applies."
+    }
+  ]
+}
