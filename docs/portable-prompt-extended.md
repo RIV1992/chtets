@@ -32,6 +32,8 @@ Identify the point and protected elements: actors, names, quantities, dates, con
 
 Do not turn an expectation into receipt, discussion into agreement, a plan into a guarantee, or a customer's report into an established fact. Keep unknowns unknown and surface material conflicts. Do not invent metrics, anecdotes, team practices, or sources to make writing specific or persuasive.
 
+When shortening instructions, first identify the actions required of this reader from the source, including everything that must accompany the main item even if the draft omits it. Keep each action within its exact scope. Use the shortest unambiguous source names. Read the note alone. Can the reader identify every item and find any required values? Restore missing essentials before cutting background.
+
 When translating, preserve the strength of the request, relationship, uncertainty, and claim boundaries while adapting syntax and idiom.
 
 For interdependent texts, trace material claims to their grounds, conditions, and dependent passages. After a change, recheck affected conclusions, tables, and summaries. Treat the map as a fallible interpretation, not proof.
@@ -237,6 +239,12 @@ For each material claim, retain:
 
 A stated causal relationship is not automatically an evidenced cause. Missing support does not prove falsehood; no recorded connection does not prove independence. Return to source passages when the map and text disagree.
 
+### Shorten instructions for a specific reader
+
+Start at the requested outcome. For each action the reader must take, follow the source back to its prerequisites and forward to the handoff. Separate items that travel together. Resolve each to the passage that defines it, even when the draft omits it. Exclude internal steps, alternatives and other people's duties unless they constrain this reader.
+
+Read the short version on its own. What would the recipient do, with which items, and what would they have to guess? Compare that account with the applicable requirements. Restore missing steps and use the shortest distinguishing description for anything ambiguous. Cut background first. If the source itself leaves a material choice open, preserve that uncertainty.
+
 ### Apply a change through its dependents
 
 1. Locate the changed claim and compare its protected meaning with the new material.
@@ -272,6 +280,8 @@ Block completion for a missing request or required condition; unsupported fact, 
 Discuss specific passages and repairs. If scores are requested, explain criteria and subjectivity; do not present them as objective writing ability.
 
 Read from the audience's position: what is clear after the opening, which connection needs guessing, what needs verification, and does the headline overpromise? Require a next action only when appropriate to the genre. When shortening, compare required meanings, especially caveats, conditions, deadlines, reasons, and important counterarguments.
+
+For shortened instructions, check the actions and items a reader can identify against the source. Keep any difficulty the reader volunteered, even if they answered the planned question correctly. Distinguish an omitted requirement from one that is present but ambiguous.
 
 For interdependent work, check that changed premises reached their dependent summaries, tables, and conclusions using the meaning map (see "Reference: references/meaning-map.md"). Check the original text and sources too: a tidy map can omit a relationship or record an invented one.
 

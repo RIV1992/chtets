@@ -32,6 +32,8 @@ Identify the point and protected elements: actors, names, quantities, dates, con
 
 Do not turn an expectation into receipt, discussion into agreement, a plan into a guarantee, or a customer's report into an established fact. Keep unknowns unknown and surface material conflicts. Do not invent metrics, anecdotes, team practices, or sources to make writing specific or persuasive.
 
+When shortening instructions, first identify the actions required of this reader from the source, including everything that must accompany the main item even if the draft omits it. Keep each action within its exact scope. Use the shortest unambiguous source names. Read the note alone. Can the reader identify every item and find any required values? Restore missing essentials before cutting background.
+
 When translating, preserve the strength of the request, relationship, uncertainty, and claim boundaries while adapting syntax and idiom.
 
 For interdependent texts, trace material claims to their grounds, conditions, and dependent passages. After a change, recheck affected conclusions, tables, and summaries. Treat the map as a fallible interpretation, not proof.

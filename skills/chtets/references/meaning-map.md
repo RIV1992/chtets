@@ -17,6 +17,12 @@ For each material claim, retain:
 
 A stated causal relationship is not automatically an evidenced cause. Missing support does not prove falsehood; no recorded connection does not prove independence. Return to source passages when the map and text disagree.
 
+## Shorten instructions for a specific reader
+
+Start at the requested outcome. For each action the reader must take, follow the source back to its prerequisites and forward to the handoff. Separate items that travel together. Resolve each to the passage that defines it, even when the draft omits it. Exclude internal steps, alternatives and other people's duties unless they constrain this reader.
+
+Read the short version on its own. What would the recipient do, with which items, and what would they have to guess? Compare that account with the applicable requirements. Restore missing steps and use the shortest distinguishing description for anything ambiguous. Cut background first. If the source itself leaves a material choice open, preserve that uncertainty.
+
 ## Apply a change through its dependents
 
 1. Locate the changed claim and compare its protected meaning with the new material.
