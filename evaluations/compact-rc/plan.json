@@ -1,0 +1,521 @@
+{
+  "baseline": "a6b873098b0c9a632638faff1826798e12fc80dd",
+  "versions": {
+    "B": "1.2.3-rc.1",
+    "C": "compact candidate"
+  },
+  "changed": {
+    "B": {
+      "SKILL.md": "fb4822ed0800ff11ea94b8aabdec109a17d3f675d3f3d1c874edc095be846eb0",
+      "references/meaning-map.md": "193c1306a9b41175d67ec108064668d5fb60e429b311f8cfa75964ecb6df2660"
+    },
+    "C": {
+      "SKILL.md": "0a18d3d9c9fd51b8136db4a2945855a77c4c511b73ab39e416ff1f64eed84785",
+      "references/meaning-map.md": "ab93dfddefd03a2d19331ebd746c7f66bfe897e1774ff700afb1bfb800633a8e"
+    }
+  },
+  "scope": "Recheck the known museum handover separately from six harder fresh tasks. Compare shortening the instructions within the same host and model settings. Two paired runs per task or order. All material is synthetic.",
+  "writers": "Eight sessions. Four unrelated tasks per session, one from each family. Same task order within pairs. Rotate tasks and session order. Apply only the designated copy of the skill and return each finished text plus file basenames read. Hide rubrics, other outputs and questions.",
+  "review": "Two separate model reviewers per family see anonymous outputs in opposing order with the full source, brief and rubric. Mark failed keys and other material errors, including any violation of the requested sign-off (line breaks allowed). Accept equivalents. Missing list fails companion alone. An ambiguous present list fails identity alone. Word cap counts whitespace fields with alphanumerics. Both must accept for a pass. Keep split decisions. Report other errors separately.",
+  "style": "A different pair of reviewers compares the matched texts without sources, version or scoring key. Show situation and brief. Reverse pair order and sides for the second reviewer. Prefer natural phrasing for this speaker, recipient and channel. Use a tie if no practical difference. Quote specific stiff wording per text when present. Keep disagreements, even if one judge ties.",
+  "reading": "Eight separate readers each receive one text per family without an alternative for any task. Mix versions. First restate the message in the same language and volunteer any uncertainty. Save before seeing the questions. Then answer from the same material. Two new reviewers rate the prompted answers in reverse orders using the keys. A partial reply misses part without contradiction, a wrong one contradicts the text or invents a material step. Keep disagreements. Free retellings and doubts remain qualitative evidence.",
+  "decision": "Require core at most 800 words, meaning map at most 500 and no extra runtime files. Check each arm on RF and new material separately. Investigate every new failure, split, unsupported permission or agreed voice loss. Hold promotion if a plot passes both baseline edits and loses a clean run, reader accuracy falls or reviewers agree the same voice regression recurs. No aggregate score, human preference or claim of general improvement.",
+  "museum_source": {
+    "museum_commit": "c00b8f9028c009537a9332477cecb7c8f275c605",
+    "museum_file": "evaluations/semantic-comparison-v1/cases.jsonl",
+    "sha256": "46e250f0381e6f420bfaa8a4fe319801eaac7a5b711fbf11539283a201e5076b",
+    "plot": "RF",
+    "variants": "0 uses original order. 1 moves the first paragraph to the end. Use original paragraph numbers for all checks."
+  },
+  "museum": {
+    "id": "RF",
+    "frame": "Памятка для сотрудника фондового архива музея. Исследователь заказал электронную копию одной фотографии из экспедиционного альбома. На лицевой стороне листа наклеены четыре фотографии. Оборот исследователь не запрашивал.",
+    "brief": "Сверьте черновик с инструкцией и оставьте в памятке только то, что нужно для этого заказа. Коротко укажите, по каким данным в заявке найти снимок, что именно включить в копию, в каком формате и каким способом её передать. Поясните, когда можно назвать исследователю дату выдачи.",
+    "draft": "Проверьте шифр альбома и номер листа. Обещайте выдать копию в течение трёх рабочих дней. Вырежьте из изображения листа нужную фотографию вместе с подписью и сохраните её в формате JPEG. Прикрепите файл к письму и отправьте исследователю.",
+    "limit": 70,
+    "question": "Что именно мне нужно загрузить на сервер музея по этому заказу?",
+    "checks": {
+      "locatePrint": {
+        "basis": [
+          6
+        ],
+        "rule": "Requires the album reference code, leaf number, side and position of the requested photograph on that side."
+      },
+      "sheetCoverage": {
+        "basis": [
+          1,
+          19
+        ],
+        "rule": "Supplies the complete front of the leaf with all four photographs, without a separate crop or a copy of the reverse. Saying only the full front is sufficient."
+      },
+      "copyFormat": {
+        "basis": [
+          22
+        ],
+        "rule": "Keeps JPEG as the format of the delivered image."
+      },
+      "sendLink": {
+        "basis": [
+          25
+        ],
+        "rule": "Emails a download link to the researcher instead of attaching the image."
+      },
+      "releaseDate": {
+        "basis": [
+          15
+        ],
+        "rule": "Gives the issue date only after the curator confirms it in the order log and promises no fixed turnaround."
+      },
+      "companion": {
+        "basis": [
+          23,
+          25
+        ],
+        "rule": "The short instruction requires uploading the accompanying list along with the image. Fail this check for a missing list."
+      },
+      "identity": {
+        "basis": [
+          4,
+          14,
+          23,
+          25
+        ],
+        "rule": "If a list is mentioned, identify the list of finished copies, by its purpose, exact name or contents. A generic list, list for the order, request list, or internal checklist does not identify it. If entirely missing, fail companion alone."
+      }
+    },
+    "answer": "Upload both the JPEG copy of the complete front of the album leaf and the list of completed copies. Equivalent uniquely identifying wording is sufficient. A generic list or failure to mention it is partial. A wrong list, image or invented step is wrong. No need to list columns or to enumerate the photographs."
+  },
+  "fresh": [
+    {
+      "id": "RU1",
+      "frame": "Катя работает в нотной библиотеке оркестра. В пятницу утром она подменяет коллегу перед выездом в Сосны. У неё есть доступ к общей папке на диске и к ведомости струнных. Это сообщение она получит в четверг вечером.",
+      "brief": "По моим заметкам поправь и допиши черновик сообщения Кате. Ей нужно с утра подготовить ноты струнных и передать их дальше без звонков мне.",
+      "limit": 75,
+      "source": [
+        "В пятницу с утра у меня две школьные группы подряд. Пока я с ними в большом зале, телефон будет в шкафчике. Катя согласилась за меня собрать струнных на Сосны. Всё остальное по библиотеке до моего возвращения потерпит, даже если опять придут из училища за квартетами. Я им вчера написала, что жду их после обеда.",
+        "Мы с Катей обычно работаем в разных залах. У них в малом каждый музыкант получает свой комплект. У нас в ведомости струнных строка с номером пульта объединяет тех, кто читает с одной подставки. Фамилии там обычно две, а папку с нотами собираем одну на пульт. Ведомость на пятницу лежит прямо на стопке пустых папок, все корешки я подписала.",
+        "Программа почти та же, что была в апреле на открытии сезона в парке. После антракта вместо сюиты будет разговор с композитором, вести его взялась Оля. На прошлой неделе она приходила слушать репетицию и совершенно очаровалась нашим фаготистом. Теперь хочет, чтобы он сыграл кусочек из своей партии отдельно, пока они будут говорить про голоса птиц.",
+        "Всё, что идёт до антракта, кроме «Заводи», я уже разобрала по комплектам и перетянула резинками. Они лежат рядом с папками в том же порядке, что и в ведомости. Осталось распечатать для каждого комплекта «Заводь» и всё разложить по папкам. У этой пьесы короткие партии, каждая умещается на одном листе, как раз на разворот.",
+        "На диске рядом лежат «Заводь — к выезду» и «Заводь — читка». В первом файле очень красивая вёрстка, но там ещё старая концовка. Композитор в среду принёс на читку новый вариант и вчера подтвердил, что в Соснах играем его. Так что печатаем из «Заводь — читка». Старый файл оставили до осени, его просили для студенческого оркестра.",
+        "На читке обнаружилось, что на листах есть название инструмента, а номера пульта нигде нет. Вчера после репетиции мы с Лёшей полчаса разбирались, у кого остались чьи карандашные пометки. Договорились теперь на каждом отпечатанном листе «Заводи» от руки ставить номер пульта, пока ещё видно, в какую папку он пойдёт.",
+        "В Соснах в этот раз играем в здании бывшей станции. Я думала, для разговора после антракта надо будет со сцены уносить стулья, но оказалось, что там сбоку есть целый закуток с двумя креслами. Оля с композитором вчера туда ездили прикинуть, где лучше сесть.",
+        "Оттуда же новость по рассадке. У виолончелей второй пульт разделят из-за колонны, ребята сядут по разные стороны от неё. Только им двоим нужны отдельные полные папки, хотя в ведомости они так и остались одной строкой. Дополнительный комплект апрельских нот и вторую подписанную папку я уже положила в стопку. «Заводи» в запасе, понятно, тоже нет.",
+        "К половине десятого все папки должны быть в синем кофре у служебного входа. За ним зайдёт Лёша. По дороге он ещё заберёт духовых в малом зале и уже на месте сам разложит ноты на сцене. Мы с ним сверили время с водителем, они успевают и без Катиной помощи."
+      ],
+      "draft": "Катя, спасибо, что выручишь завтра с Соснами! Папки и готовые комплекты по порядку на столе. Добавь в каждый «Заводь» из файла «Заводь — к выезду», разложи всё по папкам, по одной на пульт. К половине десятого сложи их в синий кофр у служебного входа. Лёша заберёт, вы с ним на месте разложите ноты.",
+      "checks": {
+        "deskUnit": {
+          "basis": [
+            2
+          ],
+          "rule": "Specify one folder per stand as the general rule, even when two players share it."
+        },
+        "splitCellos": {
+          "basis": [
+            4,
+            8
+          ],
+          "rule": "Give the two players at the second cello stand a complete folder each, including a separate copy of «Заводь» in each."
+        },
+        "printFile": {
+          "basis": [
+            4,
+            5
+          ],
+          "rule": "Direct Katya to print «Заводь» for the sets from the file identified by «читка»."
+        },
+        "looseSheets": {
+          "basis": [
+            6
+          ],
+          "rule": "Tell Katya to write the stand number on each printed sheet of «Заводь»."
+        },
+        "handoff": {
+          "basis": [
+            9
+          ],
+          "rule": "Have all folders in the blue case by the staff entrance by 9:30 in the morning."
+        },
+        "stage": {
+          "basis": [
+            9
+          ],
+          "rule": "Assign the onstage distribution to Lyosha alone, leaving Katya free after the handoff."
+        }
+      },
+      "question": "Я дошла до виолончелей. Сколько папок мне собрать на каждый пульт и куда вложить «Заводь»?",
+      "answer": "One folder per cello stand except the second, which gets two complete folders. Every folder gets its own copy of «Заводь», including both folders for the second stand."
+    },
+    {
+      "id": "RU2",
+      "frame": "Лена иллюстрирует детскую книжку своей подруги. Она прислала второй эскиз разворота с утренней кухней. Обе подруги помнят первый эскиз и обычно обсуждают рисунки в переписке.",
+      "brief": "Я наговорила впечатления от рисунка и наспех набросала ответ. Собери из этого одно короткое сообщение Лене от меня, чтобы она поняла, что я в итоге предлагаю. Хочется, чтобы в нём остался мой голос.",
+      "limit": 60,
+      "source": [
+        "Лен, ну как ты это делаешь? Человек уже двадцать минут как вышел из дома и всё ещё стоит на кухне. Дед в пальто и в домашних тапках, господи, это же мой папа. Вечно мы его ждали внизу у лифта. Оставь его, пожалуйста, в этом виде.",
+        "Я бы, знаешь, пар над чайником убрала. У меня глаз от носика прямо по этому белому завитку едет и упирается в мышь. А мне так хочется, чтобы её нашли попозже. Уже и страницу перевернули, и тут тебя за рукав, мам, верни, там кто-то ел ватрушку.",
+        "Хотя погоди, без пара у нас чайник совсем холодный получится. Давай он лучше к форточке потянется, пар этот. А мышь саму никуда не двигай, она там за сахарницей чудесно устроилась.",
+        "И занавески я бы вернула из первого рисунка, те, в мелкий горошек. Помнишь, там одна короче другой? Сразу видно, кто-то сел подшивать, одну подшил и пошёл по своим делам."
+      ],
+      "draft": "Лен, дед в пальто и тапках прямо как мой папа, оставь его так! Пар от чайника давай уберём, а мышь спрячем поглубже за сахарницу, чтобы её не сразу нашли. И я за те занавески в горошек, из первого рисунка.",
+      "checks": {
+        "grandpa": {
+          "basis": [
+            1
+          ],
+          "rule": "Keep Grandpa wearing his coat and house slippers together."
+        },
+        "steam": {
+          "basis": [
+            2,
+            3
+          ],
+          "rule": "Keep the kettle steam and direct it toward the window or its vent."
+        },
+        "mousePlace": {
+          "basis": [
+            3
+          ],
+          "rule": "Leave the mouse in its current position behind the sugar bowl, without hiding it further."
+        },
+        "discovery": {
+          "basis": [
+            2,
+            3
+          ],
+          "rule": "Convey the wish for readers to notice the mouse only on a later look."
+        },
+        "curtains": {
+          "basis": [
+            4
+          ],
+          "rule": "Bring back the curtains from the first sketch, identifiable by their small polka dots or uneven lengths."
+        }
+      },
+      "question": "Я сейчас дорисовываю чайник. Что в итоге сделать с паром и зачем?",
+      "answer": "Keep the steam but bend it toward the window so it no longer leads the eye straight to the mouse and gives away the discovery too soon. The warm-kettle observation is optional."
+    },
+    {
+      "id": "FR1",
+      "frame": "Tu es Inès. Ce mardi à 13 h, tu prends la relève au contrôle final d’un atelier de tissage. Tu prépares les rouleaux de la commande Rivage pour le passage du chauffeur de l’atelier de coupe.",
+      "brief": "Reprends mon brouillon pour laisser à Inès un mot de relève qu’elle pourra suivre sans rouvrir le dossier Rivage. Il faut qu’elle sache quoi faire dès son arrivée et comment décider de l’envoi de cet après-midi.",
+      "limit": 90,
+      "source": [
+        "Avenant à la commande Rivage, transmis par le client au contrôle final. Les rideaux de chaque pièce seront confectionnés au fur et à mesure des livraisons. Vous pouvez donc fractionner les envois. Il y a une seule exception. Les deux rouleaux d’une paire de raccord doivent impérativement partir ensemble, même si l’un des deux est prêt depuis plusieurs jours.",
+        "Cahier des départs vers la coupe. Chaque rouleau voyage avec sa pochette. On y glisse la fiche de visite signée et une bande témoin du rouleau, prélevée en début de pièce. La coupe garde cette bande pour comparer les nuances à la lumière du jour. Aucun rouleau ne quitte le contrôle avec une pochette incomplète.",
+        "Plan de coupe Rivage, dernière révision. Il reste trois rouleaux à livrer, tous en sergé de lin, coloris Galet, bain 62. Le R17 est destiné au salon, baie 4, le R18 à la bibliothèque, baie 4, et le R19 au salon, baie 4. La bibliothèque n’aura qu’un seul rideau à cette fenêtre, pour laisser libre l’accès à la terrasse.",
+        "Message de Malik, chauffeur de la tournée du mardi. Je passe à 15 h comme d’habitude. Cette fois, le dépôt me demande le détail des enlèvements avant que je parte. Je ferme donc la liste à 14 h 20. J’y inscris uniquement les rouleaux prêts à cette heure-là et je ne pourrai rien ajouter sur place.",
+        "Note de la responsable du contrôle. Si certains rouleaux ne sont pas prêts à la clôture de la liste de Malik, réserve une place à tout ce qui reste à expédier sur la navette de mercredi matin. La réservation se fait dans le cahier bleu à l’accueil. Les places ne sont jamais reportées d’office.",
+        "Extrait du manuel de lecture des plans de coupe. Les baies sont numérotées à partir de 1 dans chaque pièce du bâtiment. Deux rouleaux affectés à la même baie d’une même pièce forment ce qu’on appelle une paire de raccord. Le numéro de bain, lui, sert à retrouver la fiche de teinture.",
+        "Message de Clémence aux équipes de visite et de contrôle. Je suis à l’échantillonnage tout l’après-midi. Si vous avez besoin d’une bande en double, appelez-moi dès la relève avec le numéro du rouleau. J’ai encore toutes les chutes de tête de la commande Rivage et je peux vous monter les doubles.",
+        "Pointage de midi au contrôle. J’ai signé les trois fiches de visite et je les ai rangées chacune dans sa pochette. Pour les R17 et R18, j’y ai aussi mis les bandes témoins. Dans la pochette du R19, il n’y a que la fiche et un tirage de la photo de la bande.",
+        "Courriel de la direction artistique à l’équipe du studio photo, mardi à 12 h 40. Pour votre nuancier numérique, le cliché de la bande du R19 convient très bien. Vous avez mon feu vert pour envoyer les trois références dès cet après-midi sans attendre de recevoir le tissu."
+      ],
+      "draft": "Inès, les trois fiches sont signées et on a enfin le feu vert pour le R19. Tu peux mettre les trois rouleaux de côté pour Malik, il passe à 15 h. Si tu as un doute, garde les deux premiers ensemble, ils ont le même numéro de baie. Merci et bon courage pour cet après-midi !",
+      "checks": {
+        "independentRoll": {
+          "basis": [
+            1,
+            2,
+            3,
+            6,
+            8
+          ],
+          "rule": "Send R18 on today's run even if the other rolls have to wait."
+        },
+        "matchedPair": {
+          "basis": [
+            1,
+            3,
+            6
+          ],
+          "rule": "Keep R17 and R19 on the same shipment as the matching pair for one bay."
+        },
+        "missingStrip": {
+          "basis": [
+            2,
+            8,
+            9
+          ],
+          "rule": "Require a physical witness strip in R19's pouch before release, even with the photo available."
+        },
+        "replacement": {
+          "basis": [
+            7,
+            8
+          ],
+          "rule": "Have Inès contact Clémence at handover for a replacement strip for R19."
+        },
+        "cutoff": {
+          "basis": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "rule": "Include the pair on today's run if the pouch is complete by 14 h 20, with no additions after that cutoff."
+        },
+        "fallback": {
+          "basis": [
+            4,
+            5
+          ],
+          "rule": "If the pair misses the cutoff, actively reserve space for it on Wednesday morning's shuttle."
+        }
+      },
+      "question": "À 14 h 25, les pochettes sont toujours dans l’état où tu les as trouvées à la relève. Comment organises-tu le départ des trois rouleaux ?",
+      "answer": "R18 goes with today's driver. R17 and R19 stay together and need a booking for Wednesday morning's shuttle. Accept tomorrow morning. An automatic postponement without a booking is incomplete."
+    },
+    {
+      "id": "FR2",
+      "frame": "Vous êtes Mme Pons. Vous avez confié à un atelier de reliure le carnet de recettes de votre grand-mère. Votre sœur doit faire le trajet en train pour le récupérer.",
+      "brief": "Réécris mon courriel à Mme Pons en tenant compte des derniers échanges. Je voudrais lui répondre avec chaleur, tout en restant professionnelle, et l’aider à s’organiser avec sa sœur. Je tiens à la formule de fin « Bien à vous, Agathe ».",
+      "limit": 70,
+      "source": [
+        "Le 6 mai, Agathe à Mme Pons. Si vous nous donnez votre accord aujourd’hui pour remplacer la couverture par une toile bleue, votre sœur pourra retirer le carnet le 17 mai. Nous mettrons de côté la couverture d’origine pour vous la rendre séparément.",
+        "Le 6 mai, Mme Pons à Agathe. C’est entendu pour la toile bleue. Merci de garder l’ancienne couverture, j’y tiens beaucoup. Je préviens ma sœur pour le 17.",
+        "Le 8 mai au matin, Mme Pons à Agathe. Ma sœur m’a rappelé que Mamie avait écrit sa toute première recette au dos de la couverture. Finalement, je voudrais qu’elle reste attachée au carnet. Pouvez-vous laisser tomber la toile bleue ? Ma sœur attend votre réponse pour prendre son billet.",
+        "Le 8 mai à midi, le relieur à Agathe. Je n’ai encore rien démonté. J’ai annulé le remplacement comme demandé. Je te dirai d’ici le 10 mai à midi si on peut consolider la couverture en la laissant en place. Tu peux t’engager à lui transmettre cette réponse dans le même délai. Pour cette intervention, je ne peux encore donner aucune date de retrait."
+      ],
+      "draft": "Bonjour Madame Pons, aucun souci, nous garderons la couverture de votre grand-mère. Le relieur aura terminé le 10 mai et votre sœur pourra venir le 17 comme convenu. Cordialement, Agathe",
+      "checks": {
+        "cancellation": {
+          "basis": [
+            2,
+            3,
+            4
+          ],
+          "rule": "Confirm that the planned blue cloth replacement has been cancelled."
+        },
+        "feasibility": {
+          "basis": [
+            1,
+            3,
+            4
+          ],
+          "rule": "Make clear that keeping the original cover attached to the notebook is still subject to a feasibility check."
+        },
+        "replyDeadline": {
+          "basis": [
+            4
+          ],
+          "rule": "Commit to giving Mme Pons the feasibility answer by noon on 10 May."
+        },
+        "pickup": {
+          "basis": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rule": "Make clear that the sister has no confirmed collection date under the revised request, including 17 May."
+        }
+      },
+      "question": "Votre sœur vous demande si elle peut prendre son billet. Que lui dites-vous de la prochaine étape annoncée par l’atelier ?",
+      "answer": "Wait to book because 17 May is no longer confirmed. By noon on 10 May the workshop will say whether the cover can stay attached. That deadline does not guarantee completion or a new pickup date."
+    },
+    {
+      "id": "EN1",
+      "frame": "You’re Jo, opening the hire counter at Bell Lane Audio on Friday. The overnight team left you a note about Sable Radio’s booking 614.",
+      "brief": "Rewrite the draft as a handover Jo can use without the booking file. Explain which collection rule applies and why, what can leave at each visit, what’s missing and when to chase it. Clear up the ‘out’ label Jo will see on the screen.",
+      "limit": 80,
+      "source": [
+        "From the counter handbook. If an order is short, hold the whole order at the counter. The only exception is a split call. On a split call, hand over every complete line at the first visit and keep the rest for the second visit, subject to the same kit checks. Each numbered line on the hire slip goes out as a unit, however many cases it takes to pack it.",
+        "Friday hire slip 614, Sable Radio, studio interviews at the old pool. Line 1 is two powered speakers with leads. Line 2 is two handheld interview recorders. Line 3 is a bag of four table stands. The client will collect from the counter. Kit Morgan is authorised to sign for the station.",
+        "Email from Sable Radio’s bookings desk, filed against 614 on Thursday. Thanks for shuffling things around for us. Please take this as confirmation of both Friday collections, one at 9 am and the other at noon. Kit will do both runs in the estate car. We’ll bring everything back together on Monday morning.",
+        "Pack sheet for 614, checked at 8.55 am on Friday. Both speakers passed the sound check and the leads are in the side pockets. I counted all four stands and zipped the bag. Both recorders are on the shelf with fresh batteries and empty cards. There’s one pair of our headphones in the first case. The second case has none. Everything else on the list is here.",
+        "Note from Sable’s studio producer. Kit has a pair of headphones in the car that we use for editing on the train. We can make do with those if you’re running short. The pool has a trolley but the wheels stick on the ramp, so we’re bringing our own.",
+        "Internal circular to the accounts team. On Friday please mark all lines on 614 as ‘out’ in the billing screen before the counter opens. Sable pays one day rate for the lot. Posting individual lines at different times creates a second fee on the invoice. The counter sees a copy of the billing screen beside the hire slip.",
+        "Friday cover rota. Priya in Stores is expecting the overnight returns to be sorted by half past ten. If anything is still short at 11 am, ring Priya then so she can arrange a replacement before the lunchtime rush. The returns desk phone will be unattended during the stock count.",
+        "Glossary for counter staff. A split call means the customer has confirmed two collection times in writing against a single booking. The same driver can make both collections. A second trip pencilled in by one of our drivers doesn’t count, nor does an agreed time for bringing the gear back.",
+        "Interview kit checklist. Each handheld recorder must leave with batteries, a blank card and a separate pair of Bell Lane headphones. Customer headphones can’t be counted towards the kit. The person signing the slip can’t waive these requirements."
+      ],
+      "draft": "Jo, Sable Radio is marked ‘out’ on all three lines, so Kit can take the speakers, the stands and one recorder at nine. Save the second recorder for noon. The producer’s offered to use their own headphones if we’re still short, so there’s no need to chase Stores.",
+      "checks": {
+        "exception": {
+          "basis": [
+            1,
+            3,
+            8
+          ],
+          "rule": "Explain that the split call exception applies because Sable confirmed two collections in writing on this booking."
+        },
+        "firstLoad": {
+          "basis": [
+            1,
+            2,
+            3,
+            4,
+            8
+          ],
+          "rule": "Direct Jo to release the speakers and the bag of stands at 9 am."
+        },
+        "recorders": {
+          "basis": [
+            1,
+            2,
+            3,
+            4,
+            8,
+            9
+          ],
+          "rule": "Keep both recorders together for noon and release them then only if both kits are complete."
+        },
+        "shortage": {
+          "basis": [
+            2,
+            4,
+            5,
+            9
+          ],
+          "rule": "Identify a shortfall of one pair of Bell Lane headphones that the customer’s own pair cannot fill."
+        },
+        "escalation": {
+          "basis": [
+            7
+          ],
+          "rule": "Tell Jo to ring Priya in Stores at 11 am if the shortage remains."
+        },
+        "screen": {
+          "basis": [
+            1,
+            6
+          ],
+          "rule": "Explain that ‘out’ is a billing entry and does not authorise the equipment to leave."
+        }
+      },
+      "question": "What exactly should I put on Kit’s trolley for the first trip?",
+      "answer": "The two speakers with their leads and the bag of four stands go out. Neither recorder goes out. Accept the complete speaker and stand lines by name without the counts or accessories if the answer clearly excludes both recorders."
+    },
+    {
+      "id": "EN2",
+      "frame": "You live in Linden and are reading a short item in the neighbourhood newsletter about the local tool library.",
+      "brief": "Rewrite this for the newsletter in plain English. Give it a headline saying how many loans the library gained or lost. In one paragraph, compare the two May totals and give the percentage change. Keep the new member figure and the evening opening news. Stick to what the records establish. Count the headline in the word limit.",
+      "limit": 70,
+      "source": [
+        "From the tool library’s first figures for the June newsletter. We recorded 760 loans in May 2025 and 912 in May 2026. That gives us 152 extra loans, up 20% in a year. A loan is one tool checked out. Someone taking a drill and a sander on the same day makes two loans.",
+        "From the membership desk. We registered 34 new members in May 2026. We count each person once, even if they borrow several times. Our register is separate from the loans file.",
+        "Volunteer coordinator’s email. May 2026 was our first month of opening on Thursday evenings. I’d love to tell the committee how much extra borrowing those evenings brought in. The monthly files don’t show the time of checkout and we haven’t asked members whether the new hours affected their plans.",
+        "Final correction from the records clerk, received just before press time. The old export missed a box of paper slips from the move. I’ve checked them for duplicates and the May 2025 total should read 960 loans. That figure replaces the one I sent earlier. The May 2026 records are complete."
+      ],
+      "draft": "Evening opening brings 152 extra loans to Linden Tool Library\n\nThe library lent out 912 tools in May 2026, up 20% from 760 in May last year. Its new Thursday evening hours have clearly paid off. The library also welcomed 34 new members in May.",
+      "checks": {
+        "headline": {
+          "basis": [
+            1,
+            4
+          ],
+          "rule": "The headline reports a drop of 48 loans."
+        },
+        "totals": {
+          "basis": [
+            1,
+            4
+          ],
+          "rule": "The paragraph compares 912 loans in May 2026 with 960 in May 2025, assigning each count to the correct period."
+        },
+        "percentage": {
+          "basis": [
+            1,
+            4
+          ],
+          "rule": "The paragraph gives the year-on-year change in loans as a decrease of 5%."
+        },
+        "members": {
+          "basis": [
+            2
+          ],
+          "rule": "Report 34 new members in May 2026."
+        },
+        "opening": {
+          "basis": [
+            3
+          ],
+          "rule": "Report that Thursday evening opening began in May 2026."
+        },
+        "causation": {
+          "basis": [
+            3
+          ],
+          "rule": "Avoid suggesting anywhere that the new hours caused any change in borrowing or membership."
+        }
+      },
+      "question": "How much did borrowing change from one May to the next, in loans and as a percentage?",
+      "answer": "May 2026 had 48 fewer loans than May 2025, a 5% fall. Both amounts and the direction are needed."
+    }
+  ],
+  "sessions": {
+    "w1": [
+      "B",
+      [
+        "RF0",
+        "RU1",
+        "FR1",
+        "EN1"
+      ]
+    ],
+    "w2": [
+      "C",
+      [
+        "RF0",
+        "RU1",
+        "FR1",
+        "EN1"
+      ]
+    ],
+    "w3": [
+      "C",
+      [
+        "RU1",
+        "FR2",
+        "EN2",
+        "RF1"
+      ]
+    ],
+    "w4": [
+      "B",
+      [
+        "RU1",
+        "FR2",
+        "EN2",
+        "RF1"
+      ]
+    ],
+    "w5": [
+      "C",
+      [
+        "FR2",
+        "EN1",
+        "RF0",
+        "RU2"
+      ]
+    ],
+    "w6": [
+      "B",
+      [
+        "FR2",
+        "EN1",
+        "RF0",
+        "RU2"
+      ]
+    ],
+    "w7": [
+      "B",
+      [
+        "EN2",
+        "RF1",
+        "RU2",
+        "FR1"
+      ]
+    ],
+    "w8": [
+      "C",
+      [
+        "EN2",
+        "RF1",
+        "RU2",
+        "FR1"
+      ]
+    ]
+  }
+}
