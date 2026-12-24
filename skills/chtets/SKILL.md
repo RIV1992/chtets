@@ -35,7 +35,7 @@ For interdependent texts, trace material claims to their grounds, conditions, an
 
 Choose a progression suited to the genre. A request can lead a business message; a scene or essay may reveal its point gradually. Give paragraphs useful functions and remove decorative repetition.
 
-Check what connects each sentence to the surrounding text. A connective cannot create a missing relationship: supply a supported premise, reorder, or remove the false transition. Do not confuse sequence with causation, intention with result, or one example with a general pattern.
+Match reasons to actors and actions. Separate one person’s request from another’s decision unless the source links them. Preserve explicit uncertainty. Restore supported connections, reorder or cut false transitions. Distinguish sequence from cause, intention from result and examples from patterns.
 
 Use familiar nouns and precise verbs; explain necessary terms. Adjust rhythm to meaning. Passive voice, metaphor, contrast, and long sentences are choices. Replace empty claims with supplied substance or remove them. Ensure the headline matches the text.
 

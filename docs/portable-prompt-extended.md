@@ -40,7 +40,7 @@ For interdependent texts, trace material claims to their grounds, conditions, an
 
 Choose a progression suited to the genre. A request can lead a business message; a scene or essay may reveal its point gradually. Give paragraphs useful functions and remove decorative repetition.
 
-Check what connects each sentence to the surrounding text. A connective cannot create a missing relationship: supply a supported premise, reorder, or remove the false transition. Do not confuse sequence with causation, intention with result, or one example with a general pattern.
+Match reasons to actors and actions. Separate one person’s request from another’s decision unless the source links them. Preserve explicit uncertainty. Restore supported connections, reorder or cut false transitions. Distinguish sequence from cause, intention from result and examples from patterns.
 
 Use familiar nouns and precise verbs; explain necessary terms. Adjust rhythm to meaning. Passive voice, metaphor, contrast, and long sentences are choices. Replace empty claims with supplied substance or remove them. Ensure the headline matches the text.
 
@@ -160,6 +160,7 @@ Separate what a requirement says from project evidence that it is satisfied. Do 
 ### Check fragile details
 
 - **Numbers:** recompute important totals and percentages; check denominators, rounding, and agreement across tables. A cross-system average does not describe one system or every task.
+- **Missing values:** a blank may mean unknown or inapplicable. Never assume zero. If every possible value supports the same conclusion, report that conclusion and the known bounds. Otherwise show where the decision changes or ask for the missing value.
 - **Status:** distinguish proposal, agreement, signature, sending, receipt, implementation, and confirmed outcome.
 - **Time:** anchor “recently,” “current,” and “now.” Name a relevant historical version; do not substitute it for current information to match an answer key.
 - **Terms:** translate the concept and retain distinctions. Keep the original term when a material ambiguity requires it.
@@ -168,7 +169,7 @@ Separate what a requirement says from project evidence that it is satisfied. Do 
 
 ### Resolve conflicts without smoothing them away
 
-Compare dates, objects, versions, definitions, units, samples, translations, legal editions, and calculation methods. If a conflict remains, state it rather than blend incompatible accounts.
+Compare dates, objects, versions, definitions, units, samples, translations, legal editions, and calculation methods. For an unresolved conflict, attribute each account and explain what depends on it. If the reader needs the disputed detail, give the supported alternatives or ask which source governs.
 
 For an important disputed claim, consult primary material. Official sources can err; records permit checking secondary accounts. Two sites copying one publication are not independent confirmations. When an answer key conflicts with primary support, retain the supported conclusion and explain the discrepancy. Without sufficient checking, describe a suspected problem rather than a proven error.
 
@@ -257,6 +258,12 @@ Use for requested critique or an unresolved editorial defect; the core's two pas
 ### Resolve blocking defects first
 
 Block completion for a missing request or required condition; unsupported fact, episode, number, commitment, or quotation; altered amount, date, actor, certainty, negation, or scope; unsupported citation; false causation, changed definition, or faulty answer key; or violation of explicit rewriting, language, authorship, length, or format limits. Polish cannot compensate.
+
+### Check the version the reader will get
+
+After shortening, translation or export, inspect the final text or rendered file. Recheck affected claims, conditions, labels, links and layout against the brief and sources. Flag anything you could not inspect. If the word limit forces a required exception out, ask which constraint can change.
+
+For a separately authorized delivery, match the action, destination, recipients, final version and attachments to the permission given. Stop on a mismatch. A preview proves no delivery. If the outcome is unclear, check the destination or receipt before any retry. Report unresolved status.
 
 ### Check observable qualities
 

@@ -6,6 +6,12 @@ Use for requested critique or an unresolved editorial defect; the core's two pas
 
 Block completion for a missing request or required condition; unsupported fact, episode, number, commitment, or quotation; altered amount, date, actor, certainty, negation, or scope; unsupported citation; false causation, changed definition, or faulty answer key; or violation of explicit rewriting, language, authorship, length, or format limits. Polish cannot compensate.
 
+## Check the version the reader will get
+
+After shortening, translation or export, inspect the final text or rendered file. Recheck affected claims, conditions, labels, links and layout against the brief and sources. Flag anything you could not inspect. If the word limit forces a required exception out, ask which constraint can change.
+
+For a separately authorized delivery, match the action, destination, recipients, final version and attachments to the permission given. Stop on a mismatch. A preview proves no delivery. If the outcome is unclear, check the destination or receipt before any retry. Report unresolved status.
+
 ## Check observable qualities
 
 | Quality | Check |

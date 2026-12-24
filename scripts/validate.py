@@ -258,6 +258,8 @@ def validate(root: Path, require_prompt: bool = False, release_tag: str | None =
                 errors.append("SKILL.md frontmatter name must be chtets")
             if not fields.get("description", "").strip():
                 errors.append("SKILL.md needs a nonempty description")
+            if len(fields.get("description", "")) > 1024:
+                errors.append("SKILL.md description exceeds 1024 characters")
             if not re.search(r"[A-Za-z]{3,}", fields.get("description", "")):
                 errors.append("SKILL.md needs an English description")
             if not body.strip():

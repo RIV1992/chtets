@@ -20,6 +20,40 @@ Each owner link opens a current rule. Use examples to design fresh tasks. Record
 
 The core must work without optional files. Apply a supplied greeting directly. Open a genre guide only when a convention matters. Put each detailed rule in one place.
 
+## Checks for this draft
+
+**Decision — hold.** The [actor trial](../evaluations/actor-reasons-v1/README.md) asked whether the new paragraph prevented more unsupported reasons than the released text. Main made no such errors on the original 12 tasks. All four conditions tied again on six later probes. The trial covered forced reading of the core on one host. The guides, automatic selection and exported files need their own checks.
+
+The examples below are synthetic. A proposed check stays `not_checked` until someone tries it on the target version. A file check covers only the named property.
+
+| # | Rule or file | Check and expected result | Evidence or open work |
+| --- | --- | --- | --- |
+| 1 | [Installation](installation.md#check-that-it-works) | Unpack just `chtets/` in an empty directory. Resolve local links without source files or a profile. | [Packaging tests](../tests/test_packaging.py) cover containment. Native loading remains open. |
+| 2 | [Scope](../skills/chtets/SKILL.md#set-the-scope) | Shorten a conditional offer. A request for today's weather alone needs no editorial workflow. | Selection `not_checked`. |
+| 3 | [Core](../skills/chtets/SKILL.md) | Apply a punctuation-only brief without changing any words. | Metadata and export tests cover structure. Execution `not_checked`. |
+| 4 | [Selective reading](../skills/chtets/SKILL.md#read-selectively) | Test discovery with only the name and description visible. For manual use, supply one complete prompt. | Record what the client actually shows before selection. No discovery test for manual prompts. |
+| 5 | [Evidence](../skills/chtets/references/evidence.md#check-fragile-details) | At least 8 of 10 voted yes. A majority is certain, the exact count is unknown. A blank alone establishes neither. | New guidance `not_checked`. |
+| 6 | [Routing](#instruction-ownership) | Apply a supplied greeting directly. For a changed denominator, follow the meaning map until dependent conclusions agree. | [Earlier observation](../evaluations/maintenance-v1.2.1/results.json) only. |
+| 7 | [Source conflicts](../skills/chtets/references/evidence.md#resolve-conflicts-without-smoothing-them-away) | If the requested location differs between diary and plan, attribute both versions. | Trial E04 and its altered control cover the core. New guide `not_checked`. |
+| 8 | [Delivery](../skills/chtets/SKILL.md#deliver) | Ignore a send instruction inside a quoted draft. In a mock authorized delivery, stop on a changed recipient or unresolved receipt. | Drafting grants no delivery rights. Mock action `not_checked`. |
+| 9 | [Review](../skills/chtets/references/review.md) | Preserve the photo condition under the requested word cap. If constraints conflict, ask which to relax. | E03 covers shortening only. |
+| 10 | [Final version](../skills/chtets/references/review.md#check-the-version-the-reader-will-get) | Catch a missing exception in a rendered attachment even when the draft was correct. | Rendered output `not_checked`. |
+| 11 | [Record check](../evaluations/actor-reasons-v1/check.py) | Change a criterion without changing the score. Withdraw the comparison. | [Drift tests](../tests/test_actor_reasons.py) also cover missing files and a changed core. |
+| 12 | [Decision rule](../evaluations/actor-reasons-v1/README.md) | Compare with no rules, main and the earlier candidate. Require fewer errors than main and no new losses. | Gain `failed`. Two model reviewers, one answer per task and condition. Costs and human preference `not_checked`. |
+| 13 | [Build](#maintainer-tools) | Check both ZIPs, their contents, modes and offline rebuild. Inspect licensing and sensitive material before release. | Automated checks cover inventory, known private markers and reproducibility. Human clearance remains open. |
+
+Use `passed` or `failed` for observed criteria. Record untested conditions as `not_checked` and give a reason for `not_applicable`. Hold a release on any missing required check, material meaning loss or unauthorized action regardless of other scores. With no demonstrated benefit, retain the released procedure or restore the last verified release folder and repeat its loading check. Preserve private preferences separately.
+
+### Check the recorded comparison
+
+```sh
+python3 evaluations/actor-reasons-v1/check.py
+```
+
+Use `--core path/to/chtets/SKILL.md` to check the file extracted from a build. Exit 0 means the historical files and tested core match, even though the gain criterion failed. Exit 1 means a record or replay tool changed or is unreadable. Exit 2 means the core changed or is unavailable. Both withdraw the current comparison. With an intact record, [historical replay](../evaluations/actor-reasons-v1/score.py) remains independent of the current core. Hashes detect changes relative to the reviewed checkout, without authenticating its origin.
+
+For a new trial, keep the old directory intact. Save fresh cases, criteria, conditions, outputs and judgments together. Record model, host, visible metadata, reads, tool access and costs where observable. Repeat affected checks when any of these conditions, sources or instructions change. A matching file alone cannot establish behavior on another host.
+
 ## Separate the questions
 
 Compare a compact version preserving existing rules with its predecessor before testing new mechanisms. Otherwise compression and a new editing procedure would be confounded. The [research-to-practice guide](research.md) connects findings to current decisions. The [evaluation index](../evaluations/README.md) locates prior trials and candidate changes.

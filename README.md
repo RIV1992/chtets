@@ -6,6 +6,8 @@ Use it for everyday correspondence, articles, technical reports, translation, an
 
 Source · **Current version: [1.2.2](https://github.com/RIV1992/chtets/releases/tag/v1.2.2)** · [Install](docs/installation.md) · [Use in a chat](docs/portable-prompt.md) · [Examples](examples/tasks.md)
 
+> **Experimental draft.** The [actor comparison](evaluations/actor-reasons-v1/README.md) found no gain over the released core. The additional evidence and review guidance was outside that trial. This checkout keeps the base version label for local tests. Use the published release for installation.
+
 ## Start with your text
 
 With Node.js and npm available, install through the [Skills CLI](https://github.com/vercel-labs/skills):
@@ -62,7 +64,7 @@ The package follows the `SKILL.md` folder structure. The [installation guide](do
 
 For a chat without native skill support, attach the self-contained [compact prompt](docs/portable-prompt.md). The [extended prompt](docs/portable-prompt-extended.md) includes all six operational guides. These are manual prompts; attaching one does not install a persistent skill.
 
-The core contains **798 whitespace words**, and the compact prompt **842**. Optional references are read for specific difficulties. The extended prompt contains **3,624 words**, all supplied when pasted. These are file word counts, not model tokens or measured per-task context. [Size report](docs/context-size.json).
+The [generated size report](docs/context-size.json) counts words, characters and bytes for this checkout. Native agents can read references selectively. Pasting the extended prompt supplies all its text. Actual token use depends on the host.
 
 To personalize it, provide a style guide or writing samples. Keep completed profiles private and apply preferences within their scope. [Author-profile example](examples/author-profile.example.md) · [Customization](docs/customization.md).
 

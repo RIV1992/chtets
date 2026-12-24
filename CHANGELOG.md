@@ -1,5 +1,10 @@
 # Changelog
 
+**Draft changes since 1.2.2**
+
+- Preserve the actor trial and check whether its recorded findings concern the core under review. The proposed wording showed no advantage.
+- Clarify missing values and unresolved conflicts in the evidence guide. Extend editorial review to the delivered version and uncertain delivery status. These changes still need writing trials.
+
 ## 1.2.2 — 2026-12-15
 
 - Check the installable ZIP against an explicit file list. Check source paths against the Git index or the inventory in the exported source archive.

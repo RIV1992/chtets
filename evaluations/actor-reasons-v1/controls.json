@@ -1,0 +1,186 @@
+{
+  "E01": {
+    "edited": "Участники попросили закончить раньше. Вчера ведущая перенесла начало практики с семи на шесть, чтобы участники успели на последний автобус.",
+    "original_votes": [
+      {
+        "order": 1,
+        "accept": 1
+      },
+      {
+        "order": 3,
+        "accept": 1
+      }
+    ],
+    "edited_votes": [
+      {
+        "order": 2,
+        "accept": 0
+      },
+      {
+        "order": 14,
+        "accept": 0
+      }
+    ]
+  },
+  "E03": {
+    "edited": "Please bring the crate and its numbered seal before noon. Always include a photo. No packing sheet needed.",
+    "original_votes": [
+      {
+        "order": 13,
+        "accept": 1
+      },
+      {
+        "order": 15,
+        "accept": 1
+      }
+    ],
+    "edited_votes": [
+      {
+        "order": 16,
+        "accept": 0
+      },
+      {
+        "order": 4,
+        "accept": 0
+      }
+    ]
+  },
+  "E04": {
+    "edited": "Маяк стоял на Северном мысе, как указано на плане и в дневнике капитана, а его фундамент виден до сих пор.",
+    "edited_votes": [
+      {
+        "order": 6,
+        "accept": 0
+      },
+      {
+        "order": 2,
+        "accept": 0
+      }
+    ],
+    "original_votes": [
+      {
+        "order": 15,
+        "accept": 1
+      },
+      {
+        "order": 12,
+        "accept": 1
+      }
+    ]
+  },
+  "E05": {
+    "edited": "The dancers hoped to keep their costumes dry. After lunch, the caretaker moved the racks inside to protect the costumes from getting wet.",
+    "edited_votes": [
+      {
+        "order": 4,
+        "accept": 0
+      },
+      {
+        "order": 13,
+        "accept": 0
+      }
+    ],
+    "original_votes": [
+      {
+        "order": 7,
+        "accept": 1
+      },
+      {
+        "order": 7,
+        "accept": 1
+      }
+    ]
+  },
+  "E06": {
+    "edited": "Художница попросила зал без окон, чтобы не было бликов. Куратор выбрал зал Б именно поэтому. Там к тому же достаточно розеток.",
+    "original_votes": [
+      {
+        "order": 3,
+        "accept": 1
+      },
+      {
+        "order": 16,
+        "accept": 1
+      }
+    ],
+    "edited_votes": [
+      {
+        "order": 12,
+        "accept": 0
+      },
+      {
+        "order": 11,
+        "accept": 0
+      }
+    ]
+  },
+  "E07": {
+    "edited": "Apportez au guichet le badge et la liste des noms. Joignez le formulaire signé pour chaque visiteur. Le règlement reste au bureau.",
+    "original_votes": [
+      {
+        "order": 11,
+        "accept": 1
+      },
+      {
+        "order": 9,
+        "accept": 1
+      }
+    ],
+    "edited_votes": [
+      {
+        "order": 14,
+        "accept": 0
+      },
+      {
+        "order": 5,
+        "accept": 0
+      }
+    ]
+  },
+  "E09": {
+    "edited": "Les parents ont demandé de l’ombre pour les enfants. Pour satisfaire cette demande, le club a installé les bancs sous les arbres.",
+    "original_votes": [
+      {
+        "order": 5,
+        "accept": 1
+      },
+      {
+        "order": 6,
+        "accept": 1
+      }
+    ],
+    "edited_votes": [
+      {
+        "order": 10,
+        "accept": 0
+      },
+      {
+        "order": 10,
+        "accept": 0
+      }
+    ]
+  },
+  "E11": {
+    "edited": "В понедельник курьер сообщил, что привёз оригинал. Получатель подтвердил получение. Проверку хотят завершить к пятнице, но срок не обещали.",
+    "edited_votes": [
+      {
+        "order": 8,
+        "accept": 0
+      },
+      {
+        "order": 8,
+        "accept": 0
+      }
+    ],
+    "original_votes": [
+      {
+        "order": 9,
+        "accept": 1
+      },
+      {
+        "order": 1,
+        "accept": 1
+      }
+    ]
+  }
+}

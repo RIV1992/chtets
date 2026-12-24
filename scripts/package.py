@@ -82,6 +82,16 @@ def write_zip(destination: Path, entries: dict[str, bytes]) -> None:
             archive.writestr(info, data)
 
 
+def verify_zip(destination: Path, entries: dict[str, bytes]) -> None:
+    """Check the written artifact, including duplicate names and file modes."""
+    with zipfile.ZipFile(destination) as archive:
+        if sorted(archive.namelist()) != sorted(entries):
+            raise ValueError(f"{destination.name}: unexpected archive contents")
+        for info in archive.infolist():
+            if info.external_attr >> 16 != 0o100644 or archive.read(info) != entries[info.filename]:
+                raise ValueError(f"{destination.name}: wrong permissions or content for {info.filename}")
+
+
 def normalized_bytes(path: Path) -> bytes:
     # Git checkouts can use CRLF on Windows. Archive bytes remain identical.
     return path.read_text(encoding="utf-8").replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
@@ -239,7 +249,12 @@ def main() -> int:
     ]
     checksums = []
     for destination, entries in archives:
-        write_zip(destination, entries)
+        try:
+            write_zip(destination, entries)
+            verify_zip(destination, entries)
+        except (OSError, ValueError, zipfile.BadZipFile) as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
+            return 1
         digest = hashlib.sha256(destination.read_bytes()).hexdigest()
         checksums.append(f"{digest}  {destination.name}")
         print(f"Built {destination.relative_to(root)} ({len(entries)} files)")
