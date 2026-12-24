@@ -17,7 +17,7 @@ import zipfile
 REPOSITORY = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPOSITORY / "scripts"))
 
-from package import DEFAULT_VERSION, RUNTIME_REFERENCES, portable_prompt  # noqa: E402
+from package import DEFAULT_VERSION, RUNTIME_REFERENCES, portable_prompt, verify_zip, write_zip  # noqa: E402
 from validate import GENERATED_PROMPTS, LINK_RE, SOURCE_INVENTORY, local_target, source_files, validate  # noqa: E402
 
 
@@ -80,6 +80,31 @@ class PackagingTests(unittest.TestCase):
         self.assertIn(reason, result.stderr)
         self.assertFalse((self.root / "dist").exists())
         self.assertEqual(before, report.read_bytes() if report.exists() else None)
+
+    def test_description_limit_counts_characters(self) -> None:
+        path = self.skill / "SKILL.md"
+        source = path.read_text(encoding="utf-8")
+        for size in (1024, 1025):
+            description = "Edit " + "é" * (size - 5)
+            path.write_text(source.replace("Write accurate prose.", description), encoding="utf-8")
+            errors = validate(self.root)
+            self.assertEqual(errors, [] if size == 1024 else ["SKILL.md description exceeds 1024 characters"])
+
+    def test_reopen_written_archive_before_recording_a_checksum(self) -> None:
+        path = self.root / "install.zip"
+        entries = {"chtets/SKILL.md": b"Reviewed"}
+        write_zip(path, entries)
+        verify_zip(path, entries)
+        for actual in ({"chtets/SKILL.md": b"Changed"}, {**entries, "scratch.md": b"Draft"}):
+            write_zip(path, actual)
+            with self.assertRaises(ValueError):
+                verify_zip(path, entries)
+        with zipfile.ZipFile(path, "w") as archive:
+            member = zipfile.ZipInfo("chtets/SKILL.md")
+            member.external_attr = 0o100755 << 16
+            archive.writestr(member, b"Reviewed")
+        with self.assertRaisesRegex(ValueError, "permissions"):
+            verify_zip(path, entries)
 
     def test_even_a_listed_public_draft_cannot_join_the_skill(self) -> None:
         self.write("skills/chtets/references/local-draft.md", "Scratch")

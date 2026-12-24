@@ -5,41 +5,41 @@
     "skills/chtets/SKILL.md": 796,
     "skills/chtets/references/author-voice.md": 309,
     "skills/chtets/references/composition.md": 520,
-    "skills/chtets/references/evidence.md": 581,
+    "skills/chtets/references/evidence.md": 639,
     "skills/chtets/references/foundations.md": 134,
     "skills/chtets/references/genres.md": 568,
     "skills/chtets/references/meaning-map.md": 477,
-    "skills/chtets/references/review.md": 330,
+    "skills/chtets/references/review.md": 426,
     "docs/portable-prompt.md": 840,
-    "docs/portable-prompt-extended.md": 3622
+    "docs/portable-prompt-extended.md": 3776
   },
   "characters_by_file": {
     "skills/chtets/SKILL.md": 5769,
     "skills/chtets/references/author-voice.md": 2253,
     "skills/chtets/references/composition.md": 3608,
-    "skills/chtets/references/evidence.md": 4191,
+    "skills/chtets/references/evidence.md": 4557,
     "skills/chtets/references/foundations.md": 1092,
     "skills/chtets/references/genres.md": 4292,
     "skills/chtets/references/meaning-map.md": 3367,
-    "skills/chtets/references/review.md": 2281,
+    "skills/chtets/references/review.md": 2911,
     "docs/portable-prompt.md": 5898,
-    "docs/portable-prompt-extended.md": 26081
+    "docs/portable-prompt-extended.md": 27078
   },
   "utf8_bytes_by_file": {
     "skills/chtets/SKILL.md": 5773,
     "skills/chtets/references/author-voice.md": 2269,
     "skills/chtets/references/composition.md": 3648,
-    "skills/chtets/references/evidence.md": 4209,
+    "skills/chtets/references/evidence.md": 4575,
     "skills/chtets/references/foundations.md": 1092,
     "skills/chtets/references/genres.md": 4301,
     "skills/chtets/references/meaning-map.md": 3383,
-    "skills/chtets/references/review.md": 2281,
+    "skills/chtets/references/review.md": 2911,
     "docs/portable-prompt.md": 5904,
-    "docs/portable-prompt-extended.md": 26186
+    "docs/portable-prompt-extended.md": 27183
   },
   "native_core_words": 796,
-  "runtime_reference_words": 2785,
-  "all_skill_markdown_words": 3715,
+  "runtime_reference_words": 2939,
+  "all_skill_markdown_words": 3869,
   "compact_prompt_words": 840,
-  "extended_prompt_words": 3622
+  "extended_prompt_words": 3776
 }

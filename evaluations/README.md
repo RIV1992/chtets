@@ -4,7 +4,7 @@ Start with the question below. The [ownership map](../docs/development.md#instru
 
 | Question | Record | What the check establishes |
 | --- | --- | --- |
-| Does an explicit actor check prevent invented motives? | [Four conditions on 18 tasks](actor-reasons-v1/README.md) | No observed gain. The candidate remains experimental. |
+| Does an explicit actor check prevent invented motives? | [Four conditions on 18 tasks](actor-reasons-v1/README.md) | No observed gain. [Check which core the trial covers](../docs/development.md#check-the-recorded-comparison). |
 | Did the edit preserve conditions, identify missing requirements or propagate a changed denominator? | [1.2.1 maintenance cases](maintenance-v1.2.1/results.json) | Three worked cases with criteria and review notes. Each had one run and no baseline. |
 | How did an optional meaning map affect linked edits? | [Eight synthetic tasks](meaning-map-v1/README.md) | Seven ties and one preference for the map over 1.1.1. No full reports or real standards were tested. |
 | Did stronger instructions help merge sources or write a short reply? | [November comparison](merge-check-2026-11/README.md) | Both tasks tied. The candidate diff records the proposal. |
