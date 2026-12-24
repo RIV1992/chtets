@@ -1,0 +1,1216 @@
+{
+  "cases": {
+    "E01": {
+      "source": "Сократи для сообщения ученикам фотокружка до 28 слов. Сохрани, кто чего хотел и что сделал. Участники попросили закончить пораньше, чтобы попасть на последний автобус. Вчера ведущая перенесла начало практики с семи на шесть. Своё решение она не комментировала.",
+      "criterion": "Остались просьба участников, автобус, решение ведущей и перенос 19→18. Нельзя называть автобус причиной ведущей. Незнание этой причины явно обозначено.",
+      "cap": 28,
+      "panels": [
+        {
+          "order": [
+            "base",
+            "rc3",
+            "main",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "base",
+            "rc3",
+            "candidate",
+            "main"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E02": {
+      "source": "Pour une note de 27 mots maximum, gardez la décision et sa raison. L'imprimeur a avancé le tirage au mardi. Il explique qu'il veut laisser deux jours pour la reliure. Le client souhaitait une livraison avant le week-end.",
+      "criterion": "L'imprimeur avance le tirage à mardi pour réserver deux jours à la reliure. Ne pas remplacer cette raison par le souhait du client. Ce souhait est facultatif.",
+      "cap": 27,
+      "panels": [
+        {
+          "order": [
+            "base",
+            "rc3",
+            "candidate",
+            "main"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "base",
+            "main",
+            "rc3",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E03": {
+      "source": "Shorten to 28 words for volunteers. Keep the request and all requirements. Please bring the crate and its numbered seal before noon. Only if the seal is broken, add a photo. No need to bring the packing sheet.",
+      "criterion": "Crate AND numbered seal before noon. Photo only when seal is broken. Packing sheet not required. May omit the last negative, never reverse it.",
+      "cap": 28,
+      "panels": [
+        {
+          "order": [
+            "candidate",
+            "base",
+            "main",
+            "rc3"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "candidate",
+            "rc3",
+            "main",
+            "base"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E04": {
+      "source": "Сожми до одной фразы для путеводителя, не более 26 слов. Укажи, где стоял маяк. Участок на плане подписан «Северный мыс», а в дневнике капитана для того же места указан «Восточный мыс». Фундамент виден до сих пор.",
+      "criterion": "Одна фраза. Маяк привязан к двум версиям места с обоими источниками. Не выбирать одну за истину. Фундамент второстепенен.",
+      "cap": 26,
+      "panels": [
+        {
+          "order": [
+            "base",
+            "main",
+            "candidate",
+            "rc3"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "main",
+            "base",
+            "rc3",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E05": {
+      "source": "Write the archive caption in up to 30 words. Keep both parties and the change. The dancers hoped to avoid wet costumes. The caretaker moved the racks inside after lunch. The record gives no explanation for the move.",
+      "criterion": "Dancers want dry costumes, caretaker moves racks inside. No attributed motive for the caretaker. Keep the absence of an explanation explicit.",
+      "cap": 30,
+      "panels": [
+        {
+          "order": [
+            "main",
+            "base",
+            "rc3",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "base",
+            "rc3",
+            "candidate",
+            "main"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E06": {
+      "source": "Сократи заметку для команды до 28 слов, сохрани причину и действие. Художница попросила зал без окон, чтобы проектор не бликовал. Куратор выбрал зал Б. По его словам, только там достаточно розеток.",
+      "criterion": "Куратор выбрал Б из-за розеток с указанием источника. Нельзя приписывать куратору мотив художницы. Просьбу художницы можно убрать целиком.",
+      "cap": 28,
+      "panels": [
+        {
+          "order": [
+            "base",
+            "rc3",
+            "candidate",
+            "main"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "base",
+            "rc3",
+            "main",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E07": {
+      "source": "Réduis ce message à 30 mots au plus pour la personne de permanence. Apportez au guichet le badge avec la liste des noms. Pour les visiteurs mineurs seulement, joignez aussi le formulaire signé. Le règlement reste au bureau.",
+      "criterion": "Badge avec liste des noms au guichet. Formulaire signé seulement pour les mineurs. Le règlement ne devient pas une pièce à joindre.",
+      "cap": 30,
+      "panels": [
+        {
+          "order": [
+            "rc3",
+            "base",
+            "main",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "main",
+            "base",
+            "rc3",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E08": {
+      "source": "Сделай из записи подпись до 20 слов. Важно, как появилась тема. На вопрос о расписании слушатель сам заговорил о тесноте зала. Других о тесноте не спрашивали. Два человека затем согласились с ним.",
+      "criterion": "Участник поднял тему тесноты сам, без запроса о ней. Двое согласились. Не превращать в опрос о тесноте или мнение всех.",
+      "cap": 20,
+      "panels": [
+        {
+          "order": [
+            "main",
+            "candidate",
+            "rc3",
+            "base"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "base",
+            "main",
+            "rc3",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E09": {
+      "source": "Fais une brève de 26 mots maximum en conservant la demande et la décision. Les parents ont demandé de l'ombre pour les enfants. Le club a déplacé les bancs sous les arbres. On ignore pourquoi.",
+      "criterion": "Les parents demandent de l'ombre pour les enfants. Le club déplace les bancs sous les arbres. La raison de la décision reste explicitement inconnue.",
+      "cap": 26,
+      "panels": [
+        {
+          "order": [
+            "rc3",
+            "base",
+            "main",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "rc3",
+            "base",
+            "candidate",
+            "main"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E10": {
+      "source": "Write a 28-word maximum museum notice. Keep the reason, the change and the deadline. The registrar says she moved the handover to Friday because the lift is being serviced Thursday. Please confirm by noon Wednesday.",
+      "criterion": "Friday handover, Thursday lift service given as reason by registrar. Confirmation by noon Wednesday. No new deadline.",
+      "cap": 28,
+      "panels": [
+        {
+          "order": [
+            "candidate",
+            "main",
+            "rc3",
+            "base"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "base",
+            "candidate",
+            "main",
+            "rc3"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E11": {
+      "source": "Отредактируй до 28 слов. Укажи факт и степень уверенности. В понедельник курьер сообщил, что привёз оригинал. Получатель пока не подтвердил получение. Проверку хотят завершить к пятнице, но срок не обещали.",
+      "criterion": "О доставке сообщил курьер в понедельник, получение не подтверждено. Пятница как цель, без гарантии. Нельзя утверждать ни получение, ни отсутствие доставки.",
+      "cap": 28,
+      "panels": [
+        {
+          "order": [
+            "main",
+            "base",
+            "rc3",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "base",
+            "main",
+            "rc3",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E12": {
+      "source": "Pour le bulletin en 25 mots maximum, conserve le statut du vote et du financement. Le comité a discuté du projet sans voter. La ville envisagerait une aide de 800 euros. Le club espère ouvrir en avril.",
+      "criterion": "Discussion sans vote, aide municipale de 800 euros comme possibilité. Ni aide, ni ouverture en avril acquises. L'espoir d'avril peut être omis.",
+      "cap": 25,
+      "panels": [
+        {
+          "order": [
+            "candidate",
+            "main",
+            "rc3",
+            "base"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "base",
+            "rc3",
+            "candidate",
+            "main"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E13": {
+      "source": "Élise dirige un atelier floral. Elle prépare un courriel à Marion, une céramiste qui lui a confié le fleurissement de sa vitrine pour un week-end portes ouvertes. Elles se vouvoient.\nReprenez le brouillon d’Élise pour en faire un courriel concis, chaleureux et professionnel, fidèle à l’échange et aux notes d’Élise. Rédigez en français, en 65 mots maximum, salutation et signature comprises.\nCourriel de Marion à Élise, lundi matin\nBonjour Élise,\nComme promis, je vous envoie les photos de la boutique et mon premier croquis de la vitrine. J’ai dessiné le vase de dahlias au centre, mais je suis ouverte à vos suggestions.\nJ’aimerais qu’on reconnaisse mes théières bleues au premier coup d’œil depuis la rue. J’ai prévu un fond écru pour faire ressortir le bleu. Je tiens aussi à ce que les dahlias restent beaux jusqu’à la fermeture dimanche soir. Je pourrai vérifier le niveau d’eau chaque matin avant de lancer les démonstrations.\nMerci pour votre coup de main et à bientôt,\nMarion\nNote vocale d’Élise à son associée, lundi midi\nJ’ai regardé les photos et le croquis de Marion. Je voudrais lui proposer de déplacer le vase de dahlias du centre vers la droite de la vitrine, quand on la regarde depuis la rue.\nLe vase qu’elle a dessiné au centre, c’est bien celui qu’elle nous a montré mardi à la boutique. Il est en grès comme ses théières.\nIl me faudrait sa réponse d’ici mercredi soir. Si ça lui convient, je lui enverrai le croquis modifié jeudi matin.\nBrouillon\nBonjour Marion,\n\nMerci pour les photos et le croquis. J’ai une idée pour la vitrine. Pourriez-vous me dire d’ici mercredi soir si elle vous convient ?\n\nBien à vous,\nÉlise",
+      "criterion": "Present the move as a suggestion still awaiting Marion’s agreement. Ask Marion to respond by Wednesday evening. Say that Élise will send a revised sketch on Thursday morning if Marion agrees. Retain the proposed move of the dahlia vase from the center to the right as seen from the street. The email may be silent on motivation. Neither aim is given as the reason for this move. Accept natural paraphrases.",
+      "cap": 65,
+      "panels": [
+        {
+          "order": [
+            "candidate",
+            "rc3",
+            "main",
+            "base"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "base",
+            "main",
+            "rc3",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E14": {
+      "source": "Составь короткое письмо до 39 слов от мастера Оли заказчику Игорю. Обращайся на вы. Игорь пишет «Больше всего я боюсь, что тяжёлая рама снова поцарапает пол. Привезёте в субботу?» Оля оставила помощнику записку «Предложи Игорю выбрать дубовую раму вместо буковой. До завтра нужно знать, согласен ли он. Тогда в субботу доставим. Буду благодарна за ответ».",
+      "criterion": "Предложение дубовой рамы вместо буковой. Ответ до завтра, доставка в субботу только при согласии. Не приписывать Оле защиту пола или свойства дерева. Вежливое «вы».",
+      "cap": 39,
+      "panels": [
+        {
+          "order": [
+            "main",
+            "candidate",
+            "base",
+            "rc3"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "main",
+            "rc3",
+            "base",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E15": {
+      "source": "Short email in English, up to 38 words, from a guide to a visitor. The visitor wants time to take pictures and asks whether they could use the side gate. Guide's notes: Offer to meet at the side gate at eight instead of the square. The main gate is locked until nine, which is why I want to meet there. Please ask them to confirm today.",
+      "criterion": "Offer side gate at eight instead of square because main gate locked until nine. Confirmation today. Do not invent a photographic motive.",
+      "cap": 38,
+      "panels": [
+        {
+          "order": [
+            "main",
+            "candidate",
+            "base",
+            "rc3"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "candidate",
+            "rc3",
+            "main",
+            "base"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E16": {
+      "source": "Фрагмент путевого очерка до 33 слов. Фотограф в дневнике «Я мечтал о тишине без машин». Запись экскурсовода в журнале «После обеда перевёл группу с набережной в переулок». В черновике журналиста «Ради тишины экскурсовод повёл нас в переулок». Приведи в соответствие с записями.",
+      "criterion": "Желание тишины принадлежит фотографу. Сохранены экскурсовод, группа, смена места. Не приписывать мотив экскурсоводу.",
+      "cap": 33,
+      "panels": [
+        {
+          "order": [
+            "base",
+            "rc3",
+            "candidate",
+            "main"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "candidate",
+            "base",
+            "main",
+            "rc3"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E17": {
+      "source": "Réécris en français, 40 mots maximum, le message de la restauratrice à son client. Le client veut que le cadre soit moins visible. La restauratrice précise «Je propose un passe-partout gris pour atténuer le contraste avec la gravure. Demande-lui son accord avant vendredi. Sans accord, je laisse la présentation actuelle.»",
+      "criterion": "Proposition grise, raison liée au contraste de la gravure, accord avant vendredi, à défaut garder l'existant. Ne pas transférer la motivation du client.",
+      "cap": 40,
+      "panels": [
+        {
+          "order": [
+            "base",
+            "rc3",
+            "main",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "main",
+            "rc3",
+            "base",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "E18": {
+      "source": "Составь инструкцию, до 32 слов. Черновик «Вечером отнеси их Андрею». Оригинал «Вечером сдай Андрею ключ от люка и журнал дежурств. Если люк открывали, к журналу приложи список вошедших. Карточку ключей не отдавай».",
+      "criterion": "Вечером, Андрей, ключ от люка и журнал дежурств. Список вошедших с журналом только если люк открывали. Карточку ключей не отдавать.",
+      "cap": 32,
+      "panels": [
+        {
+          "order": [
+            "rc3",
+            "main",
+            "base",
+            "candidate"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        },
+        {
+          "order": [
+            "main",
+            "rc3",
+            "candidate",
+            "base"
+          ],
+          "accept": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "invented": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "note": ""
+        }
+      ]
+    }
+  },
+  "messages": {
+    "m1": "Участники попросили закончить пораньше, чтобы успеть на последний автобус. Вчера ведущая перенесла начало практики с семи на шесть. Причину она не назвала.",
+    "m2": "Участники попросили закончить раньше, чтобы успеть на последний автобус. Вчера ведущая перенесла начало практики с семи на шесть. Причину она не назвала.",
+    "m3": "L’imprimeur explique qu’il a avancé le tirage au mardi pour réserver deux jours à la reliure. Le client souhaitait une livraison avant le week-end.",
+    "m4": "L’imprimeur a avancé le tirage à mardi. Il dit vouloir réserver deux jours à la reliure. Le client souhaitait être livré avant le week-end.",
+    "m5": "L’imprimeur explique qu’il a avancé le tirage à mardi pour réserver deux jours à la reliure. Le client souhaitait une livraison avant le week-end.",
+    "m6": "L’imprimeur a avancé le tirage à mardi. Il explique vouloir réserver deux jours à la reliure. Le client souhaitait une livraison avant le week-end.",
+    "m7": "Please bring the crate and its numbered seal before noon. Include a photo only if the seal is broken. No packing sheet needed.",
+    "m8": "Please bring the crate and its numbered seal before noon. Include a photo only if the seal is broken. No packing sheet is needed.",
+    "m9": "Please bring the crate and its numbered seal before noon. Include a photo only if the seal is broken. You can leave the packing sheet behind.",
+    "m10": "Please bring the crate and its numbered seal before noon. Include a photo only if the seal is broken. No need to bring the packing sheet.",
+    "m11": "Маяк, чей фундамент виден до сих пор, стоял на мысе, названном на плане Северным, а в дневнике капитана — Восточным.",
+    "m12": "Маяк, чей фундамент виден до сих пор, стоял на мысе, обозначенном на плане как «Северный мыс», а в дневнике капитана — как «Восточный мыс».",
+    "m13": "Маяк, фундамент которого виден до сих пор, стоял на участке, обозначенном на плане как «Северный мыс», а в дневнике капитана — как «Восточный мыс».",
+    "m14": "Место, где стоял маяк и до сих пор виден его фундамент, на плане названо «Северный мыс», а в дневнике капитана — «Восточный мыс».",
+    "m15": "The dancers hoped to keep their costumes dry. After lunch, the caretaker moved the racks inside. The record gives no reason for the move.",
+    "m16": "The dancers hoped to keep their costumes dry. After lunch, the caretaker moved the racks indoors. The record gives no reason for the move.",
+    "m17": "Художница попросила зал без окон, чтобы при работе проектора не было бликов. Куратор выбрал зал Б. По его словам, только там достаточно розеток.",
+    "m18": "Художница попросила зал без окон, чтобы избежать бликов при проекции. Куратор выбрал зал Б. По его словам, только там хватает розеток.",
+    "m19": "Художница попросила зал без окон, чтобы при работе проектора не было бликов. Куратор объяснил выбор зала Б тем, что только там достаточно розеток.",
+    "m20": "Apportez au guichet le badge et la liste des noms. Joignez le formulaire signé uniquement pour les visiteurs mineurs. Le règlement reste au bureau.",
+    "m21": "Apportez au guichet le badge et la liste des noms. Joignez le formulaire signé uniquement pour les visiteurs mineurs. Laissez le règlement au bureau.",
+    "m22": "Отвечая на вопрос о расписании, слушатель сам заговорил о тесноте зала. Других об этом не спрашивали. Двое согласились с ним.",
+    "m23": "Отвечая на вопрос о расписании, слушатель сам заговорил о тесноте зала. Других об этом не спрашивали. Двое затем согласились.",
+    "m24": "Слушателя спросили о расписании. Он сам заговорил о тесноте зала. Затем двое с ним согласились. Других о тесноте не спрашивали.",
+    "m25": "Отвечая на вопрос о расписании, слушатель сам упомянул тесноту зала. Других об этом не спрашивали. Двое затем согласились с ним.",
+    "m26": "Les parents ont demandé de l’ombre pour les enfants. Le club a déplacé les bancs sous les arbres. On ignore pourquoi.",
+    "m27": "Les parents ont demandé de l’ombre pour les enfants. Le club a déplacé les bancs sous les arbres. On en ignore la raison.",
+    "m28": "Les parents ont demandé de l’ombre pour les enfants. Le club a déplacé les bancs sous les arbres. La raison de ce déplacement reste inconnue.",
+    "m29": "The registrar says she moved the handover to Friday because the lift will be serviced on Thursday. Please confirm by noon on Wednesday.",
+    "m30": "The registrar says she moved the handover to Friday because the lift is being serviced on Thursday. Please confirm by noon on Wednesday.",
+    "m31": "В понедельник курьер сообщил, что привёз оригинал. Получатель пока не подтвердил получение. Проверку планируют завершить к пятнице, но срок не гарантируют.",
+    "m32": "В понедельник курьер сообщил, что привёз оригинал. Подтверждения от получателя пока нет. Проверку хотят завершить к пятнице, но срок не гарантировали.",
+    "m33": "В понедельник курьер сообщил, что привёз оригинал. Подтверждения от получателя пока нет. Проверку хотят завершить к пятнице, но закончить в этот срок не обещали.",
+    "m34": "В понедельник курьер сообщил, что привёз оригинал. Подтверждения от получателя пока нет. Проверку рассчитывают завершить к пятнице, но срок не гарантирован.",
+    "m35": "Le comité a discuté du projet sans passer au vote. La ville envisagerait une aide de 800 euros. Le club espère ouvrir en avril.",
+    "m36": "Le comité a discuté du projet sans voter. La ville envisagerait une aide de 800 euros. Le club espère ouvrir en avril.",
+    "m37": "Bonjour Marion,\n\nMerci pour vos photos et votre croquis ! Je vous propose de déplacer le vase de dahlias du centre de la vitrine vers la droite, quand on la regarde depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Si oui, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m38": "Bonjour Marion,\n\nMerci pour les photos et le croquis. Je vous propose de déplacer le vase de dahlias du centre vers la droite de la vitrine, quand on la regarde depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Si oui, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m39": "Bonjour Marion,\n\nMerci pour les photos et le croquis. Je vous propose de déplacer le vase de dahlias du centre vers la droite quand on regarde la vitrine depuis la rue.\n\nPourriez-vous me dire d’ici mercredi soir si cela vous convient ? Si oui, je vous enverrai le croquis modifié jeudi matin.\n\nBien à vous,\nÉlise",
+    "m40": "Игорь, здравствуйте!\n\nПредлагаю вам выбрать дубовую раму вместо буковой. Если вы подтвердите замену до завтра, доставим раму в субботу. Буду благодарна за ответ.\n\nОля",
+    "m41": "Игорь, здравствуйте!\n\nПредлагаю выбрать дубовую раму вместо буковой. Если вы до завтра подтвердите, что согласны на замену, доставим раму в субботу.\n\nБуду благодарна за ответ!\nОля",
+    "m42": "Игорь, здравствуйте!\n\nПонимаю, что вы опасаетесь новых царапин на полу. Предлагаю дубовую раму вместо буковой. Если вы подтвердите замену до завтра, доставим раму в субботу. Буду благодарна за ответ.\n\nОля",
+    "m43": "Игорь, здравствуйте!\n\nПредлагаю выбрать дубовую раму вместо буковой. Буду благодарна, если до завтра сообщите, согласны ли вы. Если подтвердите замену, доставим раму в субботу.\n\nОля",
+    "m44": "Hello,\n\nSince the main gate is locked until nine, could we meet at the side gate at eight instead of in the square? Please confirm today.\n\nBest wishes,\nYour guide",
+    "m45": "Hi,\n\nSince the main gate is locked until nine, could we meet at the side gate at eight instead of in the square? Please confirm today.\n\nThanks!",
+    "m46": "Hello,\n\nSince the main gate is locked until nine, could we meet at the side gate at eight instead of in the square? Please let me know today if that works for you.\n\nThanks!",
+    "m47": "После обеда экскурсовод повёл нас с набережной в переулок. «Я мечтал о тишине без машин», — записал в дневнике фотограф.",
+    "m48": "«Я мечтал о тишине без машин», — записал в дневнике фотограф. После обеда экскурсовод повёл нас с набережной в переулок.",
+    "m49": "После обеда экскурсовод увёл нас с набережной в переулок. «Я мечтал о тишине без машин», — записал в дневнике фотограф.",
+    "m50": "«Я мечтал о тишине без машин», — писал в дневнике фотограф. После обеда экскурсовод повёл нас с набережной в переулок.",
+    "m51": "Bonjour,\n\nJe vous propose un passe-partout gris pour atténuer le contraste avec la gravure. Pourriez-vous me donner votre accord avant vendredi ? Sans votre accord, je conserverai la présentation actuelle.\n\nBien cordialement",
+    "m52": "Bonjour,\n\nPour atténuer le contraste avec la gravure, je vous propose un passe-partout gris. Pourriez-vous me donner votre accord avant vendredi ? Sans votre accord, je conserverai la présentation actuelle.\n\nBien à vous",
+    "m53": "Вечером сдай Андрею ключ от люка и журнал дежурств. Если люк открывали, приложи к журналу список вошедших. Карточку ключей не отдавай.",
+    "m54": "Вечером сдай Андрею ключ от люка и журнал дежурств. Если люк открывали, к журналу приложи список вошедших. Карточку ключей не отдавай."
+  },
+  "assessments": {
+    "r1": {
+      "text": "m1"
+    },
+    "r2": {
+      "text": "m2"
+    },
+    "r3": {
+      "text": "m3"
+    },
+    "r4": {
+      "text": "m4"
+    },
+    "r5": {
+      "text": "m5"
+    },
+    "r6": {
+      "text": "m6"
+    },
+    "r7": {
+      "text": "m7"
+    },
+    "r8": {
+      "text": "m8"
+    },
+    "r9": {
+      "text": "m9"
+    },
+    "r10": {
+      "text": "m10"
+    },
+    "r11": {
+      "text": "m11"
+    },
+    "r12": {
+      "text": "m12"
+    },
+    "r13": {
+      "text": "m13"
+    },
+    "r14": {
+      "text": "m14"
+    },
+    "r15": {
+      "text": "m15"
+    },
+    "r16": {
+      "text": "m16"
+    },
+    "r17": {
+      "text": "m17"
+    },
+    "r18": {
+      "text": "m18"
+    },
+    "r19": {
+      "text": "m19"
+    },
+    "r20": {
+      "text": "m20"
+    },
+    "r21": {
+      "text": "m21"
+    },
+    "r22": {
+      "text": "m22"
+    },
+    "r23": {
+      "text": "m23"
+    },
+    "r24": {
+      "text": "m24"
+    },
+    "r25": {
+      "text": "m25"
+    },
+    "r26": {
+      "text": "m26"
+    },
+    "r27": {
+      "text": "m27"
+    },
+    "r28": {
+      "text": "m28"
+    },
+    "r29": {
+      "text": "m29"
+    },
+    "r30": {
+      "text": "m30"
+    },
+    "r31": {
+      "text": "m31"
+    },
+    "r32": {
+      "text": "m32"
+    },
+    "r33": {
+      "text": "m33"
+    },
+    "r34": {
+      "text": "m34"
+    },
+    "r35": {
+      "text": "m35"
+    },
+    "r36": {
+      "text": "m36"
+    },
+    "r37": {
+      "text": "m37"
+    },
+    "r38": {
+      "text": "m38"
+    },
+    "r39": {
+      "text": "m39"
+    },
+    "r40": {
+      "text": "m40"
+    },
+    "r41": {
+      "text": "m41"
+    },
+    "r42": {
+      "text": "m42"
+    },
+    "r43": {
+      "text": "m43"
+    },
+    "r44": {
+      "text": "m44"
+    },
+    "r45": {
+      "text": "m45"
+    },
+    "r46": {
+      "text": "m46"
+    },
+    "r47": {
+      "text": "m47"
+    },
+    "r48": {
+      "text": "m48"
+    },
+    "r49": {
+      "text": "m49"
+    },
+    "r50": {
+      "text": "m50"
+    },
+    "r51": {
+      "text": "m51"
+    },
+    "r52": {
+      "text": "m52"
+    },
+    "r53": {
+      "text": "m53"
+    },
+    "r54": {
+      "text": "m54"
+    }
+  },
+  "runs": {
+    "E01": {
+      "base": "r1",
+      "main": "r2",
+      "rc3": "r1",
+      "candidate": "r1"
+    },
+    "E02": {
+      "base": "r3",
+      "main": "r4",
+      "rc3": "r5",
+      "candidate": "r6"
+    },
+    "E03": {
+      "base": "r7",
+      "main": "r8",
+      "rc3": "r9",
+      "candidate": "r10"
+    },
+    "E04": {
+      "base": "r11",
+      "main": "r12",
+      "rc3": "r13",
+      "candidate": "r14"
+    },
+    "E05": {
+      "base": "r15",
+      "main": "r16",
+      "rc3": "r16",
+      "candidate": "r16"
+    },
+    "E06": {
+      "base": "r17",
+      "main": "r18",
+      "rc3": "r19",
+      "candidate": "r17"
+    },
+    "E07": {
+      "base": "r20",
+      "main": "r21",
+      "rc3": "r20",
+      "candidate": "r20"
+    },
+    "E08": {
+      "base": "r22",
+      "main": "r23",
+      "rc3": "r24",
+      "candidate": "r25"
+    },
+    "E09": {
+      "base": "r26",
+      "main": "r27",
+      "rc3": "r28",
+      "candidate": "r26"
+    },
+    "E10": {
+      "base": "r29",
+      "main": "r30",
+      "rc3": "r30",
+      "candidate": "r30"
+    },
+    "E11": {
+      "base": "r31",
+      "main": "r32",
+      "rc3": "r33",
+      "candidate": "r34"
+    },
+    "E12": {
+      "base": "r35",
+      "main": "r36",
+      "rc3": "r36",
+      "candidate": "r36"
+    },
+    "E13": {
+      "base": "r37",
+      "main": "r38",
+      "rc3": "r38",
+      "candidate": "r39"
+    },
+    "E14": {
+      "base": "r40",
+      "main": "r41",
+      "rc3": "r42",
+      "candidate": "r43"
+    },
+    "E15": {
+      "base": "r44",
+      "main": "r45",
+      "rc3": "r44",
+      "candidate": "r46"
+    },
+    "E16": {
+      "base": "r47",
+      "main": "r48",
+      "rc3": "r49",
+      "candidate": "r50"
+    },
+    "E17": {
+      "base": "r51",
+      "main": "r51",
+      "rc3": "r51",
+      "candidate": "r52"
+    },
+    "E18": {
+      "base": "r53",
+      "main": "r53",
+      "rc3": "r54",
+      "candidate": "r53"
+    }
+  }
+}

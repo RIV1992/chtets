@@ -2,7 +2,7 @@
   "measurement": "English whitespace words: len(text.split()); includes Markdown and frontmatter",
   "limitations": "File sizes are not model tokens or observed task context. Native reference loading varies by task. Pasting the extended prompt supplies all its text.",
   "words_by_file": {
-    "skills/chtets/SKILL.md": 798,
+    "skills/chtets/SKILL.md": 796,
     "skills/chtets/references/author-voice.md": 309,
     "skills/chtets/references/composition.md": 520,
     "skills/chtets/references/evidence.md": 581,
@@ -10,11 +10,11 @@
     "skills/chtets/references/genres.md": 568,
     "skills/chtets/references/meaning-map.md": 477,
     "skills/chtets/references/review.md": 330,
-    "docs/portable-prompt.md": 842,
-    "docs/portable-prompt-extended.md": 3624
+    "docs/portable-prompt.md": 840,
+    "docs/portable-prompt-extended.md": 3622
   },
   "characters_by_file": {
-    "skills/chtets/SKILL.md": 5750,
+    "skills/chtets/SKILL.md": 5769,
     "skills/chtets/references/author-voice.md": 2253,
     "skills/chtets/references/composition.md": 3608,
     "skills/chtets/references/evidence.md": 4191,
@@ -22,11 +22,11 @@
     "skills/chtets/references/genres.md": 4292,
     "skills/chtets/references/meaning-map.md": 3367,
     "skills/chtets/references/review.md": 2281,
-    "docs/portable-prompt.md": 5879,
-    "docs/portable-prompt-extended.md": 26062
+    "docs/portable-prompt.md": 5898,
+    "docs/portable-prompt-extended.md": 26081
   },
   "utf8_bytes_by_file": {
-    "skills/chtets/SKILL.md": 5750,
+    "skills/chtets/SKILL.md": 5773,
     "skills/chtets/references/author-voice.md": 2269,
     "skills/chtets/references/composition.md": 3648,
     "skills/chtets/references/evidence.md": 4209,
@@ -34,12 +34,12 @@
     "skills/chtets/references/genres.md": 4301,
     "skills/chtets/references/meaning-map.md": 3383,
     "skills/chtets/references/review.md": 2281,
-    "docs/portable-prompt.md": 5881,
-    "docs/portable-prompt-extended.md": 26163
+    "docs/portable-prompt.md": 5904,
+    "docs/portable-prompt-extended.md": 26186
   },
-  "native_core_words": 798,
+  "native_core_words": 796,
   "runtime_reference_words": 2785,
-  "all_skill_markdown_words": 3717,
-  "compact_prompt_words": 842,
-  "extended_prompt_words": 3624
+  "all_skill_markdown_words": 3715,
+  "compact_prompt_words": 840,
+  "extended_prompt_words": 3622
 }
