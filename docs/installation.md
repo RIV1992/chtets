@@ -1,53 +1,60 @@
 # Install Chtets
 
-Chtets is a folder of writing instructions and references. It does not need an API key, a running server, or its own model subscription. You need an agent that can read the files; the agent's own access requirements still apply.
+Choose the method that fits your assistant.
 
-Installing and using Chtets does not require Python. Python is used only for repository maintenance, such as validation and packaging.
+- **For one conversation**, attach the [compact prompt](portable-prompt.md) and ask the assistant to use it on your text.
+- **For repeated use**, install the skill with the CLI or copy the folder by hand. Both methods give your assistant access to the reference files.
 
-Choose one installation method. The instructions below were checked against official documentation on September 19, 2026. They describe documented integration paths, not completed runtime tests on every product.
+Chtets needs no server, API key or subscription of its own. Your assistant’s access requirements still apply. Python is only needed for maintenance work such as validation and packaging.
+
+These instructions reflect the documentation checked on September 19, 2026. Some installation paths still need end-to-end testing.
 
 ## Option 1: use the Skills CLI
 
-From the project where you want to use Chtets, run:
+The third-party [Vercel Skills CLI](https://github.com/vercel-labs/skills#install-a-skill) requires npm, npx and Git. The [package metadata](https://github.com/vercel-labs/skills/blob/main/package.json) listed Node.js 22.20.0 or later at the time of the check. You can skip the installer and Node.js by using option 2.
 
-```sh
-npx skills add RIV1992/chtets --skill chtets
-```
-
-Select your agent and review the destination. The default scope is the current project. Add `--global` for installation across your projects, or `--copy` for independent copies instead of symlinks. To inspect the repository first:
+To see what the CLI would find, run this from your project folder.
 
 ```sh
 npx skills add RIV1992/chtets --list
 ```
 
-These commands use the third-party [Vercel Skills CLI](https://github.com/vercel-labs/skills#install-a-skill). Its current [package metadata](https://github.com/vercel-labs/skills/blob/main/package.json) requires Node.js 22.20.0 or later. Use a supported Node.js version with npm/npx and Git available. The manual method below needs neither Node.js nor the installer.
+Run this command to install Chtets.
+
+```sh
+npx skills add RIV1992/chtets --skill chtets
+```
+
+Choose your assistant and check the destination. The default is the current project. Add `--global` to make the skill available across projects. Add `--copy` if you want independent files instead of symbolic links.
 
 ## Option 2: copy the skill folder
 
-Download the repository through **Code → Download ZIP**, or clone it:
+On GitHub, choose **Code → Download ZIP** and extract the archive. Or clone the repository.
 
 ```sh
 git clone https://github.com/RIV1992/chtets.git
 cd chtets
 ```
 
-Copy the entire `skills/chtets/` directory into **one** destination from this table. Do not copy only `SKILL.md`: the relative links need the bundled references.
+Copy the entire `skills/chtets/` folder to one destination below. The links in `SKILL.md` depend on the files in `references/`.
 
-| Agent | One project | All projects for this user | How to invoke |
+| Agent | One project | All your projects | How to invoke |
 | --- | --- | --- | --- |
 | Codex CLI / IDE extension | `.agents/skills/chtets/` | `~/.agents/skills/chtets/` | `$chtets`, or select through `/skills`. [Official guide](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) |
 | Claude Code | `.claude/skills/chtets/` | `~/.claude/skills/chtets/` | `/chtets` followed by your request. [Official guide](https://code.claude.com/docs/en/skills#choose-where-skills-load) |
-| Gemini CLI | `.gemini/skills/chtets/` | `~/.gemini/skills/chtets/` | Ask it to use Chtets; check discovery with `/skills list`. [Official guide](https://geminicli.com/docs/cli/skills/) |
+| Gemini CLI | `.gemini/skills/chtets/` | `~/.gemini/skills/chtets/` | Ask it to use Chtets. Check discovery with `/skills list`. [Official guide](https://geminicli.com/docs/cli/skills/) |
 | OpenCode | `.opencode/skills/chtets/` | `~/.config/opencode/skills/chtets/` | Ask it to load Chtets through its skill tool. [Official guide](https://opencode.ai/docs/skills/) |
-| GitHub Copilot in VS Code | `.github/skills/chtets/` | `~/.copilot/skills/chtets/` | `/chtets` in chat; `/skills` opens configuration. [Official guide](https://code.visualstudio.com/docs/agent-customization/agent-skills) |
+| GitHub Copilot in VS Code | `.github/skills/chtets/` | `~/.copilot/skills/chtets/` | `/chtets` in chat. `/skills` opens configuration. [Official guide](https://code.visualstudio.com/docs/agent-customization/agent-skills) |
 
-The project paths are relative to the destination project, not this distribution repository. `~` means your home directory; in PowerShell use `$HOME`. For a remote container, WSL, or remote agent, install where that agent runs.
+Project paths start at the root of the project you want to work on. For a personal installation, `~` means your home directory. In PowerShell, use `$HOME`.
 
-Codex searches project skill directories between its working directory and the repository root. Claude Code also supports project and nested scopes; local personal skills do not automatically travel to cloud sessions. See the respective [Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) and [Claude Code](https://code.claude.com/docs/en/skills#use-skills-in-cowork-and-cloud-sessions) discovery rules.
+Install the skill where your assistant runs. For WSL use the Linux filesystem and paths. For a remote agent or container, install inside that environment.
+
+[Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) looks for project skills between the working directory and the repository root. [Claude Code](https://code.claude.com/docs/en/skills#use-skills-in-cowork-and-cloud-sessions) also supports nested scopes. A personal installation on your machine may be unavailable in the cloud.
 
 ### macOS / Linux example
 
-Run from the downloaded repository root. This example installs Chtets for your local Codex user and stops if a copy already exists:
+Run this from the downloaded repository root. It installs Chtets for your local Codex user and stops if a copy already exists.
 
 ```sh
 chtets_parent="$HOME/.agents/skills"
@@ -63,7 +70,7 @@ For another agent, change only `chtets_parent` to the corresponding parent direc
 
 ### Windows PowerShell example
 
-Run from the downloaded repository root:
+For local Codex, run this from the downloaded repository root.
 
 ```powershell
 $chtetsParent = Join-Path $HOME ".agents/skills"
@@ -75,21 +82,21 @@ New-Item -ItemType Directory -Path $chtetsParent -Force | Out-Null
 Copy-Item -LiteralPath ".\skills\chtets" -Destination $chtetsTarget -Recurse
 ```
 
-This installs for local Codex. Change `$chtetsParent` for another agent. An agent running inside WSL uses the Linux filesystem and Linux installation path.
+For another assistant, change `$chtetsParent` to the corresponding parent folder in the table.
 
 ## Transfer to another device
 
-Copy the full `skills/chtets/` folder from the current repository, or use a versioned skill ZIP from the [releases page](https://github.com/RIV1992/chtets/releases). Check the release version: an older release may precede the current repository instructions.
+Check the [release version](https://github.com/RIV1992/chtets/releases) first. A published archive can be older than the instructions on the main branch.
 
-Extract the release skill ZIP and copy its `chtets/` folder to a destination in the table. The folder includes `SKILL.md` and its bundled references. To build archives from a source checkout, see [maintainer tools](development.md#maintainer-tools).
+- From a skill ZIP, extract the `chtets/` folder and copy it to a destination in the table.
+- From GitHub’s **Download ZIP**, look inside the repository for `skills/chtets/`. Upload only the skill folder if your client accepts it.
+- If the installer created a symbolic link, copy the folder it points to or reinstall on the new device. See [copy installation](https://github.com/vercel-labs/skills#installation-methods).
 
-GitHub's **Download ZIP** contains the whole repository. In that archive, the installable folder is inside `skills/chtets/`; the repository ZIP itself is not a skill-only upload package.
-
-If you installed with symlinks, transfer the actual source folder or reinstall from the repository. A symlink alone will not carry its target to the new device. The Skills CLI also offers [copy installation](https://github.com/vercel-labs/skills#installation-methods).
+To build your own archive, see [maintainer tools](development.md#maintainer-tools).
 
 ## Check that it works
 
-Start a fresh agent session after manual installation. Use the invocation shown in the table, then ask:
+Start a fresh session. Select Chtets using the instructions in the table and try this request.
 
 ```text
 Use the installed chtets skill. First confirm the SKILL.md path you loaded.
@@ -100,25 +107,27 @@ we plan to deploy on Friday. Please confirm by Wednesday whether
 your team can join the review. The deployment date is not confirmed.
 ```
 
-Check the agent's skill selection or file-read activity where the product exposes it. A fluent rewrite by itself does not prove that the skill loaded. The revised message should preserve the test condition, the tentative deployment date, and the Wednesday request.
+If the assistant shows which skill it selected or which file it opened, check that record. A good edit alone can’t confirm that Chtets loaded.
+
+Read the reply as a member of the team. Do you know you need to reply by Wednesday? Is Thursday still an estimate? Does Friday still depend on the test?
 
 ## Other agents and chat interfaces
 
-For an agent with native Agent Skills support, use its documented skill directory or import flow. A shared file format does not make installation paths, slash commands, or permissions identical across products.
+For other assistants, check the documented import method, folder and permissions. If your assistant can read local files, it can open the references it needs from the full folder.
 
-Without native support, attach the self-contained [compact prompt](portable-prompt.md) for ordinary writing. Use the [extended prompt](portable-prompt-extended.md) when you want all six operational guides available without files. Both are generated from the same source; research and evaluation documents are excluded. The extended prompt occupies its full input size even when only one section is relevant.
+In a regular chat, use the [compact prompt](portable-prompt.md) or the [extended prompt](portable-prompt-extended.md). The extended version includes all six guides, so pasting it takes up more space even when you need only one. Neither includes research or evaluation records. Give the assistant the text itself if it can’t open a link, and attach it again in a new chat if necessary.
 
-Ask the agent to apply the attached instructions to your task. This is a prompt-based fallback: automatic discovery and persistence across conversations are not guaranteed. A URL alone is insufficient if the agent cannot retrieve it. A file-reading agent can instead use the complete skill folder and load references selectively.
-
-Local Codex installation does not by itself install the skill into every ChatGPT surface. OpenAI documents [plugin packaging](https://learn.chatgpt.com/docs/build-skills#distribute-skills-with-plugins) for wider distribution.
+Installing Chtets in local Codex doesn’t make it available everywhere in ChatGPT. See [plugin packaging](https://learn.chatgpt.com/docs/build-skills#distribute-skills-with-plugins) for wider distribution.
 
 ## Troubleshooting and updates
 
-- **The skill is missing:** check that the installed path ends in `chtets/SKILL.md`, with that exact capitalization. Avoid an extra `chtets/chtets/` level. Check the current project and execution environment.
-- **An old copy loads:** check for duplicate names in project and personal locations. Preserve your customizations before replacing a copy; precedence differs by agent.
-- **References cannot be read:** copy the full folder with its relative structure. Do not point the agent at files on a different device.
-- **Gemini has not discovered the copy:** run `/skills reload`, then `/skills list`. Activation uses a tool and may require your approval. [Gemini guide](https://geminicli.com/docs/cli/skills/)
-- **OpenCode hides the skill:** check whether its skill tool or permission for `chtets` is disabled. [OpenCode permissions](https://opencode.ai/docs/skills/#configure-permissions)
-- **The agent writes confidently without checking sources:** Chtets provides a method, not browsing access. Provide sources or enable appropriate tools, and ask it to distinguish supplied facts from verified facts.
+| Symptom | What to check |
+|---|---|
+| Chtets is missing | The path should end in `chtets/SKILL.md` with that exact capitalization. Look for an extra `chtets/` level and check the active project and environment. |
+| An older version loads | Look for a second copy in your project or home folder. Different assistants choose between copies differently. Back up your changes first. |
+| A reference won’t open | Check that the entire folder is on the same device as the assistant, with relative paths intact. |
+| Gemini can’t find Chtets | Run `/skills reload`, then `/skills list`. You may have to approve activation. [Gemini guide](https://geminicli.com/docs/cli/skills/) |
+| OpenCode hides Chtets | Check whether the skill tool is enabled and whether it can open `chtets`. [OpenCode permissions](https://opencode.ai/docs/skills/#configure-permissions) |
+| The assistant sounds certain about a source it hasn’t read | Supply the source or enable the appropriate tools. Ask which passages it checked. Chtets doesn’t add browsing access. |
 
-For updates, save your local changes, obtain a newer repository copy, review the differences, and replace only the installed `chtets/` folder. Keep private author profiles separately so an update cannot overwrite them. Then repeat the loading check above.
+Before an update, save your changes and keep private writing profiles in a separate location. Compare the versions, replace only the installed `chtets/` folder and repeat the loading check.

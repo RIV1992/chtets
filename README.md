@@ -1,90 +1,123 @@
-# Chtets — Clear writing, faithful meaning
+<picture>
+  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/RIV1992/chtets/main/docs/chtets/en/cover-mobile.jpg">
+  <img src="https://raw.githubusercontent.com/RIV1992/chtets/main/docs/chtets/en/cover.jpg" width="1800" alt="A red pencil on a manuscript in the shade of an olive branch.">
+</picture>
 
-Chtets is a portable writing and editing skill for AI agents. It guides the agent to preserve the author's meaning and voice, make the reasoning clear, and trace important claims to their sources. When a fact or requirement changes, it helps identify which passages, tables, and conclusions need another look.
+I wrote **Chtets** to help me edit and translate. Here’s the sort of thing I want it to catch.
 
-Use it for everyday correspondence, articles, technical reports, translation, and creative prose. The instructions are written in English and include guidance for English, French, and Russian.
+[Install](docs/installation.md) · [Use in a chat](docs/portable-prompt.md) · [Examples](examples/tasks.md) · [Source version 1.2.2](CHANGELOG.md)
 
-Source · **Current version: [1.2.2](https://github.com/RIV1992/chtets/releases/tag/v1.2.2)** · [Install](docs/installation.md) · [Use in a chat](docs/portable-prompt.md) · [Examples](examples/tasks.md)
+Suppose I’ve written “Most participants said they found it easier to get started.” In the table, 18 out of 24 said so. Then someone checks the head count. There were **36 participants**. The same 18 said it was easier.
 
-## Start with your text
+<details>
+<summary>Can the headline still say “most”?</summary>
 
-With Node.js and npm available, install through the [Skills CLI](https://github.com/vercel-labs/skills):
+A search for “24” won’t find “most” in the headline. I’d change 75% to 50% in the table and “most” to “half” in the headline.
+
+> Half of the pilot participants said they found it easier to get started.
+
+I’d keep “said.” We know what people told us. We don’t know what made the difference.
+
+</details>
+
+## Try it on an email
+
+For a single chat, attach the [short prompt](docs/portable-prompt.md). Paste a draft and say who will read it. An earlier email can help Chtets match your voice.
+
+```text
+Use Chtets to shorten this email for the people taking part in the pilot.
+Keep the dates and the conditions attached to them. Give me the email first.
+
+[Paste the draft and any source material here.]
+```
+
+Read the edit as the person receiving it. Which date would you put in your calendar?
+
+[More requests](examples/tasks.md) · [Editing exercises](examples/practice-pairs.md)
+
+## Install Chtets
+
+With Node.js, npm and Git available, run the [Skills CLI](https://github.com/vercel-labs/skills) from your project folder.
 
 ```bash
 npx skills add RIV1992/chtets --skill chtets
 ```
 
-Choose your agent and installation scope, then provide the task and source material:
+Choose your assistant and where to install the skill. You can also [copy the folder yourself](docs/installation.md#option-2-copy-the-skill-folder). Keep its references alongside `SKILL.md`.
 
-```text
-Use Chtets to edit the draft below for its intended reader.
-Preserve the facts, conditions, uncertainty, and author position.
-Make the reasoning easy to follow. Return the finished text first.
+For a packaged copy, open the [latest published release](https://github.com/RIV1992/chtets/releases/latest) and check the version before downloading. To use the 1.2.2 source directly, copy [skills/chtets](skills/chtets/) from this repository.
 
-[Draft and supporting material]
+Chtets consists of Markdown files. Your assistant supplies the model and any tools it needs. You can use the skill without Python or a server.
+
+## What to look for in a draft
+
+The instructions are in English and cover writing in English, French and Russian.
+
+| What you’re doing | A question to ask as you read |
+| --- | --- |
+| Drafting from notes | Will the reader know why I’m writing? |
+| Cutting a paragraph | Did a condition disappear along with the extra words? |
+| Writing from sources | Does the passage you cited support this figure, in these units, for this period? |
+| Correcting a report | Which tables, headlines and conclusions relied on the old number? |
+| Working from a writing sample | Would the author say this? Did the draft invent a memory? |
+| Translating a request | Did “could you” turn into an order? |
+| Proofreading a record | Which words have to stay exactly as they were spoken? |
+| Writing fiction | Is the ambiguity deliberate? Whose point of view are we in? |
+
+## Which date goes in the calendar?
+
+Suppose the team wants comments by Thursday and expects approval on Friday. “We’ll launch on Friday” puts a date on the wrong event.
+
+> Please send comments by Thursday. We expect approval on Friday and plan to launch once it comes through.
+
+If the email goes into a project report, check the timeline too. Which event does it show on Friday?
+
+Use a [meaning map](docs/meaning-map.md) to track the claim, its source, its conditions and every passage that depends on it. Check the map against the original. For a completeness check, include requirements missing from the draft and sources you couldn’t read.
+
+For standards, record the edition and any exceptions. Put the requirement in one column and the project’s evidence in another. A test date in the calendar still leaves the result column empty.
+
+[See the pilot report example](examples/meaning-map.md)
+
+## Using a chat
+
+For a single chat, attach the [compact prompt](docs/portable-prompt.md) or the [extended prompt](docs/portable-prompt-extended.md) with all six guides. Ask the assistant to apply it to your draft.
+
+The [installation guide](docs/installation.md) covers Codex, Claude Code, Gemini CLI, OpenCode and GitHub Copilot. Some paths still need end-to-end testing.
+
+Say when your writing sample or style guide applies. Keep completed profiles private. See the [example profile](examples/author-profile.example.md) and [customization guide](docs/customization.md).
+
+<details>
+<summary>How much text does the assistant receive?</summary>
+
+The core instructions run to 798 words. The assistant can open individual guides as needed. The compact prompt has 842. Pasting the extended prompt adds all 3,624 words at once. The [size report](docs/context-size.json) splits words on whitespace. Token counts and per-task context use weren’t measured.
+
+</details>
+
+## Working on Chtets
+
+To report a bad edit, share the original sentence, the revision and the smallest fix. Remove private details first.
+
+| Location | What you’ll find |
+| --- | --- |
+| [skills/chtets](skills/chtets/) | The installable skill, reference guides and agent settings |
+| [docs](docs/) and [examples](examples/) | Setup, prompts and worked examples |
+| [research](research/README.md) and [evaluations](evaluations/README.md) | Sources and saved tests |
+| [scripts](scripts/) and [tests](tests/) | Python tools for validation, packaging and regression tests |
+
+[Maintainer guide](AGENTS.md) · [Where each rule lives](docs/development.md#instruction-ownership) · [Contributing](CONTRIBUTING.md) · [Development and releases](docs/development.md) · [Changelog](CHANGELOG.md)
+
+The [research notes](docs/research.md) explain where the instructions came from. The [evaluation guide](docs/evaluation.md) lists the checks and their limits.
+
+<details>
+<summary>For maintainers · release links for 1.2.2</summary>
+
+Use these links once the tag and ZIP have been published. Check both against the [release list](https://github.com/RIV1992/chtets/releases) first.
+
+```markdown
+**Current version: [1.2.2](https://github.com/RIV1992/chtets/releases/tag/v1.2.2)**
+[Download the skill](https://github.com/RIV1992/chtets/releases/download/v1.2.2/chtets-v1.2.2.zip)
 ```
 
-You can also [copy the skill folder](docs/installation.md#option-2-copy-the-skill-folder). For a published version, use the [latest release](https://github.com/RIV1992/chtets/releases/latest). After publication, the [1.2.2 archive](https://github.com/RIV1992/chtets/releases/download/v1.2.2/chtets-v1.2.2.zip) includes all references. Keep the folder intact.
-
-**Chtets is Markdown guidance. Using it requires no Python, server, or executable code from this repository.** Its host agent supplies the model and any tools needed for your task.
-
-## What changes in the writing process
-
-| Task | What Chtets asks the agent to do |
-| --- | --- |
-| Draft from notes | Find the point, organize the material, and supply the context a reader needs |
-| Edit or shorten | Improve flow and economy while preserving facts, conditions, and commitments |
-| Write from sources | Match material claims to supporting passages, editions, units, and limits |
-| Revise a complex report | Follow changed premises through dependent sections, tables, and summaries |
-| Adapt an author's voice | Use supplied samples and scoped preferences without inventing experience |
-| Translate | Preserve intent, register, uncertainty, and the strength of a request or promise |
-| Proofread a record | Respect the permitted corrections and preserve verbatim wording when required |
-| Write creatively | Support viewpoint, rhythm, and deliberate ambiguity |
-
-The final review separates **meaning and evidence** from **reader and language**. A fluent sentence can still change a promise; a list of correct facts can still leave a gap in the argument.
-
-## From a sentence to a whole report
-
-These examples use synthetic facts.
-
-| Source material | Faithful result |
-| --- | --- |
-| Approval is expected by Thursday; launch depends on it | “We expect approval by Thursday and plan to launch once it comes through.” |
-| A correction changes a pilot from 18 reports among 24 participants to 18 among 36 | Update 75% to 50%, “a majority” to “half,” and any dependent headline, table, or conclusion. Keep the self-report and pilot limitations. |
-
-For interdependent work, the optional [meaning map](docs/meaning-map.md) records claims, grounds, conditions, and affected passages. In a report built from standards, it keeps the exact requirement and its applicability separate from evidence that the project satisfies it. An edition change or exception can alter the conclusion; a planned test does not establish compliance.
-
-The map is a working interpretation that must be checked against the material. For a completeness audit, also look for source requirements absent from the draft and record unread or unavailable material. Reuse one working table for evidence and dependencies. Routine messages use the core directly. See the [worked example](examples/meaning-map.md) and [editing practice pairs](examples/practice-pairs.md).
-
-## Use it across agents and chats
-
-The package follows the `SKILL.md` folder structure. The [installation guide](docs/installation.md) covers documented paths for Codex, Claude Code, Gemini CLI, OpenCode, and GitHub Copilot. Those routes have not all been tested end to end; discovery and tool access depend on the host.
-
-For a chat without native skill support, attach the self-contained [compact prompt](docs/portable-prompt.md). The [extended prompt](docs/portable-prompt-extended.md) includes all six operational guides. These are manual prompts; attaching one does not install a persistent skill.
-
-The core contains **798 whitespace words**, and the compact prompt **842**. Optional references are read for specific difficulties. The extended prompt contains **3,624 words**, all supplied when pasted. These are file word counts, not model tokens or measured per-task context. [Size report](docs/context-size.json).
-
-To personalize it, provide a style guide or writing samples. Keep completed profiles private and apply preferences within their scope. [Author-profile example](examples/author-profile.example.md) · [Customization](docs/customization.md).
-
-## Evidence and limits
-
-The [evaluation record](docs/evaluation.md) preserves tasks, outputs, judgments, and limitations. The v1.2.0 check compared eight synthetic requests with v1.1.1: the model reviewer reported no critical failures in either version, seven ties, and one slight preference for the new version. This does not establish a general improvement or performance on full-length reports with real standards.
-
-Version 1.2.1 adds three separate functional checks of routine restraint, dependent edits, and requirement coverage. Their saved outputs support those individual observations; there is no baseline comparison or measured context saving.
-
-Chtets guides the agent's work. Accuracy still depends on source access, interpretation, and review. It cannot supply missing evidence or guarantee an author's voice. The [research guide](docs/research.md) explains which findings inform the instructions; research and evaluation archives remain outside the installed skill.
-
-## Repository guide
-
-Start with the [maintainer guide](AGENTS.md). Use the [instruction map](docs/development.md#instruction-ownership) to find a rule, a related check and the limits of the evidence.
-
-| Location | Purpose |
-| --- | --- |
-| [skills/chtets](skills/chtets/) | Installable core, operational references, and agent metadata |
-| [docs](docs/) and [examples](examples/) | Installation, manual prompts, explanations, and sample requests |
-| [research](research/README.md) and [evaluations](evaluations/README.md) | Research provenance and preserved evaluation evidence |
-| [scripts](scripts/) and [tests](tests/) | Python tools for maintainers: validation, packaging, and regression checks |
-
-To contribute, bring a concrete writing failure and the smallest useful correction. [Contribution guide](CONTRIBUTING.md) · [Development and releases](docs/development.md) · [Changelog](CHANGELOG.md).
+</details>
 
 [MIT license](LICENSE). Copyright © 2026 RIV1992. External sources retain their own terms.
