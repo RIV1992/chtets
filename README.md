@@ -5,7 +5,7 @@
 
 I wrote **Chtets** to help me edit and translate. Here’s the sort of thing I want it to catch.
 
-[Install](docs/installation.md) · [Use in a chat](docs/portable-prompt.md) · [Examples](examples/tasks.md) · [Source version 1.2.2](CHANGELOG.md)
+[Install](docs/installation.md) · [Use in a chat](docs/portable-prompt.md) · [Examples](examples/tasks.md) · [Changelog](CHANGELOG.md)
 
 Suppose I’ve written “Most participants said they found it easier to get started.” In the table, 18 out of 24 said so. Then someone checks the head count. There were **36 participants**. The same 18 said it was easier.
 
@@ -37,15 +37,17 @@ Read the edit as the person receiving it. Which date would you put in your calen
 
 ## Install Chtets
 
-With Node.js, npm and Git available, run the [Skills CLI](https://github.com/vercel-labs/skills) from your project folder.
+**Current version: [1.2.2](https://github.com/RIV1992/chtets/releases/tag/v1.2.2)** · [Download the skill](https://github.com/RIV1992/chtets/releases/download/v1.2.2/chtets-v1.2.2.zip)
+
+Unzip the file and copy the whole `chtets/` folder to [your assistant’s skills directory](docs/installation.md#option-2-copy-the-skill-folder).
+
+If you prefer the command line, run the [Skills CLI](https://github.com/vercel-labs/skills) from your project folder. You’ll need Node.js, npm and Git.
 
 ```bash
 npx skills add RIV1992/chtets --skill chtets
 ```
 
-Choose your assistant and where to install the skill. You can also [copy the folder yourself](docs/installation.md#option-2-copy-the-skill-folder). Keep its references alongside `SKILL.md`.
-
-For a packaged copy, open the [latest published release](https://github.com/RIV1992/chtets/releases/latest) and check the version before downloading. To use the 1.2.2 source directly, copy [skills/chtets](skills/chtets/) from this repository.
+Choose your assistant and where to install the skill.
 
 Chtets consists of Markdown files. Your assistant supplies the model and any tools it needs. You can use the skill without Python or a server.
 
@@ -107,17 +109,5 @@ To report a bad edit, share the original sentence, the revision and the smallest
 [Maintainer guide](AGENTS.md) · [Where each rule lives](docs/development.md#instruction-ownership) · [Contributing](CONTRIBUTING.md) · [Development and releases](docs/development.md) · [Changelog](CHANGELOG.md)
 
 The [research notes](docs/research.md) explain where the instructions came from. The [evaluation guide](docs/evaluation.md) lists the checks and their limits.
-
-<details>
-<summary>For maintainers · release links for 1.2.2</summary>
-
-Use these links once the tag and ZIP have been published. Check both against the [release list](https://github.com/RIV1992/chtets/releases) first.
-
-```markdown
-**Current version: [1.2.2](https://github.com/RIV1992/chtets/releases/tag/v1.2.2)**
-[Download the skill](https://github.com/RIV1992/chtets/releases/download/v1.2.2/chtets-v1.2.2.zip)
-```
-
-</details>
 
 [MIT license](LICENSE). Copyright © 2026 RIV1992. External sources retain their own terms.
