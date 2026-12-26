@@ -29,14 +29,16 @@ Choose your assistant and check the destination. The default is the current proj
 
 ## Option 2: copy the skill folder
 
-On GitHub, choose **Code → Download ZIP** and extract the archive. Or clone the repository.
+[Download Chtets 1.2.2](https://github.com/RIV1992/chtets/releases/download/v1.2.2/chtets-v1.2.2.zip) and unzip it. Copy the `chtets/` folder to one of the locations below. Keep `SKILL.md` and `references/` together.
+
+If you prefer the full repository, choose **Code → Download ZIP** on GitHub and extract the archive, or clone it.
 
 ```sh
 git clone https://github.com/RIV1992/chtets.git
 cd chtets
 ```
 
-Copy the entire `skills/chtets/` folder to one destination below. The links in `SKILL.md` depend on the files in `references/`.
+In the full repository, the folder to copy is `skills/chtets/`.
 
 | Agent | One project | All your projects | How to invoke |
 | --- | --- | --- | --- |
@@ -86,7 +88,7 @@ For another assistant, change `$chtetsParent` to the corresponding parent folder
 
 ## Transfer to another device
 
-Check the [release version](https://github.com/RIV1992/chtets/releases) first. A published archive can be older than the instructions on the main branch.
+To use the same version on both devices, download the same ZIP from [Releases](https://github.com/RIV1992/chtets/releases).
 
 - From a skill ZIP, extract the `chtets/` folder and copy it to a destination in the table.
 - From GitHub’s **Download ZIP**, look inside the repository for `skills/chtets/`. Upload only the skill folder if your client accepts it.
